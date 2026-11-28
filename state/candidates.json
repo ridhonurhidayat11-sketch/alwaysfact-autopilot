@@ -20,6 +20,16 @@
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
+    "id": "t0a28a9df",
+    "origin": "feed",
+    "title": "Every sci-fi Blu-ray Black Friday deal at Amazon that I want",
+    "url": "https://www.space.com/entertainment/space-movies-shows/every-sci-fi-blu-ray-on-offer-at-amazon-for-black-friday",
+    "summary": "From Interstellar to Star Trek, here are the best Black Friday Blu-ray deals available on Amazon right now.",
+    "source": "Space.com",
+    "published": "2026-11-28T20:00:00+00:00",
+    "text_file": "state/sources/t0a28a9df.txt"
+  },
+  {
     "id": "tae9c1e82",
     "origin": "feed",
     "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
@@ -48,6 +58,16 @@
     "source": "Phys.org",
     "published": "2026-11-28T17:40:01+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t267e07b3",
+    "origin": "feed",
+    "title": "Tired of spending all your money on Black Friday deals? Our free giveaway gives you the chance to win a Dwarf Mini smart telescope",
+    "url": "https://www.space.com/stargazing/skywatching-kit/skip-black-friday-shopping-win-a-dwarf-mini-telescope",
+    "summary": "Space+ has launched its first members-only contest with two Dwarflab Dwarf Mini smart telescopes up for grabs. Get amazing photos of the night sky wherever you go!",
+    "source": "Space.com",
+    "published": "2026-11-28T17:35:14+00:00",
+    "text_file": "state/sources/t267e07b3.txt"
   },
   {
     "id": "t9c0225e5",
@@ -80,6 +100,16 @@
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
+    "id": "t9f09141d",
+    "origin": "feed",
+    "title": "A serious drone shortage is brewing. These are the six Black Friday drone deals you'll want to grab now",
+    "url": "https://www.space.com/technology/drones/a-serious-drone-shortage-is-brewing-these-are-the-six-black-friday-drone-deals-youll-want-to-grab-now",
+    "summary": "Black Friday may be over but you can still snap up major drone savings before Cyber Monday hits. And with the U.S. drone import ban impacting stock levels, you'll want to grab these drone deals before they're gone.",
+    "source": "Space.com",
+    "published": "2026-11-28T15:52:43+00:00",
+    "text_file": "state/sources/t9f09141d.txt"
+  },
+  {
     "id": "t5146cf5f",
     "origin": "feed",
     "title": "Cerita Perempuan Nelayan Muara Gading Mas",
@@ -98,6 +128,36 @@
     "source": "Phys.org",
     "published": "2026-11-28T15:00:04+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t6cf6687e",
+    "origin": "feed",
+    "title": "How moon dust and recycled cardboard could help NASA build its lunar base",
+    "url": "https://www.space.com/astronomy/moon/how-moon-dust-and-recycled-cardboard-could-help-nasa-build-its-lunar-base",
+    "summary": "The high cost of building on the moon has led to wide-ranging research on how to make use of the moon's most plentiful resource: the dusty regolith that covers its surface.",
+    "source": "Space.com",
+    "published": "2026-11-28T15:00:00+00:00",
+    "text_file": "state/sources/t6cf6687e.txt"
+  },
+  {
+    "id": "tad60cc34",
+    "origin": "feed",
+    "title": "Looking for your first drone? This DJI Mini 3 bundle has everything you need for $420 this Thanksgiving weekend",
+    "url": "https://www.space.com/stargazing/skywatching-kit/looking-for-your-first-drone-this-dji-mini-3-bundle-has-everything-you-need-for-420-dollars-this-black-friday-weekend",
+    "summary": "This DJI drone has 4K video, automatic flying features, landing gear and spare propellers — what more do you need to get flying? And now you can save $64 this weekend.",
+    "source": "Space.com",
+    "published": "2026-11-28T14:45:00+00:00",
+    "text_file": "state/sources/tad60cc34.txt"
+  },
+  {
+    "id": "t81d4ca1d",
+    "origin": "feed",
+    "title": "On this day in space! Nov. 28, 1967: Astronomers Jocelyn Bell and Antony Hewish disover the 1st pulsar with Little Green Men 1 signal",
+    "url": "https://www.space.com/space-exploration/on-this-day-in-space-november-28-2026",
+    "summary": "On November 28, 1967, astronomers found the first pulsar and they called the signal Little Green Men 1. Here's why it mattered.",
+    "source": "Space.com",
+    "published": "2026-11-28T14:33:34+00:00",
+    "text_file": "state/sources/t81d4ca1d.txt"
   },
   {
     "id": "t13032d3b",
@@ -130,6 +190,16 @@
     "text_file": "state/sources/t16fb7879.txt"
   },
   {
+    "id": "t9dfc3ad1",
+    "origin": "feed",
+    "title": "Space in Macy’s 100 Thanksgiving Day parades",
+    "url": "https://www.space.com/entertainment/100-macys-thanksgiving-day-parades-a-look-at-the-big-events-space-ties-from-the-giant-spaceman-to-astronaut-snoopy",
+    "summary": "The 100th Macy's Thanksgiving Day Parade is sure to be a blast, but it's a bit light on \"space.\" Here's a look back at the nods to NASA, astronauts and spaceflight in the annual New York City event.",
+    "source": "Space.com",
+    "published": "2026-11-28T13:00:00+00:00",
+    "text_file": "state/sources/t9dfc3ad1.txt"
+  },
+  {
     "id": "t7458734e",
     "origin": "feed",
     "title": "How a fungus that survived Chernobyl could help trap and destroy toxic chemicals",
@@ -147,6 +217,15 @@
     "summary": "When a brittle material, such as a ceramic, rock or concrete sample, is squeezed between two plates, it can split lengthwise, even if the plates are pushing its ends together. So far, the physical explanation for this phenomenon has remained largely unclear.",
     "source": "Phys.org",
     "published": "2026-11-28T12:40:01+00:00"
+  },
+  {
+    "id": "t1d981fbe",
+    "origin": "feed",
+    "title": "Your last chance ever to buy one of the best DSLRs? The Nikon D850 is $600 off this Black Friday",
+    "url": "https://www.space.com/stargazing/skywatching-kit/your-last-chance-ever-to-buy-one-of-the-best-dslrs-the-nikon-d850-is-600-dollars-off-this-black-friday",
+    "summary": "Nikon recently announced that the Nikon D850 is now discontinued — it's a powerhouse DSLR, which we dubbed an \"astro master\" during our testing. This might be your last chance to grab it for only $1997 on Amazon.",
+    "source": "Space.com",
+    "published": "2026-11-28T12:29:07+00:00"
   },
   {
     "id": "t9181853d",
@@ -167,6 +246,15 @@
     "source": "Live Science",
     "published": "2026-11-28T11:00:00+00:00",
     "text_file": "state/sources/ta836be32.txt"
+  },
+  {
+    "id": "td572099b",
+    "origin": "feed",
+    "title": "12 grains of dust found high in Earth's atmosphere reveal secrets of water at the edge of the solar system",
+    "url": "https://www.space.com/astronomy/solar-system/12-grains-of-dust-found-high-in-earths-atmosphere-reveal-secrets-of-water-at-the-edge-of-the-solar-system",
+    "summary": "Grains of dust found floating in Earth's stratosphere hold the secrets of a special kind of 'heavy' water that seems to be abundant in the outer solar system.",
+    "source": "Space.com",
+    "published": "2026-11-28T11:00:00+00:00"
   },
   {
     "id": "t637751a2",
@@ -462,6 +550,24 @@
     "published": "2026-11-27T20:34:45+00:00"
   },
   {
+    "id": "t1bc70961",
+    "origin": "feed",
+    "title": "Love Star Wars, Andy Weir or Ryan Gosling? These Lego Star Wars and Project Hail Mary sets are my favorites",
+    "url": "https://www.space.com/entertainment/space-toys-lego/love-star-wars-andy-weir-or-ryan-gosling-these-lego-star-wars-and-project-hail-mary-sets-are-my-favorites",
+    "summary": "Whether you're a fan of Star Wars, Ryan Gosling or both, you're spoilt for choice this Black Friday with serious savings on Lego's Star Wars sets and Project Hail Mary sets.",
+    "source": "Space.com",
+    "published": "2026-11-27T20:29:57+00:00"
+  },
+  {
+    "id": "t913f46b8",
+    "origin": "feed",
+    "title": "The lowest price ever on the Canon EOS R6 II tops some of the best Black Friday camera deals we've seen today",
+    "url": "https://www.space.com/stargazing/astrophotography/the-lowest-price-ever-on-the-canon-eos-r6-ii-tops-some-of-the-best-black-friday-camera-deals-weve-seen-today",
+    "summary": "We have rounded up the best camera deals this Black Friday, including the lowest-ever price on one of our favorite low-light cameras, the Canon EOS R6 II.",
+    "source": "Space.com",
+    "published": "2026-11-27T19:30:00+00:00"
+  },
+  {
     "id": "tddfeae31",
     "origin": "feed",
     "title": "New satellite data shows how fast some African cities are sinking",
@@ -469,6 +575,15 @@
     "summary": "Cities including Lagos and Alexandria are sinking faster than previously thought, a new study shows.",
     "source": "BBC Science",
     "published": "2026-11-27T19:03:18+00:00"
+  },
+  {
+    "id": "tc45294a9",
+    "origin": "feed",
+    "title": "Dropping missiles from orbit? 2 European companies sign agreement to study the idea",
+    "url": "https://www.space.com/technology/dropping-missiles-from-orbit-2-european-companies-sign-agreement-to-study-the-idea",
+    "summary": "Atmos Space Cargo will fly its first Phoenix cargo-return capsule on SpaceX's Bandwagon 3 rideshare mission, which is scheduled to launch this spring.",
+    "source": "Space.com",
+    "published": "2026-11-27T19:00:00+00:00"
   },
   {
     "id": "t7c2d9ec0",
