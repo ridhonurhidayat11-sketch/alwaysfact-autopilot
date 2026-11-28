@@ -1,5 +1,85 @@
 [
   {
+    "id": "t47dc43f6",
+    "origin": "feed",
+    "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+    "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
+    "summary": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
+    "source": "BBC Science",
+    "published": "2026-11-28T21:24:22+00:00",
+    "text_file": "state/sources/t47dc43f6.txt"
+  },
+  {
+    "id": "tf0c58fe7",
+    "origin": "feed",
+    "title": "Lab experiment shows how electrons gain energy during magnetic reconnection",
+    "url": "https://phys.org/news/2026-11-lab-electrons-gain-energy-magnetic.html",
+    "summary": "Within a plasma, magnetic field lines can break apart and join up again in a new arrangement, releasing huge amounts of stored magnetic energy in the process. Named magnetic reconnection, this phenomenon is known to power dramatic solar flares and has also been recreated in lab experiments on Earth.",
+    "source": "Phys.org",
+    "published": "2026-11-28T20:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tae9c1e82",
+    "origin": "feed",
+    "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+    "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+    "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+    "source": "BBC Science",
+    "published": "2026-11-28T19:54:16+00:00",
+    "text_file": "state/sources/tae9c1e82.txt"
+  },
+  {
+    "id": "t47cafed0",
+    "origin": "feed",
+    "title": "Symmetry shortcut narrows the search for hidden magnetic patterns",
+    "url": "https://phys.org/news/2026-11-symmetry-shortcut-narrows-hidden-magnetic.html",
+    "summary": "In some magnetic materials, the spins of individual atoms line up in highly ordered patterns but point in directions that almost completely cancel out, leaving the material unmagnetized. The exact arrangement of these spins can strongly affect how electrons move through a material, shaping both its electrical and magnetic properties. But because a single crystal can support such a huge number of p",
+    "source": "Phys.org",
+    "published": "2026-11-28T18:20:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tedeb7961",
+    "origin": "feed",
+    "title": "How learning on the land is bringing back traditional food knowledge and healing",
+    "url": "https://phys.org/news/2026-11-traditional-food-knowledge.html",
+    "summary": "A viral 2017 poll claimed that 7% of American adults believe chocolate milk comes from brown cows. The results drew a lot of laughs, along with criticism of the poll's accuracy. But nearly a decade later, the results still raise an important question: How much do people really know about where their food comes from and how it's grown?",
+    "source": "Phys.org",
+    "published": "2026-11-28T17:40:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t9c0225e5",
+    "origin": "feed",
+    "title": "'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines",
+    "url": "https://www.bbc.co.uk/news/articles/c9p83xpeegz8o?at_medium=RSS&at_campaign=rss",
+    "summary": "Skye Neville was just 10 when she started campaigning against single-use plastic in comics.",
+    "source": "BBC Science",
+    "published": "2026-11-28T17:30:49+00:00",
+    "text_file": "state/sources/t9c0225e5.txt"
+  },
+  {
+    "id": "t6adc1a92",
+    "origin": "feed",
+    "title": "Plant-inspired adhesive joins tiny blood vessels without stitches",
+    "url": "https://phys.org/news/2026-11-adhesive-tiny-blood-vessels.html",
+    "summary": "Sewing together a blood vessel just a millimeter wide is delicate work. The connection must withstand each pulse while limiting damage to the vessel's inner lining. A new adhesive inspired by plant roots offers another approach. In rats, it cut the average joining time from about 39 minutes to less than nine while preserving a smoother passage for blood.",
+    "source": "Phys.org",
+    "published": "2026-11-28T17:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t840eaea4",
+    "origin": "feed",
+    "title": "Snapping shrimp without their 'helmets' show signs of disorientation after a blast from a nearby neighbor",
+    "url": "https://phys.org/news/2026-11-snapping-shrimp-helmets-disorientation-blast.html",
+    "summary": "Snapping shrimp wield weapons powerful enough to endanger their own nervous systems. By quickly closing an oversized claw, they create a bubble whose collapse releases a shock wave. During fights, rivals can fire these blasts within a centimeter (0.4 inches) of each other's eyes and brains.",
+    "source": "Phys.org",
+    "published": "2026-11-28T16:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
     "id": "t5146cf5f",
     "origin": "feed",
     "title": "Cerita Perempuan Nelayan Muara Gading Mas",
@@ -18,36 +98,6 @@
     "source": "Phys.org",
     "published": "2026-11-28T15:00:04+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t6cf6687e",
-    "origin": "feed",
-    "title": "How moon dust and recycled cardboard could help NASA build its lunar base",
-    "url": "https://www.space.com/astronomy/moon/how-moon-dust-and-recycled-cardboard-could-help-nasa-build-its-lunar-base",
-    "summary": "The high cost of building on the moon has led to wide-ranging research on how to make use of the moon's most plentiful resource: the dusty regolith that covers its surface.",
-    "source": "Space.com",
-    "published": "2026-11-28T15:00:00+00:00",
-    "text_file": "state/sources/t6cf6687e.txt"
-  },
-  {
-    "id": "tad60cc34",
-    "origin": "feed",
-    "title": "Looking for your first drone? This DJI Mini 3 bundle has everything you need for $420 this Thanksgiving weekend",
-    "url": "https://www.space.com/stargazing/skywatching-kit/looking-for-your-first-drone-this-dji-mini-3-bundle-has-everything-you-need-for-420-dollars-this-black-friday-weekend",
-    "summary": "This DJI drone has 4K video, automatic flying features, landing gear and spare propellers — what more do you need to get flying? And now you can save $64 this weekend.",
-    "source": "Space.com",
-    "published": "2026-11-28T14:45:00+00:00",
-    "text_file": "state/sources/tad60cc34.txt"
-  },
-  {
-    "id": "t81d4ca1d",
-    "origin": "feed",
-    "title": "On this day in space! Nov. 28, 1967: Astronomers Jocelyn Bell and Antony Hewish disover the 1st pulsar with Little Green Men 1 signal",
-    "url": "https://www.space.com/space-exploration/on-this-day-in-space-november-28-2026",
-    "summary": "On November 28, 1967, astronomers found the first pulsar and they called the signal Little Green Men 1. Here's why it mattered.",
-    "source": "Space.com",
-    "published": "2026-11-28T14:33:34+00:00",
-    "text_file": "state/sources/t81d4ca1d.txt"
   },
   {
     "id": "t13032d3b",
@@ -80,16 +130,6 @@
     "text_file": "state/sources/t16fb7879.txt"
   },
   {
-    "id": "t9dfc3ad1",
-    "origin": "feed",
-    "title": "Space in Macy’s 100 Thanksgiving Day parades",
-    "url": "https://www.space.com/entertainment/100-macys-thanksgiving-day-parades-a-look-at-the-big-events-space-ties-from-the-giant-spaceman-to-astronaut-snoopy",
-    "summary": "The 100th Macy's Thanksgiving Day Parade is sure to be a blast, but it's a bit light on \"space.\" Here's a look back at the nods to NASA, astronauts and spaceflight in the annual New York City event.",
-    "source": "Space.com",
-    "published": "2026-11-28T13:00:00+00:00",
-    "text_file": "state/sources/t9dfc3ad1.txt"
-  },
-  {
     "id": "t7458734e",
     "origin": "feed",
     "title": "How a fungus that survived Chernobyl could help trap and destroy toxic chemicals",
@@ -106,18 +146,7 @@
     "url": "https://phys.org/news/2026-11-why-squeezing-a-rock-can.html",
     "summary": "When a brittle material, such as a ceramic, rock or concrete sample, is squeezed between two plates, it can split lengthwise, even if the plates are pushing its ends together. So far, the physical explanation for this phenomenon has remained largely unclear.",
     "source": "Phys.org",
-    "published": "2026-11-28T12:40:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t1d981fbe",
-    "origin": "feed",
-    "title": "Your last chance ever to buy one of the best DSLRs? The Nikon D850 is $600 off this Black Friday",
-    "url": "https://www.space.com/stargazing/skywatching-kit/your-last-chance-ever-to-buy-one-of-the-best-dslrs-the-nikon-d850-is-600-dollars-off-this-black-friday",
-    "summary": "Nikon recently announced that the Nikon D850 is now discontinued — it's a powerhouse DSLR, which we dubbed an \"astro master\" during our testing. This might be your last chance to grab it for only $1997 on Amazon.",
-    "source": "Space.com",
-    "published": "2026-11-28T12:29:07+00:00",
-    "text_file": "state/sources/t1d981fbe.txt"
+    "published": "2026-11-28T12:40:01+00:00"
   },
   {
     "id": "t9181853d",
@@ -138,16 +167,6 @@
     "source": "Live Science",
     "published": "2026-11-28T11:00:00+00:00",
     "text_file": "state/sources/ta836be32.txt"
-  },
-  {
-    "id": "td572099b",
-    "origin": "feed",
-    "title": "12 grains of dust found high in Earth's atmosphere reveal secrets of water at the edge of the solar system",
-    "url": "https://www.space.com/astronomy/solar-system/12-grains-of-dust-found-high-in-earths-atmosphere-reveal-secrets-of-water-at-the-edge-of-the-solar-system",
-    "summary": "Grains of dust found floating in Earth's stratosphere hold the secrets of a special kind of 'heavy' water that seems to be abundant in the outer solar system.",
-    "source": "Space.com",
-    "published": "2026-11-28T11:00:00+00:00",
-    "text_file": "state/sources/td572099b.txt"
   },
   {
     "id": "t637751a2",
@@ -306,8 +325,7 @@
     "url": "https://phys.org/news/2026-11-explore-ai-smart-sensors-food.html",
     "summary": "The smartJAN project, developed by the eVIDA research group at the University of Deusto in collaboration with Kernet and Fundación Miranda, has completed the development of a functional prototype capable of detecting the presence of LTPs (lipid transfer proteins), a family of plant proteins that includes allergens capable of triggering severe allergic reactions. These allergens are particularly re",
     "source": "Phys.org",
-    "published": "2026-11-28T04:20:02+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-11-28T04:20:02+00:00"
   },
   {
     "id": "t8a584374",
@@ -355,8 +373,7 @@
     "url": "https://phys.org/news/2026-11-event-horizon-telescope-views-dynamics.html",
     "summary": "The Event Horizon Telescope (EHT), a massive international collaboration of scientists and radio observatories, is like the gift that keeps on giving. In 2019, the EHT Collaboration gave us the first image of a black hole: the supermassive black hole (SMBH) at the heart of the M87 galaxy (M87*). In 2022, it provided the first image of Sagittarius A*, the SMBH at the center of the Milky Way. Betwee",
     "source": "Phys.org",
-    "published": "2026-11-28T02:40:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-11-28T02:40:01+00:00"
   },
   {
     "id": "te3afec1a",
@@ -385,8 +402,7 @@
     "url": "https://phys.org/news/2026-11-space-centers-solar-panels-nuclear.html",
     "summary": "The last few days we've been covering a series of papers by Dr. Slava Turyshev of NASA's Jet Propulsion Laboratory about the constraints surrounding the use of orbital data centers in space. One that has come up repeatedly is weight, and the solar panels used to power these data centers contribute a significant portion of that weight. So why not go with an alternative power source? Nuclear energy ",
     "source": "Phys.org",
-    "published": "2026-11-28T01:40:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-11-28T01:40:01+00:00"
   },
   {
     "id": "t8c87d0ca",
@@ -415,17 +431,7 @@
     "url": "https://phys.org/news/2026-11-technologies-natural-history-museum-uncover.html",
     "summary": "The Natural History Museum's transformed gardens in South Kensington are revealing new insights into London's urban wildlife. Among the 92 species recorded at the site for the first time between its reopening in July 2024 and the end of 2025 are the striking emperor moth and small red-eyed damselfly.",
     "source": "Phys.org",
-    "published": "2026-11-28T00:20:07+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t33f9ab66",
-    "origin": "feed",
-    "title": "RNA discovery reveals how gut bacterium adapts to life in intestinal mucus",
-    "url": "https://phys.org/news/2026-11-rna-discovery-reveals-gut-bacterium.html",
-    "summary": "The mucus layer in the human gut is a tough place for bacteria: nutrients are scarce, and conditions are harsh. How do bacteria adapt to such extreme environments? Researchers at the Helmholtz Institute for RNA-based Infection Research (HIRI) and the Chair of Microbiology of the Julius-Maximilians-Universität (JMU) in Würzburg, working with scientists at Vanderbilt Health in the United States, hav",
-    "source": "Phys.org",
-    "published": "2026-11-28T00:00:01+00:00"
+    "published": "2026-11-28T00:20:07+00:00"
   },
   {
     "id": "tcd713930",
@@ -447,69 +453,13 @@
     "text_file": "state/sources/t604b909d.txt"
   },
   {
-    "id": "tdea35207",
-    "origin": "feed",
-    "title": "AI simulates electron hops over far longer times than conventional quantum calculations",
-    "url": "https://phys.org/news/2026-11-ai-simulates-electron-longer-conventional.html",
-    "summary": "To predict how a material will behave, we need to know which atoms are located where. This allows us, for example, to explain whether a material is suitable as a catalyst for certain chemical reactions. But often, that is not enough: even if all the atoms stay exactly where they are, the distribution of electric charge within the material can change dramatically. Electrons can jump from one atom t",
-    "source": "Phys.org",
-    "published": "2026-11-27T23:40:05+00:00"
-  },
-  {
-    "id": "t4b6d65a3",
-    "origin": "feed",
-    "title": "Targeted conversion of carbon dioxide into chemical feedstocks: CO₂ helps shape its own catalyst",
-    "url": "https://phys.org/news/2026-11-conversion-carbon-dioxide-chemical-feedstocks.html",
-    "summary": "Electrochemists at the University of Duisburg-Essen have discovered through computer simulations that carbon dioxide (CO₂) helps shape the surface of its own catalyst when the catalyst is restructured using voltage pulses. The calculations suggest that this allows CO₂ to be converted preferentially into formic acid. The findings have been published in Advanced Functional Materials.",
-    "source": "Phys.org",
-    "published": "2026-11-27T23:40:01+00:00"
-  },
-  {
-    "id": "t4bc508bb",
-    "origin": "feed",
-    "title": "Rocks under the lens: A simple microscope opens new possibilities for quantitative rock analysis",
-    "url": "https://phys.org/news/2026-11-lens-simple-microscope-possibilities-quantitative.html",
-    "summary": "Rocks hold a wealth of information about Earth's history. The size, shape and orientation of the mineral grains that make them up can reveal how rocks formed, deformed and changed deep beneath the surface. However, collecting this information has traditionally required specialized equipment and time-consuming analysis.",
-    "source": "Phys.org",
-    "published": "2026-11-27T23:20:10+00:00"
-  },
-  {
-    "id": "tee873d21",
-    "origin": "feed",
-    "title": "Lab experiments suggest bat RSV can enter human cells, but existing antibodies block it",
-    "url": "https://phys.org/news/2026-11-lab-rsv-human-cells-antibodies.html",
-    "summary": "Respiratory syncytial virus (RSV) causes severe respiratory disease and is responsible for numerous deaths each year. A research team led by DZIF scientist Dr. Wendy K. Jo and DZIF scientist Dr. Jan Felix Drexler at Charité—University Medicine Berlin, as well as DZIF board member Dr. Thomas Pietschmann and Dr. Sibylle Haid from TWINCORE in Hanover, has now characterized a virus in West African fru",
-    "source": "Phys.org",
-    "published": "2026-11-27T23:20:01+00:00"
-  },
-  {
     "id": "t6b38497d",
     "origin": "feed",
     "title": "Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza",
     "url": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo?at_medium=RSS&at_campaign=rss",
     "summary": "There are fears of a major oil spillage off Ibiza but the ship's fuel tanks are so far intact.",
     "source": "BBC Science",
-    "published": "2026-11-27T20:34:45+00:00",
-    "text_file": "state/sources/t6b38497d.txt"
-  },
-  {
-    "id": "t1bc70961",
-    "origin": "feed",
-    "title": "Love Star Wars, Andy Weir or Ryan Gosling? These Lego Star Wars and Project Hail Mary sets are my favorites",
-    "url": "https://www.space.com/entertainment/space-toys-lego/love-star-wars-andy-weir-or-ryan-gosling-these-lego-star-wars-and-project-hail-mary-sets-are-my-favorites",
-    "summary": "Whether you're a fan of Star Wars, Ryan Gosling or both, you're spoilt for choice this Black Friday with serious savings on Lego's Star Wars sets and Project Hail Mary sets.",
-    "source": "Space.com",
-    "published": "2026-11-27T20:29:57+00:00",
-    "text_file": "state/sources/t1bc70961.txt"
-  },
-  {
-    "id": "t913f46b8",
-    "origin": "feed",
-    "title": "The lowest price ever on the Canon EOS R6 II tops some of the best Black Friday camera deals we've seen today",
-    "url": "https://www.space.com/stargazing/astrophotography/the-lowest-price-ever-on-the-canon-eos-r6-ii-tops-some-of-the-best-black-friday-camera-deals-weve-seen-today",
-    "summary": "We have rounded up the best camera deals this Black Friday, including the lowest-ever price on one of our favorite low-light cameras, the Canon EOS R6 II.",
-    "source": "Space.com",
-    "published": "2026-11-27T19:30:00+00:00"
+    "published": "2026-11-27T20:34:45+00:00"
   },
   {
     "id": "tddfeae31",
@@ -518,26 +468,7 @@
     "url": "https://www.bbc.co.uk/news/articles/cq074p95z4llo?at_medium=RSS&at_campaign=rss",
     "summary": "Cities including Lagos and Alexandria are sinking faster than previously thought, a new study shows.",
     "source": "BBC Science",
-    "published": "2026-11-27T19:03:18+00:00",
-    "text_file": "state/sources/tddfeae31.txt"
-  },
-  {
-    "id": "tc45294a9",
-    "origin": "feed",
-    "title": "Dropping missiles from orbit? 2 European companies sign agreement to study the idea",
-    "url": "https://www.space.com/technology/dropping-missiles-from-orbit-2-european-companies-sign-agreement-to-study-the-idea",
-    "summary": "Atmos Space Cargo will fly its first Phoenix cargo-return capsule on SpaceX's Bandwagon 3 rideshare mission, which is scheduled to launch this spring.",
-    "source": "Space.com",
-    "published": "2026-11-27T19:00:00+00:00"
-  },
-  {
-    "id": "t4e209576",
-    "origin": "feed",
-    "title": "I captured images of my first-ever solar eclipse with the Unistellar Equinox 2 — now 20% off for Black Friday",
-    "url": "https://www.space.com/stargazing/skywatching-kit/i-captured-images-of-my-first-ever-solar-eclipse-with-the-unistellar-equinox-2-now-20-percent-off-for-black-friday",
-    "summary": "Equipped with an eQuinox 2 and a solar filter, I managed to capture the moment of a lifetime. This versatile instrument is now on sale for Black Friday, along with the rest of the Unistellar smart telescope range.",
-    "source": "Space.com",
-    "published": "2026-11-27T18:30:00+00:00"
+    "published": "2026-11-27T19:03:18+00:00"
   },
   {
     "id": "t7c2d9ec0",
@@ -570,34 +501,6 @@
     "text_file": "state/sources/t8c40f50d.txt"
   },
   {
-    "id": "t5e0f8005",
-    "origin": "feed",
-    "title": "Foundation is a must-watch and this Black Friday, you can stream it and other Apple TV sci-fi shows for half-price",
-    "url": "https://www.space.com/entertainment/space-movies-shows/foundation-is-a-must-watch-and-this-black-friday-you-can-stream-it-and-other-apple-tv-sci-fi-shows-for-half-price",
-    "summary": "Love sci-fi? Foundation is one of finest sci-fi shows out there and thanks to this Black Friday offer you can watch it and other Apple TV series for a ridiculous $6.99 a month for six months.",
-    "source": "Space.com",
-    "published": "2026-11-27T17:10:49+00:00"
-  },
-  {
-    "id": "t9542555c",
-    "origin": "feed",
-    "title": "Who turned the W upside down? Why Cassiopeia won't sit still",
-    "url": "https://www.space.com/stargazing/who-turned-the-w-upside-down-why-cassiopeia-wont-sit-still",
-    "summary": "The queen in the northern night sky is supposedly one of the easiest constellations to recognize — you just look for a W. Or is that an M?",
-    "source": "Space.com",
-    "published": "2026-11-27T17:00:00+00:00"
-  },
-  {
-    "id": "t6871c240",
-    "origin": "feed",
-    "title": "Severe Thanksgiving storms leave roads flooded and trees fallen",
-    "url": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&at_campaign=rss",
-    "summary": "Hundreds of thousands of people were without power after severe weather hit both coasts of the United States during the Thanksgiving holiday.",
-    "source": "BBC Science",
-    "published": "2026-11-27T16:46:47+00:00",
-    "text_file": "state/sources/t6871c240.txt"
-  },
-  {
     "id": "te3a2efda",
     "origin": "feed",
     "title": "Refugee families use agroforestry to restore degraded landscape in Bangladesh camp",
@@ -606,15 +509,6 @@
     "source": "Mongabay",
     "published": "2026-11-27T15:32:02+00:00",
     "text_file": "state/sources/te3a2efda.txt"
-  },
-  {
-    "id": "td1a2a3fa",
-    "origin": "feed",
-    "title": "'Can't control the weather': Sadness as Macy's Thanksgiving parade postponed",
-    "url": "https://www.bbc.co.uk/news/videos/cmx29qd8ew4xo?at_medium=RSS&at_campaign=rss",
-    "summary": "Macy's postpones its 100th annual Thanksgiving Day Parade in New York because of severe weather.",
-    "source": "BBC Science",
-    "published": "2026-11-27T15:27:00+00:00"
   },
   {
     "id": "t86550bf2",
@@ -705,15 +599,6 @@
     "source": "Mongabay",
     "published": "2026-11-27T13:52:03+00:00",
     "text_file": "state/sources/te4074e74.txt"
-  },
-  {
-    "id": "tb751f41a",
-    "origin": "feed",
-    "title": "Rare turtles found inside baggage at Amsterdam airport",
-    "url": "https://www.bbc.co.uk/news/articles/cm5y1380q3vgo?at_medium=RSS&at_campaign=rss",
-    "summary": "The endangered reptiles were bound with duct tape to prevent them moving, officials say.",
-    "source": "BBC Science",
-    "published": "2026-11-27T13:38:07+00:00"
   },
   {
     "id": "t4a637f4f",
@@ -1823,15 +1708,5 @@
     "source": "Antara Tekno",
     "published": "2026-11-22T02:29:19+00:00",
     "text_file": "state/sources/t5930605d.txt"
-  },
-  {
-    "id": "t50f82e9b",
-    "origin": "feed",
-    "title": "BepiColombo Arrives at Mercury",
-    "url": "https://eos.org/research-and-developments/bepicolombo-arrives-at-mercury",
-    "summary": "After an eight-year journey, the BepiColombo mission has entered orbit around Mercury.",
-    "source": "Eos (AGU)",
-    "published": "2026-11-21T18:48:40+00:00",
-    "text_file": "state/sources/t50f82e9b.txt"
   }
 ]
