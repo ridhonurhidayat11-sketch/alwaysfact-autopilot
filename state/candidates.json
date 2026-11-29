@@ -1,5 +1,95 @@
 [
   {
+    "id": "t42d7d1f9",
+    "origin": "feed",
+    "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+    "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+    "summary": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sund",
+    "source": "NASA",
+    "published": "2026-11-29T20:17:39+00:00",
+    "text_file": "state/sources/t42d7d1f9.txt"
+  },
+  {
+    "id": "t44e8297f",
+    "origin": "feed",
+    "title": "Two experiments extend qubit lifetime without repeated error syndrome measurements",
+    "url": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html",
+    "summary": "Quantum technologies, systems that process, store or collect data leveraging quantum mechanical effects, may outperform their classical counterparts in some tasks. However, the delicate quantum states they use to encode and process information can be easily disrupted by disturbances or changes in their surroundings, which can lead to errors.",
+    "source": "Phys.org",
+    "published": "2026-11-29T20:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t2c5a3ece",
+    "origin": "feed",
+    "title": "Looking to explore our solar system for less? Save $39 on our best budget telescope for planet-spotting",
+    "url": "https://www.space.com/stargazing/skywatching-kit/looking-to-explore-our-solar-system-for-less-save-39-dollars-on-our-best-budget-telescope-for-planet-spotting",
+    "summary": "Our expert ranks this Celestron StarSense Explorer LT 114AZ as the best budget telescope for observing our planetary neighbors and it's just $221 this Cyber Monday but you'll have to hurry.",
+    "source": "Space.com",
+    "published": "2026-11-29T20:00:00+00:00",
+    "text_file": "state/sources/t2c5a3ece.txt"
+  },
+  {
+    "id": "tcac310ac",
+    "origin": "feed",
+    "title": "The best telescopes we've ever tested on last-minute Cyber Monday deals",
+    "url": "https://www.space.com/entertainment/space-movies-shows/the-best-telescopes-weve-ever-tested-on-last-minute-cyber-monday-deals",
+    "summary": "From investment telescopes that will last you years and are fully customizable to perfectly portable beginner telescopes, these are the best telescopes we've ever tested, now on offer over Black Friday and Cyber Monday",
+    "source": "Space.com",
+    "published": "2026-11-29T18:30:00+00:00",
+    "text_file": "state/sources/tcac310ac.txt"
+  },
+  {
+    "id": "t0949e1de",
+    "origin": "feed",
+    "title": "A distant galaxy may host two supermassive black holes merging into one",
+    "url": "https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html",
+    "summary": "Galaxy mergers are common in the early universe. Many large galaxies that we see now were assembled through mergers. When two galaxies merge, their central supermassive black holes can sink toward the new center and end up in a binary system, orbiting each other. Astronomers have found possible evidence for one such pair of supermassive black holes in AzTEC-1, a massive galaxy observed as it appea",
+    "source": "Phys.org",
+    "published": "2026-11-29T18:20:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "td0ddaf9a",
+    "origin": "feed",
+    "title": "The Guardian view on social animals: nature can teach us about life, but not how to live | Editorial",
+    "url": "https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-social-animals-nature-can-teach-us-about-life-but-not-how-to-live",
+    "summary": "New research shows dolphins benefit from friendship just as humans do. We should welcome the realisation that we’re not so special No less an authority than the World Health Organization recommends friendship for global wellness , drawing on research showing that across human societies, close social connections appear to help people live longer, healthier lives. But humans are not alone in needing",
+    "source": "The Guardian Science",
+    "published": "2026-11-29T17:25:14+00:00",
+    "text_file": "state/sources/td0ddaf9a.txt"
+  },
+  {
+    "id": "tc493e875",
+    "origin": "feed",
+    "title": "This Disney+ deal is your chance to catch up on the MCU's wildest movies and shows ahead of Avengers: Doomsday",
+    "url": "https://www.space.com/entertainment/space-movies-shows/this-disney-deal-is-your-chance-to-catch-up-on-the-mcus-wildest-movies-and-shows-ahead-of-avengers-doomsday",
+    "summary": "Could Avengers: Doomsday give us live-action Marvel Zombies? I'm hoping against hope and with this $4.99 Disney+ / Hulu Black Friday deal you can explore a whole multiverse of MCU weirdness.",
+    "source": "Space.com",
+    "published": "2026-11-29T17:00:00+00:00",
+    "text_file": "state/sources/tc493e875.txt"
+  },
+  {
+    "id": "ta67a0cec",
+    "origin": "feed",
+    "title": "Bumblebee workers housed alone lived three times longer than their nestmates",
+    "url": "https://phys.org/news/2026-11-bumblebee-workers-housed-longer-nestmates.html",
+    "summary": "While earlier experiments have shown that ant and honeybee workers die sooner when separated from their nestmates, buff-tailed bumblebees appear to buck this trend. In a new laboratory study, bumblebee workers that were given a box of their own typically lived three times as long as those that stayed in the nest. Many of the bees in these boxes even raised sons.",
+    "source": "Phys.org",
+    "published": "2026-11-29T16:40:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tb3975360",
+    "origin": "feed",
+    "title": "Flood risk and travel warning as heavy rain to hit Scotland",
+    "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
+    "summary": "The Met Office has issued a warning stretching from the southern coast to the Highlands which comes into force overnight.",
+    "source": "BBC Science",
+    "published": "2026-11-29T15:53:06+00:00",
+    "text_file": "state/sources/tb3975360.txt"
+  },
+  {
     "id": "t42670684",
     "origin": "feed",
     "title": "Tiny black holes could have heated the early universe more quietly than expected",
@@ -86,8 +176,7 @@
     "url": "https://www.space.com/stargazing/skywatching-kit/10-black-friday-deals-that-are-disappearing-fast-telescopes-sci-fi-streaming-star-projectors-and-more",
     "summary": "I've already missed out on a great saving and I don't want you to make the same mistake, which is why I've rounded up the best remaining Black Friday deals, from telescopes to streaming and beyond.",
     "source": "Space.com",
-    "published": "2026-11-29T13:00:00+00:00",
-    "text_file": "state/sources/t9de91659.txt"
+    "published": "2026-11-29T13:00:00+00:00"
   },
   {
     "id": "tddebd787",
@@ -156,18 +245,16 @@
     "url": "https://www.space.com/stargazing/skywatching-kit/want-to-explore-the-cosmos-from-your-backyard-our-best-budget-telescope-is-usd75-off-this-black-friday-weekend",
     "summary": "Our expert thinks the Celestron StarSense Explorer DX 130AZ is the best budget telescope for galaxies, star clusters and other cosmic wonders. Now it's even cheaper with this Black Friday deal.",
     "source": "Space.com",
-    "published": "2026-11-29T11:00:00+00:00",
-    "text_file": "state/sources/te7554590.txt"
+    "published": "2026-11-29T11:00:00+00:00"
   },
   {
     "id": "t739ce552",
     "origin": "feed",
-    "title": "SpaceX Falcon 9 rocket launching private Cygnus XL cargo craft to the ISS today: Watch it live",
+    "title": "SpaceX Falcon 9 rocket launches private Cygnus XL cargo craft to the ISS (video, photos)",
     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
-    "summary": "A SpaceX Falcon 9 rocket will launch Northrop Grumman's robotic Cygnus XL to the International Space Station today (Nov. 29), and you can watch the action live.",
+    "summary": "A SpaceX Falcon 9 rocket launched Northrop Grumman's robotic Cygnus XL freighter today (Nov. 29), sending more than 5 tons of cargo to the International Space Station.",
     "source": "Space.com",
-    "published": "2026-11-29T11:00:00+00:00",
-    "text_file": "state/sources/t739ce552.txt"
+    "published": "2026-11-29T11:00:00+00:00"
   },
   {
     "id": "tbfeff728",
@@ -196,8 +283,7 @@
     "url": "https://phys.org/news/2026-11-south-african-citizen-scientists-uncover.html",
     "summary": "Just before checkout on a warm spring morning in South Africa, a solitary bee peeks outside one of the world's smallest hotels and then retreats to her room: a small hole drilled into untreated pine.",
     "source": "Phys.org",
-    "published": "2026-11-29T10:50:37+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-11-29T10:50:37+00:00"
   },
   {
     "id": "ta805bcba",
@@ -385,8 +471,7 @@
     "url": "https://phys.org/news/2026-11-lab-electrons-gain-energy-magnetic.html",
     "summary": "Within a plasma, magnetic field lines can break apart and join up again in a new arrangement, releasing huge amounts of stored magnetic energy in the process. Named magnetic reconnection, this phenomenon is known to power dramatic solar flares and has also been recreated in lab experiments on Earth.",
     "source": "Phys.org",
-    "published": "2026-11-28T20:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-11-28T20:00:01+00:00"
   },
   {
     "id": "t0a28a9df",
@@ -414,8 +499,7 @@
     "url": "https://phys.org/news/2026-11-symmetry-shortcut-narrows-hidden-magnetic.html",
     "summary": "In some magnetic materials, the spins of individual atoms line up in highly ordered patterns but point in directions that almost completely cancel out, leaving the material unmagnetized. The exact arrangement of these spins can strongly affect how electrons move through a material, shaping both its electrical and magnetic properties. But because a single crystal can support such a huge number of p",
     "source": "Phys.org",
-    "published": "2026-11-28T18:20:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-11-28T18:20:01+00:00"
   },
   {
     "id": "tedeb7961",
@@ -455,24 +539,6 @@
     "published": "2026-11-28T17:00:01+00:00"
   },
   {
-    "id": "t840eaea4",
-    "origin": "feed",
-    "title": "Snapping shrimp without their 'helmets' show signs of disorientation after a blast from a nearby neighbor",
-    "url": "https://phys.org/news/2026-11-snapping-shrimp-helmets-disorientation-blast.html",
-    "summary": "Snapping shrimp wield weapons powerful enough to endanger their own nervous systems. By quickly closing an oversized claw, they create a bubble whose collapse releases a shock wave. During fights, rivals can fire these blasts within a centimeter (0.4 inches) of each other's eyes and brains.",
-    "source": "Phys.org",
-    "published": "2026-11-28T16:00:01+00:00"
-  },
-  {
-    "id": "t9f09141d",
-    "origin": "feed",
-    "title": "A serious drone shortage is brewing. These are the six Black Friday drone deals you'll want to grab now",
-    "url": "https://www.space.com/technology/drones/a-serious-drone-shortage-is-brewing-these-are-the-six-black-friday-drone-deals-youll-want-to-grab-now",
-    "summary": "Black Friday may be over but you can still snap up major drone savings before Cyber Monday hits. And with the U.S. drone import ban impacting stock levels, you'll want to grab these drone deals before they're gone.",
-    "source": "Space.com",
-    "published": "2026-11-28T15:52:43+00:00"
-  },
-  {
     "id": "t5146cf5f",
     "origin": "feed",
     "title": "Cerita Perempuan Nelayan Muara Gading Mas",
@@ -481,42 +547,6 @@
     "source": "Mongabay Indonesia",
     "published": "2026-11-28T15:30:05+00:00",
     "text_file": "state/sources/t5146cf5f.txt"
-  },
-  {
-    "id": "t431dd15d",
-    "origin": "feed",
-    "title": "New agent framework facilitates biological database retrieval and integration",
-    "url": "https://phys.org/news/2026-11-agent-framework-biological-database.html",
-    "summary": "Biological research questions often span multiple bioinformatics databases, which differ in data structures, access interfaces and coverage. To retrieve and integrate data across databases, researchers need to select suitable sources and call the corresponding query interfaces.",
-    "source": "Phys.org",
-    "published": "2026-11-28T15:00:04+00:00"
-  },
-  {
-    "id": "t6cf6687e",
-    "origin": "feed",
-    "title": "How moon dust and recycled cardboard could help NASA build its lunar base",
-    "url": "https://www.space.com/astronomy/moon/how-moon-dust-and-recycled-cardboard-could-help-nasa-build-its-lunar-base",
-    "summary": "The high cost of building on the moon has led to wide-ranging research on how to make use of the moon's most plentiful resource: the dusty regolith that covers its surface.",
-    "source": "Space.com",
-    "published": "2026-11-28T15:00:00+00:00"
-  },
-  {
-    "id": "tad60cc34",
-    "origin": "feed",
-    "title": "Looking for your first drone? This DJI Mini 3 bundle has everything you need for $420 this Thanksgiving weekend",
-    "url": "https://www.space.com/stargazing/skywatching-kit/looking-for-your-first-drone-this-dji-mini-3-bundle-has-everything-you-need-for-420-dollars-this-black-friday-weekend",
-    "summary": "This DJI drone has 4K video, automatic flying features, landing gear and spare propellers — what more do you need to get flying? And now you can save $64 this weekend.",
-    "source": "Space.com",
-    "published": "2026-11-28T14:45:00+00:00"
-  },
-  {
-    "id": "t13032d3b",
-    "origin": "feed",
-    "title": "Seeds, preserved hair in tomb point to oldest signs of cannabis high 2,800 years ago, study suggests",
-    "url": "https://phys.org/news/2026-11-seeds-hair-tomb-oldest-cannabis.html",
-    "summary": "People may have been getting high off cannabis earlier than previously thought—at least 2,800 years ago, a new study suggests.",
-    "source": "Phys.org",
-    "published": "2026-11-28T14:00:02+00:00"
   },
   {
     "id": "t9e20a2be",
@@ -642,8 +672,7 @@
     "url": "https://www.bbc.co.uk/news/articles/cv0l36eeky32o?at_medium=RSS&at_campaign=rss",
     "summary": "Eric Freeman was a pioneering advocate for local rare breeds on his farm in Gloucestershire.",
     "source": "BBC Science",
-    "published": "2026-11-28T07:44:51+00:00",
-    "text_file": "state/sources/t673dcae4.txt"
+    "published": "2026-11-28T07:44:51+00:00"
   },
   {
     "id": "t81b7b84b",
@@ -786,15 +815,6 @@
     "summary": "There are fears of a major oil spillage off Ibiza but the ship's fuel tanks are so far intact.",
     "source": "BBC Science",
     "published": "2026-11-27T20:34:45+00:00"
-  },
-  {
-    "id": "tddfeae31",
-    "origin": "feed",
-    "title": "New satellite data shows how fast some African cities are sinking",
-    "url": "https://www.bbc.co.uk/news/articles/cq074p95z4llo?at_medium=RSS&at_campaign=rss",
-    "summary": "Cities including Lagos and Alexandria are sinking faster than previously thought, a new study shows.",
-    "source": "BBC Science",
-    "published": "2026-11-27T19:03:18+00:00"
   },
   {
     "id": "t7c2d9ec0",
@@ -1270,8 +1290,7 @@
     "url": "https://www.theguardian.com/science/video/2026/nov/26/young-people-are-having-less-sex-than-ever-whats-going-on-video",
     "summary": "Sex among British adults has slumped in recent decades, with under-45s having half as many monthly encounters as in 1990 and one in three under-25s reporting that they have never had sexual intercourse. To unpick some of the possible reasons behind these declines, Madeleine Finlay hears from science editor and co-host Ian Sample. He tells her why young people might be having sex later, and what co",
     "source": "The Guardian Science",
-    "published": "2026-11-26T11:35:55+00:00",
-    "text_file": "state/sources/tdad3bf8a.txt"
+    "published": "2026-11-26T11:35:55+00:00"
   },
   {
     "id": "t309f0b1d",
@@ -1346,8 +1365,7 @@
     "url": "https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/",
     "summary": "APOD Science APOD APOD: 2026 November 26 – Eye… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Eye in […]",
     "source": "NASA",
-    "published": "2026-11-26T05:05:00+00:00",
-    "text_file": "state/sources/t1ebb5952.txt"
+    "published": "2026-11-26T05:05:00+00:00"
   },
   {
     "id": "te47ef747",
@@ -1478,15 +1496,6 @@
     "published": "2026-11-25T18:00:00+00:00"
   },
   {
-    "id": "t8cd7bb44",
-    "origin": "feed",
-    "title": "NASA Eyes Crop Candidates for Future Menus",
-    "url": "https://science.nasa.gov/directorates/smd/nasa-eyes-crop-candidates-for-future-menus/",
-    "summary": "As NASA prepares for future missions to the Moon and Mars, researchers are studying crops that could provide astronauts with fresh food, nutrition, and variety far from Earth. Such crop variety can help with menus in deep space, something top of mind this week as the nation celebrates Thanksgiving. Recent testing points to strawberries, […]",
-    "source": "NASA",
-    "published": "2026-11-25T17:53:42+00:00"
-  },
-  {
     "id": "t8d2b6f88",
     "origin": "feed",
     "title": "A cosmically close supernova may spill the stellar explosion’s secrets",
@@ -1606,15 +1615,6 @@
     "summary": "Ketangguhan guru honorer memang patut diapresiasi, tetapi negara tak boleh berlindung di balik narasi “pengabdian” untuk membiarkan mereka terus berjuang sendirian.",
     "source": "The Conversation Indonesia",
     "published": "2026-11-25T00:51:35+00:00"
-  },
-  {
-    "id": "tefb8fdf5",
-    "origin": "feed",
-    "title": "The beaver supermoon glows across the globe – in pictures",
-    "url": "https://www.theguardian.com/science/gallery/2026/nov/25/2026-beaver-supermoon-delights-skywatchers-around-the-world-photographs",
-    "summary": "The largest supermoon of the year, known as the beaver moon, illuminated the night sky on 24 November to the delight of skywatchers around the world. From Salzburg to Srinagar, here is a selection of some of the best views Continue reading...",
-    "source": "The Guardian Science",
-    "published": "2026-11-25T00:45:52+00:00"
   },
   {
     "id": "t5e41773f",
