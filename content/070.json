@@ -1,0 +1,186 @@
+{
+  "topic": "Bumi mungkin baru 'menyalakan mesinnya' 2,5 miliar tahun lalu",
+  "image_query": "tectonic plates Earth",
+  "pillar": "Alam semesta dan fisika",
+  "hook_options": [
+    "Bumi mungkin baru 'menyalakan mesinnya' 2,5 miliar tahun lalu",
+    "Kapan lempeng Bumi mulai bergerak? Batu purba menjawab"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "title": "Bumi mungkin baru 'menyalakan mesinnya' 2,5 miliar tahun lalu",
+      "body": "Mesin Bumi adalah lempeng-lempeng kerak Bumi yang bergerak pelan dan membentuk benua, gunung, serta lautan seperti sekarang.",
+      "image_query": "tectonic plates Earth"
+    },
+    {
+      "type": "fact",
+      "title": "Lempeng Bumi itu bergerak",
+      "body": "Kerak Bumi terpecah jadi lempeng raksasa yang terus bergeser. Gerakannya membentuk ulang benua dan dasar laut, juga ikut mengatur iklim.",
+      "image_query": "Mid-Atlantic Ridge",
+      "takeaway": "Lempeng bergerak membentuk wajah Bumi.",
+      "icon": "globe"
+    },
+    {
+      "type": "fact",
+      "title": "Planet tetangga tidak punya mesin ini",
+      "body": "Sistem lempeng bergerak seperti di Bumi tidak ada di Venus maupun Mars saat ini. Bumi tergolong istimewa.",
+      "image_query": "Venus planet",
+      "takeaway": "Venus dan Mars tidak punya lempeng bergerak.",
+      "icon": "planet"
+    },
+    {
+      "type": "fact",
+      "title": "Masalahnya: kapan mulainya?",
+      "body": "Sejarah awal Bumi terhapus sendiri, karena kerak lama terus didaur ulang jauh ke dalam Bumi. Jadi bukti waktunya sulit dicari.",
+      "takeaway": "Bumi menghapus jejak sejarahnya sendiri.",
+      "icon": "magnifier"
+    },
+    {
+      "type": "fact",
+      "title": "Peneliti mencari 'sidik jari' di batuan",
+      "body": "Tim di Curtin University memeriksa ribuan batuan dari seluruh dunia, mencakup hampir empat miliar tahun sejarah Bumi.",
+      "takeaway": "Ribuan batuan dari seluruh dunia diperiksa.",
+      "icon": "flask"
+    },
+    {
+      "type": "fact",
+      "title": "Sidik jari itu mendadak hilang",
+      "body": "Batuan yang lebih tua dari 2,5 miliar tahun punya sidik jari dari kerak purba. Sesudah itu sidik jarinya tidak pernah muncul lagi.",
+      "takeaway": "Jejak kerak purba lenyap sekitar 2,5 miliar tahun lalu.",
+      "icon": "clock",
+      "viz": {
+        "kind": "stat",
+        "value": "2,5 miliar",
+        "label": "tahun lalu",
+        "note": "jejak kerak purba menghilang"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Buat kamu",
+      "body": "Gempa, gunung, dan pulau tempat kamu tinggal semuanya hasil gerakan lempeng. Mesinnya mungkin baru menyala sekitar 2,5 miliar tahun lalu.",
+      "takeaway": "Tanah di bawah kakimu hasil mesin purba ini.",
+      "icon": "bulb"
+    },
+    {
+      "type": "cta",
+      "title": "Kirim ke temanmu yang suka alam",
+      "body": "Follow @alwaysfact_ untuk fakta sains yang sering terlewat. Kirim post ini ke temanmu sekarang.",
+      "icon": "rocket"
+    }
+  ],
+  "caption": "Gempa dan gunung berasal dari lempeng Bumi yang bergerak. Peneliti menduga mesin ini mulai menyala sekitar 2,5 miliar tahun lalu.\n\nSumber: ScienceDaily (Curtin University), 28 November 2026",
+  "hashtags": [
+    "sains",
+    "fakta",
+    "bumi",
+    "geologi",
+    "lempeng",
+    "alam",
+    "alwaysfact"
+  ],
+  "claims": [
+    {
+      "text": "Sekitar 2,5 miliar tahun lalu, cara pembentukan dan pembentukan ulang kerak Bumi berubah mendasar menuju lempeng tektonik modern.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
+    },
+    {
+      "text": "Gerakan lempeng membentuk ulang benua dan dasar laut serta membantu mengatur iklim Bumi.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
+    },
+    {
+      "text": "Sistem lempeng bergerak seperti di Bumi tidak ada di Venus atau Mars saat ini.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
+    },
+    {
+      "text": "Peneliti memeriksa ribuan batuan dari seluruh dunia yang mencakup hampir empat miliar tahun sejarah Bumi.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
+    },
+    {
+      "text": "Sidik jari kimia ditemukan di batuan yang lebih tua dari 2,5 miliar tahun, lalu menghilang sesudahnya.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
+    },
+    {
+      "text": "Proses lempeng mendaur ulang kerak Bumi sehingga menghapus banyak sejarah geologinya.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
+    }
+  ],
+  "music_suggestions": [
+    "epik pelan sedang",
+    "penasaran ringan sedang",
+    "tenang megah lambat"
+  ],
+  "id": "070",
+  "status": "queued",
+  "verification": [
+    {
+      "claim": 1,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+      "quote": "Around 2.5 billion years ago, the mechanisms responsible for forming and reshaping the planet's crust underwent a fundamental change, marking a transition toward modern plate tectonics.",
+      "note": "kutipan persis dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 2,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+      "quote": "The movement of tectonic plates continually reshapes Earth's continents and ocean basins while helping regulate the planet's climate and magnetic field over billions of years.",
+      "note": "kutipan persis dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 3,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+      "quote": "a system of moving tectonic plates unlike anything operating on Venus or Mars today.",
+      "note": "kutipan persis dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 4,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+      "quote": "We searched for this fingerprint in thousands of rocks from around the world, spanning almost four billion years of Earth's history.",
+      "note": "kutipan persis dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 5,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+      "quote": "We found it consistently in rocks older than 2.5 billion years, showing they were derived from a pool of ancient crust that formed about four billion years ago.",
+      "note": "kutipan persis dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 6,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+      "quote": "The process itself erases much of its geological history by recycling crustal material deep within Earth.",
+      "note": "kutipan persis dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 0,
+      "verdict": "supported",
+      "note": "slides and caption say nothing stronger than the claims"
+    }
+  ],
+  "origin": "routine",
+  "source_url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+  "topic_id": "td90eb4ed",
+  "image_credits": [
+    "Map: USGS Description: Muriel Gottrop~commonswiki / Public domain (Wikimedia Commons)",
+    "Paula Keener (NOAA) / Public domain (Wikimedia Commons)",
+    "This work taken by Bar Harel . If you want to reuse it outsi / CC BY-SA 4.0 (Wikimedia Commons)",
+    "Akif Dar / CC BY-SA 4.0 (Wikimedia Commons)"
+  ]
+}

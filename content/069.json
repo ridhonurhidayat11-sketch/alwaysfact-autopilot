@@ -1,0 +1,187 @@
+{
+  "topic": "Burung ini berani lawan ular biasa, tapi mundur dari ular berbisa",
+  "image_query": "Agelaius phoeniceus red-winged blackbird",
+  "pillar": "Hewan dan alam",
+  "hook_options": [
+    "Burung ini berani lawan ular biasa, tapi mundur dari ular berbisa",
+    "Burung kecil ini nyaris tak pernah mematuk ular derik"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "title": "Burung ini berani lawan ular biasa, tapi mundur dari ular berbisa",
+      "body": "Burung blackbird sayap merah adalah burung kecil di Amerika yang sangat galak menjaga sarangnya dari pemangsa.",
+      "image_query": "Agelaius phoeniceus red-winged blackbird"
+    },
+    {
+      "type": "fact",
+      "title": "Burung penjaga sarang yang galak",
+      "body": "Burung blackbird sayap merah terkenal nekat kalau sarangnya diganggu. Peneliti di Oregon State University, Amerika Serikat, menguji seberapa nekat mereka.",
+      "image_query": "red-winged blackbird nest",
+      "takeaway": "Burung ini galak demi anak-anaknya.",
+      "icon": "heart"
+    },
+    {
+      "type": "fact",
+      "title": "Ularnya cuma tiruan",
+      "body": "Peneliti memasang **tiruan ular yang mirip aslinya** di dekat sarang. Ada ular tikus biasa yang tidak berbisa, ada juga ular derik yang berbisa.",
+      "image_query": "gopher snake Pituophis catenifer",
+      "takeaway": "Ular tiruan dipasang beberapa meter dari sarang.",
+      "icon": "magnifier"
+    },
+    {
+      "type": "fact",
+      "title": "Hasilnya timpang sekali",
+      "body": "Ular biasa dipatuk lebih dari 80 kali oleh para burung. Ular derik cuma dipatuk satu kali.",
+      "takeaway": "Lebih dari 80 patukan lawan 1 patukan.",
+      "icon": "burst",
+      "viz": {
+        "kind": "compare",
+        "items": [
+          {
+            "label": "Ular biasa",
+            "value": 80
+          },
+          {
+            "label": "Ular derik",
+            "value": 1
+          }
+        ],
+        "unit": "patukan",
+        "caption": "Patukan burung ke tiruan ular"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Padahal burungnya belum pernah ketemu ular derik",
+      "body": "Ular derik di barat Oregon hampir habis sejak tahun 1800-an. Jadi burung zaman sekarang kemungkinan besar belum pernah melihatnya.",
+      "image_query": "Crotalus oreganus rattlesnake",
+      "takeaway": "Burungnya mungkin belum pernah bertemu ular derik.",
+      "icon": "clock"
+    },
+    {
+      "type": "fact",
+      "title": "Kenapa mereka mundur? Belum ada yang tahu",
+      "body": "Peneliti belum tahu apakah burung mengenali bahaya, atau cuma ragu karena bentuk kepala dan suara derik ular itu.",
+      "takeaway": "Penyebabnya masih jadi teka-teki.",
+      "icon": "bulb"
+    },
+    {
+      "type": "fact",
+      "title": "Buat kamu",
+      "body": "Hewan ternyata bisa punya naluri menghindari bahaya tanpa pernah diajari. Mungkin kamu juga pernah merinding sendiri melihat ular, padahal belum pernah digigit.",
+      "takeaway": "Naluri takut bisa muncul tanpa pengalaman.",
+      "icon": "heart"
+    },
+    {
+      "type": "cta",
+      "title": "Kirim ke temanmu yang takut ular",
+      "body": "Follow @alwaysfact_ untuk fakta sains yang sering terlewat. Kirim post ini ke temanmu sekarang.",
+      "icon": "rocket"
+    }
+  ],
+  "caption": "Sumber: ScienceDaily (Oregon State University), 28 November 2026",
+  "hashtags": [
+    "sains",
+    "fakta",
+    "hewan",
+    "burung",
+    "ular",
+    "alam",
+    "alwaysfact"
+  ],
+  "claims": [
+    {
+      "text": "Burung blackbird sayap merah menyerang tiruan ular tikus yang tidak berbisa lebih dari 80 kali, tetapi tiruan ular derik hanya dipatuk satu kali.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm"
+    },
+    {
+      "text": "Peneliti memasang tiruan hewan yang realistis beberapa meter dari sarang blackbird.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm"
+    },
+    {
+      "text": "Ular derik hampir hilang dari barat Oregon pada tahun 1800-an, sehingga burung di sana kemungkinan belum pernah bertemu ular itu.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm"
+    },
+    {
+      "text": "Peneliti belum tahu apakah burung mengenali bahaya atau terpengaruh bentuk dan suara derik ular.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm"
+    },
+    {
+      "text": "Burung blackbird sayap merah sangat agresif saat membela sarangnya.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm"
+    }
+  ],
+  "music_suggestions": [
+    "santai penasaran pelan",
+    "misterius ringan sedang",
+    "ceria ringan cepat"
+  ],
+  "id": "069",
+  "status": "queued",
+  "verification": [
+    {
+      "claim": 1,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
+      "quote": "blackbirds delivered more than 80 physical strikes against gopher snake models. Rattlesnake models were struck only once.",
+      "note": "kutipan persis dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 2,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
+      "quote": "the researchers placed realistic, stationary models of the animals on platforms a few meters from blackbird nests.",
+      "note": "kutipan persis dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 3,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
+      "quote": "Although rattlesnakes are native to western Oregon, they were largely eliminated from areas west of the Cascade Range during the 1800s.",
+      "note": "kutipan persis dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 4,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
+      "quote": "We don't know whether that's because they recognized the danger or if there's something about the viperid features or the rattle that gave the birds pause,",
+      "note": "kutipan persis dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 5,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
+      "quote": "Red-winged blackbirds are notoriously aggressive when defending their nests",
+      "note": "kutipan persis dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 0,
+      "verdict": "supported",
+      "note": "slides and caption say nothing stronger than the claims"
+    }
+  ],
+  "origin": "routine",
+  "source_url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
+  "topic_id": "te7ac777e",
+  "image_credits": [
+    "Cephas / CC BY-SA 3.0 (Wikimedia Commons)",
+    "Chuck Homler, Focus On Wildlife / CC BY-SA 4.0 (Wikimedia Commons)",
+    "Charles J. Sharp / CC BY-SA 4.0 (Wikimedia Commons)",
+    "Rhododendrites / CC BY-SA 4.0 (Wikimedia Commons)",
+    "Walter Siegmund (talk) / CC BY-SA 3.0 (Wikimedia Commons)",
+    "PookieFugglestein / CC0 (Wikimedia Commons)",
+    "Stanley / CC0 (Wikimedia Commons)",
+    "Chris Spain / CC0 (Wikimedia Commons)"
+  ]
+}
