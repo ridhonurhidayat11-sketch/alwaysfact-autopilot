@@ -1,0 +1,197 @@
+{
+ "topic_id": "ta805bcba",
+ "source_url": "https://mongabay.co.id/2026/11/29/bagaimana-kupu-kupu-raja-bisa-bermigrasi-ribuan-kilometer/",
+ "risk": "low",
+ "post": {
+  "topic": "Kupu-kupu raja terbang 4.800 km lewat estafet beberapa generasi",
+  "image_query": "Danaus plexippus monarch butterfly",
+  "pillar": "Hewan dan alam",
+  "hook_options": [
+   "Kupu-kupu raja menempuh 4.800 km, tapi bukan satu kupu-kupu saja",
+   "Kupu-kupu serapuh itu terbang ribuan kilometer, dan bukan kupu-kupu yang sama"
+  ],
+  "slides": [
+   {
+    "type": "hook",
+    "title": "Kupu-kupu raja menempuh 4.800 km, tapi bukan satu kupu-kupu saja",
+    "body": "Kupu-kupu raja adalah serangga bersayap oranye yang tiap tahun bermigrasi, yaitu pindah jauh mengikuti musim, di Amerika Utara.",
+    "image_query": "Danaus plexippus monarch butterfly",
+    "icon": "leaf",
+    "takeaway": "Perjalanan jauh ini dilakukan bergantian."
+   },
+   {
+    "type": "fact",
+    "title": "Sayapnya rapuh, jaraknya luar biasa",
+    "body": "Perjalanan migrasinya bisa mencapai lebih dari **4.800 kilometer**, padahal sayapnya setipis itu.",
+    "viz": {
+     "kind": "stat",
+     "value": "4.800+",
+     "label": "kilometer",
+     "note": "jarak migrasi kupu-kupu raja"
+    },
+    "takeaway": "Serangga kecil, perjalanan lintas wilayah.",
+    "icon": "globe"
+   },
+   {
+    "type": "fact",
+    "title": "Perjalanannya estafet",
+    "body": "Di musim semi, kupu-kupu dewasa bertelur sepanjang jalan, lalu mati. **Anak-anaknya** yang meneruskan perjalanan.",
+    "image_query": "monarch butterfly eggs milkweed",
+    "takeaway": "Yang berangkat bukan yang sampai.",
+    "icon": "clock"
+   },
+   {
+    "type": "fact",
+    "title": "Dari telur sampai terbang: sebulan",
+    "body": "Ulat tumbuh sampai sekitar 45 milimeter sebelum jadi kepompong. Semuanya butuh sekitar **30 hari**.",
+    "viz": {
+     "kind": "stat",
+     "value": "30",
+     "label": "hari",
+     "note": "dari telur jadi kupu-kupu dewasa"
+    },
+    "takeaway": "Sebulan dari telur sampai terbang.",
+    "icon": "clock"
+   },
+   {
+    "type": "fact",
+    "title": "Generasi musim gugur hidup lebih lama",
+    "body": "Yang terbang ke selatan menuju pegunungan di Meksiko hidup **jauh lebih lama** dari generasi sebelumnya.",
+    "image_query": "monarch butterflies Mexico oyamel forest",
+    "takeaway": "Generasi ke selatan lebih panjang umur.",
+    "icon": "leaf"
+   },
+   {
+    "type": "fact",
+    "title": "Kaitannya denganmu: tanpa Google Maps",
+    "body": "Ilmuwan menduga mereka memakai posisi matahari, jam internal tubuh, dan medan magnet Bumi untuk tahu arah. Cara pastinya masih diteliti.",
+    "viz": {
+     "kind": "steps",
+     "items": [
+      "Posisi matahari",
+      "Jam biologis internal",
+      "Medan magnet Bumi"
+     ],
+     "caption": "Dugaan ilmuwan soal cara mereka mencari arah"
+    },
+    "takeaway": "Kamu butuh HP untuk navigasi, mereka tidak.",
+    "icon": "bulb"
+   },
+   {
+    "type": "cta",
+    "title": "Ikuti @alwaysfact_ untuk fakta sains lain",
+    "body": "Suka? Ikuti @alwaysfact_ dan kirim post ini ke temanmu yang suka bertanya 'masa sih?'.",
+    "icon": "bulb",
+    "takeaway": "Ikuti dan bagikan ke temanmu."
+   }
+  ],
+  "caption": "Kupu-kupu raja menempuh lebih dari 4.800 kilometer, tapi tidak satu kupu-kupu pun menyelesaikannya sendirian: anak-anaknya meneruskan perjalanan. Kirim ke temanmu yang suka hewan, dan ikuti @alwaysfact_ untuk fakta sains lainnya.\n\nSumber: Mongabay Indonesia",
+  "hashtags": [
+   "sains",
+   "faktaunik",
+   "kupukupu",
+   "hewan",
+   "alam",
+   "alwaysfact",
+   "edukasi"
+  ],
+  "claims": [
+   {
+    "text": "Kupu-kupu raja bisa bermigrasi lebih dari 4.800 kilometer.",
+    "source_name": "Mongabay Indonesia",
+    "source_url": "https://mongabay.co.id/2026/11/29/bagaimana-kupu-kupu-raja-bisa-bermigrasi-ribuan-kilometer/"
+   },
+   {
+    "text": "Di musim semi, kupu-kupu dewasa bertelur sepanjang perjalanan lalu mati, dan keturunannya melanjutkan perjalanan.",
+    "source_name": "Mongabay Indonesia",
+    "source_url": "https://mongabay.co.id/2026/11/29/bagaimana-kupu-kupu-raja-bisa-bermigrasi-ribuan-kilometer/"
+   },
+   {
+    "text": "Ulat kupu-kupu raja tumbuh hingga sekitar 45 milimeter sebelum jadi kepompong.",
+    "source_name": "Mongabay Indonesia",
+    "source_url": "https://mongabay.co.id/2026/11/29/bagaimana-kupu-kupu-raja-bisa-bermigrasi-ribuan-kilometer/"
+   },
+   {
+    "text": "Dari telur sampai kupu-kupu dewasa butuh waktu sekitar 30 hari.",
+    "source_name": "Mongabay Indonesia",
+    "source_url": "https://mongabay.co.id/2026/11/29/bagaimana-kupu-kupu-raja-bisa-bermigrasi-ribuan-kilometer/"
+   },
+   {
+    "text": "Generasi yang terbang ke selatan, menuju pegunungan di Meksiko, bisa hidup jauh lebih lama.",
+    "source_name": "Mongabay Indonesia",
+    "source_url": "https://mongabay.co.id/2026/11/29/bagaimana-kupu-kupu-raja-bisa-bermigrasi-ribuan-kilometer/"
+   },
+   {
+    "text": "Ilmuwan menduga kupu-kupu raja memakai posisi matahari, jam biologis internal, dan medan magnet Bumi untuk menentukan arah.",
+    "source_name": "Mongabay Indonesia",
+    "source_url": "https://mongabay.co.id/2026/11/29/bagaimana-kupu-kupu-raja-bisa-bermigrasi-ribuan-kilometer/"
+   },
+   {
+    "text": "Cara kupu-kupu raja menavigasi masih diteliti.",
+    "source_name": "Mongabay Indonesia",
+    "source_url": "https://mongabay.co.id/2026/11/29/bagaimana-kupu-kupu-raja-bisa-bermigrasi-ribuan-kilometer/"
+   }
+  ],
+  "music_suggestions": [
+   "tenang dan hangat, tempo pelan",
+   "ceria ringan, tempo sedang",
+   "ambient penasaran, tempo pelan"
+  ]
+ },
+ "verdicts": [
+  {
+   "claim": 1,
+   "verdict": "supported",
+   "evidence_url": "https://mongabay.co.id/2026/11/29/bagaimana-kupu-kupu-raja-bisa-bermigrasi-ribuan-kilometer/",
+   "quote": "dikenal karena kemampuan migrasinya yang luar biasa, dengan perjalanan yang dapat mencapai lebih dari 4.800 kilometer.",
+   "note": "Kalimat sumber mendukung klaim."
+  },
+  {
+   "claim": 2,
+   "verdict": "supported",
+   "evidence_url": "https://mongabay.co.id/2026/11/29/bagaimana-kupu-kupu-raja-bisa-bermigrasi-ribuan-kilometer/",
+   "quote": "Sepanjang perjalanan, kupu-kupu dewasa bertelur, menghasilkan generasi baru, lalu mati.",
+   "note": "Kalimat sumber mendukung klaim."
+  },
+  {
+   "claim": 3,
+   "verdict": "supported",
+   "evidence_url": "https://mongabay.co.id/2026/11/29/bagaimana-kupu-kupu-raja-bisa-bermigrasi-ribuan-kilometer/",
+   "quote": "Tubuhnya kemudian tumbuh hingga sekitar 45 milimeter sebelum memasuki fase kepompong.",
+   "note": "Kalimat sumber mendukung klaim."
+  },
+  {
+   "claim": 4,
+   "verdict": "supported",
+   "evidence_url": "https://mongabay.co.id/2026/11/29/bagaimana-kupu-kupu-raja-bisa-bermigrasi-ribuan-kilometer/",
+   "quote": "perubahan dari telur menjadi kupu-kupu dewasa membutuhkan waktu sekitar 30 hari.",
+   "note": "Kalimat sumber mendukung klaim."
+  },
+  {
+   "claim": 5,
+   "verdict": "supported",
+   "evidence_url": "https://mongabay.co.id/2026/11/29/bagaimana-kupu-kupu-raja-bisa-bermigrasi-ribuan-kilometer/",
+   "quote": "Berbeda dari generasi sebelumnya, generasi yang bermigrasi ke selatan dapat hidup jauh lebih lama.",
+   "note": "Kalimat sumber mendukung klaim."
+  },
+  {
+   "claim": 6,
+   "verdict": "supported",
+   "evidence_url": "https://mongabay.co.id/2026/11/29/bagaimana-kupu-kupu-raja-bisa-bermigrasi-ribuan-kilometer/",
+   "quote": "Para ilmuwan menduga kupu-kupu raja memanfaatkan posisi matahari, jam biologis internal, serta kemampuan mendeteksi medan magnet Bumi untuk bernavigasi.",
+   "note": "Kalimat sumber mendukung klaim."
+  },
+  {
+   "claim": 7,
+   "verdict": "supported",
+   "evidence_url": "https://mongabay.co.id/2026/11/29/bagaimana-kupu-kupu-raja-bisa-bermigrasi-ribuan-kilometer/",
+   "quote": "Mekanisme navigasi tersebut masih menjadi bahan penelitian.",
+   "note": "Kalimat sumber mendukung klaim."
+  },
+  {
+   "claim": 0,
+   "verdict": "supported",
+   "note": "slides and caption say nothing stronger than the claims"
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "topic_id": "tddebd787",
+ "source_url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+ "risk": "low",
+ "post": {
+  "topic": "Es di kutub utara Mars ternyata jauh lebih bersih dari dugaan",
+  "image_query": "Mars north polar cap",
+  "pillar": "Alam semesta dan fisika",
+  "hook_options": [
+   "Es di kutub Mars ternyata jauh lebih bersih dari dugaan",
+   "Es di Mars ternyata cuma 3% debu, bukan 25%"
+  ],
+  "slides": [
+   {
+    "type": "hook",
+    "title": "Es di kutub Mars ternyata jauh lebih bersih dari dugaan",
+    "body": "Mars adalah planet tetangga Bumi, dan di kutub utaranya ada tumpukan es yang diteliti ilmuwan Universitas Washington.",
+    "image_query": "Mars north polar cap",
+    "icon": "planet",
+    "takeaway": "Dulu dikira kotor, ternyata tidak."
+   },
+   {
+    "type": "fact",
+    "title": "Es itu simpanan sejarah",
+    "body": "Ilmuwan percaya es ini berasal dari **salju ribuan tahun lalu**. Isinya jadi catatan iklim Mars zaman itu.",
+    "image_query": "Mars polar ice",
+    "takeaway": "Esnya menyimpan jejak iklim kuno.",
+    "icon": "clock"
+   },
+   {
+    "type": "fact",
+    "title": "Dari 25% turun ke 3%",
+    "body": "Hitungan lama: debu bisa sampai **25%** massa es lapisan atas. Hitungan baru untuk es tua yang terbuka: hanya sekitar **3%**.",
+    "viz": {
+     "kind": "compare",
+     "items": [
+      {
+       "label": "Dugaan lama",
+       "value": 25
+      },
+      {
+       "label": "Hitungan baru",
+       "value": 3
+      }
+     ],
+     "unit": "%",
+     "caption": "Porsi debu di es kutub utara Mars"
+    },
+    "takeaway": "Dugaan lama keliru banyak.",
+    "icon": "magnifier"
+   },
+   {
+    "type": "fact",
+    "title": "Bentuknya seperti sandwich es krim",
+    "body": "Lapisan es berdebu terjepit di antara lapisan es **lebih tebal dan bersih**.",
+    "viz": {
+     "kind": "steps",
+     "items": [
+      "Es bersih",
+      "Lapisan berdebu",
+      "Es bersih"
+     ],
+     "caption": "Susunan es kutub utara Mars"
+    },
+    "takeaway": "Berlapis, bukan campur rata.",
+    "icon": "flask"
+   },
+   {
+    "type": "fact",
+    "title": "Debu muncul tiap musim dingin",
+    "body": "Di musim dingin Mars, embun beku berdebu menumpuk. Saat musim panas ia **hilang** dan memperlihatkan es lama yang lebih bersih.",
+    "viz": {
+     "kind": "steps",
+     "items": [
+      "Musim dingin: embun beku berdebu",
+      "Musim panas: embun hilang",
+      "Es lama yang bersih terlihat"
+     ],
+     "caption": "Kenapa hitungan lama meleset"
+    },
+    "takeaway": "Musim mengubah tampilan es.",
+    "icon": "droplet"
+   },
+   {
+    "type": "fact",
+    "title": "Kaitannya denganmu: jasa Bulan",
+    "body": "Mars mengalami zaman es besar dan es dekat permukaannya ada di sekitar **sepertiga planet**. Di Bumi, tarikan Bulan membantu kemiringan Bumi tetap stabil.",
+    "image_query": "Moon over Earth",
+    "takeaway": "Bulan ikut menjaga iklim Bumi tenang.",
+    "icon": "globe"
+   },
+   {
+    "type": "cta",
+    "title": "Ikuti @alwaysfact_ untuk fakta sains lain",
+    "body": "Suka? Ikuti @alwaysfact_ dan kirim post ini ke temanmu yang suka bertanya 'masa sih?'.",
+    "icon": "bulb",
+    "takeaway": "Ikuti dan bagikan ke temanmu."
+   }
+  ],
+  "caption": "Dulu ilmuwan mengira debu bisa mencapai 25% es di kutub utara Mars. Hitungan baru menyebut hanya sekitar 3%. Kirim ke temanmu yang suka luar angkasa, dan ikuti @alwaysfact_ untuk fakta sains lainnya.\n\nSumber: ScienceDaily / University of Washington",
+  "hashtags": [
+   "sains",
+   "faktaunik",
+   "mars",
+   "luarangkasa",
+   "alam",
+   "alwaysfact",
+   "edukasi"
+  ],
+  "claims": [
+   {
+    "text": "Para ilmuwan percaya es di Mars berasal dari salju ribuan tahun lalu dan menyimpan jejak iklim masa itu.",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm"
+   },
+   {
+    "text": "Perhitungan lama memperkirakan debu bisa mencapai 25% massa es di lapisan atas kutub Mars.",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm"
+   },
+   {
+    "text": "Analisis baru menyebut debu di es tua yang terbuka hanya sekitar 3%.",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm"
+   },
+   {
+    "text": "Es kutub utara Mars tersusun seperti sandwich es krim: lapisan berdebu di antara es yang lebih tebal dan bersih.",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm"
+   },
+   {
+    "text": "Tiap musim dingin Mars, embun beku berdebu menumpuk di permukaan, lalu hilang saat musim panas dan menyingkap es lebih bersih.",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm"
+   },
+   {
+    "text": "Mars punya zaman es besar yang meninggalkan es dekat permukaan di sekitar sepertiga planet.",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm"
+   },
+   {
+    "text": "Gaya tarik Bulan Bumi membantu menstabilkan kemiringan Bumi.",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm"
+   }
+  ],
+  "music_suggestions": [
+   "misterius pelan, tempo lambat",
+   "ambient luar angkasa, tempo pelan",
+   "penasaran ringan, tempo sedang"
+  ]
+ },
+ "verdicts": [
+  {
+   "claim": 1,
+   "verdict": "supported",
+   "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+   "quote": "Scientists believe these ice deposits originated from snowfall thousands of years ago, preserving important evidence of the climate conditions that existed at the time.",
+   "note": "Kalimat sumber mendukung klaim."
+  },
+  {
+   "claim": 2,
+   "verdict": "supported",
+   "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+   "quote": "Earlier calculations estimated that dust could account for as much as 25% of the uppermost polar ice by mass.",
+   "note": "Kalimat sumber mendukung klaim."
+  },
+  {
+   "claim": 3,
+   "verdict": "supported",
+   "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+   "quote": "The revised analysis suggests that the figure for the exposed older ice is closer to just 3%.",
+   "note": "Kalimat sumber mendukung klaim."
+  },
+  {
+   "claim": 4,
+   "verdict": "supported",
+   "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+   "quote": "The findings indicate that the northern polar ice is arranged \"like an ice-cream sandwich,\" with relatively dusty layers sandwiched between thicker sections of cleaner ice.",
+   "note": "Kalimat sumber mendukung klaim."
+  },
+  {
+   "claim": 5,
+   "verdict": "supported",
+   "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+   "quote": "As summer arrives, this frost disappears, exposing older ice with considerably lower dust concentrations.",
+   "note": "Kalimat sumber mendukung klaim."
+  },
+  {
+   "claim": 6,
+   "verdict": "supported",
+   "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+   "quote": "Mars undergoes dramatic ice ages that have left deposits of ice near the surface across approximately one-third of the planet.",
+   "note": "Kalimat sumber mendukung klaim."
+  },
+  {
+   "claim": 7,
+   "verdict": "supported",
+   "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+   "quote": "The gravitational influence of Earth's moon helps stabilize our planet's axial tilt.",
+   "note": "Kalimat sumber mendukung klaim."
+  },
+  {
+   "claim": 0,
+   "verdict": "supported",
+   "note": "slides and caption say nothing stronger than the claims"
+  }
+ ]
+}
