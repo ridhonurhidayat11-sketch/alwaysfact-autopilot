@@ -1,43 +1,323 @@
 [
   {
-    "id": "t1d114b7e",
+    "id": "t2c496e0d",
     "origin": "feed",
-    "title": "Changing molecular bridges brings 'invisible light' into sharper focus",
-    "url": "https://phys.org/news/2026-11-molecular-bridges-invisible-sharper-focus.html",
-    "summary": "A research team led by Seo-Jin Ko, a professor in the Department of Energy Science and Engineering at DGIST, has developed a new organic semiconductor material that enables precise detection of invisible short-wave infrared (SWIR) light while reducing noise. By modifying the π-bridge structure that connects different parts of a molecule, the team broadened the light absorption range and reduced th",
+    "title": "Methane-eating microbes from Black Sea sediments inspire a lab-grown counterpart",
+    "url": "https://phys.org/news/2026-11-methane-microbes-black-sea-sediments.html",
+    "summary": "For billions of years, sediment in the Black Sea was the primary place on Earth to find a protein inside a single-celled organism with the power to turn polluted air into fuel and plastic. Now, there's a second place: a lab at Penn State.",
     "source": "Phys.org",
-    "published": "2026-11-30T15:40:03+00:00",
+    "published": "2026-11-30T21:40:12+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "tc002bfa7",
+    "id": "t10825b0a",
     "origin": "feed",
-    "title": "Fly high for less with the lowest DJI drone deal we’ve seen this Cyber Monday",
-    "url": "https://www.space.com/technology/drones/fly-high-for-less-with-the-lowest-dji-drone-deal-weve-seen-this-cyber-monday",
-    "summary": "Whether you're a first-time flyer or looking for a Christmas gift that won't break the bank, this expert-approved DJI Neo Fly More Combo bundle is the cheapest DJI drone deal out there.",
+    "title": "Do populist leaders make the world more dangerous?",
+    "url": "https://phys.org/news/2026-11-populist-leaders-world-dangerous.html",
+    "summary": "As populist leaders gain influence across the globe, from the United States and Europe to Latin America and Asia, a troubling question has emerged: Does their confrontational rhetoric make international conflict more likely?",
+    "source": "Phys.org",
+    "published": "2026-11-30T21:40:10+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t4818e27e",
+    "origin": "feed",
+    "title": "One microcomb does the work of two in picometer-precision distance measurements",
+    "url": "https://phys.org/news/2026-11-microcomb-picometer-precision-distance.html",
+    "summary": "Dissipative Kerr solitons in optical microresonators have revolutionized frequency comb technology, enabling chip-scale integration of spectrometers, optical frequency synthesizers, optical clocks and lidar systems. However, integrated solitons have traditionally lacked agile control of comb parameters, particularly pulse timing—a capability that has proven essential for pushing dual-comb measurem",
+    "source": "Phys.org",
+    "published": "2026-11-30T21:40:06+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tf4893c5e",
+    "origin": "feed",
+    "title": "Highly sensitive optical sensor boosts detection performance by reducing 'dark current'",
+    "url": "https://phys.org/news/2026-11-highly-sensitive-optical-sensor-boosts.html",
+    "summary": "A research team led by Professor Seo-Jin Ko of the Department of Energy Science and Engineering at DGIST, in collaboration with a team led by Professor Han Young Woo of the Department of Chemistry at Korea University and other researchers, has developed a highly sensitive organic photodetector that reduces unwanted current by exploiting the natural tendency of materials to separate into distinct p",
+    "source": "Phys.org",
+    "published": "2026-11-30T21:30:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t10e5bd36",
+    "origin": "feed",
+    "title": "Beginner binoculars are great for exploring the night sky for less — only hours left on these Cyber Monday deals",
+    "url": "https://www.space.com/stargazing/skywatching-kit/beginner-binoculars-are-great-for-exploring-the-night-sky-for-less-only-hours-left-on-these-cyber-monday-deals",
+    "summary": "Cyber Monday binocular deals are now as low as under $30 on the models we've tested and rate highly.",
     "source": "Space.com",
-    "published": "2026-11-30T15:30:00+00:00",
-    "text_file": "state/sources/tc002bfa7.txt"
+    "published": "2026-11-30T21:30:00+00:00",
+    "text_file": "state/sources/t10e5bd36.txt"
   },
   {
-    "id": "tca07e69d",
+    "id": "t9bb08a4a",
     "origin": "feed",
-    "title": "First Know Your Agent report maps a trust gap as AI agents enter the economy",
-    "url": "https://phys.org/news/2026-11-agent-gap-ai-agents-economy.html",
-    "summary": "On Nov. 3, Yang Wang, vice president and pro-vice-chancellor (Institutional Advancement) of The University of Hong Kong (HKU), and Anthony Hong Yang, associate professor of practice in finance at HKU Business School, released the first research report dedicated to KYA (Know Your Agent), \"KYA: Know Your Agent | Research Report on the Agent Credit System,\" at Hong Kong FinTech Week on behalf of the ",
+    "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+    "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+    "summary": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
+    "source": "BBC Science",
+    "published": "2026-11-30T21:24:33+00:00",
+    "text_file": "state/sources/t9bb08a4a.txt"
+  },
+  {
+    "id": "t12bcc21d",
+    "origin": "feed",
+    "title": "Gene family lost during vertebrate evolution helps newts regrow limbs",
+    "url": "https://phys.org/news/2026-11-gene-family-lost-vertebrate-evolution.html",
+    "summary": "Researchers at the University of Tsukuba have discovered that nsCCN, previously thought to be a CCN family gene unique to newts, belongs to a newly identified group of genes called the CCN-like family. This gene family is absent from mammals and other amniotes but has been retained in amphibians. The researchers also found that nsCCN is expressed in thrombocytes, the nonmammalian counterparts of p",
     "source": "Phys.org",
-    "published": "2026-11-30T15:20:08+00:00",
+    "published": "2026-11-30T21:20:08+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "tcfb66046",
+    "id": "tb9a71c4a",
     "origin": "feed",
-    "title": "Uranus's rings and small moons suggest a possible early collision with a Kuiper Belt object",
-    "url": "https://phys.org/news/2026-11-uranus-small-moons-early-collision.html",
-    "summary": "The planet Uranus is a weird one, with new findings suggesting that some of its moons and rings formed not from the typical matter found in the solar system but from material similar to that of objects in the Kuiper Belt, the donut-shaped region of icy bodies beyond Neptune. The observations and new analysis are published in The Astrophysical Journal Letters.",
+    "title": "Discussing politics can help students become more open-minded",
+    "url": "https://phys.org/news/2026-11-discussing-politics-students-minded.html",
+    "summary": "A new study finds structured classroom discussion can help middle and high school students become more open to competing points of view, while ensuring that each student has the opportunity to be heard and contribute.",
     "source": "Phys.org",
-    "published": "2026-11-30T15:20:06+00:00",
+    "published": "2026-11-30T21:20:06+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "te87fb6ae",
+    "origin": "feed",
+    "title": "In the age of AI, choices in children's educational software matter deeply",
+    "url": "https://phys.org/news/2026-11-age-ai-choices-children-software.html",
+    "summary": "Conversations surrounding the impact of AI often center on secondary and postsecondary education, and for good reason. Emerging evidence from a recent global standardized assessment suggests that using AI for learning is setting youth back.",
+    "source": "Phys.org",
+    "published": "2026-11-30T21:00:10+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t906aeca4",
+    "origin": "feed",
+    "title": "An overlooked form of motion may fill a gap in how cells move cargo",
+    "url": "https://phys.org/news/2026-11-overlooked-motion-gap-cells-cargo.html",
+    "summary": "As you read these words, most cells in your body are moving vital materials like antibodies and RNA from the nucleus to nearby destinations where they're needed. Scientists have long thought cells moved such molecules using two methods: thermal (Brownian) motion or directed (motor-driven) motion along tiny protein fibers called cytoskeletal filaments.",
+    "source": "Phys.org",
+    "published": "2026-11-30T21:00:07+00:00"
+  },
+  {
+    "id": "t078f3673",
+    "origin": "feed",
+    "title": "Team reports first direct measurement of shortest-ever high-energy X-ray pulses",
+    "url": "https://phys.org/news/2026-11-team-shortest-high-energy-ray.html",
+    "summary": "Researchers at the U.S. Department of Energy's (DOE) SLAC National Accelerator Laboratory developed a new \"stopwatch\" that clocks extremely fast, high-energy X-ray pulses. The new tool is the first to provide direct measurements of the fast, high-energy, or \"hard,\" X-ray pulses generated at an X-ray free-electron laser (XFEL), where researchers study the motions of electrons inside atoms and molec",
+    "source": "Phys.org",
+    "published": "2026-11-30T21:00:01+00:00"
+  },
+  {
+    "id": "t71fd3b6d",
+    "origin": "feed",
+    "title": "Understanding how the genome keeps 'rogue' DNA in check",
+    "url": "https://phys.org/news/2026-11-genome-rogue-dna.html",
+    "summary": "Scientists in the laboratory of Ali Shilatifard, Ph.D., the Robert Francis Furchgott Professor and chair of Biochemistry and Molecular Genetics, have uncovered new details about how a key enzyme silences genetic elements, according to new research that challenges the conventional understanding of genome regulation.",
+    "source": "Phys.org",
+    "published": "2026-11-30T20:40:08+00:00"
+  },
+  {
+    "id": "t48b15c55",
+    "origin": "feed",
+    "title": "Sexual violence in conflict is underreported—prevalence estimates double in our surveys",
+    "url": "https://phys.org/news/2026-11-sexual-violence-conflict-underreported-prevalence.html",
+    "summary": "Amid the devastation and rising death tolls in conflicts from Ukraine to Sudan and eastern Democratic Republic of Congo, one consequence of war often remains largely hidden: sexual violence.",
+    "source": "Phys.org",
+    "published": "2026-11-30T20:40:06+00:00"
+  },
+  {
+    "id": "t32709c28",
+    "origin": "feed",
+    "title": "\"Canon's finest ever technical achievement\" is a huge $899 off this Cyber Monday",
+    "url": "https://www.space.com/stargazing/skywatching-kit/canons-finest-ever-technical-achievement-is-a-huge-usd899-off-this-cyber-monday",
+    "summary": "The OG Canon EOS R5 is, insanely, $899 cheaper at Amazon this Cyber Monday and it's absolutely perfect for astrophotography and general shooting.",
+    "source": "Space.com",
+    "published": "2026-11-30T20:21:57+00:00",
+    "text_file": "state/sources/t32709c28.txt"
+  },
+  {
+    "id": "t409b9c6b",
+    "origin": "feed",
+    "title": "How cells stabilize blood vessels and prevent abnormal growth",
+    "url": "https://phys.org/news/2026-11-cells-stabilize-blood-vessels-abnormal.html",
+    "summary": "Researchers at Johns Hopkins Sidney Kimmel Comprehensive Cancer Center and Johns Hopkins All Children's Hospital have discovered a previously unknown mechanism that helps keep small blood vessels stable and prevents excessive growth of new blood vessels. The growth of new blood vessels, known as angiogenesis, often supports tumor growth.",
+    "source": "Phys.org",
+    "published": "2026-11-30T20:20:06+00:00"
+  },
+  {
+    "id": "taa95d7cd",
+    "origin": "feed",
+    "title": "Could there be life on icy moons in our solar system like Europa?",
+    "url": "https://www.space.com/space-exploration/search-for-life/could-there-be-life-on-icy-moons-in-our-solar-system-like-europa",
+    "summary": "Given the evidence pointing to a liquid ocean beneath Europa's ice, scientists wonder whether life might potentially thrive beneath the moon's icy shell.",
+    "source": "Space.com",
+    "published": "2026-11-30T20:00:00+00:00",
+    "text_file": "state/sources/taa95d7cd.txt"
+  },
+  {
+    "id": "t45d0ffc9",
+    "origin": "feed",
+    "title": "Watch: Moment jack-knifed lorry crashes into SUV in Colorado",
+    "url": "https://www.bbc.co.uk/news/videos/c539g7w8lmjno?at_medium=RSS&at_campaign=rss",
+    "summary": "No one was injured in the crash, and the lorry driver was cited for careless driving after state troopers said speed was a factor.",
+    "source": "BBC Science",
+    "published": "2026-11-30T19:38:01+00:00",
+    "text_file": "state/sources/t45d0ffc9.txt"
+  },
+  {
+    "id": "t47e8326e",
+    "origin": "feed",
+    "title": "SpaceX says it has 'no evidence' Iran used Starlink to attack US military bases",
+    "url": "https://www.space.com/space-exploration/satellites/spacex-says-it-has-no-evidence-iran-used-starlink-to-attack-us-military-bases",
+    "summary": "A new report claims that Iran has been using SpaceX's Starlink satellites to support attacks against U.S. troops. But the company says there's no evidence of this.",
+    "source": "Space.com",
+    "published": "2026-11-30T19:31:59+00:00",
+    "text_file": "state/sources/t47e8326e.txt"
+  },
+  {
+    "id": "tb9384d76",
+    "origin": "feed",
+    "title": "I thought I'd missed this Cyber Monday smart telescope deal, but I'm kicking off my astrophotography journey by saving three figures now!",
+    "url": "https://www.space.com/stargazing/skywatching-kit/i-thought-id-missed-this-cyber-monday-deal-but-im-kicking-off-my-astrophotography-journey-by-saving-three-figures-on-this-smart-telescope",
+    "summary": "This Dwarflab Dwarf 3 smart telescope is £100 off in the UK this Cyber Monday and as a budding astrophotographer, I'm counting on it cutting through light pollution and letting me capture stunning hi-res images.",
+    "source": "Space.com",
+    "published": "2026-11-30T19:30:00+00:00",
+    "text_file": "state/sources/tb9384d76.txt"
+  },
+  {
+    "id": "tbd185b68",
+    "origin": "feed",
+    "title": "'Ace Combat 8' offers a grim warning about space warfare and surrendering our future to corporations",
+    "url": "https://www.space.com/entertainment/space-games/ace-combat-8-offers-a-grim-warning-about-space-warfare-and-surrendering-our-future-to-corporations",
+    "summary": "The latest \"Ace Combat\" is as over-the-top as you'd expect, but its central conflicts take a prescient look to the stars.",
+    "source": "Space.com",
+    "published": "2026-11-30T19:00:00+00:00",
+    "text_file": "state/sources/tbd185b68.txt"
+  },
+  {
+    "id": "t175b3c3d",
+    "origin": "feed",
+    "title": "Earth just shattered a worrying temperature record—mere days after setting it",
+    "url": "https://www.scientificamerican.com/article/earth-just-shattered-a-worrying-temperature-record-mere-days-after-setting-it/",
+    "summary": "Last Saturday saw temperatures reach about 2.3 degrees Celsius above preindustrial levels",
+    "source": "Scientific American",
+    "published": "2026-11-30T19:00:00+00:00",
+    "text_file": "state/sources/t175b3c3d.txt"
+  },
+  {
+    "id": "t373f0821",
+    "origin": "feed",
+    "title": "Our best smart telescope for versatility is great for beginners, now at its lowest price since 2024 on Cyber Monday",
+    "url": "https://www.space.com/stargazing/skywatching-kit/our-best-smart-telescope-for-versatility-is-great-for-beginners-now-at-its-lowest-price-since-2024-on-cyber-monday",
+    "summary": "Our best smart telescope for versatility is great for beginners thanks to sharp autofocus, automatic tracking and easy astrophotography of a wide range of night sky objects. It's now discounted for Cyber Monday.",
+    "source": "Space.com",
+    "published": "2026-11-30T18:30:00+00:00",
+    "text_file": "state/sources/t373f0821.txt"
+  },
+  {
+    "id": "te56d8f4a",
+    "origin": "feed",
+    "title": "'Star Wars: Starfighter' gets its 1st teaser trailer, showing off Ryan Gosling in high-speed dogfights",
+    "url": "https://www.space.com/entertainment/space-movies-shows/star-wars-starfighter-gets-its-1st-teaser-trailer-showing-off-ryan-gosling-in-high-speed-dogfights",
+    "summary": "After \"The Mandalorian & Grogu\" failed to impress, Star Wars is plotting a return to the big screen that’s leaving familiar territory behind.",
+    "source": "Space.com",
+    "published": "2026-11-30T18:11:28+00:00"
+  },
+  {
+    "id": "t868daf11",
+    "origin": "feed",
+    "title": "Ancient Egyptians used this curse ritual for protection for hundreds of years",
+    "url": "https://www.scientificamerican.com/article/ancient-egyptians-used-this-curse-ritual-for-protection-for-hundreds-of-years/",
+    "summary": "Found in a dump, 3,400-year-old fragments push back evidence of this curse by a millennium",
+    "source": "Scientific American",
+    "published": "2026-11-30T18:00:00+00:00",
+    "text_file": "state/sources/t868daf11.txt"
+  },
+  {
+    "id": "tff0fadd4",
+    "origin": "feed",
+    "title": "On this day in space! Nov. 30, 1954: A 10-pound meteorite crashed through Alabama woman's roof while she was napping on the couch (and hit her!)",
+    "url": "https://www.space.com/space-exploration/on-this-day-in-space-november-30-2026",
+    "summary": "On Nov. 30, 1954, an Alabama woman received an out-of-this-world surprise when a 10-pound meteorite crashed through her roof and hit her in the side while she was napping on the couch.",
+    "source": "Space.com",
+    "published": "2026-11-30T17:52:12+00:00"
+  },
+  {
+    "id": "tb3975360",
+    "origin": "feed",
+    "title": "Rail services hit and roads closed by flooding as heavy rain sweeps in",
+    "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
+    "summary": "The A83 at the Rest and Be Thankful and the rail line between Kilmarnock and Dumfries are among routes closed by rain.",
+    "source": "BBC Science",
+    "published": "2026-11-30T17:49:36+00:00",
+    "text_file": "state/sources/tb3975360.txt"
+  },
+  {
+    "id": "tc3ecf3a4",
+    "origin": "feed",
+    "title": "Astronomers discover an 'invincible' star that survived its own supernova explosion",
+    "url": "https://www.space.com/astronomy/stars/astronomers-discover-an-invincible-star-that-survived-its-own-supernova-explosion",
+    "summary": "Astronomers have discovered a white dwarf star that is a real survivor. The star escaped thermonuclear doom when it went supernova after overfeeding on a companion star.",
+    "source": "Space.com",
+    "published": "2026-11-30T17:00:00+00:00"
+  },
+  {
+    "id": "td4e62fd2",
+    "origin": "feed",
+    "title": "Are you an astrophotographer looking to go pro? Save $500 with this Cyber Monday Sony mirrorless camera deal",
+    "url": "https://www.space.com/stargazing/skywatching-kit/astrophotographers-save-500-dollars-cyber-monday-sony-camera-deal",
+    "summary": "This Sony A7R V is a real powerhouse, with our experts ranking it as one of the best pro cameras. At over $500 off for Cyber Monday, it's one of the best cameras for astrophotography and a great all-rounder too.",
+    "source": "Space.com",
+    "published": "2026-11-30T16:45:00+00:00"
+  },
+  {
+    "id": "ted8ccdc1",
+    "origin": "feed",
+    "title": "Cooling the head may reduce inflammation and help treat depression",
+    "url": "https://www.newscientist.com/article/2601512-cooling-the-head-may-reduce-inflammation-and-help-treat-depression/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "summary": "A cold cap reduced the severity of symptoms among people with moderate-to-severe depression, supporting the idea that exposure to low temperatures can boost mental health",
+    "source": "New Scientist",
+    "published": "2026-11-30T16:32:36+00:00",
+    "text_file": "state/sources/ted8ccdc1.txt"
+  },
+  {
+    "id": "t13120853",
+    "origin": "feed",
+    "title": "Hubble Studies Galaxy Similar to Milky Way",
+    "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+    "summary": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were able […]",
+    "source": "NASA",
+    "published": "2026-11-30T16:16:57+00:00",
+    "text_file": "state/sources/t13120853.txt"
+  },
+  {
+    "id": "tb0265315",
+    "origin": "feed",
+    "title": "SpaceX launches classified Space Force mission on 2nd leg of spaceflight doubleheader (video)",
+    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-space-force-mission-on-2nd-leg-of-spaceflight-doubleheader-video",
+    "summary": "SpaceX launched a classified mission for the U.S. Space Force on Sunday night (Nov. 29), the company's second liftoff in less than 13 hours.",
+    "source": "Space.com",
+    "published": "2026-11-30T16:01:35+00:00"
+  },
+  {
+    "id": "t1cb6f811",
+    "origin": "feed",
+    "title": "A nuclear explosion in space could devastate most of Earth’s satellites",
+    "url": "https://www.sciencenews.org/article/space-nuclear-explosion-satellites",
+    "summary": "A blast would knock out roughly 99 percent of satellites in low Earth orbit within two weeks, simulations suggest, crippling communications and more.",
+    "source": "Science News",
+    "published": "2026-11-30T16:00:00+00:00",
+    "text_file": "state/sources/t1cb6f811.txt"
+  },
+  {
+    "id": "t09a77f44",
+    "origin": "feed",
+    "title": "The most enduring mysteries of human evolution and how we’ll crack them",
+    "url": "https://www.newscientist.com/article/2599859-the-most-enduring-mysteries-of-human-evolution-and-how-well-crack-them/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "summary": "Despite incredible progress, there’s much we still don’t know about our human story, from the identity of Ancestor X to why our brains grew so absurdly big",
+    "source": "New Scientist",
+    "published": "2026-11-30T16:00:00+00:00",
+    "text_file": "state/sources/t09a77f44.txt"
   },
   {
     "id": "tadacf68a",
@@ -50,102 +330,14 @@
     "text_file": "state/sources/tadacf68a.txt"
   },
   {
-    "id": "t1d304796",
-    "origin": "feed",
-    "title": "How does the nose recognize walnuts? Turns out there's a specific olfactory receptor code for that",
-    "url": "https://phys.org/news/2026-11-nose-walnuts-specific-olfactory-receptor.html",
-    "summary": "With global consumption projected to exceed 2.6 million metric tons (2.9 million short tons) in 2024, walnuts are among the most popular nuts—and not just during the Christmas season. Whether as a snack or as an ingredient in baked goods and confectionery, they are prized above all for their characteristic aroma. Yet the odorants responsible for the typical walnut aroma remained unknown for a long",
-    "source": "Phys.org",
-    "published": "2026-11-30T15:00:11+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "tac07c9e5",
-    "origin": "feed",
-    "title": "What gift does your dog really want for Christmas?",
-    "url": "https://phys.org/news/2026-11-gift-dog-christmas.html",
-    "summary": "A stocking and a wrapped gift? A holiday sweater with antlers on it? A photo of your dog huddled on Santa's lap? A hug from Uncle Bob?",
-    "source": "Phys.org",
-    "published": "2026-11-30T15:00:06+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "taa16fad5",
-    "origin": "feed",
-    "title": "ISS astronauts watch the moon melt into Earth | Space photo of the day for Nov. 30, 2026",
-    "url": "https://www.space.com/astronomy/moon/iss-astronauts-watch-the-moon-melt-into-earth-space-photo-of-the-day-for-nov-30-2026",
-    "summary": "This series of images shows moonset from aboard the International Space Station on Nov. 24, 2026.",
-    "source": "Space.com",
-    "published": "2026-11-30T15:00:00+00:00",
-    "text_file": "state/sources/taa16fad5.txt"
-  },
-  {
-    "id": "tb3975360",
-    "origin": "feed",
-    "title": "Rail line and roads closed by flooding as heavy rain sweeps in",
-    "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
-    "summary": "The A83 at the Rest and Be Thankful and the rail line between Kilmarnock and Dumfries are among routes closed by rain.",
-    "source": "BBC Science",
-    "published": "2026-11-30T14:58:28+00:00",
-    "text_file": "state/sources/tb3975360.txt"
-  },
-  {
-    "id": "t6c2077a5",
-    "origin": "feed",
-    "title": "Hydrothermal vent minerals may offer a source of cyanide for prebiotic chemistry",
-    "url": "https://phys.org/news/2026-11-hydrothermal-vent-minerals-source-cyanide.html",
-    "summary": "In several origin-of-life theories, hydrogen cyanide (HCN) is considered a central molecule. Although toxic to most complex organisms today, HCN can serve as a starting material in prebiotic reaction pathways that lead to amino acids, nucleobases and other compounds relevant to life's origins. Deep-sea hydrothermal vents are another major focus in origin-of-life research. These environments contai",
-    "source": "Phys.org",
-    "published": "2026-11-30T14:40:08+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t4a24bef3",
-    "origin": "feed",
-    "title": "A little more conversation: Researcher makes the case for more dialogue in science communication",
-    "url": "https://phys.org/news/2026-11-conversation-case-dialogue-science-communication.html",
-    "summary": "Alexander Hall has some preventive medicine for the next infodemic.",
-    "source": "Phys.org",
-    "published": "2026-11-30T14:40:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
     "id": "t033e61c1",
     "origin": "feed",
-    "title": "This toxin is the leading suspect in the rise of colorectal cancer among under 50’s - video",
+    "title": "This toxin is the leading suspect in the rise of colorectal cancer among under 50s - video",
     "url": "https://www.theguardian.com/science/video/2026/nov/30/this-toxin-is-the-leading-suspect-in-the-rise-of-colorectal-cancer-among-under-50s-video",
-    "summary": "Exposure to a bacterial toxin in early life has emerged as a leading suspect in the rise of bowel cancer among the under 50’s. Cases of early-onset bowel cancer have doubled in many countries in the past two decades, and while rising obesity and a fall in physical activity are contributors, researchers believe other factors must also be involved. Science editor and co-host Ian Sample tells Madelei",
+    "summary": "Exposure to a bacterial toxin in early life has emerged as a leading suspect in the rise of bowel cancer among the under 50s. Cases of early-onset bowel cancer have doubled in many countries in the past two decades, and while rising obesity and a fall in physical activity are contributors, researchers believe other factors must also be involved. Science editor and co-host Ian Sample tells Madelein",
     "source": "The Guardian Science",
     "published": "2026-11-30T14:36:56+00:00",
     "text_file": "state/sources/t033e61c1.txt"
-  },
-  {
-    "id": "t25ce2476",
-    "origin": "feed",
-    "title": "Shopping for a space fan this Cyber Monday? This scientifically accurate star projector is the perfect Christmas gift and it’s never been cheaper",
-    "url": "https://www.space.com/stargazing/skywatching-kit/shopping-for-a-space-fan-this-cyber-monday-this-scientifically-accurate-star-projector-is-the-perfect-christmas-gift-and-its-never-been-cheaper",
-    "summary": "Entertaining and educational, this expert-approved portable star projector is $24 off for Cyber Monday, making it a great Christmas present for knowledge-hungry stargazers. But hurry, this deal is nearly over!",
-    "source": "Space.com",
-    "published": "2026-11-30T14:35:44+00:00",
-    "text_file": "state/sources/t25ce2476.txt"
-  },
-  {
-    "id": "t747fd72c",
-    "origin": "feed",
-    "title": "A magnitude 7.4 earthquake shakes islands in southwestern Alaska but doesn't cause a tsunami",
-    "url": "https://phys.org/news/2026-11-magnitude-earthquake-islands-southwestern-alaska.html",
-    "summary": "A magnitude 7.4 earthquake rattled Alaska's Rat Islands Sunday evening but did not set off a tsunami.",
-    "source": "Phys.org",
-    "published": "2026-11-30T14:20:02+00:00"
-  },
-  {
-    "id": "tdb0b6290",
-    "origin": "feed",
-    "title": "Ancient Hebridean salt marsh reveals 2,500 years of sea-level change",
-    "url": "https://phys.org/news/2026-11-ancient-hebridean-salt-marsh-reveals.html",
-    "summary": "Heriot-Watt and University of Dundee researchers investigating a salt marsh on the Isle of Lewis had hoped to find deposits left by the Storegga tsunami, a massive wave triggered by an underwater landslide off Norway around 8,200 years ago.",
-    "source": "Phys.org",
-    "published": "2026-11-30T14:20:02+00:00"
   },
   {
     "id": "tccc030eb",
@@ -178,24 +370,6 @@
     "text_file": "state/sources/t14a3383a.txt"
   },
   {
-    "id": "t54f2d724",
-    "origin": "feed",
-    "title": "How to resurrect a prairie: Mixing local and nonlocal seeds extends prairie bloom",
-    "url": "https://phys.org/news/2026-11-resurrect-prairie-local-nonlocal-seeds.html",
-    "summary": "When a wildfire burns through a forest, or a mine ravages a landscape, or once-verdant rangelands have simply lost their life, restoring damaged land often begins with seeds. But just any seed won't do. Which seeds should we pick to not only restore the plants that were lost but also build a more resilient landscape for the future?",
-    "source": "Phys.org",
-    "published": "2026-11-30T14:00:07+00:00"
-  },
-  {
-    "id": "tcb35dcbf",
-    "origin": "feed",
-    "title": "Large wild herbivores: The overlooked couriers of nutrients between forest and coast",
-    "url": "https://phys.org/news/2026-11-large-wild-herbivores-overlooked-couriers.html",
-    "summary": "Large wild herbivores may be an overlooked part of how materials move between land and sea, according to a Viewpoint article published in BioScience. Researchers at Japan's Forestry and Forest Products Research Institute, led by Kei K Suzuki, propose a framework for measuring these animals' contributions and comparing them with better-studied pathways such as seabirds, migratory fish and rivers.",
-    "source": "Phys.org",
-    "published": "2026-11-30T14:00:01+00:00"
-  },
-  {
     "id": "te70d2493",
     "origin": "feed",
     "title": "Semaglutide could help manage obesity in young children",
@@ -226,15 +400,6 @@
     "text_file": "state/sources/t549d1f6d.txt"
   },
   {
-    "id": "t06e5afe8",
-    "origin": "feed",
-    "title": "New biohybrid wire combines the electrical conductivity properties of living tissue and polymers",
-    "url": "https://phys.org/news/2026-11-biohybrid-wire-combines-electrical-properties.html",
-    "summary": "Squid are widely used in neuroscience research because their giant nerve fibers are visible to the naked eye. Researchers at University of Tsukuba have developed a biohybrid conductive wire combining squid axons with the conductive polymer polypyrrole. The electrical conductivity of the resulting composite material reflects the characteristics of both the biological tissue and conductive polymer. ",
-    "source": "Phys.org",
-    "published": "2026-11-30T13:40:06+00:00"
-  },
-  {
     "id": "t2bac0b4e",
     "origin": "feed",
     "title": "Cryptographers are preparing to reveal potential AI threat to security",
@@ -253,16 +418,6 @@
     "source": "BBC Indonesia",
     "published": "2026-11-30T13:16:22+00:00",
     "text_file": "state/sources/td3a74bec.txt"
-  },
-  {
-    "id": "t9d73183a",
-    "origin": "feed",
-    "title": "Ripples in space-time detected by NASA spacecraft could reveal alien worlds",
-    "url": "https://www.space.com/astronomy/exoplanets/ripples-in-space-time-detected-by-nasa-spacecraft-could-reveal-alien-worlds",
-    "summary": "LISA space observatory could detect a hidden population of planets orbiting dead stars using gravitational waves.",
-    "source": "Space.com",
-    "published": "2026-11-30T13:00:54+00:00",
-    "text_file": "state/sources/t9d73183a.txt"
   },
   {
     "id": "t74660c33",
@@ -313,16 +468,6 @@
     "source": "Live Science",
     "published": "2026-11-30T11:00:00+00:00",
     "text_file": "state/sources/tf8a45520.txt"
-  },
-  {
-    "id": "td1844105",
-    "origin": "feed",
-    "title": "Astronomers uncover new evidence in the hunt for a missing planet beyond Neptune",
-    "url": "https://www.space.com/astronomy/solar-system/astronomers-uncover-new-evidence-in-the-hunt-for-a-missing-planet-beyond-neptune",
-    "summary": "The concept of Planet Nine has caught the astronomical community’s imagination, but is the world we are looking for just a little more massive than Earth?",
-    "source": "Space.com",
-    "published": "2026-11-30T11:00:00+00:00",
-    "text_file": "state/sources/td1844105.txt"
   },
   {
     "id": "t0e6363db",
@@ -630,8 +775,7 @@
     "url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
     "summary": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays.",
     "source": "BBC Science",
-    "published": "2026-11-30T01:28:40+00:00",
-    "text_file": "state/sources/tea462ba6.txt"
+    "published": "2026-11-30T01:28:40+00:00"
   },
   {
     "id": "td61edffd",
@@ -660,8 +804,7 @@
     "url": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
     "summary": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.",
     "source": "BBC Science",
-    "published": "2026-11-30T00:20:52+00:00",
-    "text_file": "state/sources/tccabe310.txt"
+    "published": "2026-11-30T00:20:52+00:00"
   },
   {
     "id": "tacd68f20",
@@ -714,6 +857,16 @@
     "text_file": "state/sources/t65c31481.txt"
   },
   {
+    "id": "t9fe21d75",
+    "origin": "feed",
+    "title": "What 580,000 ChatGPT messages reveal about how scientists use AI",
+    "url": "https://www.nature.com/articles/d41586-026-03898-z",
+    "summary": "",
+    "source": "Nature",
+    "published": "2026-11-30T00:00:00+00:00",
+    "text_file": "state/sources/t9fe21d75.txt"
+  },
+  {
     "id": "te55b61d5",
     "origin": "feed",
     "title": "The Moon needs its own official time: scientists can’t agree on what it should be",
@@ -724,14 +877,22 @@
     "text_file": "state/sources/te55b61d5.txt"
   },
   {
+    "id": "td154d2b7",
+    "origin": "feed",
+    "title": "Publisher Correction: Type 2 immune history trains lung macrophages for viral disease tolerance",
+    "url": "https://www.nature.com/articles/s41586-026-11319-4",
+    "summary": "",
+    "source": "Nature",
+    "published": "2026-11-30T00:00:00+00:00"
+  },
+  {
     "id": "tdc16d5c5",
     "origin": "feed",
     "title": "The history of peer review is messy and modern",
     "url": "https://www.nature.com/articles/d41586-026-03884-5",
     "summary": "",
     "source": "Nature",
-    "published": "2026-11-30T00:00:00+00:00",
-    "text_file": "state/sources/tdc16d5c5.txt"
+    "published": "2026-11-30T00:00:00+00:00"
   },
   {
     "id": "t71ae97b8",
@@ -783,16 +944,6 @@
     "text_file": "state/sources/tb410f6d3.txt"
   },
   {
-    "id": "t4ae9a037",
-    "origin": "feed",
-    "title": "Pakistani astronaut returns to Earth after historic stay aboard China's Tiangong space station (video)",
-    "url": "https://www.space.com/space-exploration/human-spaceflight/pakistan-astronaut-returns-earth-from-tiangong-space-station-china-shenzhou-23-mission",
-    "summary": "Pakistan's Muhammad Zeeshan Ali, the first international astronaut ever to visit China's Tiangong space station, returned to Earth today (Nov. 29), along with two Chinese colleagues.",
-    "source": "Space.com",
-    "published": "2026-11-29T22:40:57+00:00",
-    "text_file": "state/sources/t4ae9a037.txt"
-  },
-  {
     "id": "t21e4c722",
     "origin": "feed",
     "title": "Remedi FSC, Perubahan Kebijakan untuk Perbaikan Hutan?",
@@ -813,25 +964,6 @@
     "text_file": "state/sources/t42d7d1f9.txt"
   },
   {
-    "id": "t2c5a3ece",
-    "origin": "feed",
-    "title": "Looking to explore our solar system for less? Save $39 on our best budget telescope for planet-spotting",
-    "url": "https://www.space.com/stargazing/skywatching-kit/looking-to-explore-our-solar-system-for-less-save-39-dollars-on-our-best-budget-telescope-for-planet-spotting",
-    "summary": "Our expert ranks this Celestron StarSense Explorer LT 114AZ as the best budget telescope for observing our planetary neighbors and it's just $221 this Cyber Monday but you'll have to hurry.",
-    "source": "Space.com",
-    "published": "2026-11-29T20:00:00+00:00",
-    "text_file": "state/sources/t2c5a3ece.txt"
-  },
-  {
-    "id": "tcac310ac",
-    "origin": "feed",
-    "title": "The best telescopes we've ever tested on last-minute Cyber Monday deals",
-    "url": "https://www.space.com/entertainment/space-movies-shows/the-best-telescopes-weve-ever-tested-on-last-minute-cyber-monday-deals",
-    "summary": "From investment telescopes that will last lifetimes to ultra portable beginner telescopes, these are the best telescopes we've ever tested, now on offer over this Cyber Monday",
-    "source": "Space.com",
-    "published": "2026-11-29T18:30:00+00:00"
-  },
-  {
     "id": "td0ddaf9a",
     "origin": "feed",
     "title": "The Guardian view on social animals: nature can teach us about life, but not how to live | Editorial",
@@ -840,42 +972,6 @@
     "source": "The Guardian Science",
     "published": "2026-11-29T17:25:14+00:00",
     "text_file": "state/sources/td0ddaf9a.txt"
-  },
-  {
-    "id": "tc493e875",
-    "origin": "feed",
-    "title": "This Disney+ deal is your chance to catch up on the MCU's wildest movies and shows ahead of Avengers: Doomsday",
-    "url": "https://www.space.com/entertainment/space-movies-shows/this-disney-deal-is-your-chance-to-catch-up-on-the-mcus-wildest-movies-and-shows-ahead-of-avengers-doomsday",
-    "summary": "Could Avengers: Doomsday give us live-action Marvel Zombies? I'm hoping against hope and with this $4.99 Disney+ / Hulu Black Friday deal you can explore a whole multiverse of MCU weirdness.",
-    "source": "Space.com",
-    "published": "2026-11-29T17:00:00+00:00"
-  },
-  {
-    "id": "ta8cefd71",
-    "origin": "feed",
-    "title": "Streaming price hikes are out of control. Watch more for less for longer with these five Black Friday streaming deals",
-    "url": "https://www.space.com/entertainment/space-movies-shows/streaming-price-hikes-are-out-of-control-watch-more-for-less-for-longer-with-these-five-black-friday-streaming-deals",
-    "summary": "From Alien and the Avengers through to Severance and Star Trek, these Black Friday streaming deals will protect you from next year's inevitable streaming price rises.",
-    "source": "Space.com",
-    "published": "2026-11-29T15:00:00+00:00"
-  },
-  {
-    "id": "t1ff629d3",
-    "origin": "feed",
-    "title": "On this day in space! Nov. 29, 1969: Australia launches its 1st spacecraft, the Weapons Research Establishment Satellite, on a Redstone rocket",
-    "url": "https://www.space.com/space-exploration/on-this-day-in-space-november-29-2026",
-    "summary": "On Nov. 29, 1969, the first Australian satellite launched. It was called the Weapons Research Establishment Satellite. Here's why it mattered.",
-    "source": "Space.com",
-    "published": "2026-11-29T14:35:32+00:00"
-  },
-  {
-    "id": "tdca89b31",
-    "origin": "feed",
-    "title": "Stuck for a present for a space fan? This novelty Astronaut Galaxy Star Projector is the answer to your problems",
-    "url": "https://www.space.com/entertainment/space-toys-lego/stuck-for-a-present-for-a-space-fan-this-novelty-astronaut-galaxy-star-projector-is-the-answer-to-your-problems",
-    "summary": "I love this Astronaut Galaxy Star Projector's spaceman design, making it double as a fun toy. Now it's even cheaper in Amazon's Black Friday sale with 20% off.",
-    "source": "Space.com",
-    "published": "2026-11-29T14:00:00+00:00"
   },
   {
     "id": "ta929230c",
@@ -1047,7 +1143,7 @@
     "summary": "Pengguna media sosial mungkin pernah menemukan unggahan yang terasa sengaja dibuat untuk memancing kemarahan. Mulai ...",
     "source": "Antara Tekno",
     "published": "2026-11-29T04:34:33+00:00",
-    "text_file": "state/sources/t6c678603.txt"
+    "fetch_error": "IncompleteRead: IncompleteRead(0 bytes read)"
   },
   {
     "id": "td90eb4ed",
@@ -1120,15 +1216,6 @@
     "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
     "source": "BBC Science",
     "published": "2026-11-28T19:54:16+00:00"
-  },
-  {
-    "id": "t9c0225e5",
-    "origin": "feed",
-    "title": "'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines",
-    "url": "https://www.bbc.co.uk/news/articles/c9p83xpeegz8o?at_medium=RSS&at_campaign=rss",
-    "summary": "Skye Neville was just 10 when she started campaigning against single-use plastic in comics.",
-    "source": "BBC Science",
-    "published": "2026-11-28T17:30:49+00:00"
   },
   {
     "id": "t7458734e",
@@ -1224,8 +1311,7 @@
     "url": "https://www.scientificamerican.com/article/math-puzzle-disagreeable-drive/",
     "summary": "How far do the Smiths go on their disagreeable drive to the in-laws?",
     "source": "Scientific American",
-    "published": "2026-11-28T05:00:00+00:00",
-    "text_file": "state/sources/t3468bbd5.txt"
+    "published": "2026-11-28T05:00:00+00:00"
   },
   {
     "id": "ta111df2c",
@@ -1255,7 +1341,7 @@
     "summary": "Pernahkah Anda baru saja membicarakan sepatu lari atau destinasi liburan bersama teman, lalu beberapa menit kemudian ...",
     "source": "Antara Tekno",
     "published": "2026-11-27T23:45:29+00:00",
-    "text_file": "state/sources/t604b909d.txt"
+    "fetch_error": "IncompleteRead: IncompleteRead(32768 bytes read)"
   },
   {
     "id": "t7c2d9ec0",
@@ -1329,8 +1415,7 @@
     "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
     "summary": "NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency. Investigations from NASA’s Biological and Physical Sciences Division will advance research that benefits life on Earth and future exploration, expanding knowledge of space crops and human hea",
     "source": "NASA",
-    "published": "2026-11-27T14:22:00+00:00",
-    "text_file": "state/sources/t6121335b.txt"
+    "published": "2026-11-27T14:22:00+00:00"
   },
   {
     "id": "tc300afa9",
@@ -1349,8 +1434,7 @@
     "url": "https://www.scientificamerican.com/article/the-scientific-quest-to-understand-alpha-gal-a-tick-borne-allergy-to-red-meat/",
     "summary": "Diagnoses are rising, yet much about this potentially life-threatening condition remains unexplained",
     "source": "Scientific American",
-    "published": "2026-11-27T13:00:00+00:00",
-    "text_file": "state/sources/t4a637f4f.txt"
+    "published": "2026-11-27T13:00:00+00:00"
   },
   {
     "id": "ta2b44399",
@@ -1395,8 +1479,7 @@
     "url": "https://www.newscientist.com/article/2601034-new-scientist-book-club-how-urine-changed-the-course-of-human-history/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "The Age of Alchemy has just won the Royal Society Trivedi Science Book prize. As the New Scientist Book Club reads it, author Kit Chapman makes a case for the transformative powers of urine",
     "source": "New Scientist",
-    "published": "2026-11-27T09:30:00+00:00",
-    "text_file": "state/sources/t14fedaa5.txt"
+    "published": "2026-11-27T09:30:00+00:00"
   },
   {
     "id": "tf681956b",
@@ -1405,8 +1488,7 @@
     "url": "https://www.newscientist.com/article/2601043-read-an-extract-from-the-age-of-alchemy-by-kit-chapman/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "In this extract from Kit Chapman’s award-winning popular science book The Age of Alchemy, the December read for the New Scientist Book Club, we learn of the rediscovery of the Leiden Papyrus X, the oldest surviving alchemy book in history",
     "source": "New Scientist",
-    "published": "2026-11-27T09:25:00+00:00",
-    "text_file": "state/sources/tf681956b.txt"
+    "published": "2026-11-27T09:25:00+00:00"
   },
   {
     "id": "t6979a20a",
@@ -1483,24 +1565,6 @@
     "published": "2026-11-27T00:00:00+00:00"
   },
   {
-    "id": "t7a705742",
-    "origin": "feed",
-    "title": "Life-saving cancer drug pumped out by a plant",
-    "url": "https://www.nature.com/articles/d41586-026-03801-w",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-11-27T00:00:00+00:00"
-  },
-  {
-    "id": "te27513e6",
-    "origin": "feed",
-    "title": "Audio long read: The world’s most precious brain samples — and what they teach us about being human",
-    "url": "https://www.nature.com/articles/d41586-026-03900-8",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-11-27T00:00:00+00:00"
-  },
-  {
     "id": "tb174d2de",
     "origin": "feed",
     "title": "Oldest male orca on record may have been identified thanks to historical atomic bomb testing",
@@ -1528,15 +1592,6 @@
     "published": "2026-11-26T13:00:00+00:00"
   },
   {
-    "id": "tb5f2ad6b",
-    "origin": "feed",
-    "title": "Ultracold atoms could help unravel a major flaw in quantum theory",
-    "url": "https://www.newscientist.com/article/2600718-ultracold-atoms-could-help-unravel-a-major-flaw-in-quantum-theory/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "Standard quantum theory struggles to predict how long a particle will take to get from one place to another, but an experiment with ultracold atoms could help rule out some interpretations",
-    "source": "New Scientist",
-    "published": "2026-11-26T12:00:00+00:00"
-  },
-  {
     "id": "tdad3bf8a",
     "origin": "feed",
     "title": "Young people are having less sex. What's going on? - video",
@@ -1555,15 +1610,6 @@
     "published": "2026-11-26T11:00:00+00:00"
   },
   {
-    "id": "t11fea53c",
-    "origin": "feed",
-    "title": "AI solved the hardest problem in maths – is there anything it can’t do?",
-    "url": "https://www.newscientist.com/article/2600704-ai-solved-the-hardest-problem-in-maths-is-there-anything-it-cant-do/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "The past year of solutions to long-standing open problems has shown AI is good at maths, but columnist Jacob Aron says that doesn’t mean it can tackle biology or climate change",
-    "source": "New Scientist",
-    "published": "2026-11-26T09:00:00+00:00"
-  },
-  {
     "id": "td3708bfd",
     "origin": "feed",
     "title": "Sudah saatnya ilmuwan memboikot konferensi dan panel perubahan iklim",
@@ -1571,15 +1617,6 @@
     "summary": "Mari kita biarkan perwakilan negara dunia melihat kursi-kursi kosong di COP berikutnya. Simpan ongkos, emisi, dan waktu untuk konferensi iklim untuk sesuatu yang lebih bermanfaat",
     "source": "The Conversation Indonesia",
     "published": "2026-11-26T06:02:51+00:00"
-  },
-  {
-    "id": "t1ebb5952",
-    "origin": "feed",
-    "title": "APOD: 2026 November 26 – Eye in the Sky: The Milky Way over Lençóis",
-    "url": "https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/",
-    "summary": "APOD Science APOD APOD: 2026 November 26 – Eye… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Eye in […]",
-    "source": "NASA",
-    "published": "2026-11-26T05:05:00+00:00"
   },
   {
     "id": "t6075bc02",
@@ -1638,15 +1675,6 @@
     "text_file": "state/sources/t8d2b6f88.txt"
   },
   {
-    "id": "tf5ff8407",
-    "origin": "feed",
-    "title": "Why AI’s proof of the Riemann hypothesis is so bittersweet",
-    "url": "https://www.scientificamerican.com/article/why-ais-proof-of-the-riemann-hypothesis-is-so-bittersweet/",
-    "summary": "The proof of the Riemann hypothesis should have been cause for celebration for someone who literally wears a piece of it on their skin",
-    "source": "Scientific American",
-    "published": "2026-11-25T16:20:00+00:00"
-  },
-  {
     "id": "t2c204d0c",
     "origin": "feed",
     "title": "Australia’s legless geckos evolved like snakes did",
@@ -1655,15 +1683,6 @@
     "source": "Science News",
     "published": "2026-11-25T15:00:00+00:00",
     "text_file": "state/sources/t2c204d0c.txt"
-  },
-  {
-    "id": "t79a39f07",
-    "origin": "feed",
-    "title": "The U.S. Army is blowing up five tons of toxic lead azide in Iowa",
-    "url": "https://www.scientificamerican.com/article/the-u-s-army-is-blowing-up-five-tons-of-toxic-lead-azide-in-iowa/",
-    "summary": "The detonation is necessary, officials say, because the material becomes explosively unstable at certain temperatures",
-    "source": "Scientific American",
-    "published": "2026-11-25T14:45:00+00:00"
   },
   {
     "id": "t05b1b424",
@@ -1773,34 +1792,5 @@
     "source": "NOAA",
     "published": "2026-11-24T13:39:35+00:00",
     "text_file": "state/sources/t1950e616.txt"
-  },
-  {
-    "id": "t646ccdb8",
-    "origin": "feed",
-    "title": "Math’s holy grail, the Riemann hypothesis, appears solved with AI’s help",
-    "url": "https://www.sciencenews.org/article/riemann-hypothesis-solved-math-ai",
-    "summary": "The proof apparently settles a 167-year-old puzzle related to prime numbers, thanks to a human mathematician working with AI.",
-    "source": "Science News",
-    "published": "2026-11-23T21:01:59+00:00",
-    "text_file": "state/sources/t646ccdb8.txt"
-  },
-  {
-    "id": "tb965c67a",
-    "origin": "feed",
-    "title": "ProTechnology Innovation Showcase: From the surface of the sun to the depths of the ocean\" – Use Cases in the Display and Communication of Complex NOAA Scientific Data",
-    "url": "https://www.noaa.gov/acquisition-grants/protech/news/protechnology-innovation-showcase-from-surface-of-sun-to-depths-of-ocean-use-cases-in-display-and",
-    "summary": "ProTechnology Innovation Showcase: From the surface of the sun to the depths of the ocean\" – Use Cases in the Display and Communication of Complex NOAA Scientific Data November 23, 2026 A very successful ProTechnology Innovation Showcase was held on November 18, 2026, featuring “Use Cases in the Display and Communication of Complex NOAA Scientific Data”. We had over 200 attendees and featured pres",
-    "source": "NOAA",
-    "published": "2026-11-23T16:16:01+00:00",
-    "text_file": "state/sources/tb965c67a.txt"
-  },
-  {
-    "id": "ta82e1c09",
-    "origin": "feed",
-    "title": "The notion of ‘positive masculinity’ is dividing the male studies field",
-    "url": "https://www.sciencenews.org/article/positive-masculinity-male-studies-field",
-    "summary": "Masculinity has long been seen as a problem to be solved. Researchers disagree on how to flip the script so as to help men improve well-being.",
-    "source": "Science News",
-    "published": "2026-11-23T16:00:00+00:00"
   }
 ]
