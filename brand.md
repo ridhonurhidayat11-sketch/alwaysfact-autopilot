@@ -69,6 +69,15 @@ masing-masing. Catatan: bukan akun sains Indonesia murni (tidak ditemukan yang b
 9. Teks sampul besar, singkat (maksimum 10-12 kata), bahasa Indonesia santai (kamu, cowo, uda, ternyata). Gaya formal berkepanjangan
    ("Wacana penyelamatan ... melalui pemindahan ...") menghasilkan engagement rendah per pengikut.
 
+## Sinyal yang dinilai algoritma Instagram (diperiksa sebagian oleh kode)
+Instagram tidak bisa diubah, tetapi sinyal yang ia ukur bisa dirancang. Menurut kepala Instagram, tiga sinyal teratas adalah waktu
+tonton, like per jangkauan, dan KIRIM per jangkauan; kirim ke teman paling kuat untuk menjangkau orang yang belum mengikuti.
+- Slide terakhir WAJIB menyebut SIAPA yang harus dikirimi, spesifik sesuai topik ("Kirim ke temanmu yang suka begadang",
+  "Kirim ke adikmu yang penasaran soal luar angkasa"). Hanya "ikuti kami" tidak cukup. Kode menolak post tanpa kalimat "kirim ke ...".
+- Rancang post agar orang menggeser sampai habis (waktu tonton): janjikan jawaban di slide terakhir, jangan bocorkan di slide 1.
+- Kalimat pertama caption memuat kata kunci niche ("fakta sains", topiknya) karena Instagram membaca caption untuk memahami niche.
+- Tetap satu niche yang jelas: sains yang terasa di kehidupan sehari-hari orang Indonesia. Hindari topik yang menyimpang dari itu.
+
 ## Playbook engagement (dari riset; hipotesis untuk diuji, bukan data pasti)
 - Prioritaskan fakta yang relate dengan hidup sehari-hari (tubuh, makanan, tidur, cuaca, HP, hewan peliharaan) atau
   "hal yang tidak pernah kamu sadari". Rancang setiap postingan supaya enak DIKIRIM ke teman (sinyal terkuat Instagram).
