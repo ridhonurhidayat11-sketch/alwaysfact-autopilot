@@ -48,7 +48,7 @@ def good_post():
     for i in range(4):
         slides.append({"type": "fact", "title": f"Fakta {i}", "body": "Isi singkat.",
                        "visual": {"source": "code_chart", "keywords": "grafik"}})
-    slides.append({"type": "cta", "title": "Ikuti", "body": "@alwaysfact_", "visual": {"source": "canva_stock", "keywords": "x"}})
+    slides.append({"type": "cta", "title": "Ikuti", "body": "Kirim ke temanmu yang suka sains. Ikuti @alwaysfact_", "visual": {"source": "canva_stock", "keywords": "x"}})
     return {"topic": "Venus", "pillar": "Alam semesta dan fisika", "hook_options": ["Hook yang kuat", "Hook lain"],
             "slides": slides, "caption": "Venus itu aneh.\n\nSumber: NASA.", "hashtags": ["a", "b", "c", "d", "e"],
             "claims": [{"text": "Satu rotasi Venus 243 hari Bumi", "source_name": "NASA", "source_url": "https://nasa.gov/venus"},
@@ -92,6 +92,14 @@ class ContextTests(unittest.TestCase):
 
     def test_hanging_this_in_the_first_slide_body(self):
         self.assertTrue(writer.context_problems(self.slides(**{"0_body": "Pesawat ini ternyata sangat jauh dari kita semua."})))
+
+    def test_last_slide_must_ask_for_a_send_to_a_specific_friend(self):
+        sl = self.slides()
+        self.assertTrue(writer.cta_problems(sl))                       # "@alwaysfact_" alone is not enough
+        sl[-1]["body"] = "Kirim ke temanmu yang suka begadang. Ikuti @alwaysfact_"
+        self.assertEqual(writer.cta_problems(sl), [])
+        sl[-1]["body"] = "Kirim buat adikmu yang penasaran"
+        self.assertEqual(writer.cta_problems(sl), [])
 
     def test_jargon_needs_an_explanation_in_the_same_sentence(self):
         bad = writer.context_problems(self.slides(**{"1_body": "Ini terjadi lewat evolusi konvergen pada hewan."}))
