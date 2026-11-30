@@ -119,6 +119,21 @@ HANGING_THING = re.compile(r"\b(hewan|batu|benda|zat|makhluk|tumbuhan|planet|bin
                            r"teleskop|satelit|serangga|ikan|burung)( \w+){0,2} ini\b", re.I)
 
 
+SEND_CTA = re.compile(r"\bkirim\w*\s+(?:ini\s+)?(?:ke|buat|untuk)\s+\w+", re.I)
+
+
+def cta_problems(slides):
+    """Instagram ranks 'sends per reach' very high for reaching people who do not follow yet: the last slide must tell the reader
+    WHO to send the post to (for example 'Kirim ke temanmu yang suka begadang'), not just 'follow us'."""
+    if not slides:
+        return []
+    last = slides[-1]
+    if SEND_CTA.search(f"{last.get('title') or ''} {last.get('body') or ''}"):
+        return []
+    return ["last slide must ask the reader to send the post to a specific kind of friend, for example "
+            "'Kirim ke temanmu yang suka begadang' (sends are Instagram's strongest signal for reaching new people)"]
+
+
 def context_problems(slides):
     """Lay-reader rules for slide TEXT (the hook title has its own check): the first slide must say WHAT the post is about in
     plain words, and a technical word may only appear in a sentence that explains it."""
@@ -172,6 +187,7 @@ def validate_post(p, check_viz=True):
             bad.append("last slide must be type cta")
         bad += hook_problems(slides[0].get("title"))
         bad += context_problems(slides)
+        bad += cta_problems(slides)
     for i, s in enumerate(slides, 1):
         if s.get("type") not in SLIDE_TYPES:
             bad.append(f"slide {i}: unknown type {s.get('type')!r}")
