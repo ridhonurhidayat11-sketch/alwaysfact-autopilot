@@ -1,0 +1,222 @@
+{
+  "topic": "Melon zaman dulu di Tiongkok ternyata tidak semanis melon sekarang",
+  "image_query": "melon fruit",
+  "pillar": "Sains yang disepelekan",
+  "hook_options": [
+    "Melon 1.000 tahun lalu ternyata tidak semanis melon sekarang",
+    "Melon abad ke-10 rasanya beda jauh dari melon kita"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "title": "Melon 1.000 tahun lalu ternyata tidak semanis melon sekarang",
+      "body": "Para peneliti membaca DNA biji melon dari pelabuhan kuno di Tiongkok, lalu menebak rasa dan warna buahnya.",
+      "image_query": "melon fruit",
+      "icon": "leaf"
+    },
+    {
+      "type": "fact",
+      "title": "Bijinya awet karena terendam air",
+      "body": "Biji itu ditemukan di pelabuhan kuno Gugang, Tiongkok, dari masa **dinasti Song (960-1279)**. Tanah berair menjaga DNA-nya tidak rusak.",
+      "takeaway": "DNA tumbuhan biasanya cepat rusak, tapi di sini terawetkan.",
+      "icon": "droplet",
+      "image_query": "melon seeds"
+    },
+    {
+      "type": "fact",
+      "title": "DNA bisa menebak rupa buahnya",
+      "body": "Dari DNA itu, peneliti menyimpulkan melon kuno **berdaging hijau muda dan berkulit kuning**. Rasanya tidak semanis melon penutup makan zaman sekarang.",
+      "takeaway": "Melon kuno hijau muda, kulit kuning, kurang manis.",
+      "icon": "dna",
+      "image_query": "Cucumis melo melon slice"
+    },
+    {
+      "type": "fact",
+      "title": "Dulu melon dimakan seperti sayur",
+      "body": "Melon seperti itu biasanya dimakan sebagai sayur atau acar, bukan pencuci mulut. Di sekitar sungai Yangtze, kebiasaan itu masih ada sampai sekarang.",
+      "takeaway": "Melon bisa jadi sayur, bukan buah manis.",
+      "icon": "flask",
+      "image_query": "pickled melon"
+    },
+    {
+      "type": "fact",
+      "title": "Warnanya mirip keramik hijau jade",
+      "body": "Pada masa itu pengrajin membuat keramik berbentuk melon dengan glasir hijau mirip batu giok. Peneliti menduga selera seni ikut memengaruhi warna melon.",
+      "takeaway": "Selera seni mungkin ikut membentuk melon.",
+      "icon": "bulb",
+      "image_query": "celadon porcelain Song dynasty"
+    },
+    {
+      "type": "compare",
+      "title": "Melon dijinakkan lebih dari sekali",
+      "body": "Manusia menjinakkan melon liar sampai jadi tanaman kebun sedikitnya **tiga kali**: sekali di Afrika bagian timur laut dan dua kali di India.",
+      "takeaway": "Nenek moyang melonmu punya beberapa asal.",
+      "icon": "globe",
+      "viz": {
+        "kind": "stat",
+        "value": "3",
+        "label": "kali melon dijinakkan",
+        "note": "di Afrika dan India"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Buat kamu: melon di meja punya sejarah",
+      "body": "Lain kali kamu makan melon manis, ingat: rasa manis itu hasil seleksi manusia berabad-abad. Buah yang sama dulu bisa jadi acar.",
+      "takeaway": "Rasa manis melon adalah hasil seleksi manusia.",
+      "icon": "heart",
+      "image_query": "melon market"
+    },
+    {
+      "type": "cta",
+      "title": "Ikuti @alwaysfact_",
+      "body": "Kirim ke temanmu yang suka melon, lalu ikuti @alwaysfact_ untuk fakta sains yang bikin kamu bilang 'masa sih?' setiap hari.",
+      "icon": "bulb",
+      "takeaway": "Ikuti @alwaysfact_ dan kirim ke temanmu."
+    }
+  ],
+  "caption": "Melon yang kamu makan hari ini ternyata beda jauh dari melon 1.000 tahun lalu. Peneliti membaca DNA biji melon kuno dan menemukan buahnya hijau muda, berkulit kuning, dan kurang manis. Kirim ke temanmu yang suka buah!\n\nSumber: ScienceDaily (Washington University in St. Louis), studi di PNAS.",
+  "hashtags": [
+    "fakta",
+    "sains",
+    "melon",
+    "arkeologi",
+    "sejarah",
+    "alwaysfact",
+    "tahukahkamu"
+  ],
+  "claims": [
+    {
+      "text": "Peneliti menganalisis DNA kuno dari biji melon yang ditemukan di situs arkeologi di Tiongkok tenggara dari masa dinasti Song (960-1279).",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm"
+    },
+    {
+      "text": "Melon kuno itu kurang manis dibanding melon penutup makan modern.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm"
+    },
+    {
+      "text": "Melon kuno itu kemungkinan berdaging hijau muda dan berkulit kuning.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm"
+    },
+    {
+      "text": "Melon seperti itu sering dimakan sebagai sayur, buah yang sedikit manis, atau diambil bijinya.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm"
+    },
+    {
+      "text": "Di wilayah Yangtze bagian bawah, tradisi memakan melon sebagai acar atau sayur masih bertahan.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm"
+    },
+    {
+      "text": "Pada masa dinasti Song, keramik celadon sering dibuat berbentuk melon dengan glasir seperti hijau jade, dan peneliti menduga selera budaya ikut memandu pemilihan sifat melon.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm"
+    },
+    {
+      "text": "Manusia menjinakkan melon secara terpisah sedikitnya tiga kali: sekali di Afrika timur laut dan dua kali di India.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm"
+    },
+    {
+      "text": "DNA tumbuhan biasanya rusak seiring waktu, dan untuk mengambilnya dari sampel kuno dibutuhkan kondisi pengawetan yang sangat baik; endapan berair di Gugang menyediakannya.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm"
+    }
+  ],
+  "music_suggestions": [
+    "santai ceria tempo sedang",
+    "akustik hangat tempo pelan",
+    "lofi ringan tempo sedang"
+  ],
+  "id": "074",
+  "status": "queued",
+  "verification": [
+    {
+      "claim": 1,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
+      "quote": "analyzed ancient DNA extracted from melon seeds recovered at an archaeological site in southeastern China dating to the Song dynasty (circa 960-1279)",
+      "note": "verbatim",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 2,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
+      "quote": "these medieval fruits lacked the sweetness associated with modern dessert melons",
+      "note": "verbatim",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 3,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
+      "quote": "They suggest that these ancient melons likely had light-green flesh and yellow peel",
+      "note": "verbatim",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 4,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
+      "quote": "Melons with these characteristics are often consumed as vegetables, as mildly sweet fruit, or for their seeds",
+      "note": "verbatim",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 5,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
+      "quote": "In the lower Yangtze region today, culinary traditions of consuming melon as pickles or vegetables still persist.",
+      "note": "verbatim",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 6,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
+      "quote": "The similarities between the fruits and ceramics also raise the intriguing possibility that cultural preferences helped guide the selection of certain characteristics in cultivated melons.",
+      "note": "verbatim",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 7,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
+      "quote": "humans independently domesticated melons on at least three occasions, once in Northeast Africa and twice in India",
+      "note": "verbatim",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 8,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
+      "quote": "Plant DNA typically deteriorates over time, and recovering usable genetic material from ancient specimens requires unusually favorable preservation conditions.",
+      "note": "verbatim",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 0,
+      "verdict": "supported",
+      "note": "slides and caption say nothing stronger than the claims"
+    }
+  ],
+  "origin": "routine",
+  "source_url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
+  "topic_id": "te96a2bd9",
+  "image_credits": [
+    "Nubelbariloe / CC BY 4.0 (Wikimedia Commons)",
+    "PleaseRomaineCalm / CC BY 2.0 (Wikimedia Commons)",
+    "Artem Abdukakharov / CC BY 4.0 (Wikimedia Commons)",
+    "Tomwsulcer / CC0 (Wikimedia Commons)",
+    "Elmer Centeno Guevarra / CC BY-SA 4.0 (Wikimedia Commons)",
+    "Inyor4mr / CC BY-SA 4.0 (Wikimedia Commons)",
+    "Filo gèn' / CC BY-SA 4.0 (Wikimedia Commons)",
+    "Gary Todd from Xinzheng, China / CC0 (Wikimedia Commons)",
+    "Harrison Keely / CC BY 4.0 (Wikimedia Commons)"
+  ]
+}
