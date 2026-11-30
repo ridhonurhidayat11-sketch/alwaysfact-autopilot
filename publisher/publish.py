@@ -176,7 +176,7 @@ def limit_reached(rows, now, max_per_day, min_gap_min):
                 times.append(parse_time(r["posted_at"]))
             except ValueError:
                 continue
-    if max_per_day and sum(1 for t in times if now - t < timedelta(hours=24)) >= max_per_day:
+    if max_per_day and sum(1 for t in times if now - t < timedelta(hours=23, minutes=30)) >= max_per_day:  # 30 min of slack: a tick that starts a few seconds early must not block a post made 24h earlier
         return f"daily cap of {max_per_day} posts reached"
     if min_gap_min and any(now - t < timedelta(minutes=min_gap_min) for t in times):
         return f"last post was under {min_gap_min} minutes ago"
