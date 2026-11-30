@@ -1,0 +1,174 @@
+{
+ "topic_id": "t4ff6b5b0",
+ "source_url": "https://www.livescience.com/space/asteroids/nasa-flattened-half-of-asteroid-dimorphos-and-left-a-big-surprise-in-space-long-awaited-images-reveal-space-photo-of-the-week",
+ "risk": "low",
+ "post": {
+  "topic": "NASA sengaja menabrak asteroid, kawahnya sebesar stadion",
+  "image_query": "Dimorphos asteroid DART",
+  "pillar": "Alam semesta dan fisika",
+  "hook_options": [
+   "NASA sengaja menabrak asteroid, dan ini hasilnya",
+   "Kawah sebesar stadion muncul setelah asteroid ditabrak NASA"
+  ],
+  "slides": [
+   {
+    "type": "hook",
+    "title": "NASA sengaja menabrak asteroid, dan ini hasilnya",
+    "body": "Pada 2022, pesawat NASA bernama DART sengaja menabrak asteroid Dimorphos untuk menguji cara membelokkan batu angkasa.",
+    "image_query": "Dimorphos asteroid DART",
+    "icon": "rocket",
+    "takeaway": "Manusia pernah menabrak asteroid dengan sengaja."
+   },
+   {
+    "type": "fact",
+    "title": "Asteroid itu sebesar gedung pencakar langit",
+    "body": "Asteroid adalah batu raksasa yang melayang di angkasa. Dimorphos ukurannya kira-kira setinggi gedung pencakar langit.",
+    "image_query": "Dimorphos asteroid",
+    "icon": "planet",
+    "takeaway": "Targetnya batu angkasa seukuran gedung tinggi."
+   },
+   {
+    "type": "fact",
+    "title": "Pesawat melaju 22.500 km per jam",
+    "body": "Pesawat DART melesat sekitar **22.500 km per jam** saat menabrak. Itu kira-kira jarak Jakarta ke Bandung dalam sekitar 20 detik.",
+    "icon": "rocket",
+    "viz": {
+     "kind": "stat",
+     "value": "22.500",
+     "label": "km per jam"
+    },
+    "takeaway": "Lajunya jauh lebih cepat dari pesawat jet."
+   },
+   {
+    "type": "fact",
+    "title": "Putaran asteroid jadi 33 menit lebih cepat",
+    "body": "Dimorphos mengelilingi asteroid yang lebih besar bernama Didymos. Setelah ditabrak, satu putarannya berkurang **33 menit**.",
+    "icon": "clock",
+    "viz": {
+     "kind": "stat",
+     "value": "33",
+     "label": "menit lebih singkat"
+    },
+    "takeaway": "Tabrakan itu benar-benar mengubah gerak asteroid."
+   },
+   {
+    "type": "fact",
+    "title": "Empat tahun kemudian, ada foto dekatnya",
+    "body": "Pesawat Hera milik badan antariksa Eropa memotret dari jarak sekitar **24 kilometer**. Itu lebih dekat dari Monas ke Bogor.",
+    "image_query": "Hera spacecraft ESA",
+    "icon": "magnifier",
+    "viz": {
+     "kind": "stat",
+     "value": "24",
+     "label": "kilometer"
+    },
+    "takeaway": "Foto pertama dari dekat sejak tabrakan."
+   },
+   {
+    "type": "fact",
+    "title": "Hasilnya: kawah sebesar stadion",
+    "body": "Foto baru menunjukkan kawah sebesar stadion di asteroid itu. Ada juga ratusan batu baru yang melayang di sekitarnya.",
+    "image_query": "Dimorphos crater Hera",
+    "icon": "burst",
+    "takeaway": "Satu tabrakan meninggalkan kawah besar dan ratusan batu."
+   },
+   {
+    "type": "fact",
+    "title": "Apa artinya buat kamu?",
+    "body": "Ini latihan pertama manusia melindungi Bumi dari batu angkasa. Kalau suatu hari ada yang mengarah ke kita, caranya sudah pernah dicoba.",
+    "icon": "globe",
+    "takeaway": "Kita sudah punya satu uji coba nyata."
+   },
+   {
+    "type": "cta",
+    "title": "Ikuti @alwaysfact_",
+    "body": "Follow @alwaysfact_ untuk fakta sains yang sering terlewat. Kirim post ini ke temanmu yang suka antariksa!",
+    "icon": "bulb"
+   }
+  ],
+  "caption": "NASA sengaja menabrak asteroid, dan empat tahun kemudian kita akhirnya melihat bekasnya. Pesawat DART menghantam Dimorphos pada 2022 untuk menguji cara membelokkan batu angkasa. Foto baru dari pesawat Hera menunjukkan kawah sebesar stadion. Kirim ke temanmu dan follow @alwaysfact_!\n\nSumber: Live Science",
+  "hashtags": [
+   "sains",
+   "faktasains",
+   "antariksa",
+   "nasa",
+   "asteroid",
+   "luarangkasa",
+   "alwaysfact"
+  ],
+  "claims": [
+   {
+    "text": "Pesawat NASA menabrak batu angkasa Dimorphos seukuran gedung pencakar langit dalam uji pembelokan asteroid pertama.",
+    "source_name": "Live Science",
+    "source_url": "https://www.livescience.com/space/asteroids/nasa-flattened-half-of-asteroid-dimorphos-and-left-a-big-surprise-in-space-long-awaited-images-reveal-space-photo-of-the-week"
+   },
+   {
+    "text": "Pesawat DART melaju sekitar 22.500 km per jam saat menabrak Dimorphos.",
+    "source_name": "Live Science",
+    "source_url": "https://www.livescience.com/space/asteroids/nasa-flattened-half-of-asteroid-dimorphos-and-left-a-big-surprise-in-space-long-awaited-images-reveal-space-photo-of-the-week"
+   },
+   {
+    "text": "Tabrakan itu mempersingkat putaran Dimorphos mengelilingi Didymos sebanyak 33 menit.",
+    "source_name": "Live Science",
+    "source_url": "https://www.livescience.com/space/asteroids/nasa-flattened-half-of-asteroid-dimorphos-and-left-a-big-surprise-in-space-long-awaited-images-reveal-space-photo-of-the-week"
+   },
+   {
+    "text": "Pesawat Hera memotret kedua asteroid dari jarak sekitar 24 kilometer.",
+    "source_name": "Live Science",
+    "source_url": "https://www.livescience.com/space/asteroids/nasa-flattened-half-of-asteroid-dimorphos-and-left-a-big-surprise-in-space-long-awaited-images-reveal-space-photo-of-the-week"
+   },
+   {
+    "text": "Foto Hera menunjukkan kawah sebesar stadion dan ratusan batu baru di sekitar Dimorphos.",
+    "source_name": "Live Science",
+    "source_url": "https://www.livescience.com/space/asteroids/nasa-flattened-half-of-asteroid-dimorphos-and-left-a-big-surprise-in-space-long-awaited-images-reveal-space-photo-of-the-week"
+   }
+  ],
+  "music_suggestions": [
+   "misterius, pelan, ambient",
+   "penuh rasa ingin tahu, tempo sedang",
+   "epik ringan, tempo sedang"
+  ]
+ },
+ "verdicts": [
+  {
+   "claim": 1,
+   "verdict": "supported",
+   "evidence_url": "https://www.livescience.com/space/asteroids/nasa-flattened-half-of-asteroid-dimorphos-and-left-a-big-surprise-in-space-long-awaited-images-reveal-space-photo-of-the-week",
+   "quote": "humanity's first-ever asteroid deflection test ended with a bang as a NASA spacecraft slammed into a rock the size of a skyscraper.",
+   "note": "kutipan persis dari teks tersimpan"
+  },
+  {
+   "claim": 2,
+   "verdict": "supported",
+   "evidence_url": "https://www.livescience.com/space/asteroids/nasa-flattened-half-of-asteroid-dimorphos-and-left-a-big-surprise-in-space-long-awaited-images-reveal-space-photo-of-the-week",
+   "quote": "The doomed spacecraft's final view showed the pebbled surface of asteroid Dimorphos rushing forward at roughly 14,000 mph (22,500 km/h).",
+   "note": "kutipan persis dari teks tersimpan"
+  },
+  {
+   "claim": 3,
+   "verdict": "supported",
+   "evidence_url": "https://www.livescience.com/space/asteroids/nasa-flattened-half-of-asteroid-dimorphos-and-left-a-big-surprise-in-space-long-awaited-images-reveal-space-photo-of-the-week",
+   "quote": "shaving a remarkable 33 minutes off of Dimorphos' orbit around its larger companion asteroid, Didymos.",
+   "note": "kutipan persis dari teks tersimpan"
+  },
+  {
+   "claim": 4,
+   "verdict": "supported",
+   "evidence_url": "https://www.livescience.com/space/asteroids/nasa-flattened-half-of-asteroid-dimorphos-and-left-a-big-surprise-in-space-long-awaited-images-reveal-space-photo-of-the-week",
+   "quote": "reveal the sibling space rocks in astounding detail, from as close as 15 miles (24 kilometers) away.",
+   "note": "kutipan persis dari teks tersimpan"
+  },
+  {
+   "claim": 5,
+   "verdict": "supported",
+   "evidence_url": "https://www.livescience.com/space/asteroids/nasa-flattened-half-of-asteroid-dimorphos-and-left-a-big-surprise-in-space-long-awaited-images-reveal-space-photo-of-the-week",
+   "quote": "Debut images from ESA's Hera mission show a stadium-size crater and hundreds of new boulders in orbit around asteroid Dimorphos",
+   "note": "kutipan persis dari teks tersimpan"
+  },
+  {
+   "claim": 0,
+   "verdict": "supported",
+   "note": "slides and caption say nothing stronger than the claims"
+  }
+ ]
+}
