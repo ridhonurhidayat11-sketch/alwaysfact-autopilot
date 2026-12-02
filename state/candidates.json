@@ -1,13 +1,133 @@
 [
   {
+    "id": "ta72d9f11",
+    "origin": "feed",
+    "title": "Fluorinated semiconductor tackles air instability in organic electronics",
+    "url": "https://phys.org/news/2026-12-fluorinated-semiconductor-tackles-air-instability.html",
+    "summary": "Organic semiconductors are attracting growing interest as alternatives to conventional inorganic semiconductors such as silicon. Made from carbon-based molecules, they can be lightweight, flexible and potentially less expensive to manufacture. They are widely used in organic light-emitting diodes in displays and are also being explored for flexible electronics, foldable phones and wearable devices",
+    "source": "Phys.org",
+    "published": "2026-12-02T09:40:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t2f3b6200",
+    "origin": "feed",
+    "title": "On India’s islands in the stream, farmers and elephants try to get along",
+    "url": "https://news.mongabay.com/short-article/2026/12/on-indias-islands-in-the-stream-farmers-and-elephants-try-to-get-along/",
+    "summary": "In the Indian state of West Bengal, the shifting sandbars of the Teesta River attract both migrant farmers and wild elephants, bringing them into close proximity — and sometimes conflict. The sandbars are raised riverbed patches, known locally as char, formed by sediment deposits washed down from the Himalayas. They’re often transient, eroding or sinking […]",
+    "source": "Mongabay",
+    "published": "2026-12-02T09:13:38+00:00",
+    "text_file": "state/sources/t2f3b6200.txt"
+  },
+  {
     "id": "t2da74712",
     "origin": "feed",
     "title": "Kericuhan berlangsung di Jayapura, Manokwari dan sejumlah wilayah di Papua – Buntut pengepungan asrama mahasiswa di Kendari?",
     "url": "https://www.bbc.com/indonesia/articles/c6174x9vyx1wo?at_medium=RSS&at_campaign=rss",
     "summary": "Kericuhan tengah berlangsung di sejumlah wilayah di Papua sebagai reaksi atas insiden pengepungan serta pembakaran asrama mahasiswa Papua di Kendari, Sulawesi Tenggara.",
     "source": "BBC Indonesia",
-    "published": "2026-12-02T06:01:54+00:00",
+    "published": "2026-12-02T09:08:42+00:00",
     "text_file": "state/sources/t2da74712.txt"
+  },
+  {
+    "id": "t86a6edf8",
+    "origin": "feed",
+    "title": "‘Goldmine’ of data from Gaia telescope unwraps mysteries of Milky Way",
+    "url": "https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way",
+    "summary": "Finds of European mission include thousands of potential planets and nearest black hole to Earth – with more to come Astronomers have discovered dozens of dormant black holes and thousands of potential planets in more than a trillion observations of the Milky Way by the European Space Agency’s flagship Gaia space telescope. The record-breaking mission studied 2.8bn stars and other celestial object",
+    "source": "The Guardian Science",
+    "published": "2026-12-02T09:00:26+00:00",
+    "text_file": "state/sources/t86a6edf8.txt"
+  },
+  {
+    "id": "tdff9a067",
+    "origin": "feed",
+    "title": "Climate change and irrigation are 'supercharging' flood hazards in one of the world's largest river basins",
+    "url": "https://phys.org/news/2026-12-climate-irrigation-supercharging-hazards-world.html",
+    "summary": "A combination of climate change and expansion of irrigated agriculture has preconditioned the Indus Basin for more frequent and extreme flooding, new research shows.",
+    "source": "Phys.org",
+    "published": "2026-12-02T09:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t41fd2f62",
+    "origin": "feed",
+    "title": "Gaia has now spotted 26 hidden black holes by tracking stars",
+    "url": "https://www.sciencenews.org/article/gaia-spotted-26-hidden-black-holes-star",
+    "summary": "Dormant black holes are nearly impossible to spot. Europe’s Gaia observatory has just revealed 23 of the hidden beasts.",
+    "source": "Science News",
+    "published": "2026-12-02T09:00:00+00:00",
+    "text_file": "state/sources/t41fd2f62.txt"
+  },
+  {
+    "id": "t0254c093",
+    "origin": "feed",
+    "title": "The Gaia space telescope has made an extraordinary map of our galaxy",
+    "url": "https://www.newscientist.com/article/2601819-the-gaia-space-telescope-has-made-an-extraordinary-map-of-our-galaxy/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "summary": "The European Space Agency’s Gaia space telescope has released the first half of its 11-year trove of data, shining a light on billions of stars, black holes and exoplanets in the Milky Way and beyond",
+    "source": "New Scientist",
+    "published": "2026-12-02T09:00:00+00:00",
+    "text_file": "state/sources/t0254c093.txt"
+  },
+  {
+    "id": "t5087ea45",
+    "origin": "feed",
+    "title": "Gaia’s latest, greatest data release is a gold mine of galactic discovery",
+    "url": "https://www.scientificamerican.com/article/gaias-latest-greatest-data-release-is-a-gold-mine-of-galactic-discovery/",
+    "summary": "Although this European mission to map the Milky Way ended last year, it’s set to shape astronomy for generations to come with newfound exoplanets, black holes, and much more from its vast catalog",
+    "source": "Scientific American",
+    "published": "2026-12-02T09:00:00+00:00",
+    "text_file": "state/sources/t5087ea45.txt"
+  },
+  {
+    "id": "tb8d2951b",
+    "origin": "feed",
+    "title": "'Tuhan sa pu umur bukan sekarang' – Satu pemuda tewas ditembak bersama ibunya dalam operasi militer di Paniai, Papua",
+    "url": "https://www.bbc.com/indonesia/articles/ck1wr9l4x214o?at_medium=RSS&at_campaign=rss",
+    "summary": "Dua warga sipil ditembak di rumah mereka di Paniai, Papua Tengah, akhir November lalu. BBC berbicara dengan sejumlah saksi untuk mengungkap apa yang sebenarnya terjadi.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-02T08:53:53+00:00",
+    "text_file": "state/sources/tb8d2951b.txt"
+  },
+  {
+    "id": "t9155c383",
+    "origin": "feed",
+    "title": "National Trust launches 'radical' river restoration",
+    "url": "https://www.bbc.co.uk/news/articles/cw4gn5z58e3ro?at_medium=RSS&at_campaign=rss",
+    "summary": "The National Trust is restoring a stretch of the River Cole at the Buscot and Coleshill Estate.",
+    "source": "BBC Science",
+    "published": "2026-12-02T08:29:02+00:00",
+    "text_file": "state/sources/t9155c383.txt"
+  },
+  {
+    "id": "t7f2a438b",
+    "origin": "feed",
+    "title": "Finding sharks unknown to science but familiar to fishers",
+    "url": "https://news.mongabay.com/short-article/2026/12/finding-sharks-unknown-to-science-but-familiar-to-fishers/",
+    "summary": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. A fisherman in Sri Lanka once promised David Ebert that if he came back the next morning, he would have a particular shark waiting for him. Ebert, a Californian marine biologist, had shown the fisherman a photograph of […]",
+    "source": "Mongabay",
+    "published": "2026-12-02T08:24:38+00:00",
+    "text_file": "state/sources/t7f2a438b.txt"
+  },
+  {
+    "id": "t6216e69a",
+    "origin": "feed",
+    "title": "The problems caused by thawing permafrost in the high latitudes",
+    "url": "https://eos.org/thelandslideblog/permafrost-problems-1",
+    "summary": "An article in AP highlights the growing issues associated with climate change in Alaska. This is reflected in a very interesting new paper that identifies “Permafrost Detachment Slides”, a new type of landslide caused by thaw at the base of thin permafrost layers. AP has a really good article, which has been widely syndicated, about […]",
+    "source": "Eos (AGU)",
+    "published": "2026-12-02T08:00:38+00:00",
+    "text_file": "state/sources/t6216e69a.txt"
+  },
+  {
+    "id": "tab7f8242",
+    "origin": "feed",
+    "title": "Meski berstatus bintang lima, Labuan Bajo tidak ramah bagi wisatawan dengan disabilitas",
+    "url": "https://theconversation.com/meski-berstatus-bintang-lima-labuan-bajo-tidak-ramah-bagi-wisatawan-dengan-disabilitas-297803",
+    "summary": "Sebuah destinasi tidak bisa disebut benar-benar “kelas dunia” jika tidak ramah disabilitas.",
+    "source": "The Conversation Indonesia",
+    "published": "2026-12-02T07:25:35+00:00",
+    "text_file": "state/sources/tab7f8242.txt"
   },
   {
     "id": "t1733263e",
@@ -70,6 +190,16 @@
     "text_file": "state/sources/t0ed82950.txt"
   },
   {
+    "id": "t5f5d7913",
+    "origin": "feed",
+    "title": "NASA captures a restless Russian volcano rising above a sea of clouds",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129061042.htm",
+    "summary": "A break in the clouds gave NASA’s Landsat 9 satellite a remarkable view of Russia’s highly active Shivelyuch volcano and its enormous summit caldera. The volcano’s unstable lava domes can unleash scorching avalanches of ash and rock, while powerful eruptions can disrupt air travel thousands of miles away.",
+    "source": "ScienceDaily",
+    "published": "2026-12-02T04:37:55+00:00",
+    "text_file": "state/sources/t5f5d7913.txt"
+  },
+  {
     "id": "t09322d58",
     "origin": "feed",
     "title": "Kebakaran gambut di bawah tanah mempersulit perhitungan emisi karbon",
@@ -88,6 +218,16 @@
     "source": "Phys.org",
     "published": "2026-12-02T04:00:01+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t0db703b0",
+    "origin": "feed",
+    "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+    "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The potatoes maintained their nutritional quality and showed no significant increase in naturally occurring t",
+    "source": "ScienceDaily",
+    "published": "2026-12-02T03:25:23+00:00",
+    "text_file": "state/sources/t0db703b0.txt"
   },
   {
     "id": "t2a902f6b",
@@ -146,8 +286,7 @@
     "url": "https://phys.org/news/2026-12-companies-medicines-space-earth-kmh.html",
     "summary": "On Oct. 20, U.S. company Varda Space Industries launched a small capsule into space with a special kind of cargo: a new drug to treat cancer.",
     "source": "Phys.org",
-    "published": "2026-12-02T02:00:03+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-02T02:00:03+00:00"
   },
   {
     "id": "t72a9233b",
@@ -156,8 +295,7 @@
     "url": "https://phys.org/news/2026-12-human-airway-cells-antibodies-covid.html",
     "summary": "A team of researchers from TWINCORE, the Center for Experimental and Clinical Infection Research in Hannover, and Hannover Medical School has explored a new approach to combating COVID-19 in the lab. Instead of administering antibodies against SARS-CoV-2, they delivered genetic instructions to human cells so the cells could produce the antibodies themselves. In their experiments, this worked in bo",
     "source": "Phys.org",
-    "published": "2026-12-02T01:40:05+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-02T01:40:05+00:00"
   },
   {
     "id": "t0ec05641",
@@ -167,16 +305,6 @@
     "summary": "Brands have found success selling water with a name that evokes death and coffee that sounds downright dangerous. Those ironic names may turn heads, but new research suggests they may also leave consumers questioning how healthy the products really are.",
     "source": "Phys.org",
     "published": "2026-12-02T01:30:02+00:00"
-  },
-  {
-    "id": "ta307bba4",
-    "origin": "feed",
-    "title": "Pentagon says China recently tested space weapon in Earth’s orbit",
-    "url": "https://www.theguardian.com/world/2026/dec/02/china-space-weapons-test-pentagon-trump",
-    "summary": "Chinese weapon system can reportedly attack another satellite, as Donald Trump says US also ‘testing a lot of things in space’ China recently tested a space weapon in Earth’s orbit, the US said on Tuesday, as military competition between the superpowers increasingly moves into space. “This event demonstrates that space is broadly recognised and treated as a warfighting domain and emphasises that C",
-    "source": "The Guardian Science",
-    "published": "2026-12-02T01:21:42+00:00",
-    "text_file": "state/sources/ta307bba4.txt"
   },
   {
     "id": "t10c4889f",
@@ -205,24 +333,6 @@
     "summary": "We can thank visible light for showing us the beauty of distant nebulae and other objects. But astronomers are more concerned with what they call diagnostic light. This is light across the electromagnetic spectrum that reveals the physics of objects that are not encoded in visible light. X-rays are part of that.",
     "source": "Phys.org",
     "published": "2026-12-02T00:40:07+00:00"
-  },
-  {
-    "id": "t35f059a0",
-    "origin": "feed",
-    "title": "Precisely placed signals coax stem cells to form the beginnings of a human midsection",
-    "url": "https://phys.org/news/2026-12-precisely-coax-stem-cells-human.html",
-    "summary": "Harvard scientists have discovered a way to coax stem cells to form the beginnings of the human midsection, blazing a potential path for illuminating the causes of diseases and someday growing replacement organs.",
-    "source": "Phys.org",
-    "published": "2026-12-02T00:40:05+00:00"
-  },
-  {
-    "id": "t72ff5217",
-    "origin": "feed",
-    "title": "Nanoscale pillars cut heat conductance up to tenfold without blocking its path",
-    "url": "https://phys.org/news/2026-12-nanoscale-pillars-tenfold-blocking-path.html",
-    "summary": "Common sense tells us that to hinder thermal conductance through a structure, the obstacles should lie directly in the path of heat flow. Researchers from the University of Jyväskylä (Finland) have now shown that thermal conductance can also be significantly reduced even when the structures are not located directly in the path of heat transfer.",
-    "source": "Phys.org",
-    "published": "2026-12-02T00:20:04+00:00"
   },
   {
     "id": "t0b994944",
@@ -471,8 +581,7 @@
     "url": "https://news.mongabay.com/2026/12/from-whale-deaths-to-national-security-misinformation-buffets-offshore-wind-development/",
     "summary": "Recent efforts to ramp up offshore wind as a clean energy source have faced growing opposition, driven largely by the spread of misinformation, analysts say. In a 2026 report, WindEurope, an industry body, stated that wind energy misinformation and disinformation represent a “systemic risk” to the industry. Both onshore and offshore projects are threatened, Christoph […]",
     "source": "Mongabay",
-    "published": "2026-12-01T16:19:20+00:00",
-    "text_file": "state/sources/tefd19c17.txt"
+    "published": "2026-12-01T16:19:20+00:00"
   },
   {
     "id": "te538e338",
@@ -600,8 +709,7 @@
     "url": "https://news.mongabay.com/2026/12/nepal-seeks-better-lives-for-captive-elephants-and-tigers-through-new-partnerships/",
     "summary": "KATHMANDU — In southern Nepal’s key tiger habitats, conservation officials rely on working elephants for a range of functions, including capturing tigers that have repeatedly come into conflict with neighboring human communities. For both elephants and tigers, life in human captivity is one of growing welfare and space pressures. Photos taken for Mongabay show elephants […]",
     "source": "Mongabay",
-    "published": "2026-12-01T13:46:37+00:00",
-    "text_file": "state/sources/t23a759ba.txt"
+    "published": "2026-12-01T13:46:37+00:00"
   },
   {
     "id": "t144d751f",
@@ -709,8 +817,7 @@
     "url": "https://www.scientificamerican.com/article/extraordinary-missions-in-science/",
     "summary": "These were the biggest science stories of 2026—from AI’s upending of math to the true cause of heart disease",
     "source": "Scientific American",
-    "published": "2026-12-01T11:00:00+00:00",
-    "text_file": "state/sources/t9ddfd97b.txt"
+    "published": "2026-12-01T11:00:00+00:00"
   },
   {
     "id": "t3a2e4d88",
@@ -719,8 +826,7 @@
     "url": "https://www.bbc.co.uk/news/articles/cqvg2kkm0rxyo?at_medium=RSS&at_campaign=rss",
     "summary": "Trust says \"a wilder Essex is a better place for all of us\" as it launches the Great Nature Appeal.",
     "source": "BBC Science",
-    "published": "2026-12-01T10:56:40+00:00",
-    "text_file": "state/sources/t3a2e4d88.txt"
+    "published": "2026-12-01T10:56:40+00:00"
   },
   {
     "id": "tb3975360",
@@ -769,15 +875,6 @@
     "published": "2026-12-01T09:30:50+00:00"
   },
   {
-    "id": "t28d321d9",
-    "origin": "feed",
-    "title": "Chile’s Darwin’s rheas make a comeback through a women-led rewilding effort",
-    "url": "https://news.mongabay.com/short-article/2026/12/chiles-darwins-rheas-make-a-comeback-through-a-women-led-rewilding-effort/",
-    "summary": "A women-led conservation team successfully reintroduced more than a dozen Darwin’s rheas, Chile’s iconic flightless birds, into the country’s Patagonia National Park this year. This marked the latest milestone in South America’s largest rewilding initiative, as reported by Mongabay’s Romi Castagnino and Julia Lima in a Mongabay video. Working with conservation nonprofit Rewilding Chile, the […]",
-    "source": "Mongabay",
-    "published": "2026-12-01T08:41:24+00:00"
-  },
-  {
     "id": "t3679a72d",
     "origin": "feed",
     "title": "Weird optical illusion transforms snow-covered Grand Canyon into a towering ridge",
@@ -795,15 +892,6 @@
     "source": "Eos (AGU)",
     "published": "2026-12-01T07:45:11+00:00",
     "text_file": "state/sources/t0356c934.txt"
-  },
-  {
-    "id": "t7a5169d9",
-    "origin": "feed",
-    "title": "We met a Vodun priestess while reporting in Benin",
-    "url": "https://news.mongabay.com/short-article/2026/12/we-met-a-vodun-priestess-while-reporting-in-benin/",
-    "summary": "In Benin, environmental activists are turning to West Africa’s Vodun religion to help protect the region’s fragile mangrove forests. Practitioners in the coastal town of Dado are using a deity known as Zangbéto to help protect the forests from being cut down. Is it working? Watch to find out.",
-    "source": "Mongabay",
-    "published": "2026-12-01T07:23:29+00:00"
   },
   {
     "id": "t2fcd6742",
@@ -1074,8 +1162,7 @@
     "url": "https://www.bbc.com/indonesia/articles/cq2e8mvnpv9ro?at_medium=RSS&at_campaign=rss",
     "summary": "Usai bencana ekologis menghantam Aceh setahun lalu, nasib warga di Pidie Jaya masih dirundung kesengsaraan akibat gelombang banjir yang kembali muncul. Mereka kehilangan rumah, mata pencaharian, serta nyaris meregang nyawa sebab terseret arus. Ini adalah kesaksian mereka.",
     "source": "BBC Indonesia",
-    "published": "2026-11-30T23:55:34+00:00",
-    "text_file": "state/sources/t340180cd.txt"
+    "published": "2026-11-30T23:55:34+00:00"
   },
   {
     "id": "t1bcd4644",
@@ -1133,15 +1220,6 @@
     "published": "2026-11-30T21:30:00+00:00"
   },
   {
-    "id": "t45d0ffc9",
-    "origin": "feed",
-    "title": "Watch: Moment jack-knifed lorry crashes into SUV in Colorado",
-    "url": "https://www.bbc.co.uk/news/videos/c539g7w8lmjno?at_medium=RSS&at_campaign=rss",
-    "summary": "No one was injured in the crash, and the lorry driver was cited for careless driving after state troopers said speed was a factor.",
-    "source": "BBC Science",
-    "published": "2026-11-30T19:38:01+00:00"
-  },
-  {
     "id": "t175b3c3d",
     "origin": "feed",
     "title": "Earth just shattered a worrying temperature record—mere days after setting it",
@@ -1166,8 +1244,7 @@
     "url": "https://www.newscientist.com/article/2601512-cooling-the-head-may-reduce-inflammation-and-help-treat-depression/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "A cold cap reduced the severity of symptoms among people with moderate-to-severe depression, supporting the idea that exposure to low temperatures can boost mental health",
     "source": "New Scientist",
-    "published": "2026-11-30T16:32:36+00:00",
-    "text_file": "state/sources/ted8ccdc1.txt"
+    "published": "2026-11-30T16:32:36+00:00"
   },
   {
     "id": "t13120853",
@@ -1243,8 +1320,7 @@
     "url": "https://eos.org/research-spotlights/preparing-homes-for-flooding-is-more-than-a-numbers-game",
     "summary": "Homeowners in flood-prone parts of the United States have more than money on their minds when weighing how to prepare their homes and lives for inundations.",
     "source": "Eos (AGU)",
-    "published": "2026-11-30T14:12:15+00:00",
-    "text_file": "state/sources/t14a3383a.txt"
+    "published": "2026-11-30T14:12:15+00:00"
   },
   {
     "id": "te70d2493",
@@ -1266,24 +1342,6 @@
     "published": "2026-11-30T14:00:00+00:00"
   },
   {
-    "id": "t549d1f6d",
-    "origin": "feed",
-    "title": "As measles surge in the U.S., global numbers continue to drop",
-    "url": "https://www.scientificamerican.com/article/as-measles-surge-in-the-u-s-global-numbers-continue-to-drop/",
-    "summary": "The Americas are the sole region where measles infections and deaths have risen over the past year, according to new World Health Organization data",
-    "source": "Scientific American",
-    "published": "2026-11-30T14:00:00+00:00"
-  },
-  {
-    "id": "t2bac0b4e",
-    "origin": "feed",
-    "title": "Cryptographers are preparing to reveal potential AI threat to security",
-    "url": "https://www.newscientist.com/article/2601339-cryptographers-are-preparing-to-reveal-potential-ai-threat-to-security/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "AI companies are rumoured to have made discoveries that will undermine current cryptography algorithms, but New Scientist understands that the announcement, due today, concerns algorithms that aren't yet widely used",
-    "source": "New Scientist",
-    "published": "2026-11-30T13:16:46+00:00"
-  },
-  {
     "id": "td3a74bec",
     "origin": "feed",
     "title": "Kebakaran pabrik permen di Banten: Tim SAR hentikan pencarian",
@@ -1299,8 +1357,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
     "summary": "A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional designs. The material absorbs impact energy more effectively without adding weight and could also help protect electric vehicle batteries from damage and fire.",
     "source": "ScienceDaily",
-    "published": "2026-11-30T12:45:40+00:00",
-    "text_file": "state/sources/t74660c33.txt"
+    "published": "2026-11-30T12:45:40+00:00"
   },
   {
     "id": "tb59f535d",
@@ -1309,8 +1366,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
     "summary": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that happiness can be cultivated through meaningful activities, gratitude, generosity, and conscious everyday choices.",
     "source": "ScienceDaily",
-    "published": "2026-11-30T12:25:06+00:00",
-    "text_file": "state/sources/tb59f535d.txt"
+    "published": "2026-11-30T12:25:06+00:00"
   },
   {
     "id": "te47ef747",
@@ -1357,15 +1413,6 @@
     "source": "Mongabay Indonesia",
     "published": "2026-11-30T09:14:02+00:00",
     "text_file": "state/sources/t660516bc.txt"
-  },
-  {
-    "id": "t80593fe2",
-    "origin": "feed",
-    "title": "Komnas HAM: Aparat TNI melakukan pelanggaran HAM dalam 'kekerasan' dan 'penembakan' di Pidie Aceh",
-    "url": "https://www.bbc.com/indonesia/articles/cw146dy27el6o?at_medium=RSS&at_campaign=rss",
-    "summary": "TNI diminta melakukan proses penegakan hukum yang profesional, transparan dan akuntabel terhadap prajuritnya yang menyebabkan kematian satu orang dan 13 orang warga sipil lainnya terluka.",
-    "source": "BBC Indonesia",
-    "published": "2026-11-30T08:49:35+00:00"
   },
   {
     "id": "t9eaaedc4",
@@ -1561,15 +1608,6 @@
     "published": "2026-11-29T13:37:04+00:00"
   },
   {
-    "id": "tddebd787",
-    "origin": "feed",
-    "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
-    "summary": "The ice at Mars’ north pole contains far less dust than scientists previously believed, potentially revealing new clues about the planet’s ancient climate. Researchers discovered layers of relatively clean ice separated by dustier layers, with dust concentrations closer to 3% rather than 25% in exposed older ice. These frozen deposits could hold valuable records of dramatic Martian ice ages.",
-    "source": "ScienceDaily",
-    "published": "2026-11-29T12:55:28+00:00"
-  },
-  {
     "id": "t2f143d07",
     "origin": "feed",
     "title": "Peluru yang Menandai Punahnya Badak Jawa di Belantara Vietnam",
@@ -1577,15 +1615,6 @@
     "summary": "Badak jawa (Rhinoceros sondaicus) berstatus kritis dalam daftar IUCN. Spesies ini dulu menghuni hutan dataran rendah dan dataran banjir dari India timur laut dan Bangladesh, Myanmar, Thailand, hingga Laos, Kamboja, dan Vietnam. Kini seluruh populasi liar yang tersisa, sekitar 50 individu, hanya hidup di Taman Nasional Ujung Kulon di ujung barat Pulau Jawa. Pada April […] The post Peluru yang Menan",
     "source": "Mongabay Indonesia",
     "published": "2026-11-29T11:47:23+00:00"
-  },
-  {
-    "id": "t696306ca",
-    "origin": "feed",
-    "title": "Black hole collisions may obey a surprisingly simple law of nature",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
-    "summary": "Physicists may have uncovered a surprisingly simple rule governing one of the universe’s most violent phenomena: black hole collisions. Instead of relying on enormously complex calculations, researchers found that the principle of maximizing entropy could predict the mass and spin of the resulting black hole with remarkable accuracy.",
-    "source": "ScienceDaily",
-    "published": "2026-11-29T11:03:12+00:00"
   },
   {
     "id": "t4ff6b5b0",
@@ -1613,15 +1642,6 @@
     "summary": "How can a magnet influence a flame? It's less to do with chemistry and more the surrounding air.",
     "source": "Live Science",
     "published": "2026-11-29T10:00:00+00:00"
-  },
-  {
-    "id": "t211c6adb",
-    "origin": "feed",
-    "title": "Bukan Sekadar Pohon, Ingul Menyimpan Cerita Budaya dari Danau Toba",
-    "url": "https://mongabay.co.id/2026/11/29/bukan-sekadar-pohon-ingul-menyimpan-cerita-budaya-dari-danau-toba/",
-    "summary": "Di kawasan Danau Toba, Sumatera Utara, terdapat pohon yang memiliki hubungan erat dengan kehidupan dan tradisi masyarakat setempat. Namanya ingul atau suren (Toona sureni), jenis pohon yang kayunya telah lama dimanfaatkan untuk membuat perahu tradisional hingga rumah adat Batak Toba. Satu keistimewaan pohon ingul terletak pada kualitas kayunya. Kayu ini dikenal tahan terhadap air dan […] The post ",
-    "source": "Mongabay Indonesia",
-    "published": "2026-11-29T09:00:40+00:00"
   },
   {
     "id": "t62999298",
@@ -1658,8 +1678,7 @@
     "url": "https://theconversation.com/setahun-pascabencana-sumatra-pemulihan-belum-tuntas-banjir-kembali-menghantam-295967",
     "summary": "Setahun pascabencana, infrastruktur pulih, tetapi hunian dan penghidupan tertinggal. Perempuan kembali menanggung beban, padahal pemulihan harus adil.",
     "source": "The Conversation Indonesia",
-    "published": "2026-11-28T04:01:46+00:00",
-    "text_file": "state/sources/ta111df2c.txt"
+    "published": "2026-11-28T04:01:46+00:00"
   },
   {
     "id": "te3afec1a",
@@ -1681,15 +1700,6 @@
     "text_file": "state/sources/t604b909d.txt"
   },
   {
-    "id": "t7c2d9ec0",
-    "origin": "feed",
-    "title": "Astronomers ‘disheartened’ by decision allowing SpaceX to deploy satellites for space datacenters",
-    "url": "https://www.theguardian.com/science/2026/nov/27/astronomer-decision-spacex-datacenters",
-    "summary": "American Astronomical Society warned that satellites could disrupt research, while others raised concerns about orbital debris and environmental risks Astronomers are pushing back against Elon Musk’s Starmind program to place a huge number of AI computers in space, which was given the green light to proceed by federal communications regulators earlier this week. The American Astronomical Society s",
-    "source": "The Guardian Science",
-    "published": "2026-11-27T17:43:40+00:00"
-  },
-  {
     "id": "tbd41f92f",
     "origin": "feed",
     "title": "Three studies link glyphosate to cancer, contradicting claims of Trump EPA",
@@ -1697,6 +1707,15 @@
     "summary": "Experts say NIH research raises concerns about chemical companies’ influence on US agency’s pesticide division The US government’s top medical research agency has released three new studies linking glyphosate, the world’s most widely used pesticide and an active ingredient in Roundup, to cancer . The National Institutes of Health (NIH) findings contradict a controversial recent Environmental Prote",
     "source": "The Guardian Science",
     "published": "2026-11-27T15:00:13+00:00"
+  },
+  {
+    "id": "ta0a575a3",
+    "origin": "feed",
+    "title": "Is Russia about to send a nuclear weapon into space? - video",
+    "url": "https://www.theguardian.com/science/video/2026/nov/27/is-russia-about-to-send-a-nuclear-weapon-into-space-video",
+    "summary": "Amid reports that Russia might be planning to launch a satellite with a nuclear weapon onboard, Science Editor Ian Sample asks Madeleine Finlay what a nuclear detonation in space would mean for everyone back on Earth. Continue reading...",
+    "source": "The Guardian Science",
+    "published": "2026-11-27T11:05:43+00:00"
   },
   {
     "id": "t60103ce1",
@@ -1724,15 +1743,6 @@
     "summary": "Mengapa simbol dari budaya populer seperti salam tiga jari dan bendera One Piece dijadikan media dalam melawan ketidakadilan?",
     "source": "The Conversation Indonesia",
     "published": "2026-11-27T02:08:43+00:00"
-  },
-  {
-    "id": "td3708bfd",
-    "origin": "feed",
-    "title": "Sudah saatnya ilmuwan memboikot konferensi dan panel perubahan iklim",
-    "url": "https://theconversation.com/sudah-saatnya-ilmuwan-memboikot-konferensi-dan-panel-perubahan-iklim-297542",
-    "summary": "Mari kita biarkan perwakilan negara dunia melihat kursi-kursi kosong di COP berikutnya. Simpan ongkos, emisi, dan waktu untuk konferensi iklim untuk sesuatu yang lebih bermanfaat",
-    "source": "The Conversation Indonesia",
-    "published": "2026-11-26T06:02:51+00:00"
   },
   {
     "id": "t90539dd8",
@@ -1781,6 +1791,15 @@
     "summary": "A new study finds evidence of permafrost degradation in two inhabited relict rock glaciers in the western Himalayas, raising concerns about the long-term water security of high-mountain communities.",
     "source": "Eos (AGU)",
     "published": "2026-11-25T13:25:34+00:00"
+  },
+  {
+    "id": "t860678e2",
+    "origin": "feed",
+    "title": "Kisah Monyet Serang Balita di Sampang, Habitat Rusak?",
+    "url": "https://mongabay.co.id/2026/12/02/kisah-monyet-serang-balita-di-sampang-habitat-rusak/",
+    "summary": "Warga Sampang, Jawa Timur, heboh karena video-video yang berisi emosi warga dan serangan monyet ekor panjang pada anak tiga tahun di Desa Bunten Barat, Awal Oktober lalu. Pakar satwa menilai, serangan ini bisa terjadi karena habitat yang menyempit dan intersepsi wilayah manusia dan monyet ekor panjang. AKP Eko Puji Waluyo, Kepala Seksi Hubungan Masyarakat (Kasi […] The post Kisah Monyet Serang Bal",
+    "source": "Mongabay Indonesia",
+    "published": ""
   },
   {
     "id": "tedd987c7",
