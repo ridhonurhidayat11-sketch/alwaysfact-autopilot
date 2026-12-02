@@ -1,5 +1,95 @@
 [
   {
+    "id": "t2da74712",
+    "origin": "feed",
+    "title": "Kericuhan berlangsung di Jayapura, Manokwari dan sejumlah wilayah di Papua – Buntut pengepungan asrama mahasiswa di Kendari?",
+    "url": "https://www.bbc.com/indonesia/articles/c6174x9vyx1wo?at_medium=RSS&at_campaign=rss",
+    "summary": "Kericuhan tengah berlangsung di sejumlah wilayah di Papua sebagai reaksi atas insiden pengepungan serta pembakaran asrama mahasiswa Papua di Kendari, Sulawesi Tenggara.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-02T06:01:54+00:00",
+    "text_file": "state/sources/t2da74712.txt"
+  },
+  {
+    "id": "t1733263e",
+    "origin": "feed",
+    "title": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance",
+    "url": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
+    "summary": "World-first technology that detects hidden signs of inflammation in coronary arteries could help prevent thousands of deaths Thousands of patients in England are to be offered a world-first AI test that can predict the risk of heart attacks a decade in advance. Guidance published on Wednesday by the National Institute for Health and Care Excellence (Nice) recommends the use of the AI tool, CaRi-He",
+    "source": "The Guardian Science",
+    "published": "2026-12-02T06:00:25+00:00",
+    "text_file": "state/sources/t1733263e.txt"
+  },
+  {
+    "id": "tcca5fbe0",
+    "origin": "feed",
+    "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
+    "summary": "APOD Science APOD APOD: 2026 December 2 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Curious […]",
+    "source": "NASA",
+    "published": "2026-12-02T05:05:00+00:00",
+    "text_file": "state/sources/tcca5fbe0.txt"
+  },
+  {
+    "id": "t343512af",
+    "origin": "feed",
+    "title": "Watch live: Europe unveils Gaia space telescope's largest 'goldmine of cosmic data' today",
+    "url": "https://www.space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today",
+    "summary": "While the European Space Agency's Gaia star-mapping mission ceased in 2025, science continues with its largest-ever science release on Dec. 2.",
+    "source": "Space.com",
+    "published": "2026-12-02T05:05:00+00:00",
+    "text_file": "state/sources/t343512af.txt"
+  },
+  {
+    "id": "t175ece8c",
+    "origin": "feed",
+    "title": "Shades of Autumn and Winter in Japan",
+    "url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
+    "summary": "Early-season snowfall topped mountains whose slopes were still tinged with fall color.",
+    "source": "NASA",
+    "published": "2026-12-02T05:01:00+00:00",
+    "text_file": "state/sources/t175ece8c.txt"
+  },
+  {
+    "id": "td24f9e2e",
+    "origin": "feed",
+    "title": "Climate change could make your cup of coffee taste less good",
+    "url": "https://phys.org/news/2026-12-climate-cup-coffee-good.html",
+    "summary": "The consensus among climate scientists is that limiting human-caused global warming to 1.5°C is no longer feasible, at least in the short term. Climate change is slated to affect many aspects of our daily lives, even the most unexpected. For example, it could worsen the taste of your daily cup of joe, according to a study in Frontiers in Plant Science.",
+    "source": "Phys.org",
+    "published": "2026-12-02T05:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t0ed82950",
+    "origin": "feed",
+    "title": "Authorities seize 677 wild animals at airport in Peru. Two Chinese nationals arrested",
+    "url": "https://news.mongabay.com/short-article/2026/12/authorities-seize-677-wild-animals-at-airport-in-peru-two-chinese-nationals-arrested/",
+    "summary": "On Nov. 27, Peruvian authorities announced the seizure of 677 live wild animals — including tarantulas, centipedes, scorpions and lizards — hidden inside two suitcases at Lima’s Jorge Chávez International Airport. The animals were wrapped in damp paper towels and packed in ziplock bags and plastic containers. The shipments were en route to China, and […]",
+    "source": "Mongabay",
+    "published": "2026-12-02T04:49:42+00:00",
+    "text_file": "state/sources/t0ed82950.txt"
+  },
+  {
+    "id": "t09322d58",
+    "origin": "feed",
+    "title": "Kebakaran gambut di bawah tanah mempersulit perhitungan emisi karbon",
+    "url": "https://theconversation.com/kebakaran-gambut-di-bawah-tanah-mempersulit-perhitungan-emisi-karbon-297844",
+    "summary": "Karhutla di Indonesia bisa melepaskan lebih banyak karbon daripada jumlah emisi se-Eropa. Salah satu pengukurannya adalah melihat seberapa dalam gambut terbakar.",
+    "source": "The Conversation Indonesia",
+    "published": "2026-12-02T04:00:36+00:00",
+    "text_file": "state/sources/t09322d58.txt"
+  },
+  {
+    "id": "t274b7ba7",
+    "origin": "feed",
+    "title": "Scrubbing bubbles: A review of sonolysis of CCl₄ in water and its applications to water treatment",
+    "url": "https://phys.org/news/2026-12-sonolysis-ccl-applications-treatment.html",
+    "summary": "Researchers have investigated sonochemical degradation as a technique that uses sound waves to treat water containing hazardous organic pollutants. The team, from Osaka Metropolitan University reviewed the fundamental reactions involved in the sonolysis of carbon tetrachloride (CCl₄) in water from the perspectives of I⁻ oxidation in the presence of CCl₄, CCl₄ degradation, degradation of hazardous ",
+    "source": "Phys.org",
+    "published": "2026-12-02T04:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
     "id": "t2a902f6b",
     "origin": "feed",
     "title": "Pemerintah pusat izinkan bendera bulan bintang dikibarkan di Aceh saat HUT GAM 4 Desember 2026 – Apa syarat-syaratnya?",
@@ -76,8 +166,7 @@
     "url": "https://phys.org/news/2026-12-ironic-brand-backfire.html",
     "summary": "Brands have found success selling water with a name that evokes death and coffee that sounds downright dangerous. Those ironic names may turn heads, but new research suggests they may also leave consumers questioning how healthy the products really are.",
     "source": "Phys.org",
-    "published": "2026-12-02T01:30:02+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-02T01:30:02+00:00"
   },
   {
     "id": "ta307bba4",
@@ -106,8 +195,7 @@
     "url": "https://phys.org/news/2026-12-student-school-story.html",
     "summary": "Mobile phones have been banned in all Australian public schools since 2024. Many private schools have also banned phones to improve behavior and learning.",
     "source": "Phys.org",
-    "published": "2026-12-02T01:10:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-02T01:10:01+00:00"
   },
   {
     "id": "t4dd77f9c",
@@ -137,15 +225,6 @@
     "published": "2026-12-02T00:20:04+00:00"
   },
   {
-    "id": "tfce1fc5c",
-    "origin": "feed",
-    "title": "The mysterious murder that led to early detective work in Georgian London",
-    "url": "https://phys.org/news/2026-12-mysterious-early-georgian-london.html",
-    "summary": "The murder of Isaac Blight in 1805 attracted attention from Georgian society not because the killing was particularly gruesome, but because of the virtual impossibility of proving the guilt of the only person who could plausibly have done it.",
-    "source": "Phys.org",
-    "published": "2026-12-02T00:20:01+00:00"
-  },
-  {
     "id": "t0b994944",
     "origin": "feed",
     "title": "Prabowo klaim keracunan MBG berkurang setelah ganti kapolri dan penyadapan terbongkar – Apa fakta sejauh ini?",
@@ -154,15 +233,6 @@
     "source": "BBC Indonesia",
     "published": "2026-12-02T00:15:47+00:00",
     "text_file": "state/sources/t0b994944.txt"
-  },
-  {
-    "id": "td5a34488",
-    "origin": "feed",
-    "title": "How warmer weather pushes shoppers to pick cheaper private‑label brands",
-    "url": "https://phys.org/news/2026-12-warmer-weather-shoppers-cheaper-privatelabel.html",
-    "summary": "You're headed to a party, and you need to buy some chips. You stand in front of the shelf and have to choose between Doritos and the cheaper store brand. Which are you more likely to grab? If it's cold outside, you're more likely to pick the Doritos, and if it's warm, the latter, it turns out.",
-    "source": "Phys.org",
-    "published": "2026-12-02T00:10:04+00:00"
   },
   {
     "id": "td7f8b680",
@@ -233,6 +303,16 @@
     "source": "BBC Science",
     "published": "2026-12-01T20:00:58+00:00",
     "text_file": "state/sources/t12af99f0.txt"
+  },
+  {
+    "id": "tbf2ab806",
+    "origin": "feed",
+    "title": "NASA Launches Foundation Model to Support Medical Research",
+    "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+    "summary": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
+    "source": "NASA",
+    "published": "2026-12-01T20:00:48+00:00",
+    "text_file": "state/sources/tbf2ab806.txt"
   },
   {
     "id": "tcb20aa3d",
@@ -345,6 +425,16 @@
     "text_file": "state/sources/t5df48523.txt"
   },
   {
+    "id": "tfa3a24da",
+    "origin": "feed",
+    "title": "What’s Up: December 2026 Skywatching Tips from NASA",
+    "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+    "summary": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraft bound for Jupiter swings by Earth, one of the year’s best meteor showers lights up the night, and a supermoon closes […]",
+    "source": "NASA",
+    "published": "2026-12-01T17:00:05+00:00",
+    "text_file": "state/sources/tfa3a24da.txt"
+  },
+  {
     "id": "tca39de7f",
     "origin": "feed",
     "title": "Does dark matter leave 'fingerprints' that could reveal the universe's hidden physics?",
@@ -383,6 +473,16 @@
     "source": "Mongabay",
     "published": "2026-12-01T16:19:20+00:00",
     "text_file": "state/sources/tefd19c17.txt"
+  },
+  {
+    "id": "te538e338",
+    "origin": "feed",
+    "title": "Hubble Spots Sea of Stars",
+    "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
+    "summary": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA’s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. These Hubble observations […]",
+    "source": "NASA",
+    "published": "2026-12-01T16:13:32+00:00",
+    "text_file": "state/sources/te538e338.txt"
   },
   {
     "id": "tbd1d117c",
@@ -451,8 +551,7 @@
     "url": "https://www.space.com/astronomy/galaxies/galaxies-collide-in-a-heart-shaped-meet-cute-space-photo-of-the-day-for-dec-1-2026",
     "summary": "The \"Antennae Galaxies,\" as seen by the NSF's Dark Energy Camera.",
     "source": "Space.com",
-    "published": "2026-12-01T15:00:00+00:00",
-    "text_file": "state/sources/tbed06320.txt"
+    "published": "2026-12-01T15:00:00+00:00"
   },
   {
     "id": "t8ef987fa",
@@ -639,8 +738,7 @@
     "url": "https://news.mongabay.com/short-article/2026/12/new-grant-backs-local-management-of-six-key-southern-african-conservation-areas/",
     "summary": "The Peace Parks Foundation, a nonprofit working to protect conservation landscapes across Southern Africa, has secured a $29.2 million grant to strengthen local management of six critical protected areas in the region. The funding from the U.S.-based Rob Walton Foundation — established by the former Walmart chairman and son of the U.S. retailer’s founder — […]",
     "source": "Mongabay",
-    "published": "2026-12-01T10:21:57+00:00",
-    "text_file": "state/sources/t4893106b.txt"
+    "published": "2026-12-01T10:21:57+00:00"
   },
   {
     "id": "t12e1bc1c",
@@ -775,6 +873,16 @@
     "text_file": "state/sources/t0f2007fe.txt"
   },
   {
+    "id": "t2eab30c8",
+    "origin": "feed",
+    "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
+    "summary": "APOD Science APOD APOD: 2026 December 1 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Asteroids Didymos […]",
+    "source": "NASA",
+    "published": "2026-12-01T05:05:00+00:00",
+    "text_file": "state/sources/t2eab30c8.txt"
+  },
+  {
     "id": "t38653a14",
     "origin": "feed",
     "title": "Why are we shy, and can we change? – podcast",
@@ -785,6 +893,16 @@
     "text_file": "state/sources/t38653a14.txt"
   },
   {
+    "id": "ta0c2b34b",
+    "origin": "feed",
+    "title": "Nor’easter Churns Atlantic Waters",
+    "url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
+    "summary": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.",
+    "source": "NASA",
+    "published": "2026-12-01T05:00:00+00:00",
+    "text_file": "state/sources/ta0c2b34b.txt"
+  },
+  {
     "id": "t5172d8f9",
     "origin": "feed",
     "title": "Studi ungkap adanya kelompok anonim yang mengajarkan cara membuat foto vulgar perempuan dengan AI",
@@ -793,15 +911,6 @@
     "source": "BBC Indonesia",
     "published": "2026-12-01T04:26:36+00:00",
     "text_file": "state/sources/t5172d8f9.txt"
-  },
-  {
-    "id": "ta9d65432",
-    "origin": "feed",
-    "title": "Indigenous nonprofit uses ‘cultural burning’ and aviation to restore Australian desert land",
-    "url": "https://news.mongabay.com/short-article/2026/12/indigenous-nonprofit-uses-cultural-burning-and-aviation-to-restore-australian-desert-land/",
-    "summary": "In Australia, nearly a thousand Indigenous rangers are helping restore millions of acres of desert through “cultural burning” — the world’s largest Indigenous-led conservation initiative, says Samantha Murray, chief executive officer of the nonprofit Indigenous Desert Alliance (IDA), in a recent episode of the Mongabay Newscast. The alliance coordinates 70 ranger teams of roughly 885 […]",
-    "source": "Mongabay",
-    "published": "2026-12-01T03:47:18+00:00"
   },
   {
     "id": "td09b67a4",
@@ -1024,15 +1133,6 @@
     "published": "2026-11-30T21:30:00+00:00"
   },
   {
-    "id": "t32709c28",
-    "origin": "feed",
-    "title": "\"Canon's finest ever technical achievement\" is a huge $899 off this Cyber Monday",
-    "url": "https://www.space.com/stargazing/skywatching-kit/canons-finest-ever-technical-achievement-is-a-huge-usd899-off-this-cyber-monday",
-    "summary": "The OG Canon EOS R5 is, insanely, $899 cheaper at Amazon this Cyber Monday and it's absolutely perfect for astrophotography and general shooting.",
-    "source": "Space.com",
-    "published": "2026-11-30T20:21:57+00:00"
-  },
-  {
     "id": "t45d0ffc9",
     "origin": "feed",
     "title": "Watch: Moment jack-knifed lorry crashes into SUV in Colorado",
@@ -1068,6 +1168,15 @@
     "source": "New Scientist",
     "published": "2026-11-30T16:32:36+00:00",
     "text_file": "state/sources/ted8ccdc1.txt"
+  },
+  {
+    "id": "t13120853",
+    "origin": "feed",
+    "title": "Hubble Studies Galaxy Similar to Milky Way",
+    "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+    "summary": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were able […]",
+    "source": "NASA",
+    "published": "2026-11-30T16:16:57+00:00"
   },
   {
     "id": "t1cb6f811",
@@ -1125,8 +1234,7 @@
     "url": "https://www.bbc.com/indonesia/articles/cr78211q1qydo?at_medium=RSS&at_campaign=rss",
     "summary": "Dalam surat tuntutannya, jaksa menyatakan Yaqut terbukti secara sah dan meyakinkan melakukan tindak pidana korupsi secara bersama-sama atau turut serta.",
     "source": "BBC Indonesia",
-    "published": "2026-11-30T14:15:54+00:00",
-    "text_file": "state/sources/t21151811.txt"
+    "published": "2026-11-30T14:15:54+00:00"
   },
   {
     "id": "t14a3383a",
@@ -1280,15 +1388,6 @@
     "text_file": "state/sources/t0e390026.txt"
   },
   {
-    "id": "tf4338fcf",
-    "origin": "feed",
-    "title": "Liku jalan arak Bali menanti pengakuan global – 'Arak bukan minuman pengganti whisky maupun brandy'",
-    "url": "https://www.bbc.com/indonesia/articles/cq590d1488lo?at_medium=RSS&at_campaign=rss",
-    "summary": "Industri arak Bali terus berinovasi setelah mendapat payung hukum dari pemerintah setempat terkait produksi, distribusi dan pemasarannya.",
-    "source": "BBC Indonesia",
-    "published": "2026-11-30T06:14:04+00:00"
-  },
-  {
     "id": "t26cefac2",
     "origin": "feed",
     "title": "Setoran pajak 2026 kurang Rp514 triliun: Target tinggi yang tidak adil bagi mereka yang patuh pajak",
@@ -1317,6 +1416,24 @@
     "source": "Mongabay Indonesia",
     "published": "2026-11-30T05:57:42+00:00",
     "text_file": "state/sources/t8a093852.txt"
+  },
+  {
+    "id": "tc1f15f45",
+    "origin": "feed",
+    "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
+    "url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
+    "summary": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Supermoon Before Star […]",
+    "source": "NASA",
+    "published": "2026-11-30T05:05:00+00:00"
+  },
+  {
+    "id": "tab6a375b",
+    "origin": "feed",
+    "title": "Alpenglow Bathes Himalayas in Gold",
+    "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
+    "summary": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
+    "source": "NASA",
+    "published": "2026-11-30T05:01:00+00:00"
   },
   {
     "id": "t11de7066",
@@ -1432,8 +1549,7 @@
     "url": "https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-social-animals-nature-can-teach-us-about-life-but-not-how-to-live",
     "summary": "New research shows dolphins benefit from friendship just as humans do. We should welcome the realisation that we’re not so special No less an authority than the World Health Organization recommends friendship for global wellness , drawing on research showing that across human societies, close social connections appear to help people live longer, healthier lives. But humans are not alone in needing",
     "source": "The Guardian Science",
-    "published": "2026-11-29T17:25:14+00:00",
-    "text_file": "state/sources/td0ddaf9a.txt"
+    "published": "2026-11-29T17:25:14+00:00"
   },
   {
     "id": "ta929230c",
@@ -1526,15 +1642,6 @@
     "published": "2026-11-29T06:00:03+00:00"
   },
   {
-    "id": "te980866a",
-    "origin": "feed",
-    "title": "Dari Bintang, Mitos, hingga Sijago Koat: Cara Orang Mentawai Menjaga Laut",
-    "url": "https://mongabay.co.id/2026/11/29/dari-bintang-mitos-hingga-sijago-koat-cara-orang-mentawai-menjaga-laut/",
-    "summary": "Artikel lain dalam seri tulisan ini: Kisah Victor Saogo: Tidak Hanya Hutan, Orang Mentawai Juga Jaga Laut Sebagai Ruang Hidup Belajar dari Tsunami Mentawai, Mengapa Pulau Siruamata Harus Dijaga? Bagi masyarakat Beriulou, Pulau Sipora, Kepulauan Mentawai, Sumatera Barat, laut bukan sekadar tempat mencari ikan. Laut merupakan bagian dari ruang hidup yang dikenali lewat pengalaman dan […] The post Da",
-    "source": "Mongabay Indonesia",
-    "published": "2026-11-29T04:54:06+00:00"
-  },
-  {
     "id": "t6c678603",
     "origin": "feed",
     "title": "Apa itu rage bait? Konten provokatif yang sengaja memancing amarah",
@@ -1561,8 +1668,7 @@
     "url": "https://theconversation.com/ai-klaim-bantu-pecahkan-hipotesis-riemann-bisakah-manusia-memahami-jawaban-teka-teki-matematika-ini-297713",
     "summary": "Sebuah klaim pembuktian salah satu teka-teki matematika yang belum terpecahkan dibuat dibantu AI dan terdiri atas 17 baris kode komputer. Apakah hasilnya benar?",
     "source": "The Conversation Indonesia",
-    "published": "2026-11-28T02:00:58+00:00",
-    "text_file": "state/sources/te3afec1a.txt"
+    "published": "2026-11-28T02:00:58+00:00"
   },
   {
     "id": "t604b909d",
@@ -1591,15 +1697,6 @@
     "summary": "Experts say NIH research raises concerns about chemical companies’ influence on US agency’s pesticide division The US government’s top medical research agency has released three new studies linking glyphosate, the world’s most widely used pesticide and an active ingredient in Roundup, to cancer . The National Institutes of Health (NIH) findings contradict a controversial recent Environmental Prote",
     "source": "The Guardian Science",
     "published": "2026-11-27T15:00:13+00:00"
-  },
-  {
-    "id": "ta0a575a3",
-    "origin": "feed",
-    "title": "Is Russia about to send a nuclear weapon into space? - video",
-    "url": "https://www.theguardian.com/science/video/2026/nov/27/is-russia-about-to-send-a-nuclear-weapon-into-space-video",
-    "summary": "Amid reports that Russia might be planning to launch a satellite with a nuclear weapon onboard, Science Editor Ian Sample asks Madeleine Finlay what a nuclear detonation in space would mean for everyone back on Earth. Continue reading...",
-    "source": "The Guardian Science",
-    "published": "2026-11-27T11:05:43+00:00"
   },
   {
     "id": "t60103ce1",
@@ -1636,15 +1733,6 @@
     "summary": "Mari kita biarkan perwakilan negara dunia melihat kursi-kursi kosong di COP berikutnya. Simpan ongkos, emisi, dan waktu untuk konferensi iklim untuk sesuatu yang lebih bermanfaat",
     "source": "The Conversation Indonesia",
     "published": "2026-11-26T06:02:51+00:00"
-  },
-  {
-    "id": "tdf6f987b",
-    "origin": "feed",
-    "title": "Sudah siapkah Indonesia menerbitkan stablecoin rupiah?",
-    "url": "https://theconversation.com/sudah-siapkah-indonesia-menerbitkan-stablecoin-rupiah-293823",
-    "summary": "Stabelcoin Rupiah yang akan diluncurkan Bank Indonesia memunculkan pertanyaan besar terkait arah masa depan sistem pembayaran nasional.",
-    "source": "The Conversation Indonesia",
-    "published": "2026-11-26T04:06:17+00:00"
   },
   {
     "id": "t90539dd8",
@@ -1693,5 +1781,14 @@
     "summary": "A new study finds evidence of permafrost degradation in two inhabited relict rock glaciers in the western Himalayas, raising concerns about the long-term water security of high-mountain communities.",
     "source": "Eos (AGU)",
     "published": "2026-11-25T13:25:34+00:00"
+  },
+  {
+    "id": "tedd987c7",
+    "origin": "feed",
+    "title": "Tanpa Otak dan Mata, Hewan Laut Ini Menyimpan Rahasia Evolusi Kehidupan",
+    "url": "https://mongabay.co.id/2026/12/02/tanpa-otak-dan-mata-hewan-laut-ini-menyimpan-rahasia-evolusi-kehidupan/",
+    "summary": "Jauh di dasar samudra, hidup seekor hewan bertubuh lunak dengan bentuk menyerupai kaus kaki kusut berwarna ungu. Penampilannya begitu sederhana, tetapi keberadaannya menyimpan petunjuk penting untuk memahami sejarah evolusi hewan di bumi. Makhluk unik ini dikenal dengan nama Xenoturbella. Selama puluhan tahun, para ilmuwan kesulitan menentukan posisi Xenoturbella dalam pohon evolusi hewan. Spesime",
+    "source": "Mongabay Indonesia",
+    "published": ""
   }
 ]
