@@ -1,13 +1,418 @@
 [
   {
-    "id": "ta72d9f11",
+    "id": "t9573fc15",
     "origin": "feed",
-    "title": "Fluorinated semiconductor tackles air instability in organic electronics",
-    "url": "https://phys.org/news/2026-12-fluorinated-semiconductor-tackles-air-instability.html",
-    "summary": "Organic semiconductors are attracting growing interest as alternatives to conventional inorganic semiconductors such as silicon. Made from carbon-based molecules, they can be lightweight, flexible and potentially less expensive to manufacture. They are widely used in organic light-emitting diodes in displays and are also being explored for flexible electronics, foldable phones and wearable devices",
+    "title": "Online food and shopping orders surge when it's boiling hot. But delivery workers pay the price",
+    "url": "https://phys.org/news/2026-12-online-food-surge-hot-delivery.html",
+    "summary": "The last decade has been the hottest on record, with the rate of global warming increasing in the last three years. This worrying trend, driven by the world's persistent reliance on fossil fuels, has increased the frequency of \"never-before-seen hot weather\" worldwide.",
     "source": "Phys.org",
-    "published": "2026-12-02T09:40:01+00:00",
+    "published": "2026-12-02T15:40:16+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "ta569f0ec",
+    "origin": "feed",
+    "title": "What falling stock prices can hide",
+    "url": "https://phys.org/news/2026-12-falling-stock-prices.html",
+    "summary": "To many people, the stock market can feel like a spooky barometer on the wall of adult life, equal parts mysterious and intimidating, ticking up or down each day for no clear reason, yet somehow expected to say something about the state of the global economy. To a practiced eye, though, a flick of the needle can reveal a wealth of information about a company or an entire sector.",
+    "source": "Phys.org",
+    "published": "2026-12-02T15:40:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tb4e3abd8",
+    "origin": "feed",
+    "title": "X-rays uncover evidence of bi-altermagnetism in a single crystal",
+    "url": "https://phys.org/news/2026-12-rays-uncover-evidence-bi-altermagnetism.html",
+    "summary": "From refrigerator magnets to hard drives, magnetism is part of everyday life. Much of that magnetism comes from a quantum property of electrons called spin. The tiny magnetic moments associated with electron spins can form a repeating pattern inside a material, giving rise to magnetic order.",
+    "source": "Phys.org",
+    "published": "2026-12-02T15:20:14+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t5e740efa",
+    "origin": "feed",
+    "title": "Why families opt for the car on holiday outings",
+    "url": "https://phys.org/news/2026-12-families-opt-car-holiday-outings.html",
+    "summary": "As families prepare for Christmas trips and outings, a new report from the University of Southampton suggests people will only choose cleaner travel options if they are convenient, affordable and reliable.",
+    "source": "Phys.org",
+    "published": "2026-12-02T15:20:11+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tc23fb3d2",
+    "origin": "feed",
+    "title": "How warming temperatures affect immune systems—including ours",
+    "url": "https://phys.org/news/2026-12-temperatures-affect-immune.html",
+    "summary": "Climate change may expose humans and other organisms to temperatures hotter than their immune systems evolved to tolerate, causing people to experience increased risk of inflammatory and infectious diseases.",
+    "source": "Phys.org",
+    "published": "2026-12-02T15:00:10+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "teaeeef8b",
+    "origin": "feed",
+    "title": "A cheaper, cleaner path to recycling stubborn nylon",
+    "url": "https://phys.org/news/2026-12-cheaper-cleaner-path-recycling-stubborn.html",
+    "summary": "Recycling plastic inside a laboratory is one thing. Recycling mountains of discarded clothing, tangled fishing nets and worn-out carpeting is another. Now, Northwestern University chemists have taken a major step toward bridging that gap.",
+    "source": "Phys.org",
+    "published": "2026-12-02T15:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t7c3dfbfc",
+    "origin": "feed",
+    "title": "Kids find alien Earths through art | Space photo of the day for Dec. 2, 2026",
+    "url": "https://www.space.com/space-exploration/kids-find-alien-earths-through-art-space-photo-of-the-day-for-dec-2-2026",
+    "summary": "Using the power of art, kids used their creativity to imagine other worlds out in the cosmos.",
+    "source": "Space.com",
+    "published": "2026-12-02T15:00:00+00:00",
+    "text_file": "state/sources/t7c3dfbfc.txt"
+  },
+  {
+    "id": "t1f9d98a3",
+    "origin": "feed",
+    "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+    "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+    "summary": "A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know. The post With a Counterexample, Mathematicians Show That It’s an Unfair World first appeared on Quanta Magazine",
+    "source": "Quanta Magazine",
+    "published": "2026-12-02T14:55:39+00:00",
+    "text_file": "state/sources/t1f9d98a3.txt"
+  },
+  {
+    "id": "tdc3aaad4",
+    "origin": "feed",
+    "title": "In Colombia’s Guaviare, ecotourism offers a new path beyond coca and conflict",
+    "url": "https://news.mongabay.com/2026/12/in-colombias-guaviare-ecotourism-offers-a-new-path-beyond-coca-and-conflict/",
+    "summary": "LA LINDOSA, Guaviare — As Yaneth Caicedo leads tourists through the lush forest on Cerro Azul, a sandstone tepuy in southern Colombia, brown capuchin monkeys (Cebus apella) leap through the trees and turquoise tanager birds (Tangara mexicana) call overhead. She stops along the trail to reveal ochre-tinged paintings of animals, people and handprints across large […]",
+    "source": "Mongabay",
+    "published": "2026-12-02T14:41:24+00:00",
+    "text_file": "state/sources/tdc3aaad4.txt"
+  },
+  {
+    "id": "t4c71465f",
+    "origin": "feed",
+    "title": "Where cities flood isn't always where the rain falls",
+    "url": "https://phys.org/news/2026-12-cities-isnt-falls.html",
+    "summary": "The most dangerous floodwater you experience may come from a storm you never saw.",
+    "source": "Phys.org",
+    "published": "2026-12-02T14:40:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t21a74026",
+    "origin": "feed",
+    "title": "Missing ions create micropores that help a crystal take up water quickly",
+    "url": "https://phys.org/news/2026-12-ions-micropores-crystal-quickly.html",
+    "summary": "A team led by Hiroshima University researchers has revealed that 25% of the silicotungstate anions (Keggin heteropolyanions) in crystals of the chemical compound ammonium silicotungstate are missing; the resulting vacancies are clustered in specific regions, creating micropores. To the researchers' knowledge, this is the first confirmed example of a material with micropores created from molecular ",
+    "source": "Phys.org",
+    "published": "2026-12-02T14:38:51+00:00"
+  },
+  {
+    "id": "t76a60370",
+    "origin": "feed",
+    "title": "Short X-ray pulses reveal how a protein shifts into a higher gear in real time",
+    "url": "https://phys.org/news/2026-12-short-ray-pulses-reveal-protein.html",
+    "summary": "Each heartbeat requires proteins to rapidly move calcium within heart muscle cells. Researchers at Umeå University have now used an advanced X-ray technique to follow one such protein as it works in real time. This has enabled them to map how a small molecule makes the protein work even faster.",
+    "source": "Phys.org",
+    "published": "2026-12-02T14:20:02+00:00"
+  },
+  {
+    "id": "t32c6a196",
+    "origin": "feed",
+    "title": "Did Anthropic just break encryption? – podcast",
+    "url": "https://www.theguardian.com/science/audio/2026/dec/02/did-anthropic-just-break-encryption-podcast",
+    "summary": "For days, rumours circulated that leading AI companies were sitting on a ‘bombshell’ revelation about encryption, the process that keeps sensitive electronic information safe from prying eyes. On Monday, details finally emerged around a startling breakthrough in mathematics, and thus cryptography, by the company Anthropic . To find out what the breakthrough is and what it could mean for cybersecur",
+    "source": "The Guardian Science",
+    "published": "2026-12-02T14:18:23+00:00",
+    "text_file": "state/sources/t32c6a196.txt"
+  },
+  {
+    "id": "tc6412124",
+    "origin": "feed",
+    "title": "Wildfire pollution from overseas can significantly affect UK air quality",
+    "url": "https://phys.org/news/2026-12-wildfire-pollution-overseas-significantly-affect.html",
+    "summary": "Wildfire smoke can travel thousands of miles across national borders, making a significant contribution to air pollution in parts of the U.K., new research has found.",
+    "source": "Phys.org",
+    "published": "2026-12-02T14:00:01+00:00"
+  },
+  {
+    "id": "t6cbab58c",
+    "origin": "feed",
+    "title": "‘We could goose it up to Mach 6’: The race to shoot cargo into space with cannons",
+    "url": "https://www.newscientist.com/article/2598899-we-could-goose-it-up-to-mach-6-the-race-to-shoot-cargo-into-space-with-cannons/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "summary": "Renegade engineers are building incredibly long cannons with the aim of firing payloads into orbit. Will it work?",
+    "source": "New Scientist",
+    "published": "2026-12-02T14:00:00+00:00",
+    "text_file": "state/sources/t6cbab58c.txt"
+  },
+  {
+    "id": "t5244a6ce",
+    "origin": "feed",
+    "title": "高分辨率视角下的新加坡水文收支状况",
+    "url": "https://eos.org/research-spotlights/a-high-resolution-look-at-singapores-water-budget-chinese",
+    "summary": "综合考量水文过程与植物生理过程之间微妙相互作用的模拟分析，有助于指导城市水资源管理。",
+    "source": "Eos (AGU)",
+    "published": "2026-12-02T13:53:36+00:00",
+    "text_file": "state/sources/t5244a6ce.txt"
+  },
+  {
+    "id": "t4c698d9a",
+    "origin": "feed",
+    "title": "Still on the Air: Radio Science at 60",
+    "url": "https://eos.org/editors-vox/still-on-the-air-radio-science-at-60",
+    "summary": "In celebration of the 60 th anniversary of Radio Science , the journal editors discuss the state of the field.",
+    "source": "Eos (AGU)",
+    "published": "2026-12-02T13:42:46+00:00",
+    "text_file": "state/sources/t4c698d9a.txt"
+  },
+  {
+    "id": "t7cc4b36f",
+    "origin": "feed",
+    "title": "New data shows number of pro-immigration rallies has escalated",
+    "url": "https://phys.org/news/2026-12-pro-immigration-rallies-escalated.html",
+    "summary": "The United States in March 2026 may have had the highest number of pro-immigrant protests in U.S. history, as people across the country continued to voice strong opposition to the federal government's oftentimes violent immigration crackdown in Minnesota and elsewhere last winter.",
+    "source": "Phys.org",
+    "published": "2026-12-02T13:40:03+00:00"
+  },
+  {
+    "id": "t6f7f55d9",
+    "origin": "feed",
+    "title": "The Global Ocean Is Deoxygenating. Why Are Some Tropical Waters Doing the Opposite?",
+    "url": "https://eos.org/research-spotlights/the-global-ocean-is-deoxygenating-why-are-some-tropical-waters-doing-the-opposite",
+    "summary": "Climate change is driving oceanic oxygen levels down, but models show warming at higher latitudes could temporarily increase oxygen in tropical waters.",
+    "source": "Eos (AGU)",
+    "published": "2026-12-02T13:34:11+00:00",
+    "text_file": "state/sources/t6f7f55d9.txt"
+  },
+  {
+    "id": "tf86115d1",
+    "origin": "feed",
+    "title": "Lessons from “Justice40” Can Inform Future Environmental Justice Policy",
+    "url": "https://eos.org/articles/lessons-from-justice40-can-inform-future-environmental-justice-policy",
+    "summary": "Biden’s Justice40 executive order was easier to implement in some federal agency programs than others. A new study sheds light on why.",
+    "source": "Eos (AGU)",
+    "published": "2026-12-02T13:32:53+00:00",
+    "text_file": "state/sources/tf86115d1.txt"
+  },
+  {
+    "id": "t8e69ff21",
+    "origin": "feed",
+    "title": "How the physics of slope failure helps AI forecast instability at new sites",
+    "url": "https://phys.org/news/2026-12-physics-slope-failure-ai-instability.html",
+    "summary": "Researchers have developed an artificial intelligence (AI) framework designed to improve landslide early warning systems and help communities prepare for landslides in some of the world's most vulnerable mountain regions.",
+    "source": "Phys.org",
+    "published": "2026-12-02T13:20:02+00:00"
+  },
+  {
+    "id": "td6bed7ae",
+    "origin": "feed",
+    "title": "GPU chips could be vital for quantum computing as well as AI",
+    "url": "https://www.newscientist.com/article/2601901-gpu-chips-could-be-vital-for-quantum-computing-as-well-as-ai/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "summary": "An experiment from Quantinuum suggests NVIDIA graphics processing units, which have been crucial for developments in AI, could have a role in making quantum computers more practical",
+    "source": "New Scientist",
+    "published": "2026-12-02T13:00:00+00:00",
+    "text_file": "state/sources/td6bed7ae.txt"
+  },
+  {
+    "id": "t73242c77",
+    "origin": "feed",
+    "title": "Can Russia make a lunar comeback in 2028? What to know about the Luna-26 moon mission",
+    "url": "https://www.space.com/astronomy/moon/can-russia-make-a-lunar-comeback-in-2028-what-to-know-about-the-luna-26-moon-mission",
+    "summary": "Russia is aiming to return to the moon by the end of the decade with its Luna-26 mission and lunar orbiter.",
+    "source": "Space.com",
+    "published": "2026-12-02T13:00:00+00:00",
+    "text_file": "state/sources/t73242c77.txt"
+  },
+  {
+    "id": "t029700ec",
+    "origin": "feed",
+    "title": "The Milky Way appears to stare back at Earth in a stunning cosmic illusion",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129061045.htm",
+    "summary": "A spectacular photograph taken in Brazil captures the Milky Way forming what appears to be a giant cosmic eye. Colorful nebulae and dark dust lanes illuminate the sky above a landscape of white sand dunes and dark lagoons. Clever framing and wide-angle photography create the extraordinary illusion of an eye that is half celestial and half terrestrial.",
+    "source": "ScienceDaily",
+    "published": "2026-12-02T12:58:22+00:00",
+    "text_file": "state/sources/t029700ec.txt"
+  },
+  {
+    "id": "t66b5480a",
+    "origin": "feed",
+    "title": "100 experts wargamed the collapse of a vital Atlantic current. This is what happened",
+    "url": "https://www.theguardian.com/environment/2026/dec/02/100-experts-wargame-collapse-atlantic-meridional-overturning-circulation-amoc-europe-us-climate",
+    "summary": "Roleplaying exercises show Europe and US ill-prepared to deal with catastrophic consequences of Amoc collapsing European officials, defence experts and aid workers have wargamed a near-term weakening or collapse of a vital Atlantic current, as mounting fossil fuel pollution forces societies to confront the prospect of breaching calamitous tipping points . The exercises, which were staged in four E",
+    "source": "The Guardian Science",
+    "published": "2026-12-02T12:42:25+00:00",
+    "text_file": "state/sources/t66b5480a.txt"
+  },
+  {
+    "id": "t764849cb",
+    "origin": "feed",
+    "title": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
+    "summary": "NASA’s Europa Clipper is preparing for a high-speed flyby of Earth that will slingshot it toward Jupiter and one of the solar system’s most promising potentially habitable moons. The maneuver will conserve fuel while giving scientists a rare opportunity to test and calibrate all nine of the spacecraft’s scientific instruments.",
+    "source": "ScienceDaily",
+    "published": "2026-12-02T12:40:02+00:00",
+    "text_file": "state/sources/t764849cb.txt"
+  },
+  {
+    "id": "tdd1d792d",
+    "origin": "feed",
+    "title": "In Guinea-Bissau, saving rice fields helps sustain vital habitat for migratory birds",
+    "url": "https://news.mongabay.com/2026/12/in-guinea-bissau-saving-rice-fields-helps-sustain-vital-habitat-for-migratory-birds/",
+    "summary": "Every September, thousands of migratory birds begin arriving in Guinea-Bissau’s Mansôa River Valley. Among these are black-tailed godwits (Limosa limosa ssp. limosa), sociable, long-legged waders who make the long journey from breeding grounds in the Netherlands and elsewhere in Europe, down Europe’s west coast, across the Mediterranean, and over stretches of the western Sahara. This […]",
+    "source": "Mongabay",
+    "published": "2026-12-02T12:33:07+00:00",
+    "text_file": "state/sources/tdd1d792d.txt"
+  },
+  {
+    "id": "tf070d55c",
+    "origin": "feed",
+    "title": "2026 was a bumper year for tech films. But which ones should you actually watch?",
+    "url": "https://www.newscientist.com/article/2601223-2026-was-a-bumper-year-for-tech-films-but-which-ones-should-you-actually-watch/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "summary": "From You Can See Everything to The Social Reckoning, it has been an unexpectedly tech-heavy year at the movies. But how many have anything novel to say about Silicon Valley, asks Bethan Ackerley",
+    "source": "New Scientist",
+    "published": "2026-12-02T12:00:00+00:00",
+    "text_file": "state/sources/tf070d55c.txt"
+  },
+  {
+    "id": "t5eb5fa27",
+    "origin": "feed",
+    "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+    "summary": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain’s natural activity patterns, dramatically accelerating learning compared with approaches that work against them. Scientists also discovered that the brain reorganizes itself as users master the technology.",
+    "source": "ScienceDaily",
+    "published": "2026-12-02T11:57:59+00:00",
+    "text_file": "state/sources/t5eb5fa27.txt"
+  },
+  {
+    "id": "t4c47aacb",
+    "origin": "feed",
+    "title": "Bajau return to traditional freediving",
+    "url": "https://news.mongabay.com/short-article/2026/12/bajau-return-to-traditional-freediving/",
+    "summary": "The sea is at the heart of life for the Bajau people, who have developed remarkable freediving skills to make a living from the ocean. However a recent shift toward using air compressors to dive for longer and catch more fish has had serious consequences for many. Now a ban on compressor diving and support […]",
+    "source": "Mongabay",
+    "published": "2026-12-02T11:54:16+00:00",
+    "text_file": "state/sources/t4c47aacb.txt"
+  },
+  {
+    "id": "tffffec54",
+    "origin": "feed",
+    "title": "'Gnarly' storm causes flash flooding and prompts rescues across southern California",
+    "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
+    "summary": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
+    "source": "BBC Science",
+    "published": "2026-12-02T11:31:35+00:00",
+    "text_file": "state/sources/tffffec54.txt"
+  },
+  {
+    "id": "t3888d836",
+    "origin": "feed",
+    "title": "Warga Israel bakar dua gereja Palestina di Tepi Barat",
+    "url": "https://www.bbc.com/indonesia/articles/cmx2xejelkzwo?at_medium=RSS&at_campaign=rss",
+    "summary": "Dua gereja Palestina dirusak warga Israel. Para penyerang meninggalkan grafiti bertuliskan \"perang suci\".",
+    "source": "BBC Indonesia",
+    "published": "2026-12-02T11:16:08+00:00",
+    "text_file": "state/sources/t3888d836.txt"
+  },
+  {
+    "id": "t90701111",
+    "origin": "feed",
+    "title": "Doctors and nurses fell ill while treating 'Toxic Lady' with ammonia-like smell, and the reason why is a mystery",
+    "url": "https://www.livescience.com/health/doctors-and-nurses-fell-ill-while-treating-toxic-lady-with-ammonia-like-smell-and-the-reason-why-is-a-mystery-diagnostic-dilemma",
+    "summary": "An ER patient's body emitted an ammonia-like smell, and medical staff treating her fell mysteriously ill.",
+    "source": "Live Science",
+    "published": "2026-12-02T11:00:00+00:00",
+    "text_file": "state/sources/t90701111.txt"
+  },
+  {
+    "id": "te904e895",
+    "origin": "feed",
+    "title": "China just tested a mysterious satellite-smashing weapon in Earth orbit: report",
+    "url": "https://www.space.com/space-exploration/satellites/china-just-tested-a-mysterious-satellite-smashing-weapon-in-earth-orbit-report",
+    "summary": "China tried out a new space weapon high above Earth in in October, according to Reuters. Details about the weapon and the test are scarce at the moment.",
+    "source": "Space.com",
+    "published": "2026-12-02T11:00:00+00:00",
+    "text_file": "state/sources/te904e895.txt"
+  },
+  {
+    "id": "t9d28072d",
+    "origin": "feed",
+    "title": "The physicist Marvel calls to help build its cinematic universe",
+    "url": "https://www.scientificamerican.com/podcast/episode/the-physicist-marvel-calls-to-help-build-its-cinematic-universe/",
+    "summary": "How a scientist helps build Hollywood’s quantum realm",
+    "source": "Scientific American",
+    "published": "2026-12-02T11:00:00+00:00",
+    "text_file": "state/sources/t9d28072d.txt"
+  },
+  {
+    "id": "t7f3d82aa",
+    "origin": "feed",
+    "title": "Classroom accommodations for kids with ADHD aren't actually helpful. We owe them better.",
+    "url": "https://www.livescience.com/human-behavior/education/classroom-accommodations-for-kids-with-adhd-arent-actually-helpful-we-owe-them-better-opinion",
+    "summary": "Extra time, frequent breaks and low-distraction spaces do not improve performance in students with ADHD. We need to find the approaches that do help, says psychology professor Gregory A. Fabiano .",
+    "source": "Live Science",
+    "published": "2026-12-02T10:49:09+00:00",
+    "text_file": "state/sources/t7f3d82aa.txt"
+  },
+  {
+    "id": "t2da74712",
+    "origin": "feed",
+    "title": "Kericuhan terjadi di Jayapura, Manokwari, dan sejumlah wilayah di Papua – Buntut kekerasan terhadap mahasiswa Papua di Kendari?",
+    "url": "https://www.bbc.com/indonesia/articles/c6174x9vyx1wo?at_medium=RSS&at_campaign=rss",
+    "summary": "Kericuhan tengah berlangsung di sejumlah wilayah di Papua sebagai reaksi atas insiden pengepungan serta pembakaran asrama mahasiswa Papua di Kendari, Sulawesi Tenggara.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-02T10:36:18+00:00",
+    "text_file": "state/sources/t2da74712.txt"
+  },
+  {
+    "id": "tda974980",
+    "origin": "feed",
+    "title": "NASA's Mars Reconnaissance Orbiter completes 20th year in orbit: See its amazing discoveries in photos",
+    "url": "https://www.livescience.com/space/mars/nasas-mars-reconnaissance-orbiter-reaches-20th-year-milestone-see-its-amazing-discoveries-in-photos",
+    "summary": "NASA's Mars Reconnaissance Orbiter began science operations in November 2006. Twenty years and 100,000 photos later, project scientists look back at their favorite Red Planet discoveries.",
+    "source": "Live Science",
+    "published": "2026-12-02T10:30:00+00:00",
+    "text_file": "state/sources/tda974980.txt"
+  },
+  {
+    "id": "tb4c981d5",
+    "origin": "feed",
+    "title": "Only the dinosaur-killing asteroid has destroyed Earth's biosphere faster than humans have, study finds",
+    "url": "https://www.livescience.com/planet-earth/only-the-dinosaur-killing-asteroid-has-destroyed-earths-biosphere-faster-than-humans-have-study-finds",
+    "summary": "A new study has found that humans are killing off other lifeforms on the planet at a faster rate than all but one mass extinction.",
+    "source": "Live Science",
+    "published": "2026-12-02T10:24:23+00:00",
+    "text_file": "state/sources/tb4c981d5.txt"
+  },
+  {
+    "id": "te47ef747",
+    "origin": "feed",
+    "title": "Eks Kapolri Listyo Sigit dipecat dari Polri, beredar foto-foto Listyo di balik terali rutan Brimob – Apa saja fakta yang diketahui?",
+    "url": "https://www.bbc.com/indonesia/articles/cv0l3gywkgl3o?at_medium=RSS&at_campaign=rss",
+    "summary": "Eks Kapolri Jenderal Listyo Sigit Prabowo ditahan di Rumah Tahanan (Rutan) Mako Brimob, Kelapa Dua, Depok, dengan masa penahanan diperpanjang hingga 2 Januari 2027. Sebelumnya, Listyo telah dipecat secara tidak hormat dalam sidang etik Polri pada Senin (30/11).",
+    "source": "BBC Indonesia",
+    "published": "2026-12-02T10:16:06+00:00",
+    "text_file": "state/sources/te47ef747.txt"
+  },
+  {
+    "id": "t18a67370",
+    "origin": "feed",
+    "title": "Jamaica celebrates milestone in effort to bring its native iguana back from extinction",
+    "url": "https://news.mongabay.com/short-article/2026/12/jamaica-celebrates-milestone-in-effort-to-bring-its-native-iguana-back-from-extinction/",
+    "summary": "Once thought to be extinct, more than 1,000 Jamaican rock iguanas have been reintroduced to their native island habitat under a conservation program that has spanned more than a decade. On Nov. 14, conservationists released 33 Jamaican rock iguanas into Jamaica’s Hellshire Hills in the island’s south, taking the total number of released individuals past […]",
+    "source": "Mongabay",
+    "published": "2026-12-02T10:15:17+00:00",
+    "text_file": "state/sources/t18a67370.txt"
+  },
+  {
+    "id": "t1232fa7a",
+    "origin": "feed",
+    "title": "2,200-year-old coin of 'evil' king's war elephant discovered in Israel‪ —‬ and it has a connection to the first Hanukkah",
+    "url": "https://www.livescience.com/archaeology/middle-east/2-200-year-old-coin-of-evil-kings-war-elephant-discovered-in-israel-and-it-has-a-connection-to-the-first-hanukkah",
+    "summary": "Archaeologists unexpectedly discovered a coin that was made just before the Maccabean revolt that led to the first Hanukkah, and features the name of a Seleucid king known by his enemies as \"The Evil One.\"",
+    "source": "Live Science",
+    "published": "2026-12-02T09:44:14+00:00",
+    "text_file": "state/sources/t1232fa7a.txt"
   },
   {
     "id": "t2f3b6200",
@@ -20,16 +425,6 @@
     "text_file": "state/sources/t2f3b6200.txt"
   },
   {
-    "id": "t2da74712",
-    "origin": "feed",
-    "title": "Kericuhan berlangsung di Jayapura, Manokwari dan sejumlah wilayah di Papua – Buntut pengepungan asrama mahasiswa di Kendari?",
-    "url": "https://www.bbc.com/indonesia/articles/c6174x9vyx1wo?at_medium=RSS&at_campaign=rss",
-    "summary": "Kericuhan tengah berlangsung di sejumlah wilayah di Papua sebagai reaksi atas insiden pengepungan serta pembakaran asrama mahasiswa Papua di Kendari, Sulawesi Tenggara.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-02T09:08:42+00:00",
-    "text_file": "state/sources/t2da74712.txt"
-  },
-  {
     "id": "t86a6edf8",
     "origin": "feed",
     "title": "‘Goldmine’ of data from Gaia telescope unwraps mysteries of Milky Way",
@@ -38,16 +433,6 @@
     "source": "The Guardian Science",
     "published": "2026-12-02T09:00:26+00:00",
     "text_file": "state/sources/t86a6edf8.txt"
-  },
-  {
-    "id": "tdff9a067",
-    "origin": "feed",
-    "title": "Climate change and irrigation are 'supercharging' flood hazards in one of the world's largest river basins",
-    "url": "https://phys.org/news/2026-12-climate-irrigation-supercharging-hazards-world.html",
-    "summary": "A combination of climate change and expansion of irrigated agriculture has preconditioned the Indus Basin for more frequent and extreme flooding, new research shows.",
-    "source": "Phys.org",
-    "published": "2026-12-02T09:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
     "id": "t41fd2f62",
@@ -170,16 +555,6 @@
     "text_file": "state/sources/t175ece8c.txt"
   },
   {
-    "id": "td24f9e2e",
-    "origin": "feed",
-    "title": "Climate change could make your cup of coffee taste less good",
-    "url": "https://phys.org/news/2026-12-climate-cup-coffee-good.html",
-    "summary": "The consensus among climate scientists is that limiting human-caused global warming to 1.5°C is no longer feasible, at least in the short term. Climate change is slated to affect many aspects of our daily lives, even the most unexpected. For example, it could worsen the taste of your daily cup of joe, according to a study in Frontiers in Plant Science.",
-    "source": "Phys.org",
-    "published": "2026-12-02T05:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
     "id": "t0ed82950",
     "origin": "feed",
     "title": "Authorities seize 677 wild animals at airport in Peru. Two Chinese nationals arrested",
@@ -210,16 +585,6 @@
     "text_file": "state/sources/t09322d58.txt"
   },
   {
-    "id": "t274b7ba7",
-    "origin": "feed",
-    "title": "Scrubbing bubbles: A review of sonolysis of CCl₄ in water and its applications to water treatment",
-    "url": "https://phys.org/news/2026-12-sonolysis-ccl-applications-treatment.html",
-    "summary": "Researchers have investigated sonochemical degradation as a technique that uses sound waves to treat water containing hazardous organic pollutants. The team, from Osaka Metropolitan University reviewed the fundamental reactions involved in the sonolysis of carbon tetrachloride (CCl₄) in water from the perspectives of I⁻ oxidation in the presence of CCl₄, CCl₄ degradation, degradation of hazardous ",
-    "source": "Phys.org",
-    "published": "2026-12-02T04:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
     "id": "t0db703b0",
     "origin": "feed",
     "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
@@ -240,73 +605,6 @@
     "text_file": "state/sources/t2a902f6b.txt"
   },
   {
-    "id": "t99e40e55",
-    "origin": "feed",
-    "title": "Carbon pricing: A new market signal for vessel valuation",
-    "url": "https://phys.org/news/2026-12-carbon-pricing-vessel-valuation.html",
-    "summary": "As carbon regulations on international shipping tighten, the economic value of energy-efficient vessels is attracting renewed attention. Technologies that reduce carbon emissions can do more than help shipowners comply with environmental regulations: They may also enhance the market value of their vessels. Ships require substantial capital investment and remain in service for decades, making vesse",
-    "source": "Phys.org",
-    "published": "2026-12-02T03:00:04+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t23bd22a2",
-    "origin": "feed",
-    "title": "MicroRNAs shape periodontal stem cell fate and influence bone regeneration",
-    "url": "https://phys.org/news/2026-12-micrornas-periodontal-stem-cell-fate.html",
-    "summary": "Institute of Science Tokyo researchers have identified two microRNAs that regulate periodontal ligament stem cell fate and function, offering new insights into biological processes underlying tissue repair. One promotes osteogenic differentiation and moderates alveolar bone loss in a periodontitis mouse model, while the other enhances cellular metabolic activity and migration but restrains osteoge",
-    "source": "Phys.org",
-    "published": "2026-12-02T02:40:03+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "tffffec54",
-    "origin": "feed",
-    "title": "'Gnarly' storm causes flash flooding and rescues across southern California",
-    "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
-    "summary": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
-    "source": "BBC Science",
-    "published": "2026-12-02T02:37:27+00:00",
-    "text_file": "state/sources/tffffec54.txt"
-  },
-  {
-    "id": "tc3265a7b",
-    "origin": "feed",
-    "title": "Why the fossil fuel endgame doesn't require a COP consensus",
-    "url": "https://phys.org/news/2026-12-fossil-fuel-endgame-doesnt-require.html",
-    "summary": "This year's United Nations climate talks in Antalya, Türkiye, broke up without an agreement. Nearly 200 countries spent two weeks arguing about whether the final agreement could even mention phasing out fossil fuels. Apparently, it could not. Like last year's conference in Belém, Brazil, which also failed to adopt a fossil fuel roadmap, COP31 further reveals the limits of consensus-driven diplomac",
-    "source": "Phys.org",
-    "published": "2026-12-02T02:20:04+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t2625f6cd",
-    "origin": "feed",
-    "title": "Companies are manufacturing medicines in space and returning them to Earth at 29,000 km/h",
-    "url": "https://phys.org/news/2026-12-companies-medicines-space-earth-kmh.html",
-    "summary": "On Oct. 20, U.S. company Varda Space Industries launched a small capsule into space with a special kind of cargo: a new drug to treat cancer.",
-    "source": "Phys.org",
-    "published": "2026-12-02T02:00:03+00:00"
-  },
-  {
-    "id": "t72a9233b",
-    "origin": "feed",
-    "title": "Human airway cells make antibodies against the COVID-19 virus in lab tests",
-    "url": "https://phys.org/news/2026-12-human-airway-cells-antibodies-covid.html",
-    "summary": "A team of researchers from TWINCORE, the Center for Experimental and Clinical Infection Research in Hannover, and Hannover Medical School has explored a new approach to combating COVID-19 in the lab. Instead of administering antibodies against SARS-CoV-2, they delivered genetic instructions to human cells so the cells could produce the antibodies themselves. In their experiments, this worked in bo",
-    "source": "Phys.org",
-    "published": "2026-12-02T01:40:05+00:00"
-  },
-  {
-    "id": "t0ec05641",
-    "origin": "feed",
-    "title": "When ironic brand names backfire",
-    "url": "https://phys.org/news/2026-12-ironic-brand-backfire.html",
-    "summary": "Brands have found success selling water with a name that evokes death and coffee that sounds downright dangerous. Those ironic names may turn heads, but new research suggests they may also leave consumers questioning how healthy the products really are.",
-    "source": "Phys.org",
-    "published": "2026-12-02T01:30:02+00:00"
-  },
-  {
     "id": "t10c4889f",
     "origin": "feed",
     "title": "England's waste mountains are growing. Why are they so hard to stop?",
@@ -317,24 +615,6 @@
     "text_file": "state/sources/t10c4889f.txt"
   },
   {
-    "id": "tedfae630",
-    "origin": "feed",
-    "title": "New research suggests student phone bans are improving school performance. But there's more to the story",
-    "url": "https://phys.org/news/2026-12-student-school-story.html",
-    "summary": "Mobile phones have been banned in all Australian public schools since 2024. Many private schools have also banned phones to improve behavior and learning.",
-    "source": "Phys.org",
-    "published": "2026-12-02T01:10:01+00:00"
-  },
-  {
-    "id": "t4dd77f9c",
-    "origin": "feed",
-    "title": "Chandra uncovers dust-shrouded details in a high-mass X-ray binary",
-    "url": "https://phys.org/news/2026-12-chandra-uncovers-shrouded-high-mass.html",
-    "summary": "We can thank visible light for showing us the beauty of distant nebulae and other objects. But astronomers are more concerned with what they call diagnostic light. This is light across the electromagnetic spectrum that reveals the physics of objects that are not encoded in visible light. X-rays are part of that.",
-    "source": "Phys.org",
-    "published": "2026-12-02T00:40:07+00:00"
-  },
-  {
     "id": "t0b994944",
     "origin": "feed",
     "title": "Prabowo klaim keracunan MBG berkurang setelah ganti kapolri dan penyadapan terbongkar – Apa fakta sejauh ini?",
@@ -343,6 +623,66 @@
     "source": "BBC Indonesia",
     "published": "2026-12-02T00:15:47+00:00",
     "text_file": "state/sources/t0b994944.txt"
+  },
+  {
+    "id": "t0b6d12d8",
+    "origin": "feed",
+    "title": "‘Ghost’ ships revealed by microphone-toting seabirds",
+    "url": "https://www.nature.com/articles/d41586-026-03903-5",
+    "summary": "",
+    "source": "Nature",
+    "published": "2026-12-02T00:00:00+00:00",
+    "text_file": "state/sources/t0b6d12d8.txt"
+  },
+  {
+    "id": "t0200ec3e",
+    "origin": "feed",
+    "title": "Second light",
+    "url": "https://www.nature.com/articles/d41586-026-03524-y",
+    "summary": "",
+    "source": "Nature",
+    "published": "2026-12-02T00:00:00+00:00",
+    "text_file": "state/sources/t0200ec3e.txt"
+  },
+  {
+    "id": "tc1379fc3",
+    "origin": "feed",
+    "title": "Corrections to the scientific record need to be meaningful and timely, but not rushed",
+    "url": "https://www.nature.com/articles/d41586-026-03892-5",
+    "summary": "",
+    "source": "Nature",
+    "published": "2026-12-02T00:00:00+00:00",
+    "text_file": "state/sources/tc1379fc3.txt"
+  },
+  {
+    "id": "te47962af",
+    "origin": "feed",
+    "title": "Preprints are surging: how will science deal with the deluge?",
+    "url": "https://www.nature.com/articles/d41586-026-03881-8",
+    "summary": "",
+    "source": "Nature",
+    "published": "2026-12-02T00:00:00+00:00",
+    "text_file": "state/sources/te47962af.txt"
+  },
+  {
+    "id": "te9128a04",
+    "origin": "feed",
+    "title": "‘We are very scared right now’ — super El Niño linked to mass animal die-offs",
+    "url": "https://www.nature.com/articles/d41586-026-03917-z",
+    "summary": "",
+    "source": "Nature",
+    "published": "2026-12-02T00:00:00+00:00",
+    "text_file": "state/sources/te9128a04.txt"
+  },
+  {
+    "id": "t33b612f1",
+    "origin": "feed",
+    "title": "We’re hiring a Finance and Operations Manager",
+    "url": "https://ourworldindata.org/were-hiring-a-finance-and-operations-manager",
+    "summary": "We’re hiring a Finance and Operations Manager to lead our finance function and make sure our organization is well run as our work grows.",
+    "source": "Our World in Data",
+    "published": "2026-12-02T00:00:00+00:00",
+    "text_file": "state/sources/t33b612f1.txt"
   },
   {
     "id": "td7f8b680",
@@ -371,8 +711,7 @@
     "url": "https://news.mongabay.com/2026/12/broken-corridors-shrinking-forests-leave-indias-elephants-under-pressure/",
     "summary": "DEHRADUN, Uttarakhand, India — One monsoon evening in northeast India, as dusk fell over rice fields near a village, a group of around 90 elephants gathered just below a railway track, readying to cross. Elephants know these tracks represent danger. The herd milled around, hesitant. To their right, the rumble of the approaching Rajdhani Express […]",
     "source": "Mongabay",
-    "published": "2026-12-01T21:44:05+00:00",
-    "text_file": "state/sources/tef5067ce.txt"
+    "published": "2026-12-01T21:44:05+00:00"
   },
   {
     "id": "tdecd693a",
@@ -441,8 +780,7 @@
     "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-1-2026",
     "summary": "On Dec. 1, 2013 Eastern Time, China launched its first-ever mission to land a rover on the moon. Here's why the Chang'e-3 lander and Yutu rover mattered.",
     "source": "Space.com",
-    "published": "2026-12-01T19:29:31+00:00",
-    "text_file": "state/sources/tb2486051.txt"
+    "published": "2026-12-01T19:29:31+00:00"
   },
   {
     "id": "tc58be5c0",
@@ -461,13 +799,12 @@
     "url": "https://www.space.com/stargazing/venus-dazzles-and-mars-doubles-in-brightness-dont-miss-decembers-planetary-show",
     "summary": "From Saturn's rings after sunset to a brilliant Venus before dawn, December offers plenty of reasons to look up.",
     "source": "Space.com",
-    "published": "2026-12-01T19:00:00+00:00",
-    "text_file": "state/sources/t41b88bec.txt"
+    "published": "2026-12-01T19:00:00+00:00"
   },
   {
     "id": "tac3373fa",
     "origin": "feed",
-    "title": "The mathematical paradox of “Gabriel’s horn,” an infinite shape with finite volume",
+    "title": "The mathematical paradox of ‘Gabriel’s horn,’ an infinite shape with finite volume",
     "url": "https://www.scientificamerican.com/article/the-mathematical-paradox-of-gabriels-horn-an-infinite-shape-with-finite-volume/",
     "summary": "It is impossible to paint “Gabriel’s horn” because its surface is infinite, but its volume is finite. Could you cover its surface by filling it with paint?",
     "source": "Scientific American",
@@ -491,8 +828,7 @@
     "url": "https://news.mongabay.com/podcast/2026/12/peak-el-nino-is-coming-is-australia-doing-enough-to-protect-the-great-barrier-reef/",
     "summary": "Starting in 2024, the Australian federal government engaged in extensive lobbying of UNESCO to keep the Great Barrier Reef, a UNESCO World Heritage site, off the body’s “in danger” list. The current environment minister, Murray Watt, visited Paris in July 2025 to speak with UNESCO’s World Heritage Committee. Those lobbying efforts were successful. The government […]",
     "source": "Mongabay",
-    "published": "2026-12-01T18:58:24+00:00",
-    "text_file": "state/sources/t02ab372e.txt"
+    "published": "2026-12-01T18:58:24+00:00"
   },
   {
     "id": "td68a3124",
@@ -501,8 +837,7 @@
     "url": "https://www.livescience.com/archaeology/ancient-egyptians/alexander-the-greats-tomb-complex-has-been-found-in-alexandria-archaeologist-claims",
     "summary": "An archaeologist in Egypt claims to have found the burial complex of Alexander the Great, but others want to see more evidence.",
     "source": "Live Science",
-    "published": "2026-12-01T18:44:53+00:00",
-    "text_file": "state/sources/td68a3124.txt"
+    "published": "2026-12-01T18:44:53+00:00"
   },
   {
     "id": "t13696629",
@@ -521,8 +856,7 @@
     "url": "https://news.mongabay.com/2026/12/in-coastal-cameroon-women-depend-on-smoked-fish-mangroves-and-conservation/",
     "summary": "LONDJI, Cameroon — At 43, Bibiche makes a living smoking fish on Cameroon’s coast. The work means long nights beside a fire, rising costs and days when there is barely enough fish to process. She also knows that the mangroves around her village of Londji matter to the fishing that sustains her family. As mangroves […]",
     "source": "Mongabay",
-    "published": "2026-12-01T17:42:45+00:00",
-    "text_file": "state/sources/t4758fc02.txt"
+    "published": "2026-12-01T17:42:45+00:00"
   },
   {
     "id": "t5df48523",
@@ -551,8 +885,7 @@
     "url": "https://www.space.com/astronomy/dark-universe/does-dark-matter-leave-fingerprints-that-could-reveal-the-universes-hidden-physics",
     "summary": "Scientists are reconstructing a cosmic crime scene to detect the fingerprints of a very unusual suspect: dark matter, the universe's most ubiquitous.",
     "source": "Space.com",
-    "published": "2026-12-01T17:00:00+00:00",
-    "text_file": "state/sources/tca39de7f.txt"
+    "published": "2026-12-01T17:00:00+00:00"
   },
   {
     "id": "tb10e12bf",
@@ -561,8 +894,7 @@
     "url": "https://www.livescience.com/planet-earth/earthquakes/were-the-los-angeles-alaska-and-mexico-city-earthquakes-related-and-will-they-make-the-big-one-more-likely",
     "summary": "Three quakes struck the West Coast over the weekend, but were they linked?",
     "source": "Live Science",
-    "published": "2026-12-01T16:58:26+00:00",
-    "text_file": "state/sources/tb10e12bf.txt"
+    "published": "2026-12-01T16:58:26+00:00"
   },
   {
     "id": "t6f24fab2",
@@ -571,8 +903,7 @@
     "url": "https://news.mongabay.com/2026/12/ol-pejeta-ceo-arrested-by-kenyan-authorities-following-seizure-of-undeclared-wildlife-parts/",
     "summary": "NAIROBI, Kenya – Kenyan police have arrested Justin Heath, the chief executive officer of Ol Pejeta Conservancy, following the discovery of two elephant tusks, a dried lion skin, seven firearms and hundreds of rounds of ammunition during a search at the wildlife reserve in Laikipia County. In a statement, the Directorate of Criminal Investigations (DCI) […]",
     "source": "Mongabay",
-    "published": "2026-12-01T16:55:06+00:00",
-    "text_file": "state/sources/t6f24fab2.txt"
+    "published": "2026-12-01T16:55:06+00:00"
   },
   {
     "id": "tefd19c17",
@@ -616,7 +947,7 @@
   {
     "id": "t9c79d309",
     "origin": "feed",
-    "title": "Understanding how hair grows could help us finally reverse balding",
+    "title": "We could finally reverse hair loss thanks to a better understanding of follicles",
     "url": "https://www.newscientist.com/article/2599737-understanding-how-hair-grows-could-help-us-finally-reverse-balding/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "Biologist Maksim Plikus has been studying hair growth for decades, and his findings are now paving the way for the next generation of hair-loss treatments",
     "source": "New Scientist",
@@ -630,8 +961,7 @@
     "url": "https://www.livescience.com/archaeology/ancient-indonesians-pulled-out-healthy-teeth-to-show-their-identity-3-700-year-old-skeletons-reveal",
     "summary": "People purposefully extracted healthy teeth as a status marker in prehistoric Indonesia, according to archaeologists.",
     "source": "Live Science",
-    "published": "2026-12-01T15:56:40+00:00",
-    "text_file": "state/sources/tbd6b86b7.txt"
+    "published": "2026-12-01T15:56:40+00:00"
   },
   {
     "id": "tf4d7fd94",
@@ -689,8 +1019,7 @@
     "url": "https://eos.org/features/sun-powered-schools-light-the-way",
     "summary": "An array of programs is showing how K–12 schools can forge a path toward a community’s energy independence and a more sustainable future.",
     "source": "Eos (AGU)",
-    "published": "2026-12-01T13:47:01+00:00",
-    "text_file": "state/sources/t6ea05dff.txt"
+    "published": "2026-12-01T13:47:01+00:00"
   },
   {
     "id": "td0d00930",
@@ -699,17 +1028,7 @@
     "url": "https://eos.org/features/a-lack-of-data-on-rusting-rivers-means-we-dont-know-their-risks-to-fish",
     "summary": "Scientists are learning more about how abrupt, climate-driven changes to rivers in northwestern Alaska are threatening aquatic life.",
     "source": "Eos (AGU)",
-    "published": "2026-12-01T13:46:41+00:00",
-    "text_file": "state/sources/td0d00930.txt"
-  },
-  {
-    "id": "t23a759ba",
-    "origin": "feed",
-    "title": "Nepal seeks better lives for captive elephants and tigers through new partnerships",
-    "url": "https://news.mongabay.com/2026/12/nepal-seeks-better-lives-for-captive-elephants-and-tigers-through-new-partnerships/",
-    "summary": "KATHMANDU — In southern Nepal’s key tiger habitats, conservation officials rely on working elephants for a range of functions, including capturing tigers that have repeatedly come into conflict with neighboring human communities. For both elephants and tigers, life in human captivity is one of growing welfare and space pressures. Photos taken for Mongabay show elephants […]",
-    "source": "Mongabay",
-    "published": "2026-12-01T13:46:37+00:00"
+    "published": "2026-12-01T13:46:41+00:00"
   },
   {
     "id": "t144d751f",
@@ -747,8 +1066,7 @@
     "url": "https://www.scientificamerican.com/article/nasas-moon-rover-promise-marks-a-new-era-for-lunar-exploration/",
     "summary": "The space agency is going all in on “opportunistic science” with a moon rover originally designed for Mars",
     "source": "Scientific American",
-    "published": "2026-12-01T12:45:00+00:00",
-    "text_file": "state/sources/t69008802.txt"
+    "published": "2026-12-01T12:45:00+00:00"
   },
   {
     "id": "te44cd33d",
@@ -757,8 +1075,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
     "summary": "Researchers have transformed ordinary ice into a remarkably tough material that rivals concrete in compressive strength. By combining tiny plant-based crystals with a specially designed protein, scientists created a reinforced ice that is 10 times stronger and absorbs 70 times more energy before breaking. The material resists the rapid spread of cracks, allowing it to deform rather than suddenly s",
     "source": "ScienceDaily",
-    "published": "2026-12-01T12:42:15+00:00",
-    "text_file": "state/sources/te44cd33d.txt"
+    "published": "2026-12-01T12:42:15+00:00"
   },
   {
     "id": "t193dd16c",
@@ -767,8 +1084,7 @@
     "url": "https://www.livescience.com/animals/land-mammals/mexican-hairy-dwarf-porcupines-glow-bright-colors-under-uv-light-and-scientists-have-captured-it-on-camera-for-the-first-time",
     "summary": "Mexico's tree-dwelling porcupines glow bright green, yellow and blue under UV light, helping researchers catch them in the dark.",
     "source": "Live Science",
-    "published": "2026-12-01T12:15:15+00:00",
-    "text_file": "state/sources/t193dd16c.txt"
+    "published": "2026-12-01T12:15:15+00:00"
   },
   {
     "id": "t816a7bdc",
@@ -787,8 +1103,7 @@
     "url": "https://www.livescience.com/archaeology/ajax-was-a-legendary-trojan-war-hero-have-archaeologists-found-his-tomb",
     "summary": "Archaeologists in Turkey have found a site that may have been regarded as the tomb of Ajax in ancient times.",
     "source": "Live Science",
-    "published": "2026-12-01T12:00:00+00:00",
-    "text_file": "state/sources/ta2e228f2.txt"
+    "published": "2026-12-01T12:00:00+00:00"
   },
   {
     "id": "t9bb08a4a",
@@ -807,8 +1122,7 @@
     "url": "https://www.newscientist.com/article/2601110-we-could-keep-co2-locked-up-by-pumping-fizzy-water-underground/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "Most large-scale carbon capture and storage systems rely on depleted gas fields or saline aquifers, but a UK start-up is dissolving carbon dioxide into saline water and pumping it underground instead",
     "source": "New Scientist",
-    "published": "2026-12-01T11:00:00+00:00",
-    "text_file": "state/sources/t7f915d75.txt"
+    "published": "2026-12-01T11:00:00+00:00"
   },
   {
     "id": "t9ddfd97b",
@@ -838,24 +1152,6 @@
     "published": "2026-12-01T10:56:33+00:00"
   },
   {
-    "id": "t4893106b",
-    "origin": "feed",
-    "title": "New grant backs local management of six key Southern African conservation areas",
-    "url": "https://news.mongabay.com/short-article/2026/12/new-grant-backs-local-management-of-six-key-southern-african-conservation-areas/",
-    "summary": "The Peace Parks Foundation, a nonprofit working to protect conservation landscapes across Southern Africa, has secured a $29.2 million grant to strengthen local management of six critical protected areas in the region. The funding from the U.S.-based Rob Walton Foundation — established by the former Walmart chairman and son of the U.S. retailer’s founder — […]",
-    "source": "Mongabay",
-    "published": "2026-12-01T10:21:57+00:00"
-  },
-  {
-    "id": "t12e1bc1c",
-    "origin": "feed",
-    "title": "Antarctica Day 2026: Celebrating a wild place with many conservation challenges",
-    "url": "https://news.mongabay.com/short-article/2026/12/antarctica-day-2026-celebrating-a-wild-place-with-many-conservation-challenges/",
-    "summary": "Antarctica Day on Dec. 1 is a celebration of the 1959 Antarctic Treaty which seeks to protect Antarctica as a natural reserve managed by the nations of the world. Today, Antarctica’s polar ecosystems face several threats, from the changing climate to commercial overfishing of krill, an important food for marine life such as penguins, whales […]",
-    "source": "Mongabay",
-    "published": "2026-12-01T09:58:46+00:00"
-  },
-  {
     "id": "t2925e5ac",
     "origin": "feed",
     "title": "Pemimpin Korea Utara Kim Jong Un tiba di Beijing dengan kereta lapis baja",
@@ -866,32 +1162,13 @@
     "text_file": "state/sources/t2925e5ac.txt"
   },
   {
-    "id": "t8a4b7b0e",
-    "origin": "feed",
-    "title": "Small community projects are helping bring the world’s lost oyster reefs back",
-    "url": "https://news.mongabay.com/2026/12/small-community-projects-are-helping-bring-the-worlds-lost-oyster-reefs-back/",
-    "summary": "NEW ORLEANS, U.S. — For generations, families in Pointe-au-Chien, a coastal fishing community in the U.S. state of Louisiana, crushed oyster shells and mixed them into the mud walls of their palmetto huts. They also made shells into jewelry. And they ate a lot of oyster meat. “Oysters were a big, big part of our […]",
-    "source": "Mongabay",
-    "published": "2026-12-01T09:30:50+00:00"
-  },
-  {
-    "id": "t3679a72d",
-    "origin": "feed",
-    "title": "Weird optical illusion transforms snow-covered Grand Canyon into a towering ridge",
-    "url": "https://www.livescience.com/planet-earth/weird-optical-illusion-transforms-snow-covered-grand-canyon-into-a-towering-ridge-earth-from-space",
-    "summary": "An astronaut photo captured earlier this year shows a heavy dusting of snow surrounding the Grand Canyon in Arizona. The frozen powder enhances an optical illusion that makes the gigantic depression look like an elevated mountain ridge.",
-    "source": "Live Science",
-    "published": "2026-12-01T08:00:00+00:00"
-  },
-  {
     "id": "t0356c934",
     "origin": "feed",
     "title": "The 18 November 2026 tailings landslide at Deposit-14, Kirandul mining area in the Bailadila hills in India",
     "url": "https://eos.org/thelandslideblog/kirandul-landslide-1",
     "summary": "A 2.5 km long landslide in mining waste in the Bailada Hills has destroyed about 30 hectares of forest. On 18 November 2026, a large tailings landslide occurred at Deposit-14 in the Kirandul mining area in the Bailadila hills, which is located in Dantewada district in India. There is a lack of clarity as to […]",
     "source": "Eos (AGU)",
-    "published": "2026-12-01T07:45:11+00:00",
-    "text_file": "state/sources/t0356c934.txt"
+    "published": "2026-12-01T07:45:11+00:00"
   },
   {
     "id": "t2fcd6742",
@@ -910,8 +1187,7 @@
     "url": "https://www.bbc.com/indonesia/articles/cqm25d0mngj0o?at_medium=RSS&at_campaign=rss",
     "summary": "Bagaimana respons keluarga korban, kronologi dugaan perundungan, proses penanganan hukum dan tanggapan dari sejumlah pejabat atas kekerasan yang disebut terus berulang di lingkungan pendidikan ini?",
     "source": "BBC Indonesia",
-    "published": "2026-12-01T07:04:43+00:00",
-    "text_file": "state/sources/tb3c27661.txt"
+    "published": "2026-12-01T07:04:43+00:00"
   },
   {
     "id": "t292db32b",
@@ -957,8 +1233,7 @@
     "url": "https://www.newscientist.com/article/2601517-november-was-the-first-ever-month-to-breach-2c-warming-benchmark/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "The global average surface temperature for November has smashed records thanks to the combined effects of greenhouse gases and El Niño, reaching 2°C above pre-industrial levels for the first time",
     "source": "New Scientist",
-    "published": "2026-12-01T06:00:00+00:00",
-    "text_file": "state/sources/t0f2007fe.txt"
+    "published": "2026-12-01T06:00:00+00:00"
   },
   {
     "id": "t2eab30c8",
@@ -997,8 +1272,7 @@
     "url": "https://www.bbc.com/indonesia/articles/ckp80ej942z6o?at_medium=RSS&at_campaign=rss",
     "summary": "Sebuah studi dari Universitas Florida menemukan bahwa sekelompok kecil \"pengajar\" di platform daring memiliki peran yang sangat besar dalam mengajarkan kepada orang lain cara membuat gambar telanjang hasil AI dari seseorang tanpa persetujuannya. Mereka membagikan tutorial dan panduan untuk membuat gambar deepfake eksplisit, yang hampir seluruhnya menyasar perempuan dan anak perempuan.",
     "source": "BBC Indonesia",
-    "published": "2026-12-01T04:26:36+00:00",
-    "text_file": "state/sources/t5172d8f9.txt"
+    "published": "2026-12-01T04:26:36+00:00"
   },
   {
     "id": "td09b67a4",
@@ -1017,8 +1291,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
     "summary": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological constraints, and cultural breakthroughs may have played a much greater role in shaping humanity.",
     "source": "ScienceDaily",
-    "published": "2026-12-01T01:32:12+00:00",
-    "text_file": "state/sources/t1ad91181.txt"
+    "published": "2026-12-01T01:32:12+00:00"
   },
   {
     "id": "tbf105b92",
@@ -1027,8 +1300,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
     "summary": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish different patterns of electrical signals, demonstrating the computing potential of living neurons. The technology could help researchers harness the brain’s remarkable energy efficiency",
     "source": "ScienceDaily",
-    "published": "2026-12-01T00:06:49+00:00",
-    "text_file": "state/sources/tbf105b92.txt"
+    "published": "2026-12-01T00:06:49+00:00"
   },
   {
     "id": "tc38fc4fd",
@@ -1057,8 +1329,7 @@
     "url": "https://www.nature.com/articles/d41586-026-03726-4",
     "summary": "",
     "source": "Nature",
-    "published": "2026-12-01T00:00:00+00:00",
-    "text_file": "state/sources/t428e0056.txt"
+    "published": "2026-12-01T00:00:00+00:00"
   },
   {
     "id": "ta0a63a6c",
@@ -1067,8 +1338,7 @@
     "url": "https://www.nature.com/articles/s41586-026-11486-4",
     "summary": "",
     "source": "Nature",
-    "published": "2026-12-01T00:00:00+00:00",
-    "text_file": "state/sources/ta0a63a6c.txt"
+    "published": "2026-12-01T00:00:00+00:00"
   },
   {
     "id": "t27fd99d4",
@@ -1077,8 +1347,7 @@
     "url": "https://www.nature.com/articles/d41586-026-03908-0",
     "summary": "",
     "source": "Nature",
-    "published": "2026-12-01T00:00:00+00:00",
-    "text_file": "state/sources/t27fd99d4.txt"
+    "published": "2026-12-01T00:00:00+00:00"
   },
   {
     "id": "t5c6bd8b0",
@@ -1087,60 +1356,13 @@
     "url": "https://www.nature.com/articles/d41586-026-03910-6",
     "summary": "",
     "source": "Nature",
-    "published": "2026-12-01T00:00:00+00:00",
-    "text_file": "state/sources/t5c6bd8b0.txt"
+    "published": "2026-12-01T00:00:00+00:00"
   },
   {
     "id": "tdffd5f8a",
     "origin": "feed",
     "title": "Anthropic releases quantum code-breaking algorithm — but the Internet is safe for now",
     "url": "https://www.nature.com/articles/d41586-026-03913-3",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-01T00:00:00+00:00",
-    "text_file": "state/sources/tdffd5f8a.txt"
-  },
-  {
-    "id": "t337dc7b0",
-    "origin": "feed",
-    "title": "Chinese scientists are flocking home: the transition isn’t always easy",
-    "url": "https://www.nature.com/articles/d41586-026-03880-9",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-01T00:00:00+00:00"
-  },
-  {
-    "id": "t8492c3aa",
-    "origin": "feed",
-    "title": "What universities owe the academics they once needed",
-    "url": "https://www.nature.com/articles/d41586-026-03848-9",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-01T00:00:00+00:00"
-  },
-  {
-    "id": "tf202d3bf",
-    "origin": "feed",
-    "title": "Brain cells for hire: scientists are using computers that run on human neurons",
-    "url": "https://www.nature.com/articles/d41586-026-03514-0",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-01T00:00:00+00:00"
-  },
-  {
-    "id": "t1c9e01d1",
-    "origin": "feed",
-    "title": "Space arms race ramps up: nations must recommit to peace",
-    "url": "https://www.nature.com/articles/d41586-026-03891-6",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-01T00:00:00+00:00"
-  },
-  {
-    "id": "t7fc35364",
-    "origin": "feed",
-    "title": "AI-designed molecules look impressive. How often do they work?",
-    "url": "https://www.nature.com/articles/d41586-026-03887-2",
     "summary": "",
     "source": "Nature",
     "published": "2026-12-01T00:00:00+00:00"
@@ -1152,8 +1374,7 @@
     "url": "https://www.newscientist.com/article/2601605-ai-threat-to-cryptography-revealed-as-massively-impractical/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "Anthropic has developed an attack that theoretically threatens post-quantum cryptography, but would take many more times the age of the universe to execute, according to a group of cryptographers",
     "source": "New Scientist",
-    "published": "2026-11-30T23:55:57+00:00",
-    "text_file": "state/sources/t2db78fcc.txt"
+    "published": "2026-11-30T23:55:57+00:00"
   },
   {
     "id": "t340180cd",
@@ -1163,15 +1384,6 @@
     "summary": "Usai bencana ekologis menghantam Aceh setahun lalu, nasib warga di Pidie Jaya masih dirundung kesengsaraan akibat gelombang banjir yang kembali muncul. Mereka kehilangan rumah, mata pencaharian, serta nyaris meregang nyawa sebab terseret arus. Ini adalah kesaksian mereka.",
     "source": "BBC Indonesia",
     "published": "2026-11-30T23:55:34+00:00"
-  },
-  {
-    "id": "t1bcd4644",
-    "origin": "feed",
-    "title": "Private Cygnus XL spacecraft delivers 11,000 pounds of cargo to the International Space Station",
-    "url": "https://www.space.com/space-exploration/launches-spacecraft/northrop-grumman-cyngus-xl-25-arrive-iss",
-    "summary": "Northrop Grumman's robotic Cygnus XL freighter arrived at the International Space Station early Tuesday morning (Dec. 1), two days after it launched atop a SpaceX rocket.",
-    "source": "Space.com",
-    "published": "2026-11-30T23:00:00+00:00"
   },
   {
     "id": "t01a4bfa0",
@@ -1193,15 +1405,6 @@
     "text_file": "state/sources/t7510a4a5.txt"
   },
   {
-    "id": "t07871818",
-    "origin": "feed",
-    "title": "The Phantom Galaxy doubled its size in record time and, astronomers may finally know why",
-    "url": "https://www.space.com/astronomy/galaxies/the-phantom-galaxy-doubled-its-size-in-record-time-and-astronomers-may-finally-know-why",
-    "summary": "Scientists are reconstructing a cosmic crime scene to detect the fingerprints of a very unusual suspect: dark matter, the universe's most ubiquitous.",
-    "source": "Space.com",
-    "published": "2026-11-30T22:00:00+00:00"
-  },
-  {
     "id": "tdb00100b",
     "origin": "feed",
     "title": "Expect more aftershocks in California after this weekend’s earthquake, experts say",
@@ -1211,15 +1414,6 @@
     "published": "2026-11-30T21:45:00+00:00"
   },
   {
-    "id": "t10e5bd36",
-    "origin": "feed",
-    "title": "These Celestron binoculars are great for hands-on stargazing — late Cyber Monday discounts are keeping prices low",
-    "url": "https://www.space.com/stargazing/skywatching-kit/beginner-binoculars-are-great-for-exploring-the-night-sky-for-less-only-hours-left-on-these-cyber-monday-deals",
-    "summary": "Cyber Monday binocular deals are still active on some of our favorite Celestron models. They're great for stargazing, birdwatching and taking out on adventures.",
-    "source": "Space.com",
-    "published": "2026-11-30T21:30:00+00:00"
-  },
-  {
     "id": "t175b3c3d",
     "origin": "feed",
     "title": "Earth just shattered a worrying temperature record—mere days after setting it",
@@ -1227,24 +1421,6 @@
     "summary": "Last Saturday saw temperatures reach about 2.3 degrees Celsius above preindustrial levels",
     "source": "Scientific American",
     "published": "2026-11-30T19:00:00+00:00"
-  },
-  {
-    "id": "t868daf11",
-    "origin": "feed",
-    "title": "Ancient Egyptians used this curse ritual for protection for hundreds of years",
-    "url": "https://www.scientificamerican.com/article/ancient-egyptians-used-this-curse-ritual-for-protection-for-hundreds-of-years/",
-    "summary": "Found in a dump, 3,400-year-old fragments push back evidence of this curse by a millennium",
-    "source": "Scientific American",
-    "published": "2026-11-30T18:00:00+00:00"
-  },
-  {
-    "id": "ted8ccdc1",
-    "origin": "feed",
-    "title": "Cooling the head may reduce inflammation and help treat depression",
-    "url": "https://www.newscientist.com/article/2601512-cooling-the-head-may-reduce-inflammation-and-help-treat-depression/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "A cold cap reduced the severity of symptoms among people with moderate-to-severe depression, supporting the idea that exposure to low temperatures can boost mental health",
-    "source": "New Scientist",
-    "published": "2026-11-30T16:32:36+00:00"
   },
   {
     "id": "t13120853",
@@ -1264,15 +1440,6 @@
     "source": "Science News",
     "published": "2026-11-30T16:00:00+00:00",
     "text_file": "state/sources/t1cb6f811.txt"
-  },
-  {
-    "id": "t09a77f44",
-    "origin": "feed",
-    "title": "The most enduring mysteries of human evolution and how we’ll crack them",
-    "url": "https://www.newscientist.com/article/2599859-the-most-enduring-mysteries-of-human-evolution-and-how-well-crack-them/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "Despite incredible progress, there’s much we still don’t know about our human story, from the identity of Ancestor X to why our brains grew so absurdly big",
-    "source": "New Scientist",
-    "published": "2026-11-30T16:00:00+00:00"
   },
   {
     "id": "tadacf68a",
@@ -1301,8 +1468,7 @@
     "url": "https://eos.org/articles/uranuss-stratosphere-appears-unchanged-after-30-years",
     "summary": "It also looks the same on opposite sides of the planet. That’s pretty strange, even for Uranus.",
     "source": "Eos (AGU)",
-    "published": "2026-11-30T14:17:31+00:00",
-    "text_file": "state/sources/tccc030eb.txt"
+    "published": "2026-11-30T14:17:31+00:00"
   },
   {
     "id": "t21151811",
@@ -1333,15 +1499,6 @@
     "text_file": "state/sources/te70d2493.txt"
   },
   {
-    "id": "t8624cf84",
-    "origin": "feed",
-    "title": "Hannah Fry: AI has solved the Riemann hypothesis. Is maths going to die?",
-    "url": "https://www.newscientist.com/article/2601414-hannah-fry-ai-has-solved-the-riemann-hypothesis-is-maths-going-to-die/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "After AI solved mathematics’ hardest problem, the Riemann hypothesis, columnist Hannah Fry wonders if pure maths has a future as a human pursuit",
-    "source": "New Scientist",
-    "published": "2026-11-30T14:00:00+00:00"
-  },
-  {
     "id": "td3a74bec",
     "origin": "feed",
     "title": "Kebakaran pabrik permen di Banten: Tim SAR hentikan pencarian",
@@ -1367,42 +1524,6 @@
     "summary": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that happiness can be cultivated through meaningful activities, gratitude, generosity, and conscious everyday choices.",
     "source": "ScienceDaily",
     "published": "2026-11-30T12:25:06+00:00"
-  },
-  {
-    "id": "te47ef747",
-    "origin": "feed",
-    "title": "Eks Kapolri Listyo Sigit dipecat dari Polri, beredar foto-foto Listyo di balik terali rutan Brimob – Apa saja fakta yang diketahui?",
-    "url": "https://www.bbc.com/indonesia/articles/cv0l3gywkgl3o?at_medium=RSS&at_campaign=rss",
-    "summary": "Eks Kapolri Jenderal Listyo Sigit Prabowo ditahan di Rumah Tahanan (Rutan) Mako Brimob, Kelapa Dua, Depok, dengan masa penahanan diperpanjang hingga 2 Januari 2027. Sebelumnya, Listyo telah dipecat secara tidak hormat dalam sidang etik Polri pada Senin (30/11).",
-    "source": "BBC Indonesia",
-    "published": "2026-11-30T11:11:28+00:00"
-  },
-  {
-    "id": "tf8a45520",
-    "origin": "feed",
-    "title": "Mokumanamana stone figurines: 500-year-old naked male statues used in mysterious rituals on abandoned Hawaiian island",
-    "url": "https://www.livescience.com/archaeology/americas/mokumanamana-stone-figurines-500-year-old-naked-male-statues-used-in-mysterious-rituals-on-abandoned-hawaiian-island",
-    "summary": "The exact meaning of the centuries-old Hawaiian figurines is debated, but it may be related to local chiefs' need for power.",
-    "source": "Live Science",
-    "published": "2026-11-30T11:00:00+00:00"
-  },
-  {
-    "id": "t97f70610",
-    "origin": "feed",
-    "title": "'It would look like the collapse of civilization': Catastrophic shifts in Earth's frozen regions are here, says climate scientist",
-    "url": "https://www.livescience.com/planet-earth/climate-change/it-would-look-like-the-collapse-of-civilization-catastrophic-shifts-in-earths-frozen-regions-are-here-says-climate-scientist",
-    "summary": "Live Science spoke with climate scientist Helen Millman about the dire state of Earth's cryosphere and the imminent danger of crossing several major tipping points.",
-    "source": "Live Science",
-    "published": "2026-11-30T10:41:40+00:00"
-  },
-  {
-    "id": "tc441dc67",
-    "origin": "feed",
-    "title": "Presiden Prabowo: Listyo Sigit 'mau bunuh saya' – Bisakah ucapan presiden membentuk arah penegakan hukum?",
-    "url": "https://www.bbc.com/indonesia/articles/cqx2xy0jw9xno?at_medium=RSS&at_campaign=rss",
-    "summary": "Untuk pertama kali, Presiden Prabowo Subianto membuat tuduhan serius bahwa ia mau dibunuh mantan Kapolri Listyo Sigit Prabowo. Pernyataan ini dicuatkan saat polisi masih menyelidiki perkara dugaan makar yang disangkakan kepada Listyo dkk, dan belum pernah secara eksplisit menyebut adanya ancaman pembunuhan.",
-    "source": "BBC Indonesia",
-    "published": "2026-11-30T10:16:27+00:00"
   },
   {
     "id": "t660516bc",
@@ -1431,8 +1552,7 @@
     "url": "https://www.theguardian.com/society/2026/nov/30/gene-test-mystery-cancers",
     "summary": "NHS says England is first country to offer routine genomic liquid biopsy testing for about 4,000 patients a year Thousands of patients in England with “mystery” cancers could be offered a genetic blood test that identifies which primary cancer they have, under what health bosses said was the world’s first national programme. NHS bosses say England is the first country to introduce routine genomic ",
     "source": "The Guardian Science",
-    "published": "2026-11-30T07:00:32+00:00",
-    "text_file": "state/sources/t0e390026.txt"
+    "published": "2026-11-30T07:00:32+00:00"
   },
   {
     "id": "t26cefac2",
@@ -1451,8 +1571,7 @@
     "url": "https://www.theguardian.com/science/2026/nov/30/starwatch-pleiades-star-cluster-visibility-night-sky",
     "summary": "Look for a misty patch of light this week in the constellation of Taurus that sharpens into a cluster of stars Concluding our trilogy of naked-eye counting challenges for November, this week we are going to count the stars in one of the most beautiful sights in the night sky: the Pleiades. The chart shows the view looking south-east from London at 2000 GMT on 30 November. High above the horizon, l",
     "source": "The Guardian Science",
-    "published": "2026-11-30T06:00:31+00:00",
-    "text_file": "state/sources/t482690c3.txt"
+    "published": "2026-11-30T06:00:31+00:00"
   },
   {
     "id": "t8a093852",
@@ -1503,15 +1622,6 @@
     "text_file": "state/sources/td030762e.txt"
   },
   {
-    "id": "t66740861",
-    "origin": "feed",
-    "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
-    "summary": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen. The discovery of this specialized organelle, nicknamed the “dragon ball,” could reveal new insights into the evolution of complex life.",
-    "source": "ScienceDaily",
-    "published": "2026-11-30T02:03:01+00:00"
-  },
-  {
     "id": "t6edca421",
     "origin": "feed",
     "title": "Bagaimana Masa Depan Pantai Bali di Tengah Ancaman Abrasi?",
@@ -1540,15 +1650,6 @@
     "source": "Mongabay Indonesia",
     "published": "2026-11-30T01:04:39+00:00",
     "text_file": "state/sources/td61edffd.txt"
-  },
-  {
-    "id": "te96a2bd9",
-    "origin": "feed",
-    "title": "Scientists discover something unexpected in 1,000-year-old melon seeds",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
-    "summary": "Ancient melon seeds recovered from a medieval Chinese port reveal that melons grown centuries ago were likely far less sweet than modern varieties and originated in South Asia. Their jade-green flesh also hints at a remarkable connection between the evolution of crops and ancient Chinese artistic traditions.",
-    "source": "ScienceDaily",
-    "published": "2026-11-30T01:02:24+00:00"
   },
   {
     "id": "t9b0bad30",
@@ -1599,15 +1700,6 @@
     "published": "2026-11-29T17:25:14+00:00"
   },
   {
-    "id": "ta929230c",
-    "origin": "feed",
-    "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
-    "summary": "Prehistoric humans may have collected colorful stones, fossils, and ancient tools as personal keepsakes as far back as 500,000 years ago. Scientists propose that this seemingly ordinary behavior helped shape the evolution of human memory, social relationships, and our sense of identity.",
-    "source": "ScienceDaily",
-    "published": "2026-11-29T13:37:04+00:00"
-  },
-  {
     "id": "t2f143d07",
     "origin": "feed",
     "title": "Peluru yang Menandai Punahnya Badak Jawa di Belantara Vietnam",
@@ -1615,33 +1707,6 @@
     "summary": "Badak jawa (Rhinoceros sondaicus) berstatus kritis dalam daftar IUCN. Spesies ini dulu menghuni hutan dataran rendah dan dataran banjir dari India timur laut dan Bangladesh, Myanmar, Thailand, hingga Laos, Kamboja, dan Vietnam. Kini seluruh populasi liar yang tersisa, sekitar 50 individu, hanya hidup di Taman Nasional Ujung Kulon di ujung barat Pulau Jawa. Pada April […] The post Peluru yang Menan",
     "source": "Mongabay Indonesia",
     "published": "2026-11-29T11:47:23+00:00"
-  },
-  {
-    "id": "t4ff6b5b0",
-    "origin": "feed",
-    "title": "New images reveal stadium-size crater on asteroid flattened by NASA's DART mission",
-    "url": "https://www.livescience.com/space/asteroids/nasa-flattened-half-of-asteroid-dimorphos-and-left-a-big-surprise-in-space-long-awaited-images-reveal-space-photo-of-the-week",
-    "summary": "Debut images from ESA's Hera mission show a stadium-size crater and hundreds of new boulders in orbit around asteroid Dimorphos, which NASA attacked with its DART spacecraft in 2022.",
-    "source": "Live Science",
-    "published": "2026-11-29T11:00:00+00:00"
-  },
-  {
-    "id": "ta805bcba",
-    "origin": "feed",
-    "title": "Bagaimana Kupu-kupu Raja Bisa Bermigrasi Ribuan Kilometer?",
-    "url": "https://mongabay.co.id/2026/11/29/bagaimana-kupu-kupu-raja-bisa-bermigrasi-ribuan-kilometer/",
-    "summary": "Bagaimana mungkin seekor kupu-kupu dengan sayap yang begitu rapuh mampu menempuh perjalanan ribuan kilometer? Kupu-kupu raja atau Monarch Butterfly (Danaus plexippus) dikenal karena kemampuan migrasinya yang luar biasa, dengan perjalanan yang dapat mencapai lebih dari 4.800 kilometer. Menariknya, perjalanan migrasi tersebut melibatkan beberapa generasi. Kupu-kupu yang memulai perjalanan bukan sela",
-    "source": "Mongabay Indonesia",
-    "published": "2026-11-29T10:00:45+00:00"
-  },
-  {
-    "id": "te87a9434",
-    "origin": "feed",
-    "title": "Why does holding a magnet near a candle make the flame move?",
-    "url": "https://www.livescience.com/physics-mathematics/why-does-holding-a-magnet-near-a-candle-make-the-flame-move",
-    "summary": "How can a magnet influence a flame? It's less to do with chemistry and more the surrounding air.",
-    "source": "Live Science",
-    "published": "2026-11-29T10:00:00+00:00"
   },
   {
     "id": "t62999298",
@@ -1700,24 +1765,6 @@
     "text_file": "state/sources/t604b909d.txt"
   },
   {
-    "id": "tbd41f92f",
-    "origin": "feed",
-    "title": "Three studies link glyphosate to cancer, contradicting claims of Trump EPA",
-    "url": "https://www.theguardian.com/us-news/2026/nov/27/glyphosate-cancer-studies-trump-epa",
-    "summary": "Experts say NIH research raises concerns about chemical companies’ influence on US agency’s pesticide division The US government’s top medical research agency has released three new studies linking glyphosate, the world’s most widely used pesticide and an active ingredient in Roundup, to cancer . The National Institutes of Health (NIH) findings contradict a controversial recent Environmental Prote",
-    "source": "The Guardian Science",
-    "published": "2026-11-27T15:00:13+00:00"
-  },
-  {
-    "id": "ta0a575a3",
-    "origin": "feed",
-    "title": "Is Russia about to send a nuclear weapon into space? - video",
-    "url": "https://www.theguardian.com/science/video/2026/nov/27/is-russia-about-to-send-a-nuclear-weapon-into-space-video",
-    "summary": "Amid reports that Russia might be planning to launch a satellite with a nuclear weapon onboard, Science Editor Ian Sample asks Madeleine Finlay what a nuclear detonation in space would mean for everyone back on Earth. Continue reading...",
-    "source": "The Guardian Science",
-    "published": "2026-11-27T11:05:43+00:00"
-  },
-  {
     "id": "t60103ce1",
     "origin": "feed",
     "title": "Badak jawa bukan perlu pemindahan, tapi penambahan habitat baru",
@@ -1745,15 +1792,6 @@
     "published": "2026-11-27T02:08:43+00:00"
   },
   {
-    "id": "t90539dd8",
-    "origin": "feed",
-    "title": "Deep Imaging Reveals Alpine Fault’s Internal Structure",
-    "url": "https://eos.org/articles/deep-imaging-reveals-alpine-faults-internal-structure",
-    "summary": "Unused fiber-optic cables in New Zealand’s national telecommunications network are being repurposed by scientists to map the country’s most iconic fault in unprecedented detail.",
-    "source": "Eos (AGU)",
-    "published": "2026-11-25T19:00:00+00:00"
-  },
-  {
     "id": "t8d2b6f88",
     "origin": "feed",
     "title": "A cosmically close supernova may spill the stellar explosion’s secrets",
@@ -1764,33 +1802,13 @@
     "text_file": "state/sources/t8d2b6f88.txt"
   },
   {
-    "id": "t2c204d0c",
+    "id": "taed13e3a",
     "origin": "feed",
-    "title": "Australia’s legless geckos evolved like snakes did",
-    "url": "https://www.sciencenews.org/article/legless-geckos-evolved-like-snakes",
-    "summary": "Pygopods — Australia’s limbless geckos — have taken an evolutionary path more like that of snakes than of other legless lizards.",
-    "source": "Science News",
-    "published": "2026-11-25T15:00:00+00:00",
-    "text_file": "state/sources/t2c204d0c.txt"
-  },
-  {
-    "id": "t05b1b424",
-    "origin": "feed",
-    "title": "Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter",
-    "url": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/",
-    "summary": "Scientists are inventing new ways to search for the missing mass of the universe. The post Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter first appeared on Quanta Magazine",
-    "source": "Quanta Magazine",
-    "published": "2026-11-25T14:00:49+00:00",
-    "text_file": "state/sources/t05b1b424.txt"
-  },
-  {
-    "id": "tf1a56755",
-    "origin": "feed",
-    "title": "Degrading Rock Glaciers Place Himalayan Villages’ Water at Risk",
-    "url": "https://eos.org/articles/degrading-rock-glaciers-place-himalayan-villages-water-at-risk",
-    "summary": "A new study finds evidence of permafrost degradation in two inhabited relict rock glaciers in the western Himalayas, raising concerns about the long-term water security of high-mountain communities.",
-    "source": "Eos (AGU)",
-    "published": "2026-11-25T13:25:34+00:00"
+    "title": "Kucing Kuwuk dan Petani Semende, Apa Hubungannya?",
+    "url": "https://mongabay.co.id/2026/12/02/kucing-kuwuk-dan-petani-semende-apa-hubungannya/",
+    "summary": "Kucing kuwuk berpotensi menjadi sahabat petani. Satwa ini memangsa tikus, yang menjadi hama tanaman padi. Perannya sebagai predator alami membuat keberadaannya penting bagi ekosistem persawahan. Di Semende, Sumatera Selatan misalnya, sejumlah petani memahami peran penting itu. “Tidak ada alasan untuk memburunya. Mereka senang makan tikus yang jadi ancaman padi kami,” kata Syarifudin, warga Desa Ca",
+    "source": "Mongabay Indonesia",
+    "published": ""
   },
   {
     "id": "t860678e2",
