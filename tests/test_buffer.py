@@ -65,6 +65,34 @@ class FlowTests(unittest.TestCase):
         with mock.patch.object(B, "gql", gql):
             self.assertEqual(B.instagram_channel(), ("ORG1", "IG1"))
 
+    def two_instagram(self, query, key=None, retries=2):
+        if "organizations" in query:
+            return {"account": {"organizations": [{"id": "ORG1", "name": "o"}]}}
+        return {"channels": [{"id": "POP", "name": "popfessor", "service": "instagram"},
+                             {"id": "AF", "name": "alwaysfact_", "service": "instagram"}]}
+
+    def test_with_two_instagram_channels_the_named_one_is_used_not_the_first(self):
+        with mock.patch.object(B, "gql", self.two_instagram):
+            self.assertEqual(B.instagram_channel(), ("ORG1", "AF"))
+
+    def test_an_explicit_channel_id_wins(self):
+        with mock.patch.object(B, "gql", self.two_instagram), mock.patch.dict(os.environ, {"BUFFER_CHANNEL_ID": "POP"}):
+            self.assertEqual(B.instagram_channel(), ("ORG1", "POP"))
+
+    def test_an_unknown_channel_id_is_refused(self):
+        with mock.patch.object(B, "gql", self.two_instagram), mock.patch.dict(os.environ, {"BUFFER_CHANNEL_ID": "NOPE"}):
+            with self.assertRaisesRegex(RuntimeError, "not a channel"):
+                B.instagram_channel()
+
+    def test_several_unnamed_instagram_channels_are_refused_not_guessed(self):
+        def gql(query, key=None, retries=2):
+            if "organizations" in query:
+                return {"account": {"organizations": [{"id": "O", "name": "o"}]}}
+            return {"channels": [{"id": "A", "name": "one", "service": "instagram"}, {"id": "B", "name": "two", "service": "instagram"}]}
+        with mock.patch.object(B, "gql", gql):
+            with self.assertRaisesRegex(RuntimeError, "BUFFER_CHANNEL_ID"):
+                B.instagram_channel()
+
     def test_create_falls_back_to_a_scheduled_time_when_the_mode_is_refused(self):
         gql, calls = self.fake(mode_error=True)
         with mock.patch.object(B, "gql", gql):
