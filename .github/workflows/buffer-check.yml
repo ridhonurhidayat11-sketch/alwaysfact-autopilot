@@ -28,6 +28,8 @@ jobs:
           python-version: "3.12"
       - name: Is the key there, and is Instagram connected?
         run: python publisher/buffer_backend.py check
+      - name: What does Buffer say about the latest posts? (read only)
+        run: python publisher/buffer_backend.py recent
       - name: Send one post as a draft (optional, never published)
         if: ${{ github.event.inputs.draft_id != '' }}
         env:
