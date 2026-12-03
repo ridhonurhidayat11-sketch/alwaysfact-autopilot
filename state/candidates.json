@@ -1,33 +1,248 @@
 [
   {
-    "id": "t3c04b16a",
+    "id": "tb3258a38",
     "origin": "feed",
-    "title": "Biomolecular condensates balance photosynthesis and drought response in rice",
-    "url": "https://phys.org/news/2026-12-biomolecular-condensates-photosynthesis-drought-response.html",
-    "summary": "Osmotic stress triggers liquid-liquid phase separation (LLPS) of the rice transcription factor OsbZIP13, driving the formation of nuclear condensates that redirect its transcriptional activity from growth-related processes to stress adaptation. A recent study by researchers from the South China Botanical Garden (SCBG) of the Chinese Academy of Sciences (CAS) reveals how this process helps rice bal",
+    "title": "Whole-cell analysis could make metabolic fluorescence imaging faster and more accurate",
+    "url": "https://phys.org/news/2026-12-cell-analysis-metabolic-fluorescence-imaging.html",
+    "summary": "Cells contain naturally fluorescent molecules that can reveal how they produce and use energy. Fluorescence lifetime imaging microscopy (FLIM) can measure changes in metabolic cofactors such as NADH and NADPH without fluorescent labels. But these molecules emit relatively little light compared with conventional fluorescent labels, which can make measurements noisy and inaccurate without long imagi",
     "source": "Phys.org",
-    "published": "2026-12-02T21:40:06+00:00",
+    "published": "2026-12-03T03:40:06+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "t80c2b6ee",
+    "id": "te9c760a9",
     "origin": "feed",
-    "title": "Eye of Africa gives up some of the secrets of its ancient rocks",
-    "url": "https://phys.org/news/2026-12-eye-africa-secrets-ancient.html",
-    "summary": "The Eye of Africa (also known as the Richat Structure) is a huge circular geological formation in the Sahara Desert in northwestern Mauritania, easily visible from space. Exactly when it formed is still unclear, but a new study is filling in some important details about its geological history.",
+    "title": "Q&A: Cities need living soils",
+    "url": "https://phys.org/news/2026-12-qa-cities-soils.html",
+    "summary": "A key part of urban climate adaptation lies beneath our feet: living soils absorb rainwater and support plants that provide shade and cool their surroundings. In this interview, Michael Schloter of the Technical University of Munich (TUM) and Helmholtz Munich and Stefanie Schulz of Helmholtz Munich explain the role microorganisms play and how cities can take targeted action to improve their soils.",
     "source": "Phys.org",
-    "published": "2026-12-02T21:40:03+00:00",
+    "published": "2026-12-03T03:20:02+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "tef0c37fe",
+    "id": "t92934838",
     "origin": "feed",
-    "title": "Generative AI can predict how millions of cells are arranged within tissue",
-    "url": "https://phys.org/news/2026-12-generative-ai-millions-cells-tissue.html",
-    "summary": "Our bodies contain tens of trillions of cells, and understanding where these cells are located, as well as what they do, is essential to understanding how our bodies function and how diseases develop.",
+    "title": "Sumatra floods, one year on: Women carry the weight of an unfinished recovery",
+    "url": "https://theconversation.com/sumatra-floods-one-year-on-women-carry-the-weight-of-an-unfinished-recovery-297843",
+    "summary": "One year after Sumatra’s floods, roads are back, but homes and livelihoods remain in ruins — leaving women to carry a burden that should be shared by all.",
+    "source": "The Conversation Indonesia",
+    "published": "2026-12-03T03:09:49+00:00",
+    "text_file": "state/sources/t92934838.txt"
+  },
+  {
+    "id": "tf8ee317a",
+    "origin": "feed",
+    "title": "Copper and oxygen damage a protein that normally keeps amyloid linked to Alzheimer's from clumping",
+    "url": "https://phys.org/news/2026-12-copper-oxygen-protein-amyloid-linked.html",
+    "summary": "Copper, an essential metal ion in the human body, can trigger chemical reactions that alter protein structure and function. A collaborative research team led by KAIST has uncovered how reactions involving copper and oxygen (O₂) cause a protein to undergo chemical modifications, aggregate and lose its biological function. The findings provide new insights into the molecular mechanisms underlying me",
     "source": "Phys.org",
-    "published": "2026-12-02T21:30:04+00:00",
+    "published": "2026-12-03T03:00:01+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "te31527bb",
+    "origin": "feed",
+    "title": "How you say it matters: New study evaluates messages promoting seaweed-fed beef",
+    "url": "https://phys.org/news/2026-12-messages-seaweed-fed-beef.html",
+    "summary": "Adding a small amount of seaweed to cattle feed can help reduce methane emissions, animal scientists say. A University of Florida Institute of Food and Agricultural Sciences (UF/IFAS) study now shows shoppers may pay more for beef raised this way if the environmental benefits are explained clearly.",
+    "source": "Phys.org",
+    "published": "2026-12-03T02:40:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t76a97f5a",
+    "origin": "feed",
+    "title": "Satellite measures floodwater heights in Australian wetlands to within ten centimeters",
+    "url": "https://phys.org/news/2026-12-satellite-floodwater-heights-australian-wetlands.html",
+    "summary": "Researchers from The Australian National University (ANU) have used new satellite technology to measure water levels in Australia's rivers and wetlands with an accuracy of better than 10 centimeters (4 inches), providing unprecedented insight into how water moves through the country's remote waterways.",
+    "source": "Phys.org",
+    "published": "2026-12-03T02:20:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tf1496002",
+    "origin": "feed",
+    "title": "Work-life balance: masihkah relevan dengan pekerja modern?",
+    "url": "https://theconversation.com/work-life-balance-masihkah-relevan-dengan-pekerja-modern-297538",
+    "summary": "Pekerjaan dan kehidupan pribadi selalu dipandang sebagai hal yang harus seimbang, maka banyak pekerja yang menyuarakan Work Life Balance. Bagaimana jika dilihat dari kacamata agama?",
+    "source": "The Conversation Indonesia",
+    "published": "2026-12-03T02:06:58+00:00",
+    "text_file": "state/sources/tf1496002.txt"
+  },
+  {
+    "id": "t1a98d2c9",
+    "origin": "feed",
+    "title": "Plant virologist's work leads to virus-resistant rice",
+    "url": "https://phys.org/news/2026-12-virologist-virus-resistant-rice.html",
+    "summary": "Collaboration between scientists in Kenya and at Washington State University could help breed rice that better resists the staple crop's most common virus in Africa.",
+    "source": "Phys.org",
+    "published": "2026-12-03T02:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "ta5ce1ab0",
+    "origin": "feed",
+    "title": "Vanishing sea ice threatens Southern Ocean isopod species diversity",
+    "url": "https://phys.org/news/2026-12-sea-ice-threatens-southern-ocean.html",
+    "summary": "An international team led by Senckenberg researchers Dr. Angelika Brandt and Dr. Davide Di Franco has investigated how the decline in Antarctic sea ice could affect the extraordinary diversity of rare deep-sea isopods. Their study, published in the journal Biology Letters, shows that the reduction in sea-ice cover due to ongoing climate change could pose a significantly greater threat to these sea",
+    "source": "Phys.org",
+    "published": "2026-12-03T01:40:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t292ed2d0",
+    "origin": "feed",
+    "title": "Hundreds of black holes are revealing secrets of the universe",
+    "url": "https://phys.org/news/2026-12-hundreds-black-holes-revealing-secrets.html",
+    "summary": "Gravitational waves are ripples in spacetime, created by massive accelerating objects. They are particularly powerful when extremely dense objects, like black holes, orbit one another and collide. These waves were long deemed undetectable. They were even dismissed as mathematical coordinate artifacts and thought to be too weak to measure.",
+    "source": "Phys.org",
+    "published": "2026-12-03T01:20:01+00:00"
+  },
+  {
+    "id": "t3b170020",
+    "origin": "feed",
+    "title": "Di tengah pemulihan pascabencana yang tersendat, ratusan kopdes dibangun di Aceh – 'Kalau untuk masyarakat, lebih baik jembatan dulu yang dibuat'",
+    "url": "https://www.bbc.com/indonesia/articles/c61k90g7wd1lo?at_medium=RSS&at_campaign=rss",
+    "summary": "Realita yang dialami masyarakat Aceh pascabencana dipenuhi kerikil. Setahun usai banjir, tidak sedikit dari mereka yang masih berhadapan dengan kemiskinan, keterbatasan, serta kesusahan dalam menata ulang kehidupannya. Sejauh mana negara meresponsnya?",
+    "source": "BBC Indonesia",
+    "published": "2026-12-03T01:19:49+00:00",
+    "text_file": "state/sources/t3b170020.txt"
+  },
+  {
+    "id": "t757c9869",
+    "origin": "feed",
+    "title": "Nanoscale simulations could help engineers develop stronger materials for body armor and smartphones",
+    "url": "https://phys.org/news/2026-12-nanoscale-simulations-stronger-materials-body.html",
+    "summary": "A smartphone screen that doesn't shatter after being dropped. Body armor that protects the wearer against bullets. A satellite that doesn't get damaged when a micrometeorite slams into it. Manufacturers are constantly improving materials that protect against impacts.",
+    "source": "Phys.org",
+    "published": "2026-12-03T01:00:08+00:00"
+  },
+  {
+    "id": "t6ae25766",
+    "origin": "feed",
+    "title": "Autoclave sterilization increases pitting susceptibility in stainless steel",
+    "url": "https://phys.org/news/2026-12-autoclave-sterilization-pitting-susceptibility-stainless.html",
+    "summary": "Autoclave sterilization reduces the pitting corrosion resistance of Type 304 stainless steel, used in medical instruments, researchers at the Institute of Science Tokyo in Japan report. The sterilization lowers the pitting potential by approximately 200 mV while enriching the passive oxide film with chromium. Electrochemical pretreatment to remove sulfur from sulfur-containing inclusions improved ",
+    "source": "Phys.org",
+    "published": "2026-12-03T01:00:06+00:00"
+  },
+  {
+    "id": "t81ca6715",
+    "origin": "feed",
+    "title": "UV LIDAR for continuous wind and temperature measurements in the middle atmosphere",
+    "url": "https://phys.org/news/2026-12-uv-lidar-temperature-middle-atmosphere.html",
+    "summary": "Weather forecasts and climate simulations place different demands on measurement data. Weather models need current data to capture the state of the atmosphere as accurately as possible. Climate models, by contrast, require long-term measurements from widely distributed locations to map large-scale correlations. In both cases, it is essential to monitor not only the lowest five to ten kilometers, b",
+    "source": "Phys.org",
+    "published": "2026-12-03T00:40:09+00:00"
+  },
+  {
+    "id": "te1315cb0",
+    "origin": "feed",
+    "title": "First 4D electron microscopy videos show nanoparticles changing shape in liquid",
+    "url": "https://phys.org/news/2026-12-4d-electron-microscopy-videos-nanoparticles.html",
+    "summary": "A nanoparticle changing shape in liquid can be hard to understand from a flat image. Researchers have developed an automated imaging method that captures its structure in three dimensions and tracks how it changes over time. This work marks the first demonstration of 4D electron microscopy \"nanovideos\" of particles in liquid, enabling researchers to watch 3D shapes, dynamics and evolution over tim",
+    "source": "Phys.org",
+    "published": "2026-12-03T00:40:06+00:00"
+  },
+  {
+    "id": "tcd09e6ee",
+    "origin": "feed",
+    "title": "Meet the people working to save NI's coastline from climate change",
+    "url": "https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss",
+    "summary": "The €9.6m CMAP project aims to protect Northern Ireland's coasts as sea levels rise due to climate change.",
+    "source": "BBC Science",
+    "published": "2026-12-03T00:01:49+00:00",
+    "text_file": "state/sources/tcd09e6ee.txt"
+  },
+  {
+    "id": "tea62927d",
+    "origin": "feed",
+    "title": "Wegovy will be available on the NHS for severe liver disease next year",
+    "url": "https://www.newscientist.com/article/2602080-wegovy-will-be-available-on-the-nhs-for-severe-liver-disease-next-year/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "summary": "The GLP-1 drug Wegovy (semaglutide) will be available on the UK's National Health Service in 2027 for a severe form of fatty liver disease",
+    "source": "New Scientist",
+    "published": "2026-12-03T00:01:00+00:00",
+    "text_file": "state/sources/tea62927d.txt"
+  },
+  {
+    "id": "t8e508da2",
+    "origin": "feed",
+    "title": "Digugat ke MK, masih pantaskah Gibran terima uang pensiun dan tunjangan seumur hidup?",
+    "url": "https://www.bbc.com/indonesia/articles/cqrlg92g4xkxo?at_medium=RSS&at_campaign=rss",
+    "summary": "Uji materi tentang hak pensiun diharapkan bisa mengatur lebih rinci tentang kondisi presiden dan wakil presiden yang mundur di tengah jalan, dan terbelit kasus tertentu.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-02T23:51:13+00:00",
+    "text_file": "state/sources/t8e508da2.txt"
+  },
+  {
+    "id": "tf4adecd0",
+    "origin": "feed",
+    "title": "Antarctic krill fishery receives sustainability certification despite concerns",
+    "url": "https://news.mongabay.com/short-article/2026/12/antarctic-krill-fishery-receives-sustainability-certification-despite-concerns/",
+    "summary": "The Marine Stewardship Council (MSC) renewed its certification of the Antarctic krill fishery, despite objections from conservation groups that say the decision overlooks increasing fishing pressure in the Southern Ocean and consequences for Antarctic wildlife and ecosystems. The decision comes amid record-high level Antarctic krill (Euphausia superba) fishing. In August 2026, the krill fishery cl",
+    "source": "Mongabay",
+    "published": "2026-12-02T23:34:29+00:00",
+    "text_file": "state/sources/tf4adecd0.txt"
+  },
+  {
+    "id": "t2dca545d",
+    "origin": "feed",
+    "title": "In Kashmir, better weather monitoring could help mitigate cloudburst damage",
+    "url": "https://news.mongabay.com/2026/12/in-kashmir-better-weather-monitoring-could-help-mitigate-cloudburst-damage/",
+    "summary": "There was only a little rainfall in Raiyar village one day in early August, but then residents suddenly heard a loud sound. Within minutes, a violent torrent of water swept toward the settlement, inundating roads and flooding homes. “We had only a little rainfall that day,” said 32-year-old Waseem Sajad Sheikh, a resident of Raiyar […]",
+    "source": "Mongabay",
+    "published": "2026-12-02T23:32:41+00:00",
+    "text_file": "state/sources/t2dca545d.txt"
+  },
+  {
+    "id": "tcda4bb32",
+    "origin": "feed",
+    "title": "What video is real and what's fake from California storm?",
+    "url": "https://www.bbc.co.uk/news/videos/cr20v89ey01lo?at_medium=RSS&at_campaign=rss",
+    "summary": "As footage of the flooding in southern California spread online, misleading videos have also been shared.",
+    "source": "BBC Science",
+    "published": "2026-12-02T23:24:12+00:00",
+    "text_file": "state/sources/tcda4bb32.txt"
+  },
+  {
+    "id": "t4d820818",
+    "origin": "feed",
+    "title": "What footage is real and what's fake from the California floods?",
+    "url": "https://www.bbc.co.uk/news/videos/c63rg757lgpxo?at_medium=RSS&at_campaign=rss",
+    "summary": "AI-generated footage has been circulating online as parts of California experience heavy rain and flooding.",
+    "source": "BBC Science",
+    "published": "2026-12-02T23:02:26+00:00",
+    "text_file": "state/sources/t4d820818.txt"
+  },
+  {
+    "id": "t0372b715",
+    "origin": "feed",
+    "title": "Americas’ largest monkey faces sharp decline in the Brazilian mountains",
+    "url": "https://news.mongabay.com/2026/12/americas-largest-monkey-faces-sharp-decline-in-the-brazilian-mountains/",
+    "summary": "SÃO FRANCISCO XAVIER, São Paulo — Suddenly, the group of ecotourists and guides heard a rustling high in the canopy, as if a gale were blowing in. Yet the day was calm. Moments later, peering into the branches, they finally made out the figures moving above them. Leaping through the canopy, seemingly unbothered by the […]",
+    "source": "Mongabay",
+    "published": "2026-12-02T22:18:25+00:00",
+    "text_file": "state/sources/t0372b715.txt"
+  },
+  {
+    "id": "t1f6c4a51",
+    "origin": "feed",
+    "title": "‘Crazy’ November record heat was so far above normal, it hit levels not expected until the 2030s",
+    "url": "https://news.mongabay.com/short-article/2026/12/crazy-november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-the-2030s/",
+    "summary": "WASHINGTON (AP) — Earth’s average temperature in November has surged to unprecedented record-breaking levels that scientists call horrifying and crazy. It reached a level that climate computer models didn’t think would happen for another eight years. The European climate service Copernicus reports that the world averaged over two degrees Celsius above pre-industrial levels. This surpasses […]",
+    "source": "Mongabay",
+    "published": "2026-12-02T22:06:39+00:00",
+    "text_file": "state/sources/t1f6c4a51.txt"
+  },
+  {
+    "id": "tca12468f",
+    "origin": "feed",
+    "title": "El Niño threatens the Galápagos with flooding and coral die-off",
+    "url": "https://news.mongabay.com/short-article/2026/12/el-nino-threatens-the-galapagos-with-flooding-and-coral-die-off/",
+    "summary": "This year’s El Niño climate phenomenon has brought damages to the Galápagos archipelago, in Ecuador. Heavy rains on Nov. 21 caused new flooding and sinkholes on Santa Cruz Island, affecting homes, roads and public and private buildings. By late October, one person had already died on the island after a previous flood. Many families were […]",
+    "source": "Mongabay",
+    "published": "2026-12-02T21:48:14+00:00",
+    "text_file": "state/sources/tca12468f.txt"
   },
   {
     "id": "t9dcd860e",
@@ -50,26 +265,6 @@
     "text_file": "state/sources/tfafbe358.txt"
   },
   {
-    "id": "tc25e02a0",
-    "origin": "feed",
-    "title": "Cichlid species switches from preferring relatives to avoiding them after four generations of inbreeding",
-    "url": "https://phys.org/news/2026-12-cichlid-species-generations-inbreeding.html",
-    "summary": "Striped kribensis prefer to mate with relatives—but not always. Reproducing with close relatives can save a great deal of energy that would otherwise go toward selecting a partner and avoiding conflicts. However, mating with close blood relatives can also increase the risk of recessive genetic disorders developing, as has been demonstrated, for instance, in marriages between close relatives within",
-    "source": "Phys.org",
-    "published": "2026-12-02T21:20:08+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t41b5a07f",
-    "origin": "feed",
-    "title": "Gut microbes shape insect life—diet and gut bacteria vary with season, site and species",
-    "url": "https://phys.org/news/2026-12-gut-microbes-insect-life-diet.html",
-    "summary": "A new study has found that the diet and gut bacteria of a dragonfly species and a damselfly species varied with site, season and species, indicating that the insect gut microbiota is highly sensitive to environmental changes. Understanding the relationship between insects and their gut microbiota can have direct implications for insect conservation and ecosystem management.",
-    "source": "Phys.org",
-    "published": "2026-12-02T21:20:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
     "id": "t89c8ba29",
     "origin": "feed",
     "title": "To reduce illegal fishing, get small scale fishers on board (commentary)",
@@ -80,71 +275,24 @@
     "text_file": "state/sources/t89c8ba29.txt"
   },
   {
-    "id": "tf733e1aa",
+    "id": "t9c74b78a",
     "origin": "feed",
-    "title": "Donation requests in nonnative language spur more giving",
-    "url": "https://phys.org/news/2026-12-donation-nonnative-language-spur.html",
-    "summary": "For nonnative speakers, language can be a barrier, but it can also open up certain things—including one's checkbook.",
-    "source": "Phys.org",
-    "published": "2026-12-02T21:00:06+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "tcaabb9c1",
-    "origin": "feed",
-    "title": "RNA droplets—linked to brain disorders—age from the inside out",
-    "url": "https://phys.org/news/2026-12-rna-droplets-linked-brain-disorders.html",
-    "summary": "RNA droplets can harden as they age, potentially disrupting cellular function and contributing to neurodegenerative disorders like Huntington's disease. It turns out that this hardening begins on the inside of the droplet, according to a new University at Buffalo–led study that used computer simulations to model the aging of liquid-like condensates made of repeating RNA sequences.",
-    "source": "Phys.org",
-    "published": "2026-12-02T21:00:04+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t3825fc0c",
-    "origin": "feed",
-    "title": "Apple TV's 'Fraggle Rock: A Christmas Gift' has the Fraggles exploring NASA's Kennedy Space Center (video)",
-    "url": "https://www.space.com/entertainment/space-movies-shows/apple-tvs-fraggle-rock-a-christmas-gift-has-the-fraggles-exploring-nasas-kennedy-space-center-video",
+    "title": "Apple TV's 'Fraggle Rock: A Holiday Gift' has the Fraggles exploring NASA's Kennedy Space Center (video)",
+    "url": "https://www.space.com/entertainment/space-movies-shows/apple-tvs-fraggle-rock-a-holiday-gift-has-the-fraggles-exploring-nasas-kennedy-space-center-video",
     "summary": "'I am enjoying my travels in outer space, dazzling new friends with my natural charisma'",
     "source": "Space.com",
     "published": "2026-12-02T21:00:00+00:00",
-    "text_file": "state/sources/t3825fc0c.txt"
+    "text_file": "state/sources/t9c74b78a.txt"
   },
   {
     "id": "t27c721cd",
     "origin": "feed",
     "title": "The NSA wants everyone handling vital data to get ready for a postquantum encryption world",
     "url": "https://www.scientificamerican.com/article/the-nsa-wants-everyone-handling-vital-data-to-get-ready-for-a-postquantum-encryption-world/",
-    "summary": "While the agency didn’t cite a specific incident, the new advisory comes just days after Anthropic claimed it found an algorithm that could threaten even the most powerful cybersecurity",
+    "summary": "While the agency doesn’t cite a specific incident in a new advisory, the statement comes just days after Anthropic claimed it found an algorithm that could threaten even the most powerful cybersecurity",
     "source": "Scientific American",
     "published": "2026-12-02T21:00:00+00:00",
     "text_file": "state/sources/t27c721cd.txt"
-  },
-  {
-    "id": "t079dabc7",
-    "origin": "feed",
-    "title": "People describe smells in strikingly similar ways regardless of language",
-    "url": "https://phys.org/news/2026-12-people-similar-ways-language.html",
-    "summary": "Swedish researchers show that the world's languages share a common structure in the way we talk about smells. Regardless of our native language, we use words that clearly distinguish between pleasant and unpleasant smells, and between things that are edible and those that are not.",
-    "source": "Phys.org",
-    "published": "2026-12-02T20:50:01+00:00"
-  },
-  {
-    "id": "t588b40f8",
-    "origin": "feed",
-    "title": "Separating organic waste is mainly a question of habit",
-    "url": "https://phys.org/news/2026-12-habit.html",
-    "summary": "Over 40% of what Bonn residents put in their general waste is actually organic material, a valuable resource that can actually be used to make compost and biogas. How can people be prompted to separate their waste more consistently? To help answer this question, researchers from the University of Bonn ran a study involving households in the city and its surrounding Rhein-Sieg-Kreis. They found tha",
-    "source": "Phys.org",
-    "published": "2026-12-02T20:40:04+00:00"
-  },
-  {
-    "id": "t3ff2c09b",
-    "origin": "feed",
-    "title": "What makes human skin 'human': An epigenetic brake may explain species differences",
-    "url": "https://phys.org/news/2026-12-human-skin-epigenetic-species-differences.html",
-    "summary": "Researchers at the University of California San Diego School of Medicine have found a molecular \"brake\" that sets limits on skin growth and keeps inflammation in check. The protein, called KDM1A/LSD1, is an epigenetic regulator, a type of protein that controls how genes are activated without changing the underlying DNA sequence.",
-    "source": "Phys.org",
-    "published": "2026-12-02T20:40:01+00:00"
   },
   {
     "id": "t7edaaf00",
@@ -165,24 +313,6 @@
     "source": "NASA",
     "published": "2026-12-02T20:22:56+00:00",
     "text_file": "state/sources/ta01c0f71.txt"
-  },
-  {
-    "id": "t48f798af",
-    "origin": "feed",
-    "title": "Losing atoms could help catalysts last longer, scientists find",
-    "url": "https://phys.org/news/2026-12-atoms-catalysts-longer-scientists.html",
-    "summary": "Catalysts usually become less effective when they lose metal atoms. However, an international research team has discovered an unusual exception: In a specially designed molecular structure, the initial loss of cobalt atoms can help the remaining catalyst resist further degradation. The finding offers a promising strategy for developing longer-lasting catalytic materials for cleaner industrial proc",
-    "source": "Phys.org",
-    "published": "2026-12-02T20:20:04+00:00"
-  },
-  {
-    "id": "tb77f7d68",
-    "origin": "feed",
-    "title": "History of sustainability research analyzed and defined in new study",
-    "url": "https://phys.org/news/2026-12-history-sustainability.html",
-    "summary": "The term \"sustainability\" generally refers to finding ways to avoid harming the longevity of the planet while still facilitating consumption that humans require. Businesses are often judged on such practices—even though there is still no clear consensus on what constitutes sustainability.",
-    "source": "Phys.org",
-    "published": "2026-12-02T20:20:01+00:00"
   },
   {
     "id": "t3d274e3c",
@@ -301,8 +431,7 @@
     "url": "https://www.newscientist.com/article/2601233-this-weeks-new-questions-374/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "How might an extraterrestrial intelligence alert other sentient beings of their existence? And why do most dogs become distressed when they hear fireworks but not in other equally noisy environments?",
     "source": "New Scientist",
-    "published": "2026-12-02T18:00:00+00:00",
-    "text_file": "state/sources/t2c26122c.txt"
+    "published": "2026-12-02T18:00:00+00:00"
   },
   {
     "id": "t89bfbfab",
@@ -318,15 +447,6 @@
     "origin": "feed",
     "title": "What is the world actually like, if what we see is just our brain’s interpretations? part 4",
     "url": "https://www.newscientist.com/article/2601231-what-is-the-world-actually-like-if-what-we-see-is-just-our-brains-interpretations-part-4/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "This question was posed as part of New Scientist’s Last Word series, in which readers give scientific answers to each other’s questions. Here’s what our readers had to say",
-    "source": "New Scientist",
-    "published": "2026-12-02T18:00:00+00:00"
-  },
-  {
-    "id": "tb1cc82f3",
-    "origin": "feed",
-    "title": "Is the order of mathematical operations, given the acronym BODMAS, universal or does it break down in the quantum world?",
-    "url": "https://www.newscientist.com/article/2601230-is-the-order-of-mathematical-operations-given-the-acronym-bodmas-universal-or-does-it-break-down-in-the-quantum-world/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "This question was posed as part of New Scientist’s Last Word series, in which readers give scientific answers to each other’s questions. Here’s what our readers had to say",
     "source": "New Scientist",
     "published": "2026-12-02T18:00:00+00:00"
@@ -478,8 +598,7 @@
     "url": "https://news.mongabay.com/2026/12/in-colombias-guaviare-ecotourism-offers-a-new-path-beyond-coca-and-conflict/",
     "summary": "LA LINDOSA, Guaviare — As Yaneth Caicedo leads tourists through the lush forest on Cerro Azul, a sandstone tepuy in southern Colombia, brown capuchin monkeys (Cebus apella) leap through the trees and turquoise tanager birds (Tangara mexicana) call overhead. She stops along the trail to reveal ochre-tinged paintings of animals, people and handprints across large […]",
     "source": "Mongabay",
-    "published": "2026-12-02T14:41:24+00:00",
-    "text_file": "state/sources/tdc3aaad4.txt"
+    "published": "2026-12-02T14:41:24+00:00"
   },
   {
     "id": "t32c6a196",
@@ -578,8 +697,7 @@
     "url": "https://news.mongabay.com/2026/12/in-guinea-bissau-saving-rice-fields-helps-sustain-vital-habitat-for-migratory-birds/",
     "summary": "Every September, thousands of migratory birds begin arriving in Guinea-Bissau’s Mansôa River Valley. Among these are black-tailed godwits (Limosa limosa ssp. limosa), sociable, long-legged waders who make the long journey from breeding grounds in the Netherlands and elsewhere in Europe, down Europe’s west coast, across the Mediterranean, and over stretches of the western Sahara. This […]",
     "source": "Mongabay",
-    "published": "2026-12-02T12:33:07+00:00",
-    "text_file": "state/sources/tdd1d792d.txt"
+    "published": "2026-12-02T12:33:07+00:00"
   },
   {
     "id": "t5eb5fa27",
@@ -598,8 +716,7 @@
     "url": "https://news.mongabay.com/short-article/2026/12/bajau-return-to-traditional-freediving/",
     "summary": "The sea is at the heart of life for the Bajau people, who have developed remarkable freediving skills to make a living from the ocean. However a recent shift toward using air compressors to dive for longer and catch more fish has had serious consequences for many. Now a ban on compressor diving and support […]",
     "source": "Mongabay",
-    "published": "2026-12-02T11:54:16+00:00",
-    "text_file": "state/sources/t4c47aacb.txt"
+    "published": "2026-12-02T11:54:16+00:00"
   },
   {
     "id": "tffffec54",
@@ -608,8 +725,7 @@
     "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
     "summary": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
     "source": "BBC Science",
-    "published": "2026-12-02T11:31:35+00:00",
-    "text_file": "state/sources/tffffec54.txt"
+    "published": "2026-12-02T11:31:35+00:00"
   },
   {
     "id": "t3888d836",
@@ -707,8 +823,7 @@
     "url": "https://news.mongabay.com/short-article/2026/12/jamaica-celebrates-milestone-in-effort-to-bring-its-native-iguana-back-from-extinction/",
     "summary": "Once thought to be extinct, more than 1,000 Jamaican rock iguanas have been reintroduced to their native island habitat under a conservation program that has spanned more than a decade. On Nov. 14, conservationists released 33 Jamaican rock iguanas into Jamaica’s Hellshire Hills in the island’s south, taking the total number of released individuals past […]",
     "source": "Mongabay",
-    "published": "2026-12-02T10:15:17+00:00",
-    "text_file": "state/sources/t18a67370.txt"
+    "published": "2026-12-02T10:15:17+00:00"
   },
   {
     "id": "t1232fa7a",
@@ -726,8 +841,7 @@
     "url": "https://news.mongabay.com/short-article/2026/12/on-indias-islands-in-the-stream-farmers-and-elephants-try-to-get-along/",
     "summary": "In the Indian state of West Bengal, the shifting sandbars of the Teesta River attract both migrant farmers and wild elephants, bringing them into close proximity — and sometimes conflict. The sandbars are raised riverbed patches, known locally as char, formed by sediment deposits washed down from the Himalayas. They’re often transient, eroding or sinking […]",
     "source": "Mongabay",
-    "published": "2026-12-02T09:13:38+00:00",
-    "text_file": "state/sources/t2f3b6200.txt"
+    "published": "2026-12-02T09:13:38+00:00"
   },
   {
     "id": "t86a6edf8",
@@ -776,17 +890,7 @@
     "url": "https://www.bbc.co.uk/news/articles/cw4gn5z58e3ro?at_medium=RSS&at_campaign=rss",
     "summary": "The National Trust is restoring a stretch of the River Cole at the Buscot and Coleshill Estate.",
     "source": "BBC Science",
-    "published": "2026-12-02T08:29:02+00:00",
-    "text_file": "state/sources/t9155c383.txt"
-  },
-  {
-    "id": "t7f2a438b",
-    "origin": "feed",
-    "title": "Finding sharks unknown to science but familiar to fishers",
-    "url": "https://news.mongabay.com/short-article/2026/12/finding-sharks-unknown-to-science-but-familiar-to-fishers/",
-    "summary": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. A fisherman in Sri Lanka once promised David Ebert that if he came back the next morning, he would have a particular shark waiting for him. Ebert, a Californian marine biologist, had shown the fisherman a photograph of […]",
-    "source": "Mongabay",
-    "published": "2026-12-02T08:24:38+00:00"
+    "published": "2026-12-02T08:29:02+00:00"
   },
   {
     "id": "t6216e69a",
@@ -848,15 +952,6 @@
     "text_file": "state/sources/t175ece8c.txt"
   },
   {
-    "id": "t0ed82950",
-    "origin": "feed",
-    "title": "Authorities seize 677 wild animals at airport in Peru. Two Chinese nationals arrested",
-    "url": "https://news.mongabay.com/short-article/2026/12/authorities-seize-677-wild-animals-at-airport-in-peru-two-chinese-nationals-arrested/",
-    "summary": "On Nov. 27, Peruvian authorities announced the seizure of 677 live wild animals — including tarantulas, centipedes, scorpions and lizards — hidden inside two suitcases at Lima’s Jorge Chávez International Airport. The animals were wrapped in damp paper towels and packed in ziplock bags and plastic containers. The shipments were en route to China, and […]",
-    "source": "Mongabay",
-    "published": "2026-12-02T04:49:42+00:00"
-  },
-  {
     "id": "t5f5d7913",
     "origin": "feed",
     "title": "NASA captures a restless Russian volcano rising above a sea of clouds",
@@ -897,24 +992,13 @@
     "text_file": "state/sources/t2a902f6b.txt"
   },
   {
-    "id": "t10c4889f",
-    "origin": "feed",
-    "title": "England's waste mountains are growing. Why are they so hard to stop?",
-    "url": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
-    "summary": "Why is fly-tipping so widespread - and will the government’s pledges to tackle it make any difference?",
-    "source": "BBC Science",
-    "published": "2026-12-02T01:19:35+00:00",
-    "text_file": "state/sources/t10c4889f.txt"
-  },
-  {
     "id": "t0b994944",
     "origin": "feed",
     "title": "Prabowo klaim keracunan MBG berkurang setelah ganti kapolri dan penyadapan terbongkar – Apa fakta sejauh ini?",
     "url": "https://www.bbc.com/indonesia/articles/c9772z17zxxno?at_medium=RSS&at_campaign=rss",
     "summary": "Presiden Prabowo Subianto mengklaim kasus keracunan MBG sangat berkurang sejak dirinya menunjuk Jenderal Suyudi Ario Seto sebagai kapolri baru. Tetapi, data menunjukkan lebih dari 2.000 orang terdampak keracunan MBG pada Oktober-November 2026—periode setelah Suyudi Ario Seto menjabat kapolri.",
     "source": "BBC Indonesia",
-    "published": "2026-12-02T00:15:47+00:00",
-    "text_file": "state/sources/t0b994944.txt"
+    "published": "2026-12-02T00:15:47+00:00"
   },
   {
     "id": "tfb7fe352",
@@ -1061,15 +1145,6 @@
     "published": "2026-12-01T22:00:00+00:00"
   },
   {
-    "id": "tef5067ce",
-    "origin": "feed",
-    "title": "Broken corridors, shrinking forests leave India’s elephants under pressure",
-    "url": "https://news.mongabay.com/2026/12/broken-corridors-shrinking-forests-leave-indias-elephants-under-pressure/",
-    "summary": "DEHRADUN, Uttarakhand, India — One monsoon evening in northeast India, as dusk fell over rice fields near a village, a group of around 90 elephants gathered just below a railway track, readying to cross. Elephants know these tracks represent danger. The herd milled around, hesitant. To their right, the rumble of the approaching Rajdhani Express […]",
-    "source": "Mongabay",
-    "published": "2026-12-01T21:44:05+00:00"
-  },
-  {
     "id": "tdecd693a",
     "origin": "feed",
     "title": "3,600-year-old skeleton with arrowhead lodged in ribs is a 'highly remarkable and rare' Bronze Age burial, archaeologists say",
@@ -1095,15 +1170,6 @@
     "summary": "NVIDIA just unveiled a new orbital-compute platform, which will be integrated into SpaceX's Starmind satellites and, potentially, other AI spacecraft as well.",
     "source": "Space.com",
     "published": "2026-12-01T21:00:00+00:00"
-  },
-  {
-    "id": "t12af99f0",
-    "origin": "feed",
-    "title": "Watch: Storm brings torrential rain and flash flooding to southern California",
-    "url": "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo?at_medium=RSS&at_campaign=rss",
-    "summary": "The US National Weather Service says some areas could get a month's worth of rain in just 24 hours.",
-    "source": "BBC Science",
-    "published": "2026-12-01T20:00:58+00:00"
   },
   {
     "id": "tbf2ab806",
@@ -1145,15 +1211,6 @@
     "text_file": "state/sources/t2e51b84b.txt"
   },
   {
-    "id": "t02ab372e",
-    "origin": "feed",
-    "title": "Peak El Niño is coming. Is Australia doing enough to protect the Great Barrier Reef?",
-    "url": "https://news.mongabay.com/podcast/2026/12/peak-el-nino-is-coming-is-australia-doing-enough-to-protect-the-great-barrier-reef/",
-    "summary": "Starting in 2024, the Australian federal government engaged in extensive lobbying of UNESCO to keep the Great Barrier Reef, a UNESCO World Heritage site, off the body’s “in danger” list. The current environment minister, Murray Watt, visited Paris in July 2025 to speak with UNESCO’s World Heritage Committee. Those lobbying efforts were successful. The government […]",
-    "source": "Mongabay",
-    "published": "2026-12-01T18:58:24+00:00"
-  },
-  {
     "id": "td68a3124",
     "origin": "feed",
     "title": "Alexander the Great's tomb complex has been found in Alexandria, archaeologist claims",
@@ -1170,15 +1227,6 @@
     "summary": "In a study of 535 women, the medication reduced participants’ days with migraine compared with a placebo",
     "source": "Scientific American",
     "published": "2026-12-01T17:45:00+00:00"
-  },
-  {
-    "id": "t4758fc02",
-    "origin": "feed",
-    "title": "In coastal Cameroon, women depend on smoked fish, mangroves and conservation",
-    "url": "https://news.mongabay.com/2026/12/in-coastal-cameroon-women-depend-on-smoked-fish-mangroves-and-conservation/",
-    "summary": "LONDJI, Cameroon — At 43, Bibiche makes a living smoking fish on Cameroon’s coast. The work means long nights beside a fire, rising costs and days when there is barely enough fish to process. She also knows that the mangroves around her village of Londji matter to the fishing that sustains her family. As mangroves […]",
-    "source": "Mongabay",
-    "published": "2026-12-01T17:42:45+00:00"
   },
   {
     "id": "t5df48523",
@@ -1235,15 +1283,6 @@
     "source": "Eos (AGU)",
     "published": "2026-12-01T15:53:19+00:00",
     "text_file": "state/sources/tf4d7fd94.txt"
-  },
-  {
-    "id": "t22ba47ae",
-    "origin": "feed",
-    "title": "I was rescued by boat but heavy rain ruined my car",
-    "url": "https://www.bbc.co.uk/news/videos/cm1j69r7l102o?at_medium=RSS&at_campaign=rss",
-    "summary": "Ryan Nimmo was one of nearly 200 people who had to be rescued on Monday afternoon when water levels rose to about 6ft (1.8m) at Queen's Drive Retail Park in Kilmarnock.",
-    "source": "BBC Science",
-    "published": "2026-12-01T15:28:54+00:00"
   },
   {
     "id": "t8ef987fa",
@@ -1321,24 +1360,6 @@
     "published": "2026-12-01T12:42:15+00:00"
   },
   {
-    "id": "t816a7bdc",
-    "origin": "feed",
-    "title": "Shoppers and staff rescued from flooded retail park",
-    "url": "https://www.bbc.co.uk/news/videos/c6rrgk550yn2o?at_medium=RSS&at_campaign=rss",
-    "summary": "Shoppers had to be rescued from Queens Drive Retail Park in Kilmarnock after severe flooding.",
-    "source": "BBC Science",
-    "published": "2026-12-01T12:08:11+00:00"
-  },
-  {
-    "id": "t9bb08a4a",
-    "origin": "feed",
-    "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
-    "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
-    "summary": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
-    "source": "BBC Science",
-    "published": "2026-12-01T11:19:10+00:00"
-  },
-  {
     "id": "t9ddfd97b",
     "origin": "feed",
     "title": "Extraordinary missions in science",
@@ -1354,8 +1375,7 @@
     "url": "https://www.bbc.com/indonesia/articles/cqp9d7dk83r5o?at_medium=RSS&at_campaign=rss",
     "summary": "Pemimpin Korea Utara Kim Jong Un telah tiba di Beijing atas undangan Presiden China Xi Jinping untuk melakukan kunjungan kenegaraan pertamanya ke China.",
     "source": "BBC Indonesia",
-    "published": "2026-12-01T09:30:55+00:00",
-    "text_file": "state/sources/t2925e5ac.txt"
+    "published": "2026-12-01T09:30:55+00:00"
   },
   {
     "id": "t0356c934",
@@ -1413,15 +1433,6 @@
     "source": "The Guardian Science",
     "published": "2026-12-01T05:00:15+00:00",
     "text_file": "state/sources/t38653a14.txt"
-  },
-  {
-    "id": "t5172d8f9",
-    "origin": "feed",
-    "title": "Studi ungkap adanya kelompok anonim yang mengajarkan cara membuat foto vulgar perempuan dengan AI",
-    "url": "https://www.bbc.com/indonesia/articles/ckp80ej942z6o?at_medium=RSS&at_campaign=rss",
-    "summary": "Sebuah studi dari Universitas Florida menemukan bahwa sekelompok kecil \"pengajar\" di platform daring memiliki peran yang sangat besar dalam mengajarkan kepada orang lain cara membuat gambar telanjang hasil AI dari seseorang tanpa persetujuannya. Mereka membagikan tutorial dan panduan untuk membuat gambar deepfake eksplisit, yang hampir seluruhnya menyasar perempuan dan anak perempuan.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-01T04:26:36+00:00"
   },
   {
     "id": "td09b67a4",
@@ -1538,15 +1549,6 @@
     "text_file": "state/sources/te70d2493.txt"
   },
   {
-    "id": "td3a74bec",
-    "origin": "feed",
-    "title": "Kebakaran pabrik permen di Banten: Tim SAR hentikan pencarian",
-    "url": "https://www.bbc.com/indonesia/articles/cmx2r5l21r6lo?at_medium=RSS&at_campaign=rss",
-    "summary": "Basarnas masih membuka kemungkinan melanjutkan pencarian jika terdapat tanda-tanda keberadaan korban.",
-    "source": "BBC Indonesia",
-    "published": "2026-11-30T13:16:22+00:00"
-  },
-  {
     "id": "t74660c33",
     "origin": "feed",
     "title": "This bullet-stopping metal foam could make cars dramatically safer",
@@ -1628,8 +1630,7 @@
     "url": "https://theconversation.com/studi-filsafat-ungkap-mengapa-slogan-bhinneka-tunggal-ika-gagal-dalam-praktik-294160",
     "summary": "Bhinneka Tunggal Ika itu istimewa. Namun dalam praktik sehari-hari, penerapannya jauh dari kata sempurna.",
     "source": "The Conversation Indonesia",
-    "published": "2026-11-30T04:05:15+00:00",
-    "text_file": "state/sources/t11de7066.txt"
+    "published": "2026-11-30T04:05:15+00:00"
   },
   {
     "id": "td030762e",
@@ -1658,8 +1659,7 @@
     "url": "https://theconversation.com/saat-matematika-membantu-kita-memahami-menopause-apa-yang-ditunjukkan-297063",
     "summary": "Dengan memanfaatkan teknik yang biasa digunakan para astronom untuk mengamati bintang, para ahli menganalisis fisiologi perempuan di sekitar masa menopause dan menemukan adanya “jurang fisiologis”.",
     "source": "The Conversation Indonesia",
-    "published": "2026-11-30T01:52:17+00:00",
-    "text_file": "state/sources/t0dd1aeac.txt"
+    "published": "2026-11-30T01:52:17+00:00"
   },
   {
     "id": "td61edffd",
@@ -1692,25 +1692,6 @@
     "text_file": "state/sources/t89966423.txt"
   },
   {
-    "id": "tb410f6d3",
-    "origin": "feed",
-    "title": "Baleg Susun RUU Masyarakat Adat, Akankah Pengesahan Tahun Ini?",
-    "url": "https://mongabay.co.id/2026/11/29/baleg-susun-ruu-masyarakat-adat-akankah-pengesahan-tahun-ini/",
-    "summary": "Sejak pertengahan November, Badan Legislasi (Baleg) DPR tengah menyusun draf Rancangan Undang-undang Masyarakat Adat. Kabar ini membawa angin segar karena RUUMA sudah dua dekade bolak-balik masuk program legislasi nasional (prolegnas), tetapi tidak kunjung ada pengesahan. Panitia Kerja (Panja) Baleg mulai menyusun draf RUUMA pada 18 November lalu usai ditandatangani lima fraksi DPR. Martin Manurun",
-    "source": "Mongabay Indonesia",
-    "published": "2026-11-29T23:34:04+00:00",
-    "text_file": "state/sources/tb410f6d3.txt"
-  },
-  {
-    "id": "t21e4c722",
-    "origin": "feed",
-    "title": "Remedi FSC, Perubahan Kebijakan untuk Perbaikan Hutan?",
-    "url": "https://mongabay.co.id/2026/11/29/remedi-fsc-perubahan-kebijakan-untuk-perbaikan-hutan/",
-    "summary": "Isnadi Esman tekun mengikuti pertemuan Sidang Umum Forest Stewardship Council (FSC) kesembilan 9-14 Oktober 2022 di Nusa Dua, Bali. Dia coba memahami inti bahasan perdebatan. Kepala Desa Bagan Melibur, Kabupaten Kepulauan Meranti, Riau ini berupaya menyimak dan menangkap poin-poin penting dari pertemuan itu. “Saat itu, perubahan batas waktu untuk dapat bergabung dalam sistem sertifikasi FSC […] Th",
-    "source": "Mongabay Indonesia",
-    "published": "2026-11-29T22:35:13+00:00"
-  },
-  {
     "id": "td0ddaf9a",
     "origin": "feed",
     "title": "The Guardian view on social animals: nature can teach us about life, but not how to live | Editorial",
@@ -1718,15 +1699,6 @@
     "summary": "New research shows dolphins benefit from friendship just as humans do. We should welcome the realisation that we’re not so special No less an authority than the World Health Organization recommends friendship for global wellness , drawing on research showing that across human societies, close social connections appear to help people live longer, healthier lives. But humans are not alone in needing",
     "source": "The Guardian Science",
     "published": "2026-11-29T17:25:14+00:00"
-  },
-  {
-    "id": "t2f143d07",
-    "origin": "feed",
-    "title": "Peluru yang Menandai Punahnya Badak Jawa di Belantara Vietnam",
-    "url": "https://mongabay.co.id/2026/11/29/peluru-yang-menandai-punahnya-badak-jawa-di-belantara-vietnam/",
-    "summary": "Badak jawa (Rhinoceros sondaicus) berstatus kritis dalam daftar IUCN. Spesies ini dulu menghuni hutan dataran rendah dan dataran banjir dari India timur laut dan Bangladesh, Myanmar, Thailand, hingga Laos, Kamboja, dan Vietnam. Kini seluruh populasi liar yang tersisa, sekitar 50 individu, hanya hidup di Taman Nasional Ujung Kulon di ujung barat Pulau Jawa. Pada April […] The post Peluru yang Menan",
-    "source": "Mongabay Indonesia",
-    "published": "2026-11-29T11:47:23+00:00"
   },
   {
     "id": "t62999298",
@@ -1785,22 +1757,32 @@
     "published": "2026-11-27T08:40:23+00:00"
   },
   {
-    "id": "ta46fc8db",
+    "id": "t0d6f69cb",
     "origin": "feed",
-    "title": "Apa jadinya jika hakim menggunakan AI dalam memutus perkara?",
-    "url": "https://theconversation.com/apa-jadinya-jika-hakim-menggunakan-ai-dalam-memutus-perkara-295968",
-    "summary": "Efisiensi kerja bukan alasan hakim menyerahkan putusan pengadilan kepada akal imitasi. Tanpa nalar kritis dan batasan etis yang ketat, bias algoritma justru mengancam keadilan serta privasi warga.",
-    "source": "The Conversation Indonesia",
-    "published": "2026-11-27T04:17:45+00:00"
+    "title": "Krisis Air di Batam Tak Kunjung Teratasi",
+    "url": "https://mongabay.co.id/2026/12/03/krisis-air-di-batam-tak-kunjung-teratasi/",
+    "summary": "Warga Kampung Tua Teluk Mata Ikan, Kelurahan Sambau, Kecamatan Nongsa, Batam, Kepulauan Riau (Kepri) kembali menggelar unjuk rasa di depan perusahaan data center di kawasan Nongsa Digital Park (NDP), Rabu (25/11/26) malam. Kedatangan mereka untuk memprotes krisis air yang tak kunjung teratasi. “Kami tidak ada politik apapun disini, kami hanya minta air untuk kehidupan kami […] The post Krisis Air ",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t0d6f69cb.txt"
   },
   {
-    "id": "t55e36c66",
+    "id": "t95717238",
     "origin": "feed",
-    "title": "‘Salam Tiga Jari’ dan bendera ‘One Piece’: Bagaimana simbol budaya pop digunakan untuk gerakan sosial",
-    "url": "https://theconversation.com/salam-tiga-jari-dan-bendera-one-piece-bagaimana-simbol-budaya-pop-digunakan-untuk-gerakan-sosial-296312",
-    "summary": "Mengapa simbol dari budaya populer seperti salam tiga jari dan bendera One Piece dijadikan media dalam melawan ketidakadilan?",
-    "source": "The Conversation Indonesia",
-    "published": "2026-11-27T02:08:43+00:00"
+    "title": "Wacana Ekspor Monyet Ekor Panjang Perlu Kajian Lebih Dalam",
+    "url": "https://mongabay.co.id/short-article/2026/12/wacana-ekspor-monyet-ekor-panjang-perlu-kajian-lebih-dalam/",
+    "summary": "Rencana kebijakan pemerintah untuk mengekspor monyet ekor panjang (Macaca fascicularis) menuai penolakan dari Jakarta Animal Aid Network (JAAN). Pemanfaatan kera ini dinilai tidak sejalan dengan prinsip kesejahteraan hewan, mulai dari penangkapan, pemindahan, penangkaran hingga pengiriman ke lokasi penelitian. Benvika, Co-Founder dan National Director Jakarta Animal Aid Network (JAAN) meragukan sk",
+    "source": "Mongabay Indonesia",
+    "published": ""
+  },
+  {
+    "id": "ta131bf8e",
+    "origin": "feed",
+    "title": "Pohon Paling Kesepian di Sahara, Satu-satunya dalam Radius 400 Km dengan Akar 36 Meter",
+    "url": "https://mongabay.co.id/2026/12/02/pohon-paling-kesepian-di-sahara-satu-satunya-dalam-radius-400-km-dengan-akar-36-meter/",
+    "summary": "Gurun pasir menyisakan ruang yang sempit bagi tumbuhan berkayu. Di Sahara, suhu siang hari sangat tinggi, suhu malam turun cukup jauh, dan hujan datang jarang sekali. Tumbuhan yang bisa bertahan di tempat seperti itu umumnya memiliki akar yang menjangkau jauh ke dalam tanah, sehingga setiap pohon yang tumbuh di sana punya cerita bertahan hidup tersendiri. […] The post Pohon Paling Kesepian di Saha",
+    "source": "Mongabay Indonesia",
+    "published": ""
   },
   {
     "id": "taed13e3a",
