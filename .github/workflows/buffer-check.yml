@@ -30,6 +30,9 @@ jobs:
         run: python publisher/buffer_backend.py check
       - name: What does Buffer say about the latest posts? (read only)
         run: python publisher/buffer_backend.py recent
+      - name: Is every post of the last 24 hours really sent? (read only)
+        continue-on-error: true
+        run: python publisher/verify.py
       - name: Send one post as a draft (optional, never published)
         if: ${{ github.event.inputs.draft_id != '' }}
         env:
