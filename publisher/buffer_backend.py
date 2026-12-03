@@ -145,7 +145,7 @@ def publish(row, uid=None):
     return f"buffer:{pid}:{status}"
 
 
-FIELD_SETS = ("id status text channelId dueAt sentAt error { message }", "id status text channelId dueAt sentAt", "id status text")
+FIELD_SETS = ("id status text channelId dueAt sentAt createdAt schedulingType error { message }", "id status text channelId dueAt sentAt error { message }", "id status text channelId dueAt sentAt", "id status text")
 
 
 def recent_posts(channel_id, org, first=15):
@@ -172,7 +172,7 @@ def main(argv):
                 if str(c.get("service", "")).lower() != "instagram":
                     continue
                 print(f'--- channel {c["name"]} ({c["id"]})')
-                for p in recent_posts(c["id"], o["id"]):
+                for p in recent_posts(c["id"], o["id"], first=int(argv[1]) if len(argv) > 1 else 15):
                     print(json.dumps({**p, "text": (p.get("text") or "")[:50]}, ensure_ascii=False))
         return 0
     if argv and argv[0] == "check":
