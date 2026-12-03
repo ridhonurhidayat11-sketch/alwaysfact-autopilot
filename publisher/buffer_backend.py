@@ -4,7 +4,8 @@
 Why: Buffer connects to the Instagram account itself (Instagram login, no Facebook Page, no own Meta developer app) and
 the personal API key does not need the 60-day Instagram token dance. Used automatically when BUFFER_API_KEY is set.
 
-Env: BUFFER_API_KEY (secret), BUFFER_CHANNEL_ID (optional: otherwise the connected Instagram channel is found itself),
+Env: BUFFER_API_KEY (secret), BUFFER_CHANNEL_ID (set it: the account may hold more than one Instagram channel; without it the
+     channel named 'alwaysfact_' is used, or the only Instagram channel, and with several unnamed ones the post is refused),
      BUFFER_DRAFT=1 (create drafts only: nothing is published; used to test the whole chain safely).
 Command line:  python publisher/buffer_backend.py check            lists organisation and Instagram channel, posts nothing
                python publisher/buffer_backend.py draft <row id>   puts that queue row into Buffer as a DRAFT (not published)
@@ -61,14 +62,29 @@ def instagram_channel(key=None):
     """(organization_id, channel_id) of the connected Instagram channel."""
     if "channel" in _CACHE:
         return _CACHE["channel"]
+    found = []   # (org id, channel) for every channel in every organisation
     for org in organizations(key):
         chans = gql(f'query {{ channels(input: {{ organizationId: {lit(org["id"])} }}) {{ id name service }} }}', key).get("channels") or []
-        want = os.environ.get("BUFFER_CHANNEL_ID")
-        for c in chans:
-            if (want and c["id"] == want) or (not want and str(c.get("service", "")).lower() == "instagram"):
-                _CACHE["channel"] = (org["id"], c["id"])
+        found += [(org["id"], c) for c in chans]
+    want = os.environ.get("BUFFER_CHANNEL_ID")
+    if want:   # an explicit channel id is never replaced by a guess
+        for oid, c in found:
+            if c["id"] == want:
+                _CACHE["channel"] = (oid, c["id"])
                 return _CACHE["channel"]
-    raise RuntimeError("no Instagram channel is connected in Buffer (Settings > Channels)")
+        raise RuntimeError(f"BUFFER_CHANNEL_ID {want} is not a channel of this Buffer account")
+    ig = [(oid, c) for oid, c in found if str(c.get("service", "")).lower() == "instagram"]
+    name = os.environ.get("BUFFER_CHANNEL_NAME", "alwaysfact_").strip().lower()
+    named = [(oid, c) for oid, c in ig if str(c.get("name", "")).strip().lower() == name]
+    pick = named if named else (ig if len(ig) == 1 else [])
+    if len(pick) == 1:
+        _CACHE["channel"] = (pick[0][0], pick[0][1]["id"])
+        return _CACHE["channel"]
+    if not ig:
+        raise RuntimeError("no Instagram channel is connected in Buffer (Settings > Channels)")
+    # Several Instagram accounts and no way to tell which is ours: refuse instead of posting to the wrong account.
+    raise RuntimeError("several Instagram channels in Buffer (" + ", ".join(str(c.get("name")) for _, c in ig) +
+                       f") and none is named '{name}': set the variable BUFFER_CHANNEL_ID")
 
 
 def quota_left(uid=None):
