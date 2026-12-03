@@ -145,10 +145,36 @@ def publish(row, uid=None):
     return f"buffer:{pid}:{status}"
 
 
+FIELD_SETS = ("id status text channelId dueAt sentAt error { message }", "id status text channelId dueAt sentAt", "id status text")
+
+
+def recent_posts(channel_id, org, first=15):
+    """Newest posts of one channel as dicts, asking Buffer for as many fields as its schema accepts (read only)."""
+    last = None
+    for fields in FIELD_SETS:
+        try:
+            data = gql(f'query {{ posts(first: {int(first)}, input: {{ organizationId: {lit(org)}, filter: {{ channelIds: [{lit(channel_id)}] }} }}) '
+                       f'{{ edges {{ node {{ {fields} }} }} }} }}')
+            return [e["node"] for e in (data.get("posts") or {}).get("edges", [])]
+        except RuntimeError as e:
+            last = e
+    raise last
+
+
 def main(argv):
     if not os.environ.get("BUFFER_API_KEY"):
         print("BUFFER_API_KEY is not set")
         return 1
+    if argv and argv[0] == "recent":   # read only: what Buffer itself says about the latest posts of every Instagram channel
+        for o in organizations():
+            chans = gql(f'query {{ channels(input: {{ organizationId: {lit(o["id"])} }}) {{ id name service }} }}').get("channels") or []
+            for c in chans:
+                if str(c.get("service", "")).lower() != "instagram":
+                    continue
+                print(f'--- channel {c["name"]} ({c["id"]})')
+                for p in recent_posts(c["id"], o["id"]):
+                    print(json.dumps({**p, "text": (p.get("text") or "")[:50]}, ensure_ascii=False))
+        return 0
     if argv and argv[0] == "check":
         for o in organizations():
             print("organization:", o["name"])
