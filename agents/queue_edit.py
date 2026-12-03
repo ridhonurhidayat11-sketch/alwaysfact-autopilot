@@ -11,6 +11,7 @@
 hold    approved / pending_media rows become `held` (the publisher never touches held rows)
 release held rows that have media become `approved` again
 retry   a row wrongly marked posted by the duplicate check (result already-live) goes back to approved
+requeue a row Buffer accepted (result buffer:...) that never showed up on Instagram goes back to approved (then run reslot)
 at      change the publishing time (UTC ISO) of a not-yet-posted row
 only-formats  hold every waiting row whose format (carousel or reel) is not the one given
 reslot  give every waiting row the next free slot from slots_wib after the given UTC time, keeping their order (held rows are skipped)
@@ -65,6 +66,17 @@ def retry(rows, ids):
     return n
 
 
+def requeue(rows, ids):
+    """A row Buffer accepted (result buffer:...) but that never appeared on the Instagram account goes back to approved.
+    Only rows whose result starts with 'buffer:' qualify; nothing else is touched. Use reslot afterwards to give it a slot."""
+    n = 0
+    for r in rows:
+        if r["id"] in ids and r["status"] == "posted" and str(r.get("result", "")).startswith("buffer:"):
+            r["status"], r["result"], r["posted_at"] = "approved", "", ""
+            n += 1
+    return n
+
+
 def reschedule(rows, row_id, when):
     datetime.strptime(when, "%Y-%m-%dT%H:%M:%SZ")  # raises on a bad time
     for r in rows:
@@ -100,13 +112,15 @@ def main(argv):
         return 2
     cmd, qpath = argv[0], str(ROOT / "queue.csv")
     rows = publish.read_queue(qpath)
-    ids = set(argv[1].replace(" ", "").split(",")) if cmd in ("hold", "release", "retry") else set()
+    ids = set(argv[1].replace(" ", "").split(",")) if cmd in ("hold", "release", "retry", "requeue") else set()
     if cmd == "hold":
         n = hold(rows, ids, argv[2] if len(argv) > 2 else "")
     elif cmd == "release":
         n = release(rows, ids)
     elif cmd == "retry":
         n = retry(rows, ids)
+    elif cmd == "requeue":
+        n = requeue(rows, ids)
     elif cmd == "at":
         n = reschedule(rows, argv[1], argv[2])
     elif cmd == "only-formats":
