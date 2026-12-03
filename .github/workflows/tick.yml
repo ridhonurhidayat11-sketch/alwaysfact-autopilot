@@ -58,6 +58,11 @@ jobs:
         id: dog
         continue-on-error: true
         run: python agents/autopilot.py watchdog
+      # 4. Verify: the queue says `posted` when Buffer ACCEPTS a post; this asks Buffer what really happened later.
+      - name: Check that the recent posts were really sent to Instagram (reads Buffer, posts nothing)
+        id: verify
+        continue-on-error: true
+        run: python publisher/verify.py 2>&1 | tee verify-report.txt
       - name: Remove pictures and videos of posts that went live 3+ days ago
         continue-on-error: true
         run: python agents/autopilot.py prune
@@ -94,6 +99,14 @@ jobs:
           [ "$(gh issue list --state open --search 'Scout failed in:title' --json number -q length)" = "0" ] || exit 0
           gh issue create --title "Scout failed" \
             --body "Fetching the science feeds failed, so the Claude routine may run out of fresh topics. Run log: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+      - name: Alert me when a post was accepted but is not confirmed sent
+        if: steps.verify.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ "$(gh issue list --state open --search 'Post not confirmed on Instagram in:title' --json number -q length)" = "0" ] || exit 0
+          { echo "Buffer accepted these posts but does not report them as sent (or reports another Instagram account). Check Instagram, then close this issue. If a post really is missing, put it back with the Queue edit workflow: action requeue, target = the row id, then action reslot."; echo; cat verify-report.txt; echo; echo "Run log: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"; } > issue-body.txt
+          gh issue create --title "Post not confirmed on Instagram" --body-file issue-body.txt
       - name: Tell me when something needs attention
         if: steps.dog.outcome == 'failure'
         env:
