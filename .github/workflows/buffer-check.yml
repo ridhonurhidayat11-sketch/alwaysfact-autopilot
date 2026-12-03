@@ -29,7 +29,7 @@ jobs:
       - name: Is the key there, and is Instagram connected?
         run: python publisher/buffer_backend.py check
       - name: What does Buffer say about the latest posts? (read only)
-        run: python publisher/buffer_backend.py recent
+        run: python publisher/buffer_backend.py recent 80
       - name: Is every post of the last 24 hours really sent? (read only)
         continue-on-error: true
         run: python publisher/verify.py
