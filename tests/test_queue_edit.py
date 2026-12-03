@@ -73,3 +73,16 @@ class RetryTests(unittest.TestCase):
         self.assertEqual(Q.retry(rows, {"009", "010"}), 1)
         self.assertEqual((rows[0]["status"], rows[0]["result"]), ("approved", ""))
         self.assertEqual(rows[1]["status"], "posted")
+
+
+class RequeueTests(unittest.TestCase):
+    def test_requeue_resets_only_buffer_accepted_posted_rows(self):
+        import queue_edit as Q
+        rows = [
+            {"id": "010", "status": "posted", "result": "buffer:abc:sending", "posted_at": "t", "scheduled_at": "x", "media_urls": "u", "caption": "c"},
+            {"id": "011", "status": "posted", "result": "already-live", "posted_at": "t", "scheduled_at": "x", "media_urls": "u", "caption": "c"},
+            {"id": "012", "status": "approved", "result": "", "posted_at": "", "scheduled_at": "x", "media_urls": "u", "caption": "c"},
+        ]
+        self.assertEqual(Q.requeue(rows, {"010", "011", "012"}), 1)
+        self.assertEqual((rows[0]["status"], rows[0]["result"], rows[0]["posted_at"]), ("approved", "", ""))
+        self.assertEqual(rows[1]["status"], "posted")
