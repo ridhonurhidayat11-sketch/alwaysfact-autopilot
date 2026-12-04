@@ -1,23 +1,208 @@
 [
   {
-    "id": "tc4ebac99",
+    "id": "t6b9eaea3",
     "origin": "feed",
-    "title": "New AI tool can reveal the functions of unknown bacterial proteins",
-    "url": "https://phys.org/news/2026-12-ai-tool-reveal-functions-unknown.html",
-    "summary": "Up to 60% of all bacterial proteins have completely unknown functions. This represents a major gap in our knowledge, making it more difficult to understand how bacteria survive, adapt and cause infections.",
+    "title": "Novel covalent organic framework membranes separate three ions in one step",
+    "url": "https://phys.org/news/2026-12-covalent-framework-membranes-ions.html",
+    "summary": "Researchers led by Professor Liu Fu from the Ningbo Institute of Materials Technology and Engineering (NIMTE) of the Chinese Academy of Sciences and Professor Chuyang Y. Tang of the National University of Singapore have developed a hydroxyl engineering strategy that enables covalent organic framework (COF) membranes to selectively separate three coexisting ions in a single step.",
     "source": "Phys.org",
-    "published": "2026-12-04T18:20:08+00:00",
+    "published": "2026-12-04T21:40:06+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "td039fdd6",
+    "id": "t91fbc5a5",
     "origin": "feed",
-    "title": "Scientists help member of 500-million-year-old group join the IUCN Red List",
-    "url": "https://phys.org/news/2026-12-scientists-member-million-year-group.html",
-    "summary": "Crinoids—distant relatives of sea urchins, sea cucumbers and starfish—have been a constant feature of our planet for almost 500 million years.",
+    "title": "Garment workers in Cambodia are feeling the heat from climate change—fashion brands soon will too",
+    "url": "https://phys.org/news/2026-12-garment-workers-cambodia-climate-fashion.html",
+    "summary": "If any of the clothes in your wardrobe are from a big brand, it's likely some were sewn by one of Cambodia's 900,000 garment workers.",
     "source": "Phys.org",
-    "published": "2026-12-04T18:20:04+00:00",
+    "published": "2026-12-04T21:40:02+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t6ad64708",
+    "origin": "feed",
+    "title": "A bluebottle sting can ruin an ocean swim. This new AI tool can forecast where bluebottles will be",
+    "url": "https://phys.org/news/2026-12-bluebottle-ocean-ai-tool-bluebottles.html",
+    "summary": "A day at the beach in many parts of Australia can come with an unwelcome surprise: bluebottles.",
+    "source": "Phys.org",
+    "published": "2026-12-04T21:20:03+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tb1810641",
+    "origin": "feed",
+    "title": "Solar gusts can disrupt GPS and power grids. A new model estimates their likely speeds four days ahead",
+    "url": "https://phys.org/news/2026-12-solar-gusts-disrupt-gps-power.html",
+    "summary": "From electrical power grids to phone signals, from GPS satellites to radio communications, much of the infrastructure we rely on is vulnerable to high-speed solar wind streams. These streams occur when portions of the solar wind—charged particles constantly emitted by the sun in all directions—fly into space faster than the surrounding solar wind. They can reach speeds of 800 kilometers per second",
+    "source": "Phys.org",
+    "published": "2026-12-04T21:20:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t078f86d7",
+    "origin": "feed",
+    "title": "Record-length nanopores hold molecules longer for improved detection",
+    "url": "https://phys.org/news/2026-12-length-nanopores-molecules-longer.html",
+    "summary": "Oxford University chemists have built record-length protein nanopores that retain molecules for longer, which makes single-molecule sensing more precise.",
+    "source": "Phys.org",
+    "published": "2026-12-04T21:00:04+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t0782eafb",
+    "origin": "feed",
+    "title": "Review finds AI models for crop breeding are promising but not yet validated in breeding programs",
+    "url": "https://phys.org/news/2026-12-ai-crop-validated.html",
+    "summary": "Developing a new crop variety typically takes 10 to 15 years of crossing, selection and field testing. As heat waves and droughts intensify, breeders are under pressure to move faster, and artificial intelligence (AI) is often proposed as a way to help. But how much has AI actually been shown to help breeders develop better crops?",
+    "source": "Phys.org",
+    "published": "2026-12-04T21:00:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "td43bcfd6",
+    "origin": "feed",
+    "title": "We chat to Fraggles Gobo and Wembley about rockets, 'outer space', and spreading holiday cheer in Apple TV's 'Fraggle Rock: A Holiday Gift' (video)",
+    "url": "https://www.space.com/entertainment/space-movies-shows/we-chat-to-fraggles-gobo-and-wembley-about-rockets-outer-space-and-spreading-holiday-cheer-in-apple-tvs-fraggle-rock-a-holiday-gift-video",
+    "summary": "'It's frosty magic. We’ve got the glow grapes up here in the Great Hall and the pond is almost frozen'",
+    "source": "Space.com",
+    "published": "2026-12-04T21:00:00+00:00",
+    "text_file": "state/sources/td43bcfd6.txt"
+  },
+  {
+    "id": "tef024563",
+    "origin": "feed",
+    "title": "Renewable energy is still growing globally, despite collapse of UN climate talks",
+    "url": "https://news.mongabay.com/short-article/2026/12/renewable-energy-is-still-growing-globally-despite-collapse-of-un-climate-talks/",
+    "summary": "BENGALURU, India (AP) — Interest in renewable energy is booming, despite failures at recent U.N. climate talks to encourage electrification and prompt the transition away from fossil fuels. Electricity from renewable energy technologies, especially wind and solar, has skyrocketed in the last decade. A report said renewables provided the world with more electricity than coal […]",
+    "source": "Mongabay",
+    "published": "2026-12-04T20:51:28+00:00",
+    "text_file": "state/sources/tef024563.txt"
+  },
+  {
+    "id": "t43a7b1b3",
+    "origin": "feed",
+    "title": "Nanocrystal vibrations help turn near-infrared light into visible light at record efficiency",
+    "url": "https://phys.org/news/2026-12-nanocrystal-vibrations-infrared-visible-efficiency.html",
+    "summary": "A research team led by Professor Lu Haipeng, associate professor of the Department of Chemistry at The Hong Kong University of Science and Technology (HKUST), has developed a lead-free system that uses vibrations within nanocrystals to help convert near-infrared (NIR) light into visible light. The system overcomes an energy barrier that has long made this conversion difficult.",
+    "source": "Phys.org",
+    "published": "2026-12-04T20:40:04+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tab40bc8a",
+    "origin": "feed",
+    "title": "Flexible motion of bacteriophage tail fibers modulates infection",
+    "url": "https://phys.org/news/2026-12-flexible-motion-bacteriophage-tail-fibers.html",
+    "summary": "Bacteriophages, which selectively infect bacteria, are attracting increasing interest as a promising therapeutic approach to overcome multidrug-resistant bacterial pathogens. As part of an international collaboration, a research team led by associate professor Hiroki Konno and Soma Yamamoto (a master's student in the Division of Life Science and Engineering and a member of the WISE Program for Nan",
+    "source": "Phys.org",
+    "published": "2026-12-04T20:40:02+00:00"
+  },
+  {
+    "id": "tb2aabb8d",
+    "origin": "feed",
+    "title": "Doñana National Park's iconic yellow rockrose loses ground to rosemary",
+    "url": "https://phys.org/news/2026-12-doana-national-iconic-yellow-rockrose.html",
+    "summary": "One of the most iconic sights in Doñana National Park is the blanket of grayish leaves and characteristic small yellow flowers of the yellow rockrose (Halimium halimifolium). These colors are, in fact, what give the national park's shrubland ecosystem—known as \"monte blanco\"—its name.",
+    "source": "Phys.org",
+    "published": "2026-12-04T20:20:06+00:00"
+  },
+  {
+    "id": "t7790cb0f",
+    "origin": "feed",
+    "title": "Human gut microbiomes may be simpler than we thought",
+    "url": "https://phys.org/news/2026-12-human-gut-microbiomes-simpler-thought.html",
+    "summary": "Perhaps you've considered the microbiome of an animal's gut a hopelessly complicated thing. This is understandable; many scientists have thought the same. But with mathematical modeling, Yale's Purushottam Dixit and his graduate trainee Karthik Srinivasan have figured out that it's much simpler than previously thought. It's a breakthrough that could lead to new ways to study microbiomes and signif",
+    "source": "Phys.org",
+    "published": "2026-12-04T20:20:02+00:00"
+  },
+  {
+    "id": "ta7418aa5",
+    "origin": "feed",
+    "title": "In Southern Chile, rare-earth mining companies target an area larger than Mexico City",
+    "url": "https://news.mongabay.com/2026/12/chile-rare-earth-mining-area-larger-than-mexico-city/",
+    "summary": "Alexis Castro says he’s supposed to be happy about the new exploration prospects in Cobquecura, a 5,500-people coastal municipality in Chile’s Ñuble region. He is a mining technician, an unusual occupation in his hometown, where most residents work in farming, fishing or tourism. But he is concerned about the local impacts of these mining projects. […]",
+    "source": "Mongabay",
+    "published": "2026-12-04T20:12:49+00:00",
+    "text_file": "state/sources/ta7418aa5.txt"
+  },
+  {
+    "id": "t1742fee0",
+    "origin": "feed",
+    "title": "The bitter truth: Why medicines often taste so bad",
+    "url": "https://phys.org/news/2026-12-bitter-truth-medicines-bad.html",
+    "summary": "Whether it's a bitter tablet, a chalky chewable or a liquid antibiotic that makes children make faces, medicines often seem deliberately designed to taste bad.",
+    "source": "Phys.org",
+    "published": "2026-12-04T20:10:01+00:00"
+  },
+  {
+    "id": "tb150063d",
+    "origin": "feed",
+    "title": "Archive treasure hunt finds black holes aren't depleting their galaxies' cores of star-forming gas",
+    "url": "https://phys.org/news/2026-12-archive-treasure-black-holes-depleting.html",
+    "summary": "Astronomers have a long-standing suspect for why some galaxies stop making new stars: the supermassive black hole at their center. When a black hole is actively feeding on surrounding material, it can blast out radiation and winds powerful enough to push gas out of the galaxy entirely. In fact, computer simulations of galaxy evolution rely on this process. But a new study using the Atacama Large M",
+    "source": "Phys.org",
+    "published": "2026-12-04T20:00:01+00:00"
+  },
+  {
+    "id": "t06ba4394",
+    "origin": "feed",
+    "title": "Private Blue Ghost moon lander passes critical review ahead of 2029 launch to the lunar south pole",
+    "url": "https://www.space.com/space-exploration/private-blue-ghost-moon-lander-passes-critical-review-ahead-of-2029-launch-to-the-lunar-south-pole",
+    "summary": "The company behind the first completely successful commercial moon landing mission just took a big step toward launching another one.",
+    "source": "Space.com",
+    "published": "2026-12-04T20:00:00+00:00",
+    "text_file": "state/sources/t06ba4394.txt"
+  },
+  {
+    "id": "t2c444658",
+    "origin": "feed",
+    "title": "After COP31, what if the most powerful climate action tool is people? (commentary)",
+    "url": "https://news.mongabay.com/2026/12/after-cop31-what-if-the-most-powerful-climate-action-tool-is-people-commentary/",
+    "summary": "We know climate change is happening, and that human activity is driving it. Yet, more than a decade after the world committed to limiting global warming to 1.5°Celsius, we are still falling short. The United Nations Environment Programme’s 2026 Emissions Gap Report highlights the scale of the challenge, as global warming is now reaching that […]",
+    "source": "Mongabay",
+    "published": "2026-12-04T19:48:56+00:00",
+    "text_file": "state/sources/t2c444658.txt"
+  },
+  {
+    "id": "tb651fca8",
+    "origin": "feed",
+    "title": "26.2 miles, 250 miles above Earth: Nasa astronaut to run marathon in space",
+    "url": "https://www.theguardian.com/science/2026/dec/04/nasa-astronaut-marathon-space",
+    "summary": "Anil Menon, who flew to international space station in July, to run St Jude Memphis marathon on station’s treadmill A Nasa astronaut is preparing to run Saturday’s St Jude Memphis marathon – while orbiting 250 miles above Earth on the international space station. Anil Menon, who flew to the outpost in July, has been training for the 26.2-mile (42km) event using the station’s exercise treadmill, an",
+    "source": "The Guardian Science",
+    "published": "2026-12-04T19:43:56+00:00",
+    "text_file": "state/sources/tb651fca8.txt"
+  },
+  {
+    "id": "t47a63e10",
+    "origin": "feed",
+    "title": "Trump Signs BAAJA, Making Sweeping Changes to Energy Permitting",
+    "url": "https://eos.org/research-and-developments/trump-signs-baaja-making-sweeping-changes-to-energy-permitting",
+    "summary": "Is it a a “much-needed update to permitting laws” or will it inflict “permanent, sweeping damage” on environmental laws?",
+    "source": "Eos (AGU)",
+    "published": "2026-12-04T19:10:40+00:00",
+    "text_file": "state/sources/t47a63e10.txt"
+  },
+  {
+    "id": "t394e4bee",
+    "origin": "feed",
+    "title": "The crescent moon forms a cosmic triangle with Venus and the bright star Spica before dawn on Dec. 5",
+    "url": "https://www.space.com/stargazing/the-crescent-moon-forms-a-cosmic-triangle-with-venus-and-the-bright-star-spica-before-dawn-on-dec-5",
+    "summary": "The waning crescent moon meets Venus and the bright star Spica in the predawn sky on Dec. 5.",
+    "source": "Space.com",
+    "published": "2026-12-04T19:00:00+00:00",
+    "text_file": "state/sources/t394e4bee.txt"
+  },
+  {
+    "id": "tfa10a3a2",
+    "origin": "feed",
+    "title": "Cuts and Closures Compromised Goddard’s Mission",
+    "url": "https://eos.org/research-and-developments/cuts-and-closures-compromised-goddards-mission",
+    "summary": "The recent loss of workforce and rapid consolidation of facilities and infrastructure has compromised GSFC’s ability to safely and successfully shepherd future missions and meet the goals set for it by NASA.",
+    "source": "Eos (AGU)",
+    "published": "2026-12-04T18:58:06+00:00",
+    "text_file": "state/sources/tfa10a3a2.txt"
   },
   {
     "id": "t4869494e",
@@ -40,36 +225,6 @@
     "text_file": "state/sources/tf97d68c7.txt"
   },
   {
-    "id": "t01e8e6bc",
-    "origin": "feed",
-    "title": "Rare polar bear triplets born in Danish zoo",
-    "url": "https://phys.org/news/2026-12-rare-polar-triplets-born-danish.html",
-    "summary": "Polar bear triplets have been born at a wildlife park in Denmark, the zoo said on Friday, calling it a \"sensation\" for the animals, which are under threat from climate change.",
-    "source": "Phys.org",
-    "published": "2026-12-04T18:10:02+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "tf4a833cd",
-    "origin": "feed",
-    "title": "AI literacy alone may not prepare UK workers for coming job market shifts",
-    "url": "https://phys.org/news/2026-12-ai-literacy-uk-workers-job.html",
-    "summary": "U.K. employers expect artificial intelligence (AI) to transform the job market, but new research suggests AI training alone will not be enough to prepare workers for the future.",
-    "source": "Phys.org",
-    "published": "2026-12-04T18:00:06+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t935ce7e5",
-    "origin": "feed",
-    "title": "Chandra team uses machine learning to describe cosmic images faster",
-    "url": "https://phys.org/news/2026-12-chandra-team-machine-cosmic-images.html",
-    "summary": "Researchers at NASA's Chandra X-ray Center have demonstrated how machine learning can make vast archives of space data easier to describe, interpret and share—with humans guiding the process.",
-    "source": "Phys.org",
-    "published": "2026-12-04T18:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
     "id": "tad1ca51f",
     "origin": "feed",
     "title": "Trump administration cuts to key NASA center eroded space science, technology and safety, new report says",
@@ -78,26 +233,6 @@
     "source": "Scientific American",
     "published": "2026-12-04T18:00:00+00:00",
     "text_file": "state/sources/tad1ca51f.txt"
-  },
-  {
-    "id": "td9cf3d29",
-    "origin": "feed",
-    "title": "Frost damage to leaves and flowers reshapes plant reproduction, with modest carry-over, researchers find",
-    "url": "https://phys.org/news/2026-12-frost-reshapes-reproduction-modest.html",
-    "summary": "Ongoing climate warming advances spring phenology, leaving plants more exposed to late spring frost (LSF). A sudden cold spell can damage newly emerged leaves or developing flowers and, in doing so, shift the timing of the reproductive events that follow. Two questions have remained open: Does frost damage to leaves and to flowers affect reproductive phenology differently, and do those effects car",
-    "source": "Phys.org",
-    "published": "2026-12-04T17:40:08+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t68d26061",
-    "origin": "feed",
-    "title": "Scientists reveal how seagrasses act as 'bouncers' for microscopic communities",
-    "url": "https://phys.org/news/2026-12-scientists-reveal-seagrasses-bouncers-microscopic.html",
-    "summary": "Beneath the shallow waters of Singapore's Chek Jawa Wetlands, a microscopic workforce is helping seagrasses survive in a hostile environment. These marine plants grow in oxygen-poor mudflats containing hydrogen sulfide, a toxic chemical that can damage their roots. Yet seagrasses thrive in these challenging conditions, forming underwater meadows that support marine biodiversity and store carbon.",
-    "source": "Phys.org",
-    "published": "2026-12-04T17:40:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
     "id": "t6a251757",
@@ -120,33 +255,6 @@
     "text_file": "state/sources/t5c814178.txt"
   },
   {
-    "id": "t92a67efd",
-    "origin": "feed",
-    "title": "Physicists observe the 'time reflection' of optical light for the first time in the lab",
-    "url": "https://phys.org/news/2026-12-physicists-optical-lab.html",
-    "summary": "Most people are familiar with reflections that occur at a surface, such as a mirror. But under very specific conditions, the reflection of a wave can also happen in time—without ever hitting a surface. Scientists have done this with some types of waves before, like sound waves and microwaves, but it's far more difficult with optical light. Now, a new study published in Science has reported that ph",
-    "source": "Phys.org",
-    "published": "2026-12-04T17:30:01+00:00"
-  },
-  {
-    "id": "t5509be89",
-    "origin": "feed",
-    "title": "Microplastics discovered in remote Himalayan lake",
-    "url": "https://phys.org/news/2026-12-microplastics-remote-himalayan-lake.html",
-    "summary": "Microplastics have been found in such remote regions as deep ocean trenches and polar ice. Now, a study published in iScience highlights the discovery of microplastics in Tilicho Lake—a secluded Himalayan glacial lake that sits at an elevation greater than the summit of the tallest peak in the Alps. The existence of pollution in one of Nepal's highest glacier-fed lakes has raised questions about t",
-    "source": "Phys.org",
-    "published": "2026-12-04T17:20:08+00:00"
-  },
-  {
-    "id": "tb7efff3a",
-    "origin": "feed",
-    "title": "Enzyme discovery points to a new way to pretreat hard-to-recycle plastic",
-    "url": "https://phys.org/news/2026-12-enzyme-discovery-pretreat-hard-recycle.html",
-    "summary": "Plastic pollution has emerged as one of the most pressing environmental challenges of our time. Polyethylene (PE) accounts for approximately 30% of global plastic production and is widely used because it is durable, lightweight and versatile. However, its chemically stable carbon–carbon backbone and hydrophobic nature make it highly resistant to microbial degradation, contributing to the accumulat",
-    "source": "Phys.org",
-    "published": "2026-12-04T17:20:04+00:00"
-  },
-  {
     "id": "t25eda718",
     "origin": "feed",
     "title": "Artemis III Crew Inspects Orion",
@@ -155,24 +263,6 @@
     "source": "NASA",
     "published": "2026-12-04T17:19:39+00:00",
     "text_file": "state/sources/t25eda718.txt"
-  },
-  {
-    "id": "t1890d4d4",
-    "origin": "feed",
-    "title": "Wallabies may be among the first animals humans carried across the sea 42,000 years ago",
-    "url": "https://phys.org/news/2026-12-wallabies-animals-humans-sea-years.html",
-    "summary": "An international research team led by The Australian National University (ANU) has uncovered evidence that humans deliberately transported live wallabies across more than 100 kilometers (62 miles) of open ocean around 42,000 years ago.",
-    "source": "Phys.org",
-    "published": "2026-12-04T17:13:56+00:00"
-  },
-  {
-    "id": "t952dd9e5",
-    "origin": "feed",
-    "title": "Teens love to give one-word answers. Here's how to help them open up",
-    "url": "https://phys.org/news/2026-12-teens-word.html",
-    "summary": "Ask a teenager how their day was, and it's entirely possible you'll get one word back: \"good.\"",
-    "source": "Phys.org",
-    "published": "2026-12-04T17:00:06+00:00"
   },
   {
     "id": "tf6b1f242",
@@ -271,8 +361,7 @@
     "url": "https://news.mongabay.com/2026/12/sri-lankas-wild-elephants-social-networks-are-fracturing-researchers-say-its-a-warning-sign/",
     "summary": "COLOMBO – Across the windswept grasslands and scrub forests of Sri Lanka’s Udawalawe National Park, small herds of Asian elephants (Elephas maximus) move quietly against the backdrop of the Udawalawe Reservoir. To a visitor driving in a safari jeep, the scene feels timeless as mothers nudge their calves, subadults graze on lush grasses, and solitary […]",
     "source": "Mongabay",
-    "published": "2026-12-04T15:33:59+00:00",
-    "text_file": "state/sources/ta0b925e7.txt"
+    "published": "2026-12-04T15:33:59+00:00"
   },
   {
     "id": "td74d460e",
@@ -341,8 +430,7 @@
     "url": "https://news.mongabay.com/2026/12/in-search-of-irans-elusive-cheetah-author-ric-edelman-explores-the-human-side-of-conservation/",
     "summary": "Across three trips to Iran, the big cat that conservationist and author Ric Edelman was tracking remained elusive. The Asiatic cheetah (Acinonyx jubatus venaticus) is, after all, an exceptionally rare subspecies. Researchers estimate no more than 30 live in Iran’s wildlife preserves — or anywhere else. So it’s not surprising that Edelman and his partner, […]",
     "source": "Mongabay",
-    "published": "2026-12-04T14:47:16+00:00",
-    "text_file": "state/sources/t4e33ad8f.txt"
+    "published": "2026-12-04T14:47:16+00:00"
   },
   {
     "id": "t122e315a",
@@ -421,8 +509,7 @@
     "url": "https://news.mongabay.com/short-article/2026/12/smoke-engulfs-brazilian-amazon-as-november-fires-reach-two-decade-high/",
     "summary": "The Brazilian Amazon has recorded its worst November for fire hotspots since 2004, according to satellite data published on Dec. 1. Dangerous levels of smoke from forest fires have led authorities to temporarily close public schools in at least 25 municipalities in the northwestern state of Amazonas. Brazil’s National Institute for Space Research counted 21,638 […]",
     "source": "Mongabay",
-    "published": "2026-12-04T13:54:10+00:00",
-    "text_file": "state/sources/t3998f2be.txt"
+    "published": "2026-12-04T13:54:10+00:00"
   },
   {
     "id": "t9df437d9",
@@ -669,15 +756,6 @@
     "text_file": "state/sources/t0657bb1c.txt"
   },
   {
-    "id": "t9d617076",
-    "origin": "feed",
-    "title": "International Cheetah Day spotlights cheetahs’ fight for survival across Africa and Asia",
-    "url": "https://news.mongabay.com/short-article/2026/12/international-cheetah-day-spotlights-cheetahs-fight-for-survival-across-africa-and-asia/",
-    "summary": "December 4 is International Cheetah Day, which aims to raise awareness of Earth’s fastest land animal. Mongabay reported on the conservation challenges that cheetahs face across their remaining range in Africa and Asia, and the efforts to surmount them. South Africa’s free-roaming cheetahs are in steep decline, the first national census finds Researchers monitoring wild […]",
-    "source": "Mongabay",
-    "published": "2026-12-04T05:04:24+00:00"
-  },
-  {
     "id": "tb672e0bf",
     "origin": "feed",
     "title": "Major Storm Soaks Southern California",
@@ -776,6 +854,16 @@
     "text_file": "state/sources/t8af9db9b.txt"
   },
   {
+    "id": "tc3b7c97d",
+    "origin": "feed",
+    "title": "‘Exciting times’: stem-cell treatments for heart failure show promise",
+    "url": "https://www.nature.com/articles/d41586-026-03930-2",
+    "summary": "",
+    "source": "Nature",
+    "published": "2026-12-04T00:00:00+00:00",
+    "text_file": "state/sources/tc3b7c97d.txt"
+  },
+  {
     "id": "t7891b6f1",
     "origin": "feed",
     "title": "Why AI alone can’t end language inequality in science",
@@ -806,14 +894,22 @@
     "text_file": "state/sources/t87e9033d.txt"
   },
   {
+    "id": "t6d25ab96",
+    "origin": "feed",
+    "title": "The super El Niño is peaking — forecasts for 2027 are ominous",
+    "url": "https://www.nature.com/articles/d41586-026-03976-2",
+    "summary": "",
+    "source": "Nature",
+    "published": "2026-12-04T00:00:00+00:00"
+  },
+  {
     "id": "t1cb12985",
     "origin": "feed",
     "title": "The suns of Jupiter",
     "url": "https://www.nature.com/articles/d41586-026-03526-w",
     "summary": "",
     "source": "Nature",
-    "published": "2026-12-04T00:00:00+00:00",
-    "text_file": "state/sources/t1cb12985.txt"
+    "published": "2026-12-04T00:00:00+00:00"
   },
   {
     "id": "ted3cf4b2",
@@ -824,24 +920,6 @@
     "source": "BBC Indonesia",
     "published": "2026-12-03T23:55:44+00:00",
     "text_file": "state/sources/ted3cf4b2.txt"
-  },
-  {
-    "id": "ta080e216",
-    "origin": "feed",
-    "title": "Trump signs controversial BAAJA legislation to speed up energy permitting",
-    "url": "https://news.mongabay.com/short-article/2026/12/trump-signs-controversial-baaja-legislation-to-speed-up-energy-permitting/",
-    "summary": "On Dec. 3, U.S. President Donald Trump signed into law the Bipartisan American Affordability and Jobs Act (BAAJA). The legislation will speed up the permitting process for new energy initiatives, both renewable energy and transmission lines as well as fossil fuel projects. The legislation passed the Senate on Nov. 19 and the House on Dec. […]",
-    "source": "Mongabay",
-    "published": "2026-12-03T23:19:27+00:00"
-  },
-  {
-    "id": "tcba57e23",
-    "origin": "feed",
-    "title": "Carney concedes Canada will miss climate targets, shifts to investment-led plan",
-    "url": "https://news.mongabay.com/short-article/2026/12/carney-concedes-canada-will-miss-climate-targets-shifts-to-investment-led-plan/",
-    "summary": "TORONTO (AP) — Canadian Prime Minister Mark Carney says that Canada will miss the climate targets set by his predecessor, Justin Trudeau, as he outlined a strategy favoring investments over bans and regulations in his push to make Canada an energy superpower. Carney says Canada was on track to reduce emissions by about a quarter […]",
-    "source": "Mongabay",
-    "published": "2026-12-03T22:58:33+00:00"
   },
   {
     "id": "tae54a084",
@@ -860,8 +938,7 @@
     "url": "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say",
     "summary": "Tardigrades, which are gummy-bear-like microscopic creatures, could persist for a millennium on Mars as long as they face favorable conditions.",
     "source": "Space.com",
-    "published": "2026-12-03T22:00:00+00:00",
-    "text_file": "state/sources/t8e3c628c.txt"
+    "published": "2026-12-03T22:00:00+00:00"
   },
   {
     "id": "tf509ceb4",
@@ -900,8 +977,7 @@
     "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-3-2026",
     "summary": "On Dec. 3, 2014, Japan launched the Hayabusa2 spacecraft on a mission to fetch a sample from an asteroid. Here's why it mattered.",
     "source": "Space.com",
-    "published": "2026-12-03T20:54:01+00:00",
-    "text_file": "state/sources/tf6c411f6.txt"
+    "published": "2026-12-03T20:54:01+00:00"
   },
   {
     "id": "t322dc9ad",
@@ -920,8 +996,7 @@
     "url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn",
     "summary": "Amazon has ordered 120 launches on Blue Origin's New Glenn rocket, which will help build and maintain the Amazon Leo broadband constellation in low Earth orbit.",
     "source": "Space.com",
-    "published": "2026-12-03T20:00:00+00:00",
-    "text_file": "state/sources/t24db8887.txt"
+    "published": "2026-12-03T20:00:00+00:00"
   },
   {
     "id": "tf0ce7d1a",
@@ -1048,15 +1123,6 @@
     "published": "2026-12-03T17:00:00+00:00"
   },
   {
-    "id": "tf8358eac",
-    "origin": "feed",
-    "title": "Watch the 'PC Gaming Show: Most Wanted' tonight for space and sci-fi game announcements, trailers, & more",
-    "url": "https://www.space.com/entertainment/space-games/watch-the-pc-gaming-show-most-wanted-tonight-for-space-and-sci-fi-game-announcements-trailers-and-more",
-    "summary": "Check out the PC Gaming Show: Most Wanted stream and see the sci-fi and space games you'll be playing in the near future!",
-    "source": "Space.com",
-    "published": "2026-12-03T16:51:43+00:00"
-  },
-  {
     "id": "tc94c46b0",
     "origin": "feed",
     "title": "Cute alert! Check out this adorable rhino calf being born and taking its first steps",
@@ -1093,15 +1159,6 @@
     "published": "2026-12-03T15:40:36+00:00"
   },
   {
-    "id": "tfa68b0af",
-    "origin": "feed",
-    "title": "Robotic arm snags cargo spacecraft high above Earth | Space photo of the day for Dec. 3, 2026",
-    "url": "https://www.space.com/space-exploration/international-space-station/robotic-arm-snags-cargo-spacecraft-high-above-earth-space-photo-of-the-day-for-dec-3-2026",
-    "summary": "Hanging in the balance between Earth and the final frontier, astronauts watch the complicated dance of a spacecraft arriving at the International Space Station.",
-    "source": "Space.com",
-    "published": "2026-12-03T15:00:00+00:00"
-  },
-  {
     "id": "tf7e7733e",
     "origin": "feed",
     "title": "November just ‘shattered’ another dire temperature record—the first month above 2 degrees C of warming",
@@ -1136,8 +1193,7 @@
     "url": "https://eos.org/research-spotlights/where-does-meltwater-from-greenlands-ice-sheet-end-up",
     "summary": "A new study models virtual meltwater from six coastal regions around Greenland to see where it would end up over the course of 30 years.",
     "source": "Eos (AGU)",
-    "published": "2026-12-03T14:10:24+00:00",
-    "text_file": "state/sources/t9a03d14f.txt"
+    "published": "2026-12-03T14:10:24+00:00"
   },
   {
     "id": "t05bb5883",
@@ -1146,8 +1202,7 @@
     "url": "https://eos.org/opinions/insights-from-underground-rethinking-critical-mineral-stewardship",
     "summary": "A visit deep into a graphite mine inspired ideas about partnerships and pathways needed to responsibly develop natural resources for the clean energy transition.",
     "source": "Eos (AGU)",
-    "published": "2026-12-03T14:09:16+00:00",
-    "text_file": "state/sources/t05bb5883.txt"
+    "published": "2026-12-03T14:09:16+00:00"
   },
   {
     "id": "tc5021d2c",
@@ -1167,15 +1222,6 @@
     "source": "Science News",
     "published": "2026-12-03T14:00:00+00:00",
     "text_file": "state/sources/tf46917f8.txt"
-  },
-  {
-    "id": "teeaaad71",
-    "origin": "feed",
-    "title": "Russia tells the UN it will no longer report its military satellites, violating a 50-year agreement",
-    "url": "https://www.space.com/space-exploration/satellites/russia-stops-reporting-its-military-satellites-violating-a-50-year-international-agreement",
-    "summary": "\"This is a very clear statement that they don't want to play anymore.\"",
-    "source": "Space.com",
-    "published": "2026-12-03T13:00:00+00:00"
   },
   {
     "id": "tf70c7dda",
@@ -1352,24 +1398,6 @@
     "published": "2026-12-03T00:00:00+00:00"
   },
   {
-    "id": "tc49f6972",
-    "origin": "feed",
-    "title": "What is Lean? A guide to the software verifying AI maths breakthroughs",
-    "url": "https://www.nature.com/articles/d41586-026-03876-5",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-03T00:00:00+00:00"
-  },
-  {
-    "id": "t9f1c3465",
-    "origin": "feed",
-    "title": "Jon Clardy obituary: virtuosic detective of natural molecules",
-    "url": "https://www.nature.com/articles/d41586-026-03893-4",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-03T00:00:00+00:00"
-  },
-  {
     "id": "t8e508da2",
     "origin": "feed",
     "title": "Digugat ke MK, masih pantaskah Gibran terima uang pensiun dan tunjangan seumur hidup?",
@@ -1438,6 +1466,16 @@
     "text_file": "state/sources/t1f9d98a3.txt"
   },
   {
+    "id": "t32c6a196",
+    "origin": "feed",
+    "title": "Did Anthropic just break encryption? – podcast",
+    "url": "https://www.theguardian.com/science/audio/2026/dec/02/did-anthropic-just-break-encryption-podcast",
+    "summary": "For days, rumours circulated that leading AI companies were sitting on a ‘bombshell’ revelation about encryption, the process that keeps sensitive electronic information safe from prying eyes. On Monday, details finally emerged around a startling breakthrough in mathematics, and thus cryptography, by the company Anthropic . To find out what the breakthrough is and what it could mean for cybersecur",
+    "source": "The Guardian Science",
+    "published": "2026-12-02T14:18:23+00:00",
+    "text_file": "state/sources/t32c6a196.txt"
+  },
+  {
     "id": "t5244a6ce",
     "origin": "feed",
     "title": "高分辨率视角下的新加坡水文收支状况",
@@ -1445,24 +1483,6 @@
     "summary": "综合考量水文过程与植物生理过程之间微妙相互作用的模拟分析，有助于指导城市水资源管理。",
     "source": "Eos (AGU)",
     "published": "2026-12-02T13:53:36+00:00"
-  },
-  {
-    "id": "t4c698d9a",
-    "origin": "feed",
-    "title": "Still on the Air: Radio Science at 60",
-    "url": "https://eos.org/editors-vox/still-on-the-air-radio-science-at-60",
-    "summary": "In celebration of the 60 th anniversary of Radio Science , the journal editors discuss the state of the field.",
-    "source": "Eos (AGU)",
-    "published": "2026-12-02T13:42:46+00:00"
-  },
-  {
-    "id": "t6f7f55d9",
-    "origin": "feed",
-    "title": "The Global Ocean Is Deoxygenating. Why Are Some Tropical Waters Doing the Opposite?",
-    "url": "https://eos.org/research-spotlights/the-global-ocean-is-deoxygenating-why-are-some-tropical-waters-doing-the-opposite",
-    "summary": "Climate change is driving oceanic oxygen levels down, but models show warming at higher latitudes could temporarily increase oxygen in tropical waters.",
-    "source": "Eos (AGU)",
-    "published": "2026-12-02T13:34:11+00:00"
   },
   {
     "id": "t029700ec",
@@ -1517,8 +1537,7 @@
     "url": "https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way",
     "summary": "Finds of European mission include thousands of potential planets and nearest black hole to Earth – with more to come Astronomers have discovered dozens of dormant black holes and thousands of potential planets in more than a trillion observations of the Milky Way by the European Space Agency’s flagship Gaia space telescope. The record-breaking mission studied 2.8bn stars and other celestial object",
     "source": "The Guardian Science",
-    "published": "2026-12-02T09:00:26+00:00",
-    "text_file": "state/sources/t86a6edf8.txt"
+    "published": "2026-12-02T09:00:26+00:00"
   },
   {
     "id": "t41fd2f62",
@@ -1555,8 +1574,7 @@
     "url": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
     "summary": "World-first technology that detects hidden signs of inflammation in coronary arteries could help prevent thousands of deaths Thousands of patients in England are to be offered a world-first AI test that can predict the risk of heart attacks a decade in advance. Guidance published on Wednesday by the National Institute for Health and Care Excellence (Nice) recommends the use of the AI tool, CaRi-He",
     "source": "The Guardian Science",
-    "published": "2026-12-02T06:00:25+00:00",
-    "text_file": "state/sources/t1733263e.txt"
+    "published": "2026-12-02T06:00:25+00:00"
   },
   {
     "id": "t5f5d7913",
@@ -1716,15 +1734,6 @@
     "published": "2026-11-30T08:27:31+00:00"
   },
   {
-    "id": "t0e390026",
-    "origin": "feed",
-    "title": "Patients in England could get blood test to identify their ‘mystery’ cancers",
-    "url": "https://www.theguardian.com/society/2026/nov/30/gene-test-mystery-cancers",
-    "summary": "NHS says England is first country to offer routine genomic liquid biopsy testing for about 4,000 patients a year Thousands of patients in England with “mystery” cancers could be offered a genetic blood test that identifies which primary cancer they have, under what health bosses said was the world’s first national programme. NHS bosses say England is the first country to introduce routine genomic ",
-    "source": "The Guardian Science",
-    "published": "2026-11-30T07:00:32+00:00"
-  },
-  {
     "id": "t26cefac2",
     "origin": "feed",
     "title": "Setoran pajak 2026 kurang Rp514 triliun: Target tinggi yang tidak adil bagi mereka yang patuh pajak",
@@ -1752,15 +1761,6 @@
     "source": "Our World in Data",
     "published": "2026-11-30T00:00:00+00:00",
     "text_file": "state/sources/t89966423.txt"
-  },
-  {
-    "id": "td0ddaf9a",
-    "origin": "feed",
-    "title": "The Guardian view on social animals: nature can teach us about life, but not how to live | Editorial",
-    "url": "https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-social-animals-nature-can-teach-us-about-life-but-not-how-to-live",
-    "summary": "New research shows dolphins benefit from friendship just as humans do. We should welcome the realisation that we’re not so special No less an authority than the World Health Organization recommends friendship for global wellness , drawing on research showing that across human societies, close social connections appear to help people live longer, healthier lives. But humans are not alone in needing",
-    "source": "The Guardian Science",
-    "published": "2026-11-29T17:25:14+00:00"
   },
   {
     "id": "t6c678603",
