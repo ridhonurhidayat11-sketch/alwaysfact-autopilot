@@ -26,7 +26,7 @@ jobs:
       IG_GRAPH_BASE: ${{ vars.IG_GRAPH_BASE }}
       BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
       BUFFER_CHANNEL_ID: ${{ vars.BUFFER_CHANNEL_ID }}
-      BUFFER_MODE: ${{ vars.BUFFER_MODE }}
+      BUFFER_MODE: ""   # experiment over (4 Dec 2026): the repo variable of this name is deliberately ignored
       IG_TOKEN_ISSUED: ${{ vars.IG_TOKEN_ISSUED }}
     steps:
       - uses: actions/checkout@v4
