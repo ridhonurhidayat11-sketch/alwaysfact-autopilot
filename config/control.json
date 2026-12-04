@@ -14,6 +14,8 @@
   "paused": false,
   "pause_reason": "",
   "max_consecutive_failures": 3,
-  "reel_slots_wib": [],
-  "reels_per_day": 0
+  "reel_slots_wib": [
+    "19:30"
+  ],
+  "reels_per_day": 1
 }
