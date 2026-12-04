@@ -1,5 +1,45 @@
 [
   {
+    "id": "t88faf251",
+    "origin": "feed",
+    "title": "Former NASA contractor admits to stealing lunar rover wheel and listing it on Facebook Marketplace",
+    "url": "https://phys.org/news/2026-12-nasa-contractor-lunar-rover-wheel.html",
+    "summary": "A former NASA contractor admitted to stealing a lunar rover wheel and listing it on Facebook Marketplace, authorities said Thursday.",
+    "source": "Phys.org",
+    "published": "2026-12-04T09:20:06+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t60e4979b",
+    "origin": "feed",
+    "title": "NASA's Europa Clipper buzzes Earth on its way to Jupiter and its icy moon",
+    "url": "https://phys.org/news/2026-12-nasa-europa-clipper-earth-jupiter.html",
+    "summary": "NASA's Europa Clipper buzzed Earth on Thursday on its way to Jupiter's icy moon, where an underground ocean could hold the tantalizing ingredients for life.",
+    "source": "Phys.org",
+    "published": "2026-12-04T09:19:27+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t88ce0cba",
+    "origin": "feed",
+    "title": "The number of billionaires surges past 3,000 as their wealth hits nearly $20 trillion",
+    "url": "https://phys.org/news/2026-12-billionaires-surges-wealth-trillion.html",
+    "summary": "Elon Musk, Jeff Bezos and Jensen Huang have more company: The number of billionaires topped 3,000 for the first time this year, with their collective wealth reaching nearly $20 trillion, a Swiss bank reported Thursday.",
+    "source": "Phys.org",
+    "published": "2026-12-04T09:18:35+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t766988b7",
+    "origin": "feed",
+    "title": "China and the US are racing to put astronauts on the moon – who will win?",
+    "url": "https://www.newscientist.com/article/2602530-china-and-the-us-are-racing-to-put-astronauts-on-the-moon-who-will-win/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "summary": "This century’s space race is heating up. Columnist Robin George Andrews lays out the plans, including the US’s collaborative approach and China’s clandestine programme",
+    "source": "New Scientist",
+    "published": "2026-12-04T09:00:00+00:00",
+    "text_file": "state/sources/t766988b7.txt"
+  },
+  {
     "id": "te80ae981",
     "origin": "feed",
     "title": "New calculations overturn a 50-year-old assumption about how sensors measure chemical concentrations",
@@ -186,8 +226,7 @@
     "url": "https://phys.org/news/2026-12-climate-flip-link-traits-season.html",
     "summary": "Plant phenology refers to the timing of recurring biological events and how they are influenced by seasonal and environmental conditions, particularly temperature, precipitation and daylight.",
     "source": "Phys.org",
-    "published": "2026-12-04T02:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-04T02:00:01+00:00"
   },
   {
     "id": "tc87da565",
@@ -216,8 +255,7 @@
     "url": "https://phys.org/news/2026-12-ancient-asteroid-cooked-interstellar-chemicals.html",
     "summary": "On Feb. 28, 2021, a massive fireball streaked across the skies of Gloucestershire in the U.K. Flying over such a populated area, it was tracked by 16 dedicated meteor cameras and captured in thousands of doorbell videos before finally crashing to Earth after 4.6 billion years floating through the emptiness of space. And now new research from Douglas Morrison of the University of Glasgow and his co",
     "source": "Phys.org",
-    "published": "2026-12-04T01:00:04+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-04T01:00:04+00:00"
   },
   {
     "id": "tb6b7a4fc",
@@ -236,8 +274,7 @@
     "url": "https://phys.org/news/2026-12-fruit-flies-reveal-quickly-flexibility.html",
     "summary": "The ability of organisms to quickly respond to the environment—known as plasticity—is a key attribute for survival, especially in a time of changing climate.",
     "source": "Phys.org",
-    "published": "2026-12-04T00:40:04+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-04T00:40:04+00:00"
   },
   {
     "id": "te0eca380",
@@ -268,15 +305,6 @@
     "published": "2026-12-04T00:00:06+00:00"
   },
   {
-    "id": "tc53f0984",
-    "origin": "feed",
-    "title": "Measuring the nanoscale chemistry of airborne particles",
-    "url": "https://phys.org/news/2026-12-nanoscale-chemistry-airborne-particles.html",
-    "summary": "When Akua Asa-Awuku gazes into the sky, she is looking for more than signs of the day's weather. The professor of chemical and biomolecular engineering at the University of Maryland is searching for the universe of tiny solid particles and liquid droplets suspended in the air: aerosols.",
-    "source": "Phys.org",
-    "published": "2026-12-04T00:00:01+00:00"
-  },
-  {
     "id": "t8af9db9b",
     "origin": "feed",
     "title": "A rare runaway pulsar hurtles away from home",
@@ -295,24 +323,6 @@
     "source": "BBC Indonesia",
     "published": "2026-12-03T23:55:44+00:00",
     "text_file": "state/sources/ted3cf4b2.txt"
-  },
-  {
-    "id": "t7b0160b2",
-    "origin": "feed",
-    "title": "Earth's first major rise in oxygen may have left traces in modern proteins",
-    "url": "https://phys.org/news/2026-12-earth-major-oxygen-left-modern.html",
-    "summary": "Over billions of years, Earth's changing atmosphere may have left clues in the proteins of organisms alive today, according to a study published in the journal Nature Communications.",
-    "source": "Phys.org",
-    "published": "2026-12-03T23:50:01+00:00"
-  },
-  {
-    "id": "t9990adb2",
-    "origin": "feed",
-    "title": "Phosphate inside plants helps determine whether a root fungus turns harmful",
-    "url": "https://phys.org/news/2026-12-phosphate-root-fungus.html",
-    "summary": "Plants live in highly dynamic environments, where the availability of nutrients such as phosphate and the presence of root colonizers such as fungi fluctuate. To cope with phosphate deficiency, plants, as well as fungi, have developed robust phosphate starvation responses (PSRs). The plant PSR helps plants to optimize growth under conditions of phosphate starvation by increasing uptake of phosphat",
-    "source": "Phys.org",
-    "published": "2026-12-03T23:40:01+00:00"
   },
   {
     "id": "ta080e216",
@@ -405,10 +415,10 @@
     "text_file": "state/sources/t099f2eeb.txt"
   },
   {
-    "id": "tdd7f18e8",
+    "id": "t71212526",
     "origin": "feed",
     "title": "BBC Inside Science",
-    "url": "https://www.bbc.co.uk/sounds/play/w3ct978p?at_medium=RSS&at_campaign=rss",
+    "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service?at_medium=RSS&at_campaign=rss",
     "summary": "Europe’s Gaia space telescope delivers the greatest map of the milky way ever made.",
     "source": "BBC Science",
     "published": "2026-12-03T21:00:00+00:00"
@@ -870,8 +880,7 @@
     "url": "https://www.newscientist.com/article/2602229-what-is-post-quantum-cryptography-and-why-does-it-matter/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "Announcements from the US National Security Agency and tech companies have raised new fears that encryption is being threatened by an AI discovery, but the details are limited. Here is what you need to know",
     "source": "New Scientist",
-    "published": "2026-12-03T11:06:56+00:00",
-    "text_file": "state/sources/tc60cffde.txt"
+    "published": "2026-12-03T11:06:56+00:00"
   },
   {
     "id": "t446a7fef",
@@ -976,15 +985,6 @@
     "source": "The Guardian Science",
     "published": "2026-12-03T07:00:44+00:00",
     "text_file": "state/sources/tb0a5244c.txt"
-  },
-  {
-    "id": "td1e7767d",
-    "origin": "feed",
-    "title": "Super El Niño likely to continue until May 2027",
-    "url": "https://www.newscientist.com/article/2602084-super-el-nino-likely-to-continue-until-may-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "The record-breaking El Niño is almost certain to last until at least March next year and probably longer, according to the World Meteorological Organization, bringing more extreme weather across the world",
-    "source": "New Scientist",
-    "published": "2026-12-03T07:00:00+00:00"
   },
   {
     "id": "tc488b454",
