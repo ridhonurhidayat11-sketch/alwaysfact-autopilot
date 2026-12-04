@@ -26,6 +26,7 @@ jobs:
       IG_GRAPH_BASE: ${{ vars.IG_GRAPH_BASE }}
       BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
       BUFFER_CHANNEL_ID: ${{ vars.BUFFER_CHANNEL_ID }}
+      BUFFER_MODE: ${{ vars.BUFFER_MODE }}
       IG_TOKEN_ISSUED: ${{ vars.IG_TOKEN_ISSUED }}
     steps:
       - uses: actions/checkout@v4
