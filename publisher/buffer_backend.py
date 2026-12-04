@@ -122,14 +122,27 @@ def build_mutation(row, channel_id, mode="shareNow", draft=False, due=None):
 def create(row, draft=False):
     from datetime import timezone as tz
     org, ch = instagram_channel()
-    attempts = [("addToQueue", None)] if draft else [("shareNow", None), ("customScheduled", (datetime.now(tz.utc) + timedelta(minutes=2)).strftime("%Y-%m-%dT%H:%M:%S.000Z"))]
+    due = (datetime.now(tz.utc) + timedelta(minutes=3)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+    # BUFFER_MODE=customScheduled (experiment): hand Buffer the post a few minutes ahead through its normal scheduler instead of
+    # "share now" (the API path every post so far was flagged as spam on); if Buffer refuses that, fall back to share now.
+    scheduled_first = os.environ.get("BUFFER_MODE", "").strip() == "customScheduled"
+    if draft:
+        attempts = [("addToQueue", None)]
+    elif scheduled_first:
+        attempts = [("customScheduled", due), ("shareNow", None)]
+    else:
+        attempts = [("shareNow", None), ("customScheduled", due)]
     last = ""
-    for mode, due in attempts:
-        res = (gql(build_mutation(row, ch, mode, draft, due)).get("createPost") or {})
+    for i, (mode, due_at) in enumerate(attempts):
+        res = (gql(build_mutation(row, ch, mode, draft, due_at)).get("createPost") or {})
         post = res.get("post")
         if post:
+            print(f"buffer mode used: {mode}" + (f" (due {due_at})" if due_at else ""))
             return post["id"], post.get("status", "")
         last = res.get("message", "no answer from Buffer")
+        print(f"buffer refused mode {mode}: {last[:160]}")
+        if scheduled_first and i == 0:
+            continue   # experiment: whatever the reason, try share now before giving up
         if "mode" not in last.lower() and "enum" not in last.lower():
             break   # a real problem (media, caption, channel): the other mode would fail the same way
     raise RuntimeError("Buffer refused the post: " + last[:200])
