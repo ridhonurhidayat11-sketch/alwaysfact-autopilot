@@ -93,6 +93,38 @@ class FlowTests(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, "BUFFER_CHANNEL_ID"):
                 B.instagram_channel()
 
+    def test_scheduled_experiment_goes_through_the_scheduler_first(self):
+        gql, calls = self.fake()
+        with mock.patch.object(B, "gql", gql), mock.patch.dict(os.environ, {"BUFFER_MODE": "customScheduled"}):
+            self.assertEqual(B.create(CAROUSEL), ("P1", "scheduled"))
+        posts = [c for c in calls if "createPost" in c]
+        self.assertEqual(len(posts), 1)
+        self.assertIn("customScheduled", posts[0])
+        self.assertIn("dueAt", posts[0])
+
+    def test_scheduled_experiment_falls_back_to_share_now_when_refused(self):
+        calls = []
+
+        def gql(query, key=None, retries=2):
+            calls.append(query)
+            if "organizations" in query:
+                return {"account": {"organizations": [{"id": "O", "name": "o"}]}}
+            if "channels(" in query:
+                return {"channels": [{"id": "IG1", "name": "alwaysfact_", "service": "instagram"}]}
+            if "customScheduled" in query:
+                return {"createPost": {"message": "Queue limit reached for the Free plan"}}
+            return {"createPost": {"post": {"id": "P2", "status": "sending"}}}
+        with mock.patch.object(B, "gql", gql), mock.patch.dict(os.environ, {"BUFFER_MODE": "customScheduled"}):
+            self.assertEqual(B.create(CAROUSEL), ("P2", "sending"))
+        self.assertEqual(len([c for c in calls if "createPost" in c]), 2)
+
+    def test_default_is_still_share_now_first(self):
+        gql, calls = self.fake()
+        with mock.patch.object(B, "gql", gql), mock.patch.dict(os.environ, {}, clear=False):
+            os.environ.pop("BUFFER_MODE", None)
+            B.create(CAROUSEL)
+        self.assertIn("shareNow", [c for c in calls if "createPost" in c][0])
+
     def test_create_falls_back_to_a_scheduled_time_when_the_mode_is_refused(self):
         gql, calls = self.fake(mode_error=True)
         with mock.patch.object(B, "gql", gql):
