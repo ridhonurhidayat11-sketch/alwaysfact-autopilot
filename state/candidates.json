@@ -1,5 +1,85 @@
 [
   {
+    "id": "t3953cad6",
+    "origin": "feed",
+    "title": "Biksu Buddha yang melatih tikus 'superstar' untuk mendeteksi ranjau darat",
+    "url": "https://www.bbc.com/indonesia/articles/cmx20w7x0vn4o?at_medium=RSS&at_campaign=rss",
+    "summary": "Akibat perang, ranjau darat yang tersebar di berbagai negara sulit untuk dibersihkan walau menyimpan risiko besar untuk keselamatan manusia. Tim peneliti memanfaatkan tikus untuk menyelesaikan persoalan ini.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-05T09:28:33+00:00",
+    "text_file": "state/sources/t3953cad6.txt"
+  },
+  {
+    "id": "t817fa76d",
+    "origin": "feed",
+    "title": "Use second half of headline",
+    "url": "https://www.livescience.com/technology/artificial-intelligence/ais-king-midas-problem-what-happens-when-theres-a-catastrophic-misalignment-between-human-prompts-and-ruthless-artificial-intelligence",
+    "summary": "In the excerpt from God AI, author Toby Walsh considers the risk of the King Midas problem in artificial intelligence.",
+    "source": "Live Science",
+    "published": "2026-12-05T09:00:00+00:00",
+    "text_file": "state/sources/t817fa76d.txt"
+  },
+  {
+    "id": "t8073ef31",
+    "origin": "feed",
+    "title": "Volunteers plant hundreds of wildflowers for bees",
+    "url": "https://www.bbc.co.uk/news/articles/cmzx93y7xkkyo?at_medium=RSS&at_campaign=rss",
+    "summary": "The aim is to create a wildflower meadow for pollinators like bees, alongside trees and hedges.",
+    "source": "BBC Science",
+    "published": "2026-12-05T07:13:55+00:00",
+    "text_file": "state/sources/t8073ef31.txt"
+  },
+  {
+    "id": "t2da74712",
+    "origin": "feed",
+    "title": "Polisi tetapkan tiga tersangka kasus penyerangan asrama mahasiswa Papua di Kendari",
+    "url": "https://www.bbc.com/indonesia/articles/c6174x9vyx1wo?at_medium=RSS&at_campaign=rss",
+    "summary": "Tiga orang itu disangka terlibat aksi kekerasan, pembakaran, hingga perusakan asrama mahasiswa Papua di kota itu, sehingga mengakibatkan dua mahasiswa tewas.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-05T06:24:18+00:00",
+    "text_file": "state/sources/t2da74712.txt"
+  },
+  {
+    "id": "ta2f9179f",
+    "origin": "feed",
+    "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+    "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+    "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. MESSENGER’s First Day […]",
+    "source": "NASA",
+    "published": "2026-12-05T05:05:00+00:00",
+    "text_file": "state/sources/ta2f9179f.txt"
+  },
+  {
+    "id": "t18967c00",
+    "origin": "feed",
+    "title": "Math Puzzle: Herding cats",
+    "url": "https://www.scientificamerican.com/article/math-puzzle-herding-cats/",
+    "summary": "How much does each cat weigh?",
+    "source": "Scientific American",
+    "published": "2026-12-05T05:00:00+00:00",
+    "text_file": "state/sources/t18967c00.txt"
+  },
+  {
+    "id": "t2e0b8df7",
+    "origin": "feed",
+    "title": "Online sexual activities' positive effects are often overlooked, survey suggests",
+    "url": "https://phys.org/news/2026-12-online-sexual-positive-effects-overlooked.html",
+    "summary": "While societal attitudes—and much of the research—about online sexual activities focus on harmful effects and negative stereotypes about those who participate in them, researchers at the University of Illinois Urbana-Champaign found in a new study that these activities can provide psychosocial benefits similar to those of other leisure activities, including relaxation, self-expression and intrinsi",
+    "source": "Phys.org",
+    "published": "2026-12-05T04:40:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tf4c07bf6",
+    "origin": "feed",
+    "title": "Cyborg insects selected for earthquake rescue field trials",
+    "url": "https://phys.org/news/2026-12-cyborg-insects-earthquake-field-trials.html",
+    "summary": "Remote-controlled \"cyborg\" insects developed at The University of Queensland will be put through simulated search and rescue scenarios as part of a new research agreement with Fire and Rescue NSW (FRNSW).",
+    "source": "Phys.org",
+    "published": "2026-12-05T03:20:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
     "id": "t51820305",
     "origin": "feed",
     "title": "Di tengah ekonomi sulit, tercatat ratusan kasus pembungkaman di bawah pemerintahan Prabowo – 'Memang itu kondisi kita alami, kenapa harus dibungkam?'",
@@ -86,8 +166,7 @@
     "url": "https://phys.org/news/2026-12-dairy-farmers-cows-early.html",
     "summary": "U.S. dairy farmers typically replace their cows after three years of milk production, although a cow's lifespan is much longer. A new study from the University of Illinois Urbana-Champaign looks at the reasons for early replacement and what might be done to encourage farmers to keep cows longer.",
     "source": "Phys.org",
-    "published": "2026-12-04T23:40:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-04T23:40:01+00:00"
   },
   {
     "id": "t04c2336c",
@@ -96,8 +175,7 @@
     "url": "https://phys.org/news/2026-12-traffic-city.html",
     "summary": "Curious which human activities cause the most heat? A new Northern Arizona University dataset maps where the heat from fuel and electricity use is released, with traffic as the largest single contributor—nearly 30% of the heat that human activities release in U.S. cities.",
     "source": "Phys.org",
-    "published": "2026-12-04T23:20:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-04T23:20:01+00:00"
   },
   {
     "id": "t059297f7",
@@ -145,24 +223,6 @@
     "summary": "Researchers at the Nano Life Science Institute (WPI-NanoLSI) at Kanazawa University have captured real-time images showing how proteins help fold and organize DNA. Using a powerful imaging technique that can follow individual molecules in motion, Keesiang Lim and Richard W. Wong observed how two protein complexes called condensin I and condensin II interact with DNA, causing local structures to ex",
     "source": "Phys.org",
     "published": "2026-12-04T22:20:03+00:00"
-  },
-  {
-    "id": "ta1827cbd",
-    "origin": "feed",
-    "title": "Higher chaperone levels help more proteins fold correctly in living cells",
-    "url": "https://phys.org/news/2026-12-higher-chaperone-proteins-cells.html",
-    "summary": "What keeps the proteins inside our cells in shape and working properly? Molecular chaperones play an essential role in ensuring that proteins fold correctly. However, capturing how these folding machines work inside cells has remained a major challenge.",
-    "source": "Phys.org",
-    "published": "2026-12-04T22:20:01+00:00"
-  },
-  {
-    "id": "tf0f06646",
-    "origin": "feed",
-    "title": "Microcraters created by extreme-ultraviolet laser pulses offer a fast and precise way to process materials",
-    "url": "https://phys.org/news/2026-12-microcraters-extreme-ultraviolet-laser-pulses.html",
-    "summary": "Ultrashort, intense pulses of extreme-ultraviolet light could enable exceptionally precise, direct machining of material surfaces. A team of physicists from research institutions in Poland, Germany and Japan has demonstrated the potential of this innovative laser-based technique for industrial applications.",
-    "source": "Phys.org",
-    "published": "2026-12-04T22:00:07+00:00"
   },
   {
     "id": "te3bdf0ef",
@@ -805,24 +865,13 @@
     "text_file": "state/sources/t66d11f3b.txt"
   },
   {
-    "id": "t2da74712",
-    "origin": "feed",
-    "title": "Korban meninggal di Papua 62 orang, lebih dari 11.000 orang mengungsi, kata polisi",
-    "url": "https://www.bbc.com/indonesia/articles/c6174x9vyx1wo?at_medium=RSS&at_campaign=rss",
-    "summary": "Polri mencatat jumlah warga yang mengungsi hingga saat ini mencapai 11.111 orang. Para pengungsi tersebar di beberapa lokasi, dengan konsentrasi terbanyak berada di Wamena sekitar 8.722 orang.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-04T06:51:20+00:00",
-    "text_file": "state/sources/t2da74712.txt"
-  },
-  {
     "id": "t0cafc2f0",
     "origin": "feed",
     "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
     "url": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss",
     "summary": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas.",
     "source": "BBC Science",
-    "published": "2026-12-04T06:28:28+00:00",
-    "text_file": "state/sources/t0cafc2f0.txt"
+    "published": "2026-12-04T06:28:28+00:00"
   },
   {
     "id": "te09e59d2",
@@ -901,15 +950,6 @@
     "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
     "source": "BBC Science",
     "published": "2026-12-04T01:41:18+00:00"
-  },
-  {
-    "id": "tcc3a450c",
-    "origin": "feed",
-    "title": "Ex-Nasa contractor stole moon rover wheel to sell on Facebook",
-    "url": "https://www.bbc.co.uk/news/articles/c6rmgld3l4p1o?at_medium=RSS&at_campaign=rss",
-    "summary": "A former Nasa contractor could face ten years in prison for attempting to sell the wheel online for $2,000.",
-    "source": "BBC Science",
-    "published": "2026-12-04T01:41:14+00:00"
   },
   {
     "id": "t1950fdd3",
@@ -1055,8 +1095,7 @@
     "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
     "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment […]",
     "source": "NASA",
-    "published": "2026-12-03T21:14:28+00:00",
-    "text_file": "state/sources/t4654a5f3.txt"
+    "published": "2026-12-03T21:14:28+00:00"
   },
   {
     "id": "tf6c411f6",
@@ -1150,8 +1189,7 @@
     "url": "https://www.scientificamerican.com/article/nuclear-power-clean-energy-and-endangered-species-are-all-affected-by-the-baaja-bill-heres-what-to-know/",
     "summary": "Trump is signing a massive permitting bill that has proved controversial among environmental and tribal advocates",
     "source": "Scientific American",
-    "published": "2026-12-03T18:00:00+00:00",
-    "text_file": "state/sources/t47c78ce4.txt"
+    "published": "2026-12-03T18:00:00+00:00"
   },
   {
     "id": "t6186795d",
@@ -1160,8 +1198,7 @@
     "url": "https://www.livescience.com/space/mars/mars-widest-volcano-is-surrounded-by-giant-underground-glaciers-and-they-could-be-vital-to-future-missions",
     "summary": "Scientists have discovered 29 possible glaciers buried under rock and dust in Martian craters, offering clues to the planet's shifting climate and water reserves.",
     "source": "Live Science",
-    "published": "2026-12-03T17:43:00+00:00",
-    "text_file": "state/sources/t6186795d.txt"
+    "published": "2026-12-03T17:43:00+00:00"
   },
   {
     "id": "t4782aff2",
@@ -1171,15 +1208,6 @@
     "summary": "Anthropic's AI models have made a significant mathematical discovery that challenges the foundations of post-quantum cryptography. Experts explain why it matters ‪—‬ and why your encrypted data is still safe.",
     "source": "Live Science",
     "published": "2026-12-03T17:40:05+00:00"
-  },
-  {
-    "id": "tc07f4186",
-    "origin": "feed",
-    "title": "I Am Artemis: Patricia Ortiz",
-    "url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
-    "summary": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmospheric entry, helping improve astronaut safety for future missions. Ortiz is acting chief of Space Projects and Partnerships at NASA’s Armstrong Flight […]",
-    "source": "NASA",
-    "published": "2026-12-03T17:00:00+00:00"
   },
   {
     "id": "t3af75a5e",
@@ -1300,15 +1328,6 @@
     "published": "2026-12-03T10:12:00+00:00"
   },
   {
-    "id": "t83d09877",
-    "origin": "feed",
-    "title": "Global warming is raising the risk of shark bites on the U.S. East Coast",
-    "url": "https://www.scientificamerican.com/article/global-warming-is-raising-the-risk-of-shark-bites-on-the-u-s-east-coast/",
-    "summary": "Warming waters are disrupting blacktip sharks’ migration patterns",
-    "source": "Scientific American",
-    "published": "2026-12-03T10:00:00+00:00"
-  },
-  {
     "id": "tfc025bb5",
     "origin": "feed",
     "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
@@ -1413,8 +1432,7 @@
     "url": "https://www.bbc.com/indonesia/articles/c61k90g7wd1lo?at_medium=RSS&at_campaign=rss",
     "summary": "Realita yang dialami masyarakat Aceh pascabencana dipenuhi kerikil. Setahun usai banjir, tidak sedikit dari mereka yang masih berhadapan dengan kemiskinan, keterbatasan, serta kesusahan dalam menata ulang kehidupannya. Sejauh mana negara meresponsnya?",
     "source": "BBC Indonesia",
-    "published": "2026-12-03T01:19:49+00:00",
-    "text_file": "state/sources/t3b170020.txt"
+    "published": "2026-12-03T01:19:49+00:00"
   },
   {
     "id": "t0f771935",
@@ -1451,15 +1469,6 @@
     "summary": "Uji materi tentang hak pensiun diharapkan bisa mengatur lebih rinci tentang kondisi presiden dan wakil presiden yang mundur di tengah jalan, dan terbelit kasus tertentu.",
     "source": "BBC Indonesia",
     "published": "2026-12-02T23:51:13+00:00"
-  },
-  {
-    "id": "t9dcd860e",
-    "origin": "feed",
-    "title": "1,000-year-old 'magic' bowls discovered in Israel are covered with pseudo-Arabic writing meant to ward off the evil eye",
-    "url": "https://www.livescience.com/archaeology/middle-east/1-000-year-old-magic-bowls-discovered-in-israel-are-covered-with-pseudo-arabic-writing-meant-to-ward-off-the-evil-eye",
-    "summary": "Two 1,000-year-old \"magic\" bowls were found in the ruins of a spacious Islamic-period home in Israel. They were likely meant to ward off the evil eye.",
-    "source": "Live Science",
-    "published": "2026-12-02T21:26:21+00:00"
   },
   {
     "id": "tfafbe358",
@@ -1511,16 +1520,6 @@
     "text_file": "state/sources/t1f9d98a3.txt"
   },
   {
-    "id": "t32c6a196",
-    "origin": "feed",
-    "title": "Did Anthropic just break encryption? – podcast",
-    "url": "https://www.theguardian.com/science/audio/2026/dec/02/did-anthropic-just-break-encryption-podcast",
-    "summary": "For days, rumours circulated that leading AI companies were sitting on a ‘bombshell’ revelation about encryption, the process that keeps sensitive electronic information safe from prying eyes. On Monday, details finally emerged around a startling breakthrough in mathematics, and thus cryptography, by the company Anthropic . To find out what the breakthrough is and what it could mean for cybersecur",
-    "source": "The Guardian Science",
-    "published": "2026-12-02T14:18:23+00:00",
-    "text_file": "state/sources/t32c6a196.txt"
-  },
-  {
     "id": "t5244a6ce",
     "origin": "feed",
     "title": "高分辨率视角下的新加坡水文收支状况",
@@ -1555,7 +1554,8 @@
     "url": "https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way",
     "summary": "Finds of European mission include thousands of potential planets and nearest black hole to Earth – with more to come Astronomers have discovered dozens of dormant black holes and thousands of potential planets in more than a trillion observations of the Milky Way by the European Space Agency’s flagship Gaia space telescope. The record-breaking mission studied 2.8bn stars and other celestial object",
     "source": "The Guardian Science",
-    "published": "2026-12-02T09:00:26+00:00"
+    "published": "2026-12-02T09:00:26+00:00",
+    "text_file": "state/sources/t86a6edf8.txt"
   },
   {
     "id": "t41fd2f62",
@@ -1611,15 +1611,6 @@
     "summary": "Pemerintah pusat mengizinkan pengibaran bendera bulan bintang saat peringatan hari lahir (milad) Gerakan Aceh Merdeka (GAM) pada Jumat, 4 Desember 2026. Mengapa polemik bendera bulan bintang tak kunjung selesai?",
     "source": "BBC Indonesia",
     "published": "2026-12-02T03:14:19+00:00"
-  },
-  {
-    "id": "t0b994944",
-    "origin": "feed",
-    "title": "Prabowo klaim keracunan MBG berkurang setelah ganti kapolri dan penyadapan terbongkar – Apa fakta sejauh ini?",
-    "url": "https://www.bbc.com/indonesia/articles/c9772z17zxxno?at_medium=RSS&at_campaign=rss",
-    "summary": "Presiden Prabowo Subianto mengklaim kasus keracunan MBG sangat berkurang sejak dirinya menunjuk Jenderal Suyudi Ario Seto sebagai kapolri baru. Tetapi, data menunjukkan lebih dari 2.000 orang terdampak keracunan MBG pada Oktober-November 2026—periode setelah Suyudi Ario Seto menjabat kapolri.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-02T00:15:47+00:00"
   },
   {
     "id": "t33b612f1",
@@ -1725,13 +1716,13 @@
     "published": "2026-11-30T14:00:00+00:00"
   },
   {
-    "id": "t9eaaedc4",
+    "id": "t0e390026",
     "origin": "feed",
-    "title": "‘You can see a million stars’: a tiny Tasmanian town’s bid to become one of Australia’s only ‘dark sky’ communities",
-    "url": "https://www.theguardian.com/business/2026/nov/30/you-can-see-a-million-stars-a-tiny-tasmanian-towns-bid-to-become-one-of-australias-only-dark-sky-communities",
-    "summary": "Ross, home to just 400 people, is hoping to trade on its biggest asset – the night sky – to attract astrotourists Get our breaking news email , free app or daily news podcast A tiny town in the middle of Tasmania is celebrating turning off the lights. In a bid to become the island state’s first internationally recognised astrotourism hub, lighting restrictions will come into force on Wednesday in ",
+    "title": "Patients in England could get blood test to identify their ‘mystery’ cancers",
+    "url": "https://www.theguardian.com/society/2026/nov/30/gene-test-mystery-cancers",
+    "summary": "NHS says England is first country to offer routine genomic liquid biopsy testing for about 4,000 patients a year Thousands of patients in England with “mystery” cancers could be offered a genetic blood test that identifies which primary cancer they have, under what health bosses said was the world’s first national programme. NHS bosses say England is the first country to introduce routine genomic ",
     "source": "The Guardian Science",
-    "published": "2026-11-30T08:27:31+00:00"
+    "published": "2026-11-30T07:00:32+00:00"
   },
   {
     "id": "t26cefac2",
@@ -1763,6 +1754,15 @@
     "text_file": "state/sources/t89966423.txt"
   },
   {
+    "id": "td0ddaf9a",
+    "origin": "feed",
+    "title": "The Guardian view on social animals: nature can teach us about life, but not how to live | Editorial",
+    "url": "https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-social-animals-nature-can-teach-us-about-life-but-not-how-to-live",
+    "summary": "New research shows dolphins benefit from friendship just as humans do. We should welcome the realisation that we’re not so special No less an authority than the World Health Organization recommends friendship for global wellness , drawing on research showing that across human societies, close social connections appear to help people live longer, healthier lives. But humans are not alone in needing",
+    "source": "The Guardian Science",
+    "published": "2026-11-29T17:25:14+00:00"
+  },
+  {
     "id": "t6c678603",
     "origin": "feed",
     "title": "Apa itu rage bait? Konten provokatif yang sengaja memancing amarah",
@@ -1771,6 +1771,26 @@
     "source": "Antara Tekno",
     "published": "2026-11-29T04:34:33+00:00",
     "text_file": "state/sources/t6c678603.txt"
+  },
+  {
+    "id": "t506860b7",
+    "origin": "feed",
+    "title": "Nestapa Warga di Balik Citra ‘Hijau’ Bioenergi dari Gorontalo",
+    "url": "https://mongabay.co.id/2026/12/05/nestapa-warga-di-balik-citra-hijau-bioenergi-dari-gorontalo/",
+    "summary": "Marten Laita benar-benar syok. Betapa tidak, sepulang dari pasar, dia mendapati kebunnya tak lagi utuh. Ragam tanaman yang jadi sumber penghidupan, seperti nangka, pisang, kakao hingga durian rata dengan tanah di 2012 silam. “Tanaman saya digusur alat berat,” katanya saat Mongabay temui di Desa Bubode, Kecamatan Tomilito, Kabupaten Gorontalo Utara, Gorontalo, pertengahan 2026. Meski peristiwa […] ",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t506860b7.txt"
+  },
+  {
+    "id": "t88c84c70",
+    "origin": "feed",
+    "title": "Gurita Raksasa Pasifik, Hidup Sendiri dari Menetas Hingga Akhir Hayat",
+    "url": "https://mongabay.co.id/2026/12/05/gurita-raksasa-pasifik-hidup-sendiri-dari-menetas-hingga-akhir-hayat/",
+    "summary": "Di alam, tidak semua hewan hidup berkelompok. Sebagian memilih berburu, beristirahat, dan membesarkan keturunan tanpa kehadiran sesamanya di sekitar. Pola hidup soliter ini ditemukan pada banyak kelompok hewan, dari mamalia darat hingga invertebrata laut, dan biasanya berkaitan dengan cara mencari makan, ketersediaan ruang, serta persaingan atas sumber daya. Di lautan, gurita sering dijadikan cont",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t88c84c70.txt"
   },
   {
     "id": "t1d881573",
@@ -1829,8 +1849,7 @@
     "url": "https://mongabay.co.id/2026/12/04/tunikata-hewan-laut-yang-makan-tanpa-harus-bergerak/",
     "summary": "Pernahkah Anda membayangkan seekor hewan yang menghabiskan hampir seluruh masa dewasanya dengan menempel pada batu atau permukaan benda di dasar laut? Meski terlihat seperti tumbuhan atau organisme tak bergerak, makhluk tersebut ternyata adalah hewan yang memiliki hubungan evolusi dengan manusia. Hewan unik ini dikenal sebagai tunikata atau tunicate, anggota kelompok Urochordata yang hidup di ling",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/te6adb9b8.txt"
+    "published": ""
   },
   {
     "id": "tf24822eb",
@@ -1839,8 +1858,7 @@
     "url": "https://mongabay.co.id/2026/12/04/dampak-el-nino-pada-primata-bisa-bertahan-puluhan-tahun/",
     "summary": "Di tengah upaya penyelamatan orangutan terancam punah dan satwa liar lainnya dari kebakaran yang dipicu El Niño di Indonesia, sebuah kajian terbaru yang diterbitkan dalam jurnal Oryx menyoroti kekhawatiran terhadap dampak jangka pendek maupun panjang peristiwa iklim tersebut bagi primata di Asia Tenggara. “Primata mungkin dapat bertahan hidup dari kebakaran. Namun, hal itu tidak serta-merta […] Th",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/tf24822eb.txt"
+    "published": ""
   },
   {
     "id": "t3645c964",
@@ -1866,24 +1884,6 @@
     "title": "Menanti Hukuman Berat Pemain Lama Perburuan Gading Gajah Sumatera",
     "url": "https://mongabay.co.id/2026/12/03/menanti-hukuman-berat-pemain-lama-perburuan-gading-gajah-sumatera/",
     "summary": "Fadly, berambut cepak, hampir semua memutih. Selasa (13/10/26), dia memakai kaos tahanan biru berkerah. Warna hampir senada dengan celana sebatas mata kaki yang agak gembrong. Hari itu, Fadly menjalani sidang agenda mendengarkan keterangan saksi antar belasan terdakwa lainnya di Pengadilan Negeri Palalawan, Riau. Dia duduk barisan kursi paling depan, terdakwa lain, Rito Armada dan […] The post Men",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t0ae35b1e",
-    "origin": "feed",
-    "title": "Pertambangan Masih Menggerogoti Pesisir dan Pulau-Pulau Kecil, Masihkah Indonesia Berdaulat di Laut?",
-    "url": "https://mongabay.co.id/short-article/2026/12/pertambangan-masih-menggerogoti-pesisir-dan-pulau-pulau-kecil-masihkah-indonesia-berdaulat-di-laut/",
-    "summary": "Deklarasi Djuanda menjadi tonggak penting dan bersejarah bagi Indonesia sebagai negara kepulauan. Namun, kondisi perairan dan pulau-pulau kecil saat ini menghadapi krisis akibat ekspansi industri ekstraktif dan krisis iklim. Beberapa pihak menilai peristiwa ini tidak sejalan dengan Pasal 33 ayat (3) dan (4) Undang-Undang Dasar (UUD) 1945. PT Gema Kreasi Perdana (GKP) di Sulawesi Tenggara […] The p",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t2a4c29c9",
-    "origin": "feed",
-    "title": "Burung, Indikator Alami yang Membantu Ilmuwan Memahami Krisis Iklim",
-    "url": "https://mongabay.co.id/2026/12/03/burung-indikator-alami-yang-membantu-ilmuwan-memahami-krisis-iklim/",
-    "summary": "Tahukah Anda bahwa perubahan perilaku burung dapat menjadi petunjuk adanya krisis iklim? Mulai dari pergeseran waktu migrasi, perubahan wilayah persebaran, hingga musim berkembang biak, burung dapat memberikan informasi penting mengenai kondisi lingkungan tempat mereka hidup. Nurul Winarni, peneliti dari Research Center for Climate Change Universitas Indonesia, menjelaskan bahwa berubahnya iklim d",
     "source": "Mongabay Indonesia",
     "published": ""
   }
