@@ -1,5 +1,75 @@
 [
   {
+    "id": "t22aaa738",
+    "origin": "feed",
+    "title": "Southwest China's 'missing millennia' may be due to absence of evidence, not evidence of absence",
+    "url": "https://phys.org/news/2026-12-southwest-china-millennia-due-absence.html",
+    "summary": "While civilizations along the Yellow and Yangtze rivers flourished during the mid-Holocene, areas in southwest (SW) China appear almost abandoned. No one is quite certain why so little archaeological evidence exists in SW China for this period, known as the \"missing millennia.\"",
+    "source": "Phys.org",
+    "published": "2026-12-05T15:20:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t0121efe2",
+    "origin": "feed",
+    "title": "Where do fast radio bursts come from?",
+    "url": "https://www.space.com/astronomy/where-do-fast-radio-bursts-come-from",
+    "summary": "Fast radio bursts are rapid blasts of radio waves that come from somewhere deep in the universe and are so powerful that they almost defy belief – and explanation.",
+    "source": "Space.com",
+    "published": "2026-12-05T15:00:00+00:00",
+    "text_file": "state/sources/t0121efe2.txt"
+  },
+  {
+    "id": "tedeb89a4",
+    "origin": "feed",
+    "title": "Germany returns ‘lost’ stone age artefacts stolen from Greece by Nazi official",
+    "url": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece",
+    "summary": "More than 8,000 objects, thought to be missing for decades, were excavated from cave near Thebes during occupation The German state of Saxony-Anhalt has returned more than 8,000 stone age artefacts excavated by a Nazi archaeologist from a cave in Greece near Thebes in 1941, Greek authorities have said. For decades the artefacts, which consist of 8,086 stone and three bone objects, 29 pottery shard",
+    "source": "The Guardian Science",
+    "published": "2026-12-05T14:07:48+00:00",
+    "text_file": "state/sources/tedeb89a4.txt"
+  },
+  {
+    "id": "tc3a79201",
+    "origin": "feed",
+    "title": "A rift system in southern Africa was frozen for 100 million years — it just woke up",
+    "url": "https://www.livescience.com/planet-earth/geology/a-rift-system-in-southern-africa-was-frozen-for-100-million-years-it-just-woke-up",
+    "summary": "A rift system that snakes beneath one of the most geologically stable parts of Africa has reawakened after being dormant for 100 million years.",
+    "source": "Live Science",
+    "published": "2026-12-05T14:00:00+00:00",
+    "text_file": "state/sources/tc3a79201.txt"
+  },
+  {
+    "id": "t371f4e5d",
+    "origin": "feed",
+    "title": "How to save the Congo Basin's tropical forests from the wildfire fate of the Amazon",
+    "url": "https://phys.org/news/2026-12-congo-basin-tropical-forests-wildfire.html",
+    "summary": "The moment you step off the plane in Yaoundé, Cameroon, you smell smoke. Fire is used for almost everything here, from cooking and burning trash in cities to clearing farm fields in villages at the end of the dry seasons.",
+    "source": "Phys.org",
+    "published": "2026-12-05T13:00:06+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "taf65e532",
+    "origin": "feed",
+    "title": "Microbial community successfully engineered to convert biomass into platform chemicals",
+    "url": "https://phys.org/news/2026-12-microbial-community-successfully-biomass-platform.html",
+    "summary": "Converting tough plant matter can require harsh chemical treatments and expensive added enzymes in order to access the energy stored within its cell walls. However, anaerobic fungi—like the kind in the guts of some herbivores—thrive without oxygen and excel at breaking down hardy grasses and other plant fibers.",
+    "source": "Phys.org",
+    "published": "2026-12-05T13:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t39343935",
+    "origin": "feed",
+    "title": "'He's almost remedying a past evil': Archaeologist uses tunnels made by looters to find royal Maya tombs in Guatemala",
+    "url": "https://www.livescience.com/archaeology/americas/hes-almost-remedying-a-past-evil-archaeologist-uses-tunnels-made-by-looters-to-find-royal-maya-tombs-in-guatemala",
+    "summary": "Two Maya royal tombs and a cremation shaft filled with human remains have been found in Guatemala.",
+    "source": "Live Science",
+    "published": "2026-12-05T13:00:00+00:00",
+    "text_file": "state/sources/t39343935.txt"
+  },
+  {
     "id": "t8324ca00",
     "origin": "feed",
     "title": "Can science re-create the Hanukkah story without divine intervention? We asked a combustion expert",
@@ -112,7 +182,7 @@
   {
     "id": "t817fa76d",
     "origin": "feed",
-    "title": "Use second half of headline",
+    "title": "What happens when there's a 'catastrophic misalignment' between human prompts and ruthless artificial intelligence?",
     "url": "https://www.livescience.com/technology/artificial-intelligence/ais-king-midas-problem-what-happens-when-theres-a-catastrophic-misalignment-between-human-prompts-and-ruthless-artificial-intelligence",
     "summary": "In the excerpt from God AI, author Toby Walsh considers the risk of the King Midas problem in artificial intelligence.",
     "source": "Live Science",
@@ -176,8 +246,7 @@
     "url": "https://phys.org/news/2026-12-cyborg-insects-earthquake-field-trials.html",
     "summary": "Remote-controlled \"cyborg\" insects developed at The University of Queensland will be put through simulated search and rescue scenarios as part of a new research agreement with Fire and Rescue NSW (FRNSW).",
     "source": "Phys.org",
-    "published": "2026-12-05T03:20:02+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-05T03:20:02+00:00"
   },
   {
     "id": "t51820305",
@@ -196,8 +265,7 @@
     "url": "https://phys.org/news/2026-12-bird-flu-infects-dairy-workers.html",
     "summary": "In a report, the European Centre for Disease Prevention and Control (ECDC) summarized five recent human cases of H5N1 avian flu in Washington state and Oregon, a cluster that emerged with a spike of infections in dairy cattle in the region.",
     "source": "Phys.org",
-    "published": "2026-12-05T02:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-05T02:00:01+00:00"
   },
   {
     "id": "ted65f24d",
@@ -206,8 +274,7 @@
     "url": "https://phys.org/news/2026-12-shark-myths-hollywood.html",
     "summary": "Sharks have been swimming in our oceans for more than 400 million years. They survived mass extinctions and ice ages, but in recent decades sharks have had to deal with Hollywood.",
     "source": "Phys.org",
-    "published": "2026-12-05T01:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-05T01:00:01+00:00"
   },
   {
     "id": "t3ccd3910",
@@ -248,31 +315,14 @@
     "published": "2026-12-05T00:00:01+00:00"
   },
   {
-    "id": "taa66f718",
+    "id": "t25ada52f",
     "origin": "feed",
-    "title": "Key protein helps plant cells seal off salt-damaged parts for recycling",
-    "url": "https://phys.org/news/2026-12-key-protein-cells-salt-recycling.html",
-    "summary": "Heat waves and droughts this past summer put European flora under enormous stress. In addition to experiencing heat stress and dehydration, plants growing in water-starved soils can be weakened by excess salts that may accumulate during droughts. Salty soils pose a major threat to agricultural plants in particular. Understanding how plants respond to salt stress might be the key to developing more",
-    "source": "Phys.org",
-    "published": "2026-12-04T23:40:04+00:00"
-  },
-  {
-    "id": "td8ea3dfb",
-    "origin": "feed",
-    "title": "Why dairy farmers choose to replace cows early, and what can be done about it",
-    "url": "https://phys.org/news/2026-12-dairy-farmers-cows-early.html",
-    "summary": "U.S. dairy farmers typically replace their cows after three years of milk production, although a cow's lifespan is much longer. A new study from the University of Illinois Urbana-Champaign looks at the reasons for early replacement and what might be done to encourage farmers to keep cows longer.",
-    "source": "Phys.org",
-    "published": "2026-12-04T23:40:01+00:00"
-  },
-  {
-    "id": "t04c2336c",
-    "origin": "feed",
-    "title": "Traffic is heating up your city, new maps show",
-    "url": "https://phys.org/news/2026-12-traffic-city.html",
-    "summary": "Curious which human activities cause the most heat? A new Northern Arizona University dataset maps where the heat from fuel and electricity use is released, with traffic as the largest single contributor—nearly 30% of the heat that human activities release in U.S. cities.",
-    "source": "Phys.org",
-    "published": "2026-12-04T23:20:01+00:00"
+    "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+    "url": "https://www.nature.com/articles/d41586-026-03994-0",
+    "summary": "",
+    "source": "Nature",
+    "published": "2026-12-05T00:00:00+00:00",
+    "text_file": "state/sources/t25ada52f.txt"
   },
   {
     "id": "t059297f7",
@@ -599,8 +649,7 @@
     "url": "https://www.space.com/space-exploration/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs",
     "summary": "A former NASA contractor pleaded guilty after a wheel from the NASA VIPER mission was listed on Facebook, according to the U.S. Justice Department.",
     "source": "Space.com",
-    "published": "2026-12-04T15:23:43+00:00",
-    "text_file": "state/sources/td74d460e.txt"
+    "published": "2026-12-04T15:23:43+00:00"
   },
   {
     "id": "tef122db1",
@@ -1067,8 +1116,7 @@
     "url": "https://www.nature.com/articles/d41586-026-03759-9",
     "summary": "",
     "source": "Nature",
-    "published": "2026-12-04T00:00:00+00:00",
-    "text_file": "state/sources/t87e9033d.txt"
+    "published": "2026-12-04T00:00:00+00:00"
   },
   {
     "id": "t6d25ab96",
@@ -1105,8 +1153,7 @@
     "url": "https://www.livescience.com/archaeology/romans/an-episode-of-immense-violence-nearly-400-human-skulls-found-under-ancient-roman-amphitheater-in-spain-may-be-from-punic-wars",
     "summary": "Casualties of a possible Second Punic War battle between Rome and Carthage were discovered under an amphitheater in Spain and include the remains of 390 young men and 22 horses.",
     "source": "Live Science",
-    "published": "2026-12-03T22:18:39+00:00",
-    "text_file": "state/sources/tae54a084.txt"
+    "published": "2026-12-03T22:18:39+00:00"
   },
   {
     "id": "t8e3c628c",
@@ -1147,23 +1194,13 @@
     "published": "2026-12-03T21:14:28+00:00"
   },
   {
-    "id": "tf6c411f6",
-    "origin": "feed",
-    "title": "On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth",
-    "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-3-2026",
-    "summary": "On Dec. 3, 2014, Japan launched the Hayabusa2 spacecraft on a mission to fetch a sample from an asteroid. Here's why it mattered.",
-    "source": "Space.com",
-    "published": "2026-12-03T20:54:01+00:00"
-  },
-  {
     "id": "t322dc9ad",
     "origin": "feed",
     "title": "The brain cells of baby squid grow in an unexpected place, study finds",
     "url": "https://www.livescience.com/animals/squids/the-brain-cells-of-baby-squid-grow-in-an-unexpected-place-study-finds",
     "summary": "Young squid brain cells come from somewhere unexpected, a new study finds.",
     "source": "Live Science",
-    "published": "2026-12-03T20:41:30+00:00",
-    "text_file": "state/sources/t322dc9ad.txt"
+    "published": "2026-12-03T20:41:30+00:00"
   },
   {
     "id": "tf0ce7d1a",
@@ -1257,15 +1294,6 @@
     "published": "2026-12-03T17:00:00+00:00"
   },
   {
-    "id": "tc94c46b0",
-    "origin": "feed",
-    "title": "Cute alert! Check out this adorable rhino calf being born and taking its first steps",
-    "url": "https://www.livescience.com/animals/land-mammals/cute-alert-check-out-this-adorable-rhino-calf-being-born-and-taking-its-first-steps",
-    "summary": "A rare greater one-horned rhino has been born at Chester Zoo in England. Meet the zoo's newest arrival and discover why every birth is an important milestone for this species.",
-    "source": "Live Science",
-    "published": "2026-12-03T16:47:22+00:00"
-  },
-  {
     "id": "tc80cd7b4",
     "origin": "feed",
     "title": "A new ‘ultracold’ competition is heating up between the U.S. and China in space",
@@ -1273,15 +1301,6 @@
     "summary": "The looming retirement of the International Space Station could make the U.S. fall further behind China in ultracold atomic physics",
     "source": "Scientific American",
     "published": "2026-12-03T16:30:00+00:00"
-  },
-  {
-    "id": "t71f75eca",
-    "origin": "feed",
-    "title": "Is post-quantum cryptography still 'unhackable'?",
-    "url": "https://www.livescience.com/technology/quantum/is-post-quantum-cryptography-still-unhackable",
-    "summary": "When quantum computers become commonplace, current cryptographic systems will become obsolete. Scientists are racing to get ahead of the problem and keep our data secure.",
-    "source": "Live Science",
-    "published": "2026-12-03T16:11:40+00:00"
   },
   {
     "id": "tf7e7733e",
@@ -1471,15 +1490,6 @@
     "published": "2026-12-03T00:00:00+00:00"
   },
   {
-    "id": "tcced5c2c",
-    "origin": "feed",
-    "title": "Photochemical isomerization of alkyl pyridines",
-    "url": "https://www.nature.com/articles/s41586-026-11500-9",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-03T00:00:00+00:00"
-  },
-  {
     "id": "t8e508da2",
     "origin": "feed",
     "title": "Digugat ke MK, masih pantaskah Gibran terima uang pensiun dan tunjangan seumur hidup?",
@@ -1538,6 +1548,16 @@
     "text_file": "state/sources/t1f9d98a3.txt"
   },
   {
+    "id": "t32c6a196",
+    "origin": "feed",
+    "title": "Did Anthropic just break encryption? – podcast",
+    "url": "https://www.theguardian.com/science/audio/2026/dec/02/did-anthropic-just-break-encryption-podcast",
+    "summary": "For days, rumours circulated that leading AI companies were sitting on a ‘bombshell’ revelation about encryption, the process that keeps sensitive electronic information safe from prying eyes. On Monday, details finally emerged around a startling breakthrough in mathematics, and thus cryptography, by the company Anthropic . To find out what the breakthrough is and what it could mean for cybersecur",
+    "source": "The Guardian Science",
+    "published": "2026-12-02T14:18:23+00:00",
+    "text_file": "state/sources/t32c6a196.txt"
+  },
+  {
     "id": "t5244a6ce",
     "origin": "feed",
     "title": "高分辨率视角下的新加坡水文收支状况",
@@ -1553,8 +1573,7 @@
     "url": "https://www.theguardian.com/environment/2026/dec/02/100-experts-wargame-collapse-atlantic-meridional-overturning-circulation-amoc-europe-us-climate",
     "summary": "Roleplaying exercises show Europe and US ill-prepared to deal with catastrophic consequences of Amoc collapsing European officials, defence experts and aid workers have wargamed a near-term weakening or collapse of a vital Atlantic current, as mounting fossil fuel pollution forces societies to confront the prospect of breaching calamitous tipping points . The exercises, which were staged in four E",
     "source": "The Guardian Science",
-    "published": "2026-12-02T12:42:25+00:00",
-    "text_file": "state/sources/t66b5480a.txt"
+    "published": "2026-12-02T12:42:25+00:00"
   },
   {
     "id": "t3888d836",
@@ -1572,8 +1591,7 @@
     "url": "https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way",
     "summary": "Finds of European mission include thousands of potential planets and nearest black hole to Earth – with more to come Astronomers have discovered dozens of dormant black holes and thousands of potential planets in more than a trillion observations of the Milky Way by the European Space Agency’s flagship Gaia space telescope. The record-breaking mission studied 2.8bn stars and other celestial object",
     "source": "The Guardian Science",
-    "published": "2026-12-02T09:00:26+00:00",
-    "text_file": "state/sources/t86a6edf8.txt"
+    "published": "2026-12-02T09:00:26+00:00"
   },
   {
     "id": "t41fd2f62",
@@ -1725,15 +1743,6 @@
     "published": "2026-11-30T14:00:00+00:00"
   },
   {
-    "id": "t0e390026",
-    "origin": "feed",
-    "title": "Patients in England could get blood test to identify their ‘mystery’ cancers",
-    "url": "https://www.theguardian.com/society/2026/nov/30/gene-test-mystery-cancers",
-    "summary": "NHS says England is first country to offer routine genomic liquid biopsy testing for about 4,000 patients a year Thousands of patients in England with “mystery” cancers could be offered a genetic blood test that identifies which primary cancer they have, under what health bosses said was the world’s first national programme. NHS bosses say England is the first country to introduce routine genomic ",
-    "source": "The Guardian Science",
-    "published": "2026-11-30T07:00:32+00:00"
-  },
-  {
     "id": "t9b0bad30",
     "origin": "feed",
     "title": "Egg production kills more animals than beef, pork, and lamb combined",
@@ -1752,15 +1761,6 @@
     "source": "Our World in Data",
     "published": "2026-11-30T00:00:00+00:00",
     "text_file": "state/sources/t89966423.txt"
-  },
-  {
-    "id": "td0ddaf9a",
-    "origin": "feed",
-    "title": "The Guardian view on social animals: nature can teach us about life, but not how to live | Editorial",
-    "url": "https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-social-animals-nature-can-teach-us-about-life-but-not-how-to-live",
-    "summary": "New research shows dolphins benefit from friendship just as humans do. We should welcome the realisation that we’re not so special No less an authority than the World Health Organization recommends friendship for global wellness , drawing on research showing that across human societies, close social connections appear to help people live longer, healthier lives. But humans are not alone in needing",
-    "source": "The Guardian Science",
-    "published": "2026-11-29T17:25:14+00:00"
   },
   {
     "id": "t6c678603",
