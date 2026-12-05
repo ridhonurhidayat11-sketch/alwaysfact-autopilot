@@ -1,5 +1,25 @@
 [
   {
+    "id": "t4a6104f0",
+    "origin": "feed",
+    "title": "Ancient brain region reveals an evolutionary home for diverse neural stem cells",
+    "url": "https://phys.org/news/2026-12-ancient-brain-region-reveals-evolutionary.html",
+    "summary": "The mammalian brain did not evolve uniformly. While the neocortex expanded in some lineages, older regions such as the hippocampal formation remained comparatively conserved. Basal radial glia (bRG), neural progenitor cells that support neocortical growth, are abundant in primates but rare in the mouse neocortex. However, whether bRG are found in other brain regions and how their abundance and div",
+    "source": "Phys.org",
+    "published": "2026-12-05T22:00:06+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tb51f8fd0",
+    "origin": "feed",
+    "title": "Why do animals investigate their dead? Horse study suggests a surprising answer",
+    "url": "https://phys.org/news/2026-12-animals-dead-horse.html",
+    "summary": "For centuries, accounts of animals' responses to death have captured the public imagination, from elephants investigating the bones of their own kind to primates carrying deceased infants.",
+    "source": "Phys.org",
+    "published": "2026-12-05T22:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
     "id": "tb7d1385f",
     "origin": "feed",
     "title": "How blood stem cells multiply while preserving their ability to transform into other cell types",
@@ -96,8 +116,7 @@
     "url": "https://phys.org/news/2026-12-southwest-china-millennia-due-absence.html",
     "summary": "While civilizations along the Yellow and Yangtze rivers flourished during the mid-Holocene, areas in southwest (SW) China appear almost abandoned. No one is quite certain why so little archaeological evidence exists in SW China for this period, known as the \"missing millennia.\"",
     "source": "Phys.org",
-    "published": "2026-12-05T15:20:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-05T15:20:01+00:00"
   },
   {
     "id": "t0121efe2",
@@ -136,8 +155,7 @@
     "url": "https://phys.org/news/2026-12-congo-basin-tropical-forests-wildfire.html",
     "summary": "The moment you step off the plane in Yaoundé, Cameroon, you smell smoke. Fire is used for almost everything here, from cooking and burning trash in cities to clearing farm fields in villages at the end of the dry seasons.",
     "source": "Phys.org",
-    "published": "2026-12-05T13:00:06+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-05T13:00:06+00:00"
   },
   {
     "id": "taf65e532",
@@ -225,15 +243,6 @@
     "summary": "People often get sick on the way to Antarctica, as the formidable swells of the Southern Ocean make for a grueling weeklong crossing to the remote Dumont d'Urville scientific research station.",
     "source": "Phys.org",
     "published": "2026-12-05T10:41:00+00:00"
-  },
-  {
-    "id": "t863ae7f2",
-    "origin": "feed",
-    "title": "NASA astronaut gears up to run a marathon on the space station",
-    "url": "https://phys.org/news/2026-12-nasa-astronaut-gears-marathon-space.html",
-    "summary": "NASA astronaut Anil Menon may be speeding around Earth, but he'll have to grind it out like any other runner when he competes in the St. Jude Memphis Marathon this weekend from the International Space Station.",
-    "source": "Phys.org",
-    "published": "2026-12-05T10:27:21+00:00"
   },
   {
     "id": "t195f0578",
@@ -324,15 +333,6 @@
     "source": "Scientific American",
     "published": "2026-12-05T05:00:00+00:00",
     "text_file": "state/sources/t18967c00.txt"
-  },
-  {
-    "id": "t2e0b8df7",
-    "origin": "feed",
-    "title": "Online sexual activities' positive effects are often overlooked, survey suggests",
-    "url": "https://phys.org/news/2026-12-online-sexual-positive-effects-overlooked.html",
-    "summary": "While societal attitudes—and much of the research—about online sexual activities focus on harmful effects and negative stereotypes about those who participate in them, researchers at the University of Illinois Urbana-Champaign found in a new study that these activities can provide psychosocial benefits similar to those of other leisure activities, including relaxation, self-expression and intrinsi",
-    "source": "Phys.org",
-    "published": "2026-12-05T04:40:01+00:00"
   },
   {
     "id": "t51820305",
@@ -590,7 +590,7 @@
     "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests […]",
     "source": "NASA",
     "published": "2026-12-04T17:19:39+00:00",
-    "text_file": "state/sources/t25eda718.txt"
+    "fetch_error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
     "id": "tf6b1f242",
@@ -716,7 +716,7 @@
     "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all […]",
     "source": "NASA",
     "published": "2026-12-04T15:22:27+00:00",
-    "text_file": "state/sources/tef122db1.txt"
+    "fetch_error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
     "id": "tae5eaff0",
