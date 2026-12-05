@@ -1,5 +1,105 @@
 [
   {
+    "id": "t8324ca00",
+    "origin": "feed",
+    "title": "Can science re-create the Hanukkah story without divine intervention? We asked a combustion expert",
+    "url": "https://www.scientificamerican.com/article/can-science-re-create-the-hanukkah-story-without-divine-intervention-we-asked-a-combustion-expert/",
+    "summary": "Hanukkah celebrates olive oil burning longer than it should have. Can the real chemistry of combustion explain this miracle?",
+    "source": "Scientific American",
+    "published": "2026-12-05T12:00:00+00:00",
+    "text_file": "state/sources/t8324ca00.txt"
+  },
+  {
+    "id": "t57870faa",
+    "origin": "feed",
+    "title": "Wildlife charity launches winter bird appeal",
+    "url": "https://www.bbc.co.uk/news/articles/cqx2xyek507ko?at_medium=RSS&at_campaign=rss",
+    "summary": "Cornwall Wildlife Trust is aiming to raise £20,000 to help restore habitats.",
+    "source": "BBC Science",
+    "published": "2026-12-05T11:13:59+00:00",
+    "text_file": "state/sources/t57870faa.txt"
+  },
+  {
+    "id": "tcfb92774",
+    "origin": "feed",
+    "title": "Hidden glaciers inside Martian craters end in towering walls of ice and rock",
+    "url": "https://phys.org/news/2026-12-hidden-glaciers-martian-craters-towering.html",
+    "summary": "Mars is a geologist's dream, with its giant volcanoes, vast canyons and landscape pockmarked with impact craters. Inside some of these, scientists have identified an unusual group of glaciers that could reveal more about the planet's climatic past. Understanding these ice deposits may also help identify potential water resources for future human missions to the Red Planet.",
+    "source": "Phys.org",
+    "published": "2026-12-05T11:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tcfc8f50f",
+    "origin": "feed",
+    "title": "Hazy exoplanet atmospheres might fuel the chemistry of life, scientists say",
+    "url": "https://www.space.com/astronomy/exoplanets/hazy-exoplanet-atmospheres-might-fuel-the-chemistry-of-life-scientists-say",
+    "summary": "The haze that conceals many exoplanet surfaces could also offer important clues — and may even contribute — to their habitability, a new study reports.",
+    "source": "Space.com",
+    "published": "2026-12-05T11:00:00+00:00",
+    "text_file": "state/sources/tcfc8f50f.txt"
+  },
+  {
+    "id": "t37e3c6c5",
+    "origin": "feed",
+    "title": "Terasing dari tanah sendiri: Janji Indonesia kepada orang Papua masih belum terpenuhi",
+    "url": "https://theconversation.com/terasing-dari-tanah-sendiri-janji-indonesia-kepada-orang-papua-masih-belum-terpenuhi-298378",
+    "summary": "Kesetaraan warga negara bagi orang Papua belum terwujud selama kendali atas tanah leluhur mereka terancam.",
+    "source": "The Conversation Indonesia",
+    "published": "2026-12-05T10:58:38+00:00",
+    "text_file": "state/sources/t37e3c6c5.txt"
+  },
+  {
+    "id": "t7ec0bc60",
+    "origin": "feed",
+    "title": "Jokowi bantah terlibat makar, penyadapan, dan rencana pembunuhan Prabowo – Apakah Bareskrim Polri bakal periksa Jokowi?",
+    "url": "https://www.bbc.com/indonesia/articles/ckn80zgg8jw3o?at_medium=RSS&at_campaign=rss",
+    "summary": "Melalui akun media sosialnya, mantan presiden Joko Widodo alias Jokowi menegaskan dia tidak terlibat kasus penyadapan ilegal, upaya makar, serta dugaan rencana pembunuhan terhadap Presiden Prabowo Subianto. Apakah Bareskrim bakal memeriksa Jokowi?",
+    "source": "BBC Indonesia",
+    "published": "2026-12-05T10:47:52+00:00",
+    "text_file": "state/sources/t7ec0bc60.txt"
+  },
+  {
+    "id": "tee10788b",
+    "origin": "feed",
+    "title": "Icebreaker sails for Antarctica, where climate mysteries abound",
+    "url": "https://phys.org/news/2026-12-icebreaker-antarctica-climate-mysteries-abound.html",
+    "summary": "People often get sick on the way to Antarctica, as the formidable swells of the Southern Ocean make for a grueling weeklong crossing to the remote Dumont d'Urville scientific research station.",
+    "source": "Phys.org",
+    "published": "2026-12-05T10:41:00+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t863ae7f2",
+    "origin": "feed",
+    "title": "NASA astronaut gears up to run a marathon on the space station",
+    "url": "https://phys.org/news/2026-12-nasa-astronaut-gears-marathon-space.html",
+    "summary": "NASA astronaut Anil Menon may be speeding around Earth, but he'll have to grind it out like any other runner when he competes in the St. Jude Memphis Marathon this weekend from the International Space Station.",
+    "source": "Phys.org",
+    "published": "2026-12-05T10:27:21+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t195f0578",
+    "origin": "feed",
+    "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
+    "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+    "summary": "The strongest El Niño on record is helping to drive extremes of weather around the world as Ben Rich explains.",
+    "source": "BBC Science",
+    "published": "2026-12-05T10:09:33+00:00",
+    "text_file": "state/sources/t195f0578.txt"
+  },
+  {
+    "id": "tde9cae7e",
+    "origin": "feed",
+    "title": "Why can't rodents vomit?",
+    "url": "https://www.livescience.com/animals/land-mammals/why-cant-rodents-vomit",
+    "summary": "Rats and other rodents can't hurl — here's why, and how it might have helped them evolve.",
+    "source": "Live Science",
+    "published": "2026-12-05T10:00:00+00:00",
+    "text_file": "state/sources/tde9cae7e.txt"
+  },
+  {
     "id": "t3953cad6",
     "origin": "feed",
     "title": "Biksu Buddha yang melatih tikus 'superstar' untuk mendeteksi ranjau darat",
@@ -24,7 +124,7 @@
     "origin": "feed",
     "title": "Volunteers plant hundreds of wildflowers for bees",
     "url": "https://www.bbc.co.uk/news/articles/cmzx93y7xkkyo?at_medium=RSS&at_campaign=rss",
-    "summary": "The aim is to create a wildflower meadow for pollinators like bees, alongside trees and hedges.",
+    "summary": "The aim is to create a wildflower meadow called Bourneside for pollinators such as bees.",
     "source": "BBC Science",
     "published": "2026-12-05T07:13:55+00:00",
     "text_file": "state/sources/t8073ef31.txt"
@@ -126,8 +226,7 @@
     "url": "https://phys.org/news/2026-12-colosseum-laser-scans-lost-inscription.html",
     "summary": "A collaboration between an ancient historian and 3D imaging specialists at the University of Warwick has produced new insight into Roman history. In the 1990s, a widely accepted reconstruction of missing letters on Rome's Colosseum suggested that the text credited the emperor Vespasian and his son Titus with building the amphitheater, paid for \"ex manubiis\"—\"from the spoils of war.\" Warwick resear",
     "source": "Phys.org",
-    "published": "2026-12-05T00:20:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-05T00:20:01+00:00"
   },
   {
     "id": "ta172b45f",
@@ -146,8 +245,7 @@
     "url": "https://phys.org/news/2026-12-portable-phosphate-pollution.html",
     "summary": "Researchers at Clarkson University have developed a portable test strip that can rapidly detect phosphate in water without the need for expensive laboratory equipment, offering a practical tool for monitoring water quality and identifying nutrient pollution before it causes significant environmental damage.",
     "source": "Phys.org",
-    "published": "2026-12-05T00:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-05T00:00:01+00:00"
   },
   {
     "id": "taa66f718",
@@ -156,8 +254,7 @@
     "url": "https://phys.org/news/2026-12-key-protein-cells-salt-recycling.html",
     "summary": "Heat waves and droughts this past summer put European flora under enormous stress. In addition to experiencing heat stress and dehydration, plants growing in water-starved soils can be weakened by excess salts that may accumulate during droughts. Salty soils pose a major threat to agricultural plants in particular. Understanding how plants respond to salt stress might be the key to developing more",
     "source": "Phys.org",
-    "published": "2026-12-04T23:40:04+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-04T23:40:04+00:00"
   },
   {
     "id": "td8ea3dfb",
@@ -188,24 +285,6 @@
     "text_file": "state/sources/t059297f7.txt"
   },
   {
-    "id": "ta6848996",
-    "origin": "feed",
-    "title": "New tool reveals what happens when ribosomes lose one protein at a time",
-    "url": "https://phys.org/news/2026-12-tool-reveals-ribosomes-protein.html",
-    "summary": "The ribosome is the unsung hero of the cell. It's a biological machine made up of more than 80 components that reads the genetic instructions carried by messenger RNA and uses them to build the thousands of different proteins that carry out the work of the body—from ferrying oxygen in your blood to fighting off infections to digesting your food.",
-    "source": "Phys.org",
-    "published": "2026-12-04T23:00:01+00:00"
-  },
-  {
-    "id": "t82ad43eb",
-    "origin": "feed",
-    "title": "Wild chimpanzee study suggests adolescence may have evolved to help primates learn social skills",
-    "url": "https://phys.org/news/2026-12-wild-chimpanzee-adolescence-evolved-primates.html",
-    "summary": "Adolescent chimpanzees, especially females, pay close attention to how others in their community groom one another, according to a new study led by researchers at The University of Texas at Austin. The findings suggest adolescence may have evolved as a distinct window for learning social skills.",
-    "source": "Phys.org",
-    "published": "2026-12-04T22:40:04+00:00"
-  },
-  {
     "id": "tbaf74615",
     "origin": "feed",
     "title": "One of the world’s largest insects is making an incredible comeback",
@@ -214,15 +293,6 @@
     "source": "ScienceDaily",
     "published": "2026-12-04T22:35:33+00:00",
     "text_file": "state/sources/tbaf74615.txt"
-  },
-  {
-    "id": "t677af502",
-    "origin": "feed",
-    "title": "High-speed atomic force microscopy reveals how proteins reshape DNA for healthy cell division",
-    "url": "https://phys.org/news/2026-12-high-atomic-microscopy-reveals-proteins.html",
-    "summary": "Researchers at the Nano Life Science Institute (WPI-NanoLSI) at Kanazawa University have captured real-time images showing how proteins help fold and organize DNA. Using a powerful imaging technique that can follow individual molecules in motion, Keesiang Lim and Richard W. Wong observed how two protein complexes called condensin I and condensin II interact with DNA, causing local structures to ex",
-    "source": "Phys.org",
-    "published": "2026-12-04T22:20:03+00:00"
   },
   {
     "id": "te3bdf0ef",
@@ -628,8 +698,7 @@
     "url": "https://www.space.com/entertainment/space-games/alien-trilogy-definitive-edition-is-bringing-the-classic-90s-sci-fi-shooter-to-modern-consoles-and-pc-in-2027",
     "summary": "The retro FPS experts at Nightdive Studios are visiting LV-426 next with a snazzy remaster of 1996's bug hunt.",
     "source": "Space.com",
-    "published": "2026-12-04T14:00:00+00:00",
-    "text_file": "state/sources/t52fe6f24.txt"
+    "published": "2026-12-04T14:00:00+00:00"
   },
   {
     "id": "tf2e859a5",
@@ -746,8 +815,7 @@
     "url": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss",
     "summary": "Common dolphins are also now the most frequently recorded cetacean – the collective name for whales, dolphins and porpoise - for the first time in the Hebrides.",
     "source": "BBC Science",
-    "published": "2026-12-04T11:36:23+00:00",
-    "text_file": "state/sources/t9660604f.txt"
+    "published": "2026-12-04T11:36:23+00:00"
   },
   {
     "id": "tbf8f8efe",
@@ -831,8 +899,7 @@
     "url": "https://www.bbc.co.uk/news/articles/c3y0x9141nd5o?at_medium=RSS&at_campaign=rss",
     "summary": "Lower Hogchester near Charmouth will be improved for wildlife and given circular walking routes.",
     "source": "BBC Science",
-    "published": "2026-12-04T09:58:48+00:00",
-    "text_file": "state/sources/tc0205ff2.txt"
+    "published": "2026-12-04T09:58:48+00:00"
   },
   {
     "id": "t21065dcc",
@@ -872,15 +939,6 @@
     "summary": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas.",
     "source": "BBC Science",
     "published": "2026-12-04T06:28:28+00:00"
-  },
-  {
-    "id": "te09e59d2",
-    "origin": "feed",
-    "title": "The survivor who still can't go home 100 days after Nepal flood",
-    "url": "https://www.bbc.co.uk/news/videos/cm2d975e95wgo?at_medium=RSS&at_campaign=rss",
-    "summary": "Laxmi Pandey and her family were filmed huddled on their balcony during the flood that swept through the Nepal-Tibet border in August.",
-    "source": "BBC Science",
-    "published": "2026-12-04T06:01:06+00:00"
   },
   {
     "id": "t0657bb1c",
@@ -941,15 +999,6 @@
     "source": "The Conversation Indonesia",
     "published": "2026-12-04T02:14:27+00:00",
     "text_file": "state/sources/tf5f7c987.txt"
-  },
-  {
-    "id": "tc87da565",
-    "origin": "feed",
-    "title": "Carney abandons 2030 climate target as his major projects bill advances",
-    "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-    "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
-    "source": "BBC Science",
-    "published": "2026-12-04T01:41:18+00:00"
   },
   {
     "id": "t1950fdd3",
@@ -1117,15 +1166,6 @@
     "text_file": "state/sources/t322dc9ad.txt"
   },
   {
-    "id": "t24db8887",
-    "origin": "feed",
-    "title": "Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn",
-    "url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn",
-    "summary": "Amazon has ordered 120 launches on Blue Origin's New Glenn rocket, which will help build and maintain the Amazon Leo broadband constellation in low Earth orbit.",
-    "source": "Space.com",
-    "published": "2026-12-03T20:00:00+00:00"
-  },
-  {
     "id": "tf0ce7d1a",
     "origin": "feed",
     "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
@@ -1160,8 +1200,7 @@
     "url": "https://www.livescience.com/archaeology/42-000-years-ago-humans-brought-wallabies-to-a-remote-indonesian-island-as-a-supply-of-fresh-meat-unearthed-bones-reveal",
     "summary": "The discovery of 42,000-year-old wallaby bones on a remote Indonesian island reveals humans deliberately brought animals when island-hopping around Oceania.",
     "source": "Live Science",
-    "published": "2026-12-03T19:00:00+00:00",
-    "text_file": "state/sources/t92b65840.txt"
+    "published": "2026-12-03T19:00:00+00:00"
   },
   {
     "id": "te779df4a",
@@ -1170,8 +1209,7 @@
     "url": "https://www.scientificamerican.com/article/these-tiny-bobtail-squid-have-a-bizarre-method-for-growing-their-brains/",
     "summary": "Scientists saw how hummingbird bobtail squid grow brains so quickly—they build the cells in specialized “neural fountains”",
     "source": "Scientific American",
-    "published": "2026-12-03T19:00:00+00:00",
-    "text_file": "state/sources/te779df4a.txt"
+    "published": "2026-12-03T19:00:00+00:00"
   },
   {
     "id": "ta8b7409f",
@@ -1264,15 +1302,6 @@
     "published": "2026-12-03T14:58:39+00:00"
   },
   {
-    "id": "t336bd36d",
-    "origin": "feed",
-    "title": "'Dragon' dinosaur named after a Tolkien character shakes up the tyrannosaur family tree",
-    "url": "https://www.livescience.com/animals/dinosaurs/dragon-dinosaur-named-after-a-tolkien-character-shakes-up-the-tyrannosaur-family-tree",
-    "summary": "Tromerosaurus solumons , a battle-scarred tyrannosaur that roamed Canada during the Cretaceous period, represents a new species.",
-    "source": "Live Science",
-    "published": "2026-12-03T14:26:01+00:00"
-  },
-  {
     "id": "t9a03d14f",
     "origin": "feed",
     "title": "Where Does Meltwater from Greenland’s Ice Sheet End Up?",
@@ -1308,15 +1337,6 @@
     "source": "Science News",
     "published": "2026-12-03T14:00:00+00:00",
     "text_file": "state/sources/tf46917f8.txt"
-  },
-  {
-    "id": "tf70c7dda",
-    "origin": "feed",
-    "title": "The Scientific American staff’s 62 favorite books of 2026",
-    "url": "https://www.scientificamerican.com/article/the-scientific-american-staffs-62-favorite-books-of-2026/",
-    "summary": "Here are the 62 books Scientific American staffers couldn’t put down this year, from the history of science to the future of AI and space exploration",
-    "source": "Scientific American",
-    "published": "2026-12-03T12:00:00+00:00"
   },
   {
     "id": "t6129c5d0",
@@ -1392,8 +1412,7 @@
     "url": "https://www.bbc.com/indonesia/articles/cv0l3gywkgl3o?at_medium=RSS&at_campaign=rss",
     "summary": "Eks Kapolri Jenderal Listyo Sigit Prabowo ditahan di Rumah Tahanan (Rutan) Mako Brimob, Kelapa Dua, Depok, dengan masa penahanan diperpanjang hingga 2 Januari 2027. Sebelumnya, Listyo telah dipecat secara tidak hormat dalam sidang etik Polri pada Senin (30/11).",
     "source": "BBC Indonesia",
-    "published": "2026-12-03T04:39:34+00:00",
-    "text_file": "state/sources/te47ef747.txt"
+    "published": "2026-12-03T04:39:34+00:00"
   },
   {
     "id": "t79f1bfb8",
@@ -1422,8 +1441,7 @@
     "url": "https://theconversation.com/work-life-balance-masihkah-relevan-dengan-pekerja-modern-297538",
     "summary": "Pekerjaan dan kehidupan pribadi selalu dipandang sebagai hal yang harus seimbang, maka banyak pekerja yang menyuarakan Work Life Balance. Bagaimana jika dilihat dari kacamata agama?",
     "source": "The Conversation Indonesia",
-    "published": "2026-12-03T02:06:58+00:00",
-    "text_file": "state/sources/tf1496002.txt"
+    "published": "2026-12-03T02:06:58+00:00"
   },
   {
     "id": "t3b170020",
@@ -1604,15 +1622,6 @@
     "published": "2026-12-02T04:00:36+00:00"
   },
   {
-    "id": "t2a902f6b",
-    "origin": "feed",
-    "title": "Pemerintah pusat izinkan bendera Bulan Bintang dikibarkan di Aceh saat HUT GAM 4 Desember 2026 – Apa syarat-syaratnya?",
-    "url": "https://www.bbc.com/indonesia/articles/cqrkg7xk745go?at_medium=RSS&at_campaign=rss",
-    "summary": "Pemerintah pusat mengizinkan pengibaran bendera bulan bintang saat peringatan hari lahir (milad) Gerakan Aceh Merdeka (GAM) pada Jumat, 4 Desember 2026. Mengapa polemik bendera bulan bintang tak kunjung selesai?",
-    "source": "BBC Indonesia",
-    "published": "2026-12-02T03:14:19+00:00"
-  },
-  {
     "id": "t33b612f1",
     "origin": "feed",
     "title": "We’re hiring a Finance and Operations Manager",
@@ -1723,15 +1732,6 @@
     "summary": "NHS says England is first country to offer routine genomic liquid biopsy testing for about 4,000 patients a year Thousands of patients in England with “mystery” cancers could be offered a genetic blood test that identifies which primary cancer they have, under what health bosses said was the world’s first national programme. NHS bosses say England is the first country to introduce routine genomic ",
     "source": "The Guardian Science",
     "published": "2026-11-30T07:00:32+00:00"
-  },
-  {
-    "id": "t26cefac2",
-    "origin": "feed",
-    "title": "Setoran pajak 2026 kurang Rp514 triliun: Target tinggi yang tidak adil bagi mereka yang patuh pajak",
-    "url": "https://theconversation.com/setoran-pajak-2026-kurang-rp514-triliun-target-tinggi-yang-tidak-adil-bagi-mereka-yang-patuh-pajak-297653",
-    "summary": "Pertumbuhan penerimaan pajak tahun 2026 yang sebesar 23% hanyalah pemulihan dari tahun 2025.",
-    "source": "The Conversation Indonesia",
-    "published": "2026-11-30T06:10:45+00:00"
   },
   {
     "id": "t9b0bad30",
