@@ -1,5 +1,95 @@
 [
   {
+    "id": "tb7d1385f",
+    "origin": "feed",
+    "title": "How blood stem cells multiply while preserving their ability to transform into other cell types",
+    "url": "https://phys.org/news/2026-12-blood-stem-cells-ability-cell.html",
+    "summary": "Researchers at Kumamoto University have uncovered a mechanism that enables blood-forming stem cells to multiply while retaining their ability to produce all types of blood cells. By targeting a key metabolic enzyme, the team successfully expanded functional mouse blood stem cells approximately 500-fold in laboratory culture over 30 days. The findings, published in Nature Communications, could pave",
+    "source": "Phys.org",
+    "published": "2026-12-05T21:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t0f30a64a",
+    "origin": "feed",
+    "title": "Working two jobs: One ceramic catalyst switches between converting carbon dioxide and splitting water for hydrogen",
+    "url": "https://phys.org/news/2026-12-jobs-ceramic-catalyst-carbon-dioxide.html",
+    "summary": "What if carbon dioxide emitted by factories could be converted into valuable raw materials for chemical products rather than released into the atmosphere, and water could be split to produce hydrogen fuel when needed? A research team at the Korea Advanced Institute of Science and Technology (KAIST) has developed a catalyst capable of both functions. Its ability to operate stably while switching be",
+    "source": "Phys.org",
+    "published": "2026-12-05T19:00:04+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tc9cc3c8b",
+    "origin": "feed",
+    "title": "Medieval executions were bloody spectacles—but records show many witnesses couldn't stomach them",
+    "url": "https://phys.org/news/2026-12-medieval-bloody-spectacles-witnesses-couldnt.html",
+    "summary": "Recent attempts in the United States to livestream a public execution have attracted significant worldwide scrutiny. Amnesty International noted that only Afghanistan and Iran are known to have carried out public executions in 2025. In Britain, the last execution happened in 1964, while the last public execution, by hanging, was nearly a century earlier, in 1868.",
+    "source": "Phys.org",
+    "published": "2026-12-05T19:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t37f4fb65",
+    "origin": "feed",
+    "title": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
+    "summary": "An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis. Surprisingly, these simple therapies outperformed several high-tech alternatives, offering a potential way to relieve pain and restore mobility without the risks of common anti-inflammatory drugs.",
+    "source": "ScienceDaily",
+    "published": "2026-12-05T17:50:11+00:00",
+    "text_file": "state/sources/t37f4fb65.txt"
+  },
+  {
+    "id": "tc9360c9b",
+    "origin": "feed",
+    "title": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
+    "summary": "Scientists have used advanced CT scanning technology to crack the secret four-letter code of a combination lock recovered from a shipwreck more than 400 years old. The discovery solves a centuries-old mystery while raising intriguing new questions about the treasure the lock once protected and the meaning behind its code.",
+    "source": "ScienceDaily",
+    "published": "2026-12-05T16:49:51+00:00",
+    "text_file": "state/sources/tc9360c9b.txt"
+  },
+  {
+    "id": "t96ac50bf",
+    "origin": "feed",
+    "title": "Gaia unveils 2-billion-star map of our galaxy and beyond",
+    "url": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html",
+    "summary": "The European Space Agency's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission's 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of \"dormant\" black holes ever found lurking around other stars, and forms the most extensive survey of our galaxy and its surroundings.",
+    "source": "Phys.org",
+    "published": "2026-12-05T16:30:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tf7e3f86f",
+    "origin": "feed",
+    "title": "Astronomers discover what may be the faintest supernova ever — and it's hiding a dead star's ghost",
+    "url": "https://www.livescience.com/space/astronomy/the-faintest-supernova-ever-discovered-may-be-hiding-a-dead-stars-ghost-new-study-suggests",
+    "summary": "One of the dimmest supernovas ever observed was too weak to destroy its star, new research finds. Astronomers think the blast must have left behind a ghost that they cannot yet see.",
+    "source": "Live Science",
+    "published": "2026-12-05T16:30:00+00:00",
+    "text_file": "state/sources/tf7e3f86f.txt"
+  },
+  {
+    "id": "tcfa64f66",
+    "origin": "feed",
+    "title": "Portal fantasies make readers see the 'real world' in a different light",
+    "url": "https://phys.org/news/2026-12-portal-fantasies-readers-real-world.html",
+    "summary": "One of the most anticipated movies of 2027 is \"The Magician's Nephew,\" the latest offering from filmmaker Greta Gerwig. The trailer is spectacular, promising a visually rich interpretation of C.S. Lewis' 1955 book: the story of two children's accidental journey from a London attic into an alternate universe.",
+    "source": "Phys.org",
+    "published": "2026-12-05T16:00:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t5fe14566",
+    "origin": "feed",
+    "title": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight",
+    "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026",
+    "summary": "On Dec. 5, 2014, NASA's Orion space capsule launched for the first time. Here's why the Orion test flight mattered, even without its main rocket.",
+    "source": "Space.com",
+    "published": "2026-12-05T15:50:33+00:00",
+    "text_file": "state/sources/t5fe14566.txt"
+  },
+  {
     "id": "t22aaa738",
     "origin": "feed",
     "title": "Southwest China's 'missing millennia' may be due to absence of evidence, not evidence of absence",
@@ -56,8 +146,7 @@
     "url": "https://phys.org/news/2026-12-microbial-community-successfully-biomass-platform.html",
     "summary": "Converting tough plant matter can require harsh chemical treatments and expensive added enzymes in order to access the energy stored within its cell walls. However, anaerobic fungi—like the kind in the guts of some herbivores—thrive without oxygen and excel at breaking down hardy grasses and other plant fibers.",
     "source": "Phys.org",
-    "published": "2026-12-05T13:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-05T13:00:01+00:00"
   },
   {
     "id": "t39343935",
@@ -96,8 +185,7 @@
     "url": "https://phys.org/news/2026-12-hidden-glaciers-martian-craters-towering.html",
     "summary": "Mars is a geologist's dream, with its giant volcanoes, vast canyons and landscape pockmarked with impact craters. Inside some of these, scientists have identified an unusual group of glaciers that could reveal more about the planet's climatic past. Understanding these ice deposits may also help identify potential water resources for future human missions to the Red Planet.",
     "source": "Phys.org",
-    "published": "2026-12-05T11:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-05T11:00:01+00:00"
   },
   {
     "id": "tcfc8f50f",
@@ -136,8 +224,7 @@
     "url": "https://phys.org/news/2026-12-icebreaker-antarctica-climate-mysteries-abound.html",
     "summary": "People often get sick on the way to Antarctica, as the formidable swells of the Southern Ocean make for a grueling weeklong crossing to the remote Dumont d'Urville scientific research station.",
     "source": "Phys.org",
-    "published": "2026-12-05T10:41:00+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-05T10:41:00+00:00"
   },
   {
     "id": "t863ae7f2",
@@ -146,8 +233,7 @@
     "url": "https://phys.org/news/2026-12-nasa-astronaut-gears-marathon-space.html",
     "summary": "NASA astronaut Anil Menon may be speeding around Earth, but he'll have to grind it out like any other runner when he competes in the St. Jude Memphis Marathon this weekend from the International Space Station.",
     "source": "Phys.org",
-    "published": "2026-12-05T10:27:21+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-05T10:27:21+00:00"
   },
   {
     "id": "t195f0578",
@@ -210,6 +296,16 @@
     "text_file": "state/sources/t2da74712.txt"
   },
   {
+    "id": "tde161bbb",
+    "origin": "feed",
+    "title": "Archaeologists discover 40,000-year-old masterpieces named “find of the year”",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
+    "summary": "Two astonishingly detailed, 40,000-year-old bird sculptures carved from mammoth ivory have been discovered in a German cave. Measuring just two centimeters long, the figurines capture remarkably lifelike features and behaviors, showcasing the sophisticated artistic abilities of early modern humans.",
+    "source": "ScienceDaily",
+    "published": "2026-12-05T05:21:30+00:00",
+    "text_file": "state/sources/tde161bbb.txt"
+  },
+  {
     "id": "ta2f9179f",
     "origin": "feed",
     "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
@@ -236,17 +332,7 @@
     "url": "https://phys.org/news/2026-12-online-sexual-positive-effects-overlooked.html",
     "summary": "While societal attitudes—and much of the research—about online sexual activities focus on harmful effects and negative stereotypes about those who participate in them, researchers at the University of Illinois Urbana-Champaign found in a new study that these activities can provide psychosocial benefits similar to those of other leisure activities, including relaxation, self-expression and intrinsi",
     "source": "Phys.org",
-    "published": "2026-12-05T04:40:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "tf4c07bf6",
-    "origin": "feed",
-    "title": "Cyborg insects selected for earthquake rescue field trials",
-    "url": "https://phys.org/news/2026-12-cyborg-insects-earthquake-field-trials.html",
-    "summary": "Remote-controlled \"cyborg\" insects developed at The University of Queensland will be put through simulated search and rescue scenarios as part of a new research agreement with Fire and Rescue NSW (FRNSW).",
-    "source": "Phys.org",
-    "published": "2026-12-05T03:20:02+00:00"
+    "published": "2026-12-05T04:40:01+00:00"
   },
   {
     "id": "t51820305",
@@ -259,24 +345,6 @@
     "text_file": "state/sources/t51820305.txt"
   },
   {
-    "id": "t7351d7ea",
-    "origin": "feed",
-    "title": "Bird flu infects five dairy workers in Oregon and Washington",
-    "url": "https://phys.org/news/2026-12-bird-flu-infects-dairy-workers.html",
-    "summary": "In a report, the European Centre for Disease Prevention and Control (ECDC) summarized five recent human cases of H5N1 avian flu in Washington state and Oregon, a cluster that emerged with a spike of infections in dairy cattle in the region.",
-    "source": "Phys.org",
-    "published": "2026-12-05T02:00:01+00:00"
-  },
-  {
-    "id": "ted65f24d",
-    "origin": "feed",
-    "title": "4 shark myths Hollywood keeps swimming back to",
-    "url": "https://phys.org/news/2026-12-shark-myths-hollywood.html",
-    "summary": "Sharks have been swimming in our oceans for more than 400 million years. They survived mass extinctions and ice ages, but in recent decades sharks have had to deal with Hollywood.",
-    "source": "Phys.org",
-    "published": "2026-12-05T01:00:01+00:00"
-  },
-  {
     "id": "t3ccd3910",
     "origin": "feed",
     "title": "Sols 5091-5096: The Little Camera That Could",
@@ -285,15 +353,6 @@
     "source": "NASA",
     "published": "2026-12-05T00:20:06+00:00",
     "text_file": "state/sources/t3ccd3910.txt"
-  },
-  {
-    "id": "td12d0542",
-    "origin": "feed",
-    "title": "Colosseum laser scans suggest lost inscription may have honored an emperor the Senate tried to erase",
-    "url": "https://phys.org/news/2026-12-colosseum-laser-scans-lost-inscription.html",
-    "summary": "A collaboration between an ancient historian and 3D imaging specialists at the University of Warwick has produced new insight into Roman history. In the 1990s, a widely accepted reconstruction of missing letters on Rome's Colosseum suggested that the text credited the emperor Vespasian and his son Titus with building the amphitheater, paid for \"ex manubiis\"—\"from the spoils of war.\" Warwick resear",
-    "source": "Phys.org",
-    "published": "2026-12-05T00:20:01+00:00"
   },
   {
     "id": "ta172b45f",
@@ -306,15 +365,6 @@
     "text_file": "state/sources/ta172b45f.txt"
   },
   {
-    "id": "t8ec1c3bc",
-    "origin": "feed",
-    "title": "Portable test strip can detect phosphate pollution in water",
-    "url": "https://phys.org/news/2026-12-portable-phosphate-pollution.html",
-    "summary": "Researchers at Clarkson University have developed a portable test strip that can rapidly detect phosphate in water without the need for expensive laboratory equipment, offering a practical tool for monitoring water quality and identifying nutrient pollution before it causes significant environmental damage.",
-    "source": "Phys.org",
-    "published": "2026-12-05T00:00:01+00:00"
-  },
-  {
     "id": "t25ada52f",
     "origin": "feed",
     "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
@@ -323,6 +373,16 @@
     "source": "Nature",
     "published": "2026-12-05T00:00:00+00:00",
     "text_file": "state/sources/t25ada52f.txt"
+  },
+  {
+    "id": "tfd07df3c",
+    "origin": "feed",
+    "title": "An extinct human species survived where scientists thought it couldn’t",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
+    "summary": "Ancient fossilized teeth reveal that Homo erectus survived in dense tropical rainforests hundreds of thousands of years ago, challenging longstanding assumptions about early human evolution. The discovery suggests that our extinct relatives were remarkably adaptable, highly mobile, and survived in southern China far longer than previously believed.",
+    "source": "ScienceDaily",
+    "published": "2026-12-04T23:23:46+00:00",
+    "text_file": "state/sources/tfd07df3c.txt"
   },
   {
     "id": "t059297f7",
@@ -441,8 +501,7 @@
     "url": "https://www.space.com/stargazing/the-crescent-moon-forms-a-cosmic-triangle-with-venus-and-the-bright-star-spica-before-dawn-on-dec-5",
     "summary": "The waning crescent moon meets Venus and the bright star Spica in the predawn sky on Dec. 5.",
     "source": "Space.com",
-    "published": "2026-12-04T19:00:00+00:00",
-    "text_file": "state/sources/t394e4bee.txt"
+    "published": "2026-12-04T19:00:00+00:00"
   },
   {
     "id": "tfa10a3a2",
@@ -501,8 +560,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
     "summary": "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates. Remarkably, some of these fish have been alive since the dawn of the automobile, but their extraordinary longevity may be concealing a dangerous decline in reproduction.",
     "source": "ScienceDaily",
-    "published": "2026-12-04T17:53:21+00:00",
-    "text_file": "state/sources/t6321bf40.txt"
+    "published": "2026-12-04T17:53:21+00:00"
   },
   {
     "id": "t6a251757",
@@ -551,8 +609,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
     "summary": "Scientists have discovered that the brain closely tracks the unique shape of every breath, with subtle changes in breathing reflected in brainwaves associated with memory, emotion, and thinking. The findings reveal a previously underappreciated connection between breathing and the mind that could have important medical implications.",
     "source": "ScienceDaily",
-    "published": "2026-12-04T16:48:15+00:00",
-    "text_file": "state/sources/te186c4d9.txt"
+    "published": "2026-12-04T16:48:15+00:00"
   },
   {
     "id": "t2e38a09d",
@@ -679,7 +736,7 @@
     "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond […]",
     "source": "NASA",
     "published": "2026-12-04T15:01:22+00:00",
-    "text_file": "state/sources/ta1bde539.txt"
+    "fetch_error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
     "id": "t6145b4b3",
@@ -873,8 +930,7 @@
     "url": "https://www.livescience.com/planet-earth/weather/reed-timmer-on-30-years-chasing-storms-the-last-frontier-of-tornado-science-and-why-he-wants-to-ride-out-the-most-violent-twisters-inside-a-flying-saucer",
     "summary": "Live Science spoke with America's most famous storm chaser Reed Timmer about his career.",
     "source": "Live Science",
-    "published": "2026-12-04T11:16:21+00:00",
-    "text_file": "state/sources/tbf8f8efe.txt"
+    "published": "2026-12-04T11:16:21+00:00"
   },
   {
     "id": "tbe0e979b",
@@ -967,8 +1023,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
     "summary": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this switch strengthened bones in mice and has previously been shown to boost muscle strength.",
     "source": "ScienceDaily",
-    "published": "2026-12-04T07:36:17+00:00",
-    "text_file": "state/sources/t81bc99e1.txt"
+    "published": "2026-12-04T07:36:17+00:00"
   },
   {
     "id": "t66d11f3b",
@@ -1026,8 +1081,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm",
     "summary": "Two female gorillas have surprised researchers by repeatedly forming a “living ladder” to reach food that neither could access alone. One willingly positions herself as a platform while the other climbs onto her back to reach overhead branches. Remarkably, the gorillas rarely display close social bonds and do not always share the rewards of their teamwork.",
     "source": "ScienceDaily",
-    "published": "2026-12-04T04:21:49+00:00",
-    "text_file": "state/sources/tdd9ae917.txt"
+    "published": "2026-12-04T04:21:49+00:00"
   },
   {
     "id": "tc47d20e4",
@@ -1156,15 +1210,6 @@
     "published": "2026-12-03T22:18:39+00:00"
   },
   {
-    "id": "t8e3c628c",
-    "origin": "feed",
-    "title": "Tiny tardigrades could survive on Mars for 1,000 years, scientists say",
-    "url": "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say",
-    "summary": "Tardigrades, which are gummy-bear-like microscopic creatures, could persist for a millennium on Mars as long as they face favorable conditions.",
-    "source": "Space.com",
-    "published": "2026-12-03T22:00:00+00:00"
-  },
-  {
     "id": "tf509ceb4",
     "origin": "feed",
     "title": "Nasa contractor admits to listing stolen $40,000 lunar rover wheel on Facebook",
@@ -1276,15 +1321,6 @@
     "published": "2026-12-03T17:43:00+00:00"
   },
   {
-    "id": "t4782aff2",
-    "origin": "feed",
-    "title": "No, Anthropic didn't break encryption. Here's why cryptographers are still worried.",
-    "url": "https://www.livescience.com/technology/artificial-intelligence/no-anthropic-didnt-break-encryption-heres-why-cryptographers-are-still-worried",
-    "summary": "Anthropic's AI models have made a significant mathematical discovery that challenges the foundations of post-quantum cryptography. Experts explain why it matters ‪—‬ and why your encrypted data is still safe.",
-    "source": "Live Science",
-    "published": "2026-12-03T17:40:05+00:00"
-  },
-  {
     "id": "t3af75a5e",
     "origin": "feed",
     "title": "NASA spacecraft slingshots past Earth on its way to Jupiter’s icy moon Europa",
@@ -1310,15 +1346,6 @@
     "summary": "The planet has surpassed two degrees Celsius above preindustrial levels for the first time on record, a milestone driven by El Niño",
     "source": "Scientific American",
     "published": "2026-12-03T15:00:00+00:00"
-  },
-  {
-    "id": "t2aa031ce",
-    "origin": "feed",
-    "title": "Massive study of 1.1 million people reveals how DNA helps shape your personality",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm",
-    "summary": "A massive genetic study involving up to 1.1 million people has uncovered more than 1,000 genetic variants linked to human personality. Researchers found that these genetic influences are reflected not only in how people see themselves but also in how others perceive them. However, the identified variants explain only a small fraction of personality differences, underscoring the importance of life ",
-    "source": "ScienceDaily",
-    "published": "2026-12-03T14:58:39+00:00"
   },
   {
     "id": "t9a03d14f",
@@ -1356,33 +1383,6 @@
     "source": "Science News",
     "published": "2026-12-03T14:00:00+00:00",
     "text_file": "state/sources/tf46917f8.txt"
-  },
-  {
-    "id": "t6129c5d0",
-    "origin": "feed",
-    "title": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
-    "summary": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on the surprising behavior of matter under extreme conditions.",
-    "source": "ScienceDaily",
-    "published": "2026-12-03T10:12:00+00:00"
-  },
-  {
-    "id": "tfc025bb5",
-    "origin": "feed",
-    "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
-    "summary": "Astronomers hunting for exoplanets have discovered a bizarre triple-star system just 28 light-years from Earth that seemingly should not exist. The system contains two dead stars and a red dwarf that somehow survived the dramatic transformation of its closest stellar companion. Its unexpected orbital arrangement challenges existing theories of stellar evolution.",
-    "source": "ScienceDaily",
-    "published": "2026-12-03T09:34:08+00:00"
-  },
-  {
-    "id": "t34e06c65",
-    "origin": "feed",
-    "title": "Lab-grown human embryo models have a surprising problem",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
-    "summary": "Researchers have created a detailed molecular map of early human development, revealing surprising differences between lab-grown embryo models and real human embryos. The breakthrough could help scientists develop more accurate models and unlock long-standing mysteries surrounding fertility, pregnancy, and the earliest stages of human life.",
-    "source": "ScienceDaily",
-    "published": "2026-12-03T08:18:01+00:00"
   },
   {
     "id": "t639b5de2",
