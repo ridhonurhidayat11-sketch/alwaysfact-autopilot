@@ -1,0 +1,173 @@
+{
+  "topic": "Ikan di sungai Amerika ternyata bisa hidup 130 tahun",
+  "image_query": "Cycleptus elongatus blue sucker",
+  "pillar": "Hewan dan alam",
+  "hook_options": [
+    "Ikan ini bisa hidup 130 tahun, lebih tua dari kakek buyutmu",
+    "Ikan sungai ini ternyata bisa berumur 130 tahun"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "title": "Ikan ini bisa hidup 130 tahun, lebih tua dari kakek buyutmu",
+      "body": "Ikan blue sucker adalah ikan sungai di Amerika Utara yang selama ini dikira hanya hidup sekitar 40 tahun.",
+      "image_query": "Cycleptus elongatus blue sucker",
+      "icon": "fish"
+    },
+    {
+      "type": "fact",
+      "title": "Dulu dikira cuma 40 tahun",
+      "body": "Blue sucker hidup di sungai deras. Para ilmuwan lama mengira umurnya paling lama sekitar **40 tahun**, seperti manusia yang sudah pensiun.",
+      "takeaway": "Perkiraan lama ternyata meleset jauh.",
+      "icon": "magnifier"
+    },
+    {
+      "type": "compare",
+      "title": "Ternyata sekitar 130 tahun",
+      "body": "Penelitian baru menemukan ikan ini bisa hidup sekitar **130 tahun**. Itu lebih dari tiga kali lipat perkiraan lama.",
+      "takeaway": "Beberapa ikan hidup lebih lama dari manusia.",
+      "icon": "clock",
+      "viz": {
+        "kind": "compare",
+        "items": [
+          {
+            "label": "Perkiraan lama",
+            "value": 40
+          },
+          {
+            "label": "Hasil penelitian",
+            "value": 130
+          }
+        ],
+        "unit": "tahun",
+        "caption": "Umur maksimum blue sucker"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Umur dibaca dari batu telinga",
+      "body": "Ikan punya batu kecil di kepala, disebut otolit atau batu telinga. Tiap tahun batu itu menambah satu lapisan, seperti cincin pohon.",
+      "takeaway": "Hitung lapisannya, ketemu umurnya.",
+      "icon": "magnifier"
+    },
+    {
+      "type": "fact",
+      "title": "Dicek pakai jejak bom nuklir",
+      "body": "Uji bom nuklir tahun 1950-an dan 1960-an meninggalkan jejak khusus di makhluk hidup. Jejak itu dipakai untuk memastikan hitungan umurnya benar.",
+      "takeaway": "Hitungan umurnya dibuktikan dua cara.",
+      "icon": "atom"
+    },
+    {
+      "type": "fact",
+      "title": "Kaitannya denganmu",
+      "body": "Ikan sungai yang tampak biasa bisa jadi sudah ada sejak sebelum kakek buyutmu lahir. Ikan tua yang tersisa kini nyaris tanpa ikan muda, karena bendungan diduga menghalangi.",
+      "takeaway": "Merusak sungai bisa menghilangkan makhluk yang sangat tua.",
+      "icon": "globe"
+    },
+    {
+      "type": "cta",
+      "title": "Kirim ke temanmu yang suka memancing",
+      "body": "Ikuti @alwaysfact_ untuk fakta sains yang bikin kamu bilang masa sih. Kirim post ini ke temanmu yang suka memancing, lalu simpan."
+    }
+  ],
+  "caption": "Fakta sains: ikan blue sucker ternyata bisa hidup sekitar 130 tahun, jauh lebih lama dari perkiraan lama yaitu 40 tahun. Umurnya dihitung dari lapisan di batu telinga ikan, lalu dicek dengan jejak uji bom nuklir. Lebih dari 60% ikan yang diperiksa berusia di atas 90 tahun. Kirim ke temanmu yang suka memancing!\n\nSumber: ScienceDaily (University of Minnesota Duluth), 2026.",
+  "hashtags": [
+    "faktasains",
+    "sains",
+    "ikan",
+    "hewan",
+    "alwaysfact",
+    "faktaunik",
+    "alam"
+  ],
+  "claims": [
+    {
+      "text": "Ikan blue sucker bisa hidup sekitar 130 tahun, lebih dari tiga kali perkiraan lama sekitar 40 tahun.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm"
+    },
+    {
+      "text": "Umur ikan dihitung dari lapisan tahunan di batu telinga kecil, mirip cincin pohon.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm"
+    },
+    {
+      "text": "Uji bom nuklir tahun 1950-an dan 1960-an meninggalkan penanda waktu di makhluk hidup yang dipakai untuk memastikan umur.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm"
+    },
+    {
+      "text": "Lebih dari 60% ikan yang diperiksa berusia di atas 90 tahun.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm"
+    },
+    {
+      "text": "Ikan muda makin jarang sejak bendungan dibangun pada pertengahan 1900-an.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm"
+    }
+  ],
+  "music_suggestions": [
+    "tenang, penasaran, tempo sedang",
+    "ambient lembut, tempo lambat",
+    "ceria ringan, tempo sedang"
+  ],
+  "id": "076",
+  "status": "queued",
+  "verification": [
+    {
+      "claim": 1,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+      "quote": "can live for around 130 years, more than three times its previously estimated maximum lifespan of about 40 years",
+      "note": "umur 130 vs 40 tahun",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 2,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+      "quote": "these annual growth layers can be counted in much the same way as the rings inside a tree trunk",
+      "note": "lapisan tahunan seperti cincin pohon",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 3,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+      "quote": "Thermonuclear bombs that were tested in the mid to late 1950s and early 1960s more than doubled the amount of radiocarbon in the atmosphere",
+      "note": "penanda bom untuk validasi umur",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 4,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+      "quote": "More than 60% of the fish examined were over 90 years old.",
+      "note": "60% di atas 90 tahun",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 5,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+      "quote": "successful recruitment of younger generations has become less frequent since dams were constructed in the mid-1900s",
+      "note": "ikan muda berkurang sejak bendungan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 0,
+      "verdict": "supported",
+      "note": "slides and caption say nothing stronger than the claims"
+    }
+  ],
+  "origin": "routine",
+  "source_url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+  "topic_id": "t6321bf40",
+  "image_credits": [
+    "USFWS Mountain-Prairie , Spencer Neuharth / USFWS / Public domain (Wikimedia Commons)",
+    "Nick Loveland / CC0 (Wikimedia Commons)",
+    "Fishes of Texas team / CC BY-SA 4.0 (Wikimedia Commons)",
+    "Spencer Neuharth / USFWS, USFWS Mountain-Prairie / Public domain (Wikimedia Commons)"
+  ]
+}
