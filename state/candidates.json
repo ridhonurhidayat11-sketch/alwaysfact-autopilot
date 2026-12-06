@@ -1,5 +1,75 @@
 [
   {
+    "id": "t6c8d8f38",
+    "origin": "feed",
+    "title": "One in five cancers may share the same hidden weakness",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm",
+    "summary": "Researchers have uncovered a previously hidden mechanism behind genetic mutations found in roughly one in five human cancers. These mutations allow a protein to reorganize the physical structure of DNA, altering gene activity in ways that accelerate cancer cell growth. Removing the protein reversed these harmful effects in animal models. The discovery could open the door to new treatments for mult",
+    "source": "ScienceDaily",
+    "published": "2026-12-06T12:31:54+00:00",
+    "text_file": "state/sources/t6c8d8f38.txt"
+  },
+  {
+    "id": "t708d39e1",
+    "origin": "feed",
+    "title": "Tiny chest plates identify a whip spider family's first known fossils",
+    "url": "https://phys.org/news/2026-12-tiny-chest-plates-spider-family.html",
+    "summary": "The grasping arms of two whip spiders preserved in Brazilian limestone bristle with spines. Living members of their family have spines that form a pincer near the tip of each arm, an arrangement not seen in either fossil. The clue that paleontologists used to link the fossils to that family lay between the animals' legs, in a set of tiny plates.",
+    "source": "Phys.org",
+    "published": "2026-12-06T12:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t3416b40b",
+    "origin": "feed",
+    "title": "Neil the Seal is so chaotic that Australia has a 27-page contingency plan",
+    "url": "https://www.scientificamerican.com/article/neil-the-seal-is-so-chaotic-that-australia-has-a-27-page-contingency-plan/",
+    "summary": "An elephant seal the size of a Volkswagen Beetle loves to destroy traffic bollards and fences—charming the public with his mayhem",
+    "source": "Scientific American",
+    "published": "2026-12-06T12:00:00+00:00",
+    "text_file": "state/sources/t3416b40b.txt"
+  },
+  {
+    "id": "t7101871f",
+    "origin": "feed",
+    "title": "Closest black hole to Earth uncovered in Gaia telescope's record-breaking map of Milky Way stars",
+    "url": "https://www.livescience.com/space/black-holes/closest-black-hole-to-earth-uncovered-in-record-breaking-map-of-milky-way-stars-space-photo-of-the-week",
+    "summary": "Hidden in the Gaia space telescope's incredible new map of the Milky Way are 23 newfound \"dormant\" black holes, including the closest black hole to Earth ever detected.",
+    "source": "Live Science",
+    "published": "2026-12-06T11:00:00+00:00",
+    "text_file": "state/sources/t7101871f.txt"
+  },
+  {
+    "id": "t6ae87999",
+    "origin": "feed",
+    "title": "Do black holes destroy information?",
+    "url": "https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information",
+    "summary": "The universe needs to conserve information to satisfy quantum physics, and the loss of that information down black holes is a paradox that has puzzled theoretical physicists for decades.",
+    "source": "Space.com",
+    "published": "2026-12-06T11:00:00+00:00",
+    "text_file": "state/sources/t6ae87999.txt"
+  },
+  {
+    "id": "t871f05be",
+    "origin": "feed",
+    "title": "How many black holes are in the Milky Way?",
+    "url": "https://www.livescience.com/space/black-holes/how-many-black-holes-are-in-the-milky-way",
+    "summary": "Scientists have observed only a tiny fraction of the black holes predicted to exist. How many are there in our galaxy?",
+    "source": "Live Science",
+    "published": "2026-12-06T10:00:00+00:00",
+    "text_file": "state/sources/t871f05be.txt"
+  },
+  {
+    "id": "t7cc5be86",
+    "origin": "feed",
+    "title": "Five celestial events to look out for this winter",
+    "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
+    "summary": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
+    "source": "BBC Science",
+    "published": "2026-12-06T09:49:06+00:00",
+    "text_file": "state/sources/t7cc5be86.txt"
+  },
+  {
     "id": "t80dbe9e0",
     "origin": "feed",
     "title": "Kisah perempuan yang menghabiskan miliaran rupiah untuk mantan suami dan keluarganya, lalu mereka membunuhnya dengan kejam",
@@ -18,6 +88,26 @@
     "source": "BBC Science",
     "published": "2026-12-06T08:02:46+00:00",
     "text_file": "state/sources/t11ccfd83.txt"
+  },
+  {
+    "id": "tbfa68004",
+    "origin": "feed",
+    "title": "The same physics that holds matter together could be driving the universe apart",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+    "summary": "One of the greatest mysteries in modern physics may have an unexpectedly familiar explanation. Researchers at the University of British Columbia and the University of Sheffield propose that dark energy, the mysterious force driving the accelerating expansion of the universe, could arise from the same fundamental physics that holds atomic nuclei together.",
+    "source": "ScienceDaily",
+    "published": "2026-12-06T07:34:35+00:00",
+    "text_file": "state/sources/tbfa68004.txt"
+  },
+  {
+    "id": "tf5bc81d0",
+    "origin": "feed",
+    "title": "Two quantum clues could crack the mystery of high-temperature superconductivity",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130075038.htm",
+    "summary": "Chinese scientists have uncovered two critical clues that could help solve the decades-old mystery of high-temperature superconductivity. Studying nickel-based materials, researchers discovered a distinctive superconducting energy gap and evidence of interactions that may explain how electrons pair together.",
+    "source": "ScienceDaily",
+    "published": "2026-12-06T06:39:56+00:00",
+    "text_file": "state/sources/tf5bc81d0.txt"
   },
   {
     "id": "t0dcd66bb",
@@ -70,6 +160,16 @@
     "text_file": "state/sources/t3308a36f.txt"
   },
   {
+    "id": "teff467f0",
+    "origin": "feed",
+    "title": "Just 20 minutes of exercise may match a key brain benefit of sleep",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129061059.htm",
+    "summary": "A short workout may be just as effective as a 90-minute nap at protecting memory after a sleepless night. Researchers found that both strategies improved memory performance by about 22%, despite working in remarkably different ways in the brain.",
+    "source": "ScienceDaily",
+    "published": "2026-12-06T04:19:35+00:00",
+    "text_file": "state/sources/teff467f0.txt"
+  },
+  {
     "id": "t9eb913c6",
     "origin": "feed",
     "title": "Mengapa warga Korea Utara sangat jarang konsumsi daging sapi?",
@@ -110,16 +210,6 @@
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "t7cc5be86",
-    "origin": "feed",
-    "title": "Five celestial events to look out for this winter",
-    "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
-    "summary": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
-    "source": "BBC Science",
-    "published": "2026-12-06T00:49:54+00:00",
-    "text_file": "state/sources/t7cc5be86.txt"
-  },
-  {
     "id": "t4a6104f0",
     "origin": "feed",
     "title": "Ancient brain region reveals an evolutionary home for diverse neural stem cells",
@@ -138,6 +228,16 @@
     "source": "Phys.org",
     "published": "2026-12-05T22:00:01+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "teccf8e87",
+    "origin": "feed",
+    "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+    "summary": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four decades, researchers have known that heating plasma beyond a critical threshold dramatically reduces turbulence and prevents heat from escaping, but predicting that threshold has remained ",
+    "source": "ScienceDaily",
+    "published": "2026-12-05T21:29:51+00:00",
+    "text_file": "state/sources/teccf8e87.txt"
   },
   {
     "id": "tb7d1385f",
@@ -196,8 +296,7 @@
     "url": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html",
     "summary": "The European Space Agency's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission's 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of \"dormant\" black holes ever found lurking around other stars, and forms the most extensive survey of our galaxy and its surroundings.",
     "source": "Phys.org",
-    "published": "2026-12-05T16:30:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-05T16:30:01+00:00"
   },
   {
     "id": "tf7e3f86f",
@@ -316,15 +415,6 @@
     "text_file": "state/sources/t57870faa.txt"
   },
   {
-    "id": "tcfb92774",
-    "origin": "feed",
-    "title": "Hidden glaciers inside Martian craters end in towering walls of ice and rock",
-    "url": "https://phys.org/news/2026-12-hidden-glaciers-martian-craters-towering.html",
-    "summary": "Mars is a geologist's dream, with its giant volcanoes, vast canyons and landscape pockmarked with impact craters. Inside some of these, scientists have identified an unusual group of glaciers that could reveal more about the planet's climatic past. Understanding these ice deposits may also help identify potential water resources for future human missions to the Red Planet.",
-    "source": "Phys.org",
-    "published": "2026-12-05T11:00:01+00:00"
-  },
-  {
     "id": "tcfc8f50f",
     "origin": "feed",
     "title": "Hazy exoplanet atmospheres might fuel the chemistry of life, scientists say",
@@ -410,8 +500,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
     "summary": "Two astonishingly detailed, 40,000-year-old bird sculptures carved from mammoth ivory have been discovered in a German cave. Measuring just two centimeters long, the figurines capture remarkably lifelike features and behaviors, showcasing the sophisticated artistic abilities of early modern humans.",
     "source": "ScienceDaily",
-    "published": "2026-12-05T05:21:30+00:00",
-    "text_file": "state/sources/tde161bbb.txt"
+    "published": "2026-12-05T05:21:30+00:00"
   },
   {
     "id": "ta2f9179f",
@@ -480,8 +569,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
     "summary": "Ancient fossilized teeth reveal that Homo erectus survived in dense tropical rainforests hundreds of thousands of years ago, challenging longstanding assumptions about early human evolution. The discovery suggests that our extinct relatives were remarkably adaptable, highly mobile, and survived in southern China far longer than previously believed.",
     "source": "ScienceDaily",
-    "published": "2026-12-04T23:23:46+00:00",
-    "text_file": "state/sources/tfd07df3c.txt"
+    "published": "2026-12-04T23:23:46+00:00"
   },
   {
     "id": "t059297f7",
@@ -490,8 +578,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
     "summary": "Scientists have uncovered a hidden chemical principle that explains why pairs of atoms can outperform individual atoms in critical energy conversion reactions. The discovery, combined with AI-powered material design, could unlock cheaper, more efficient fuel cells and accelerate the transition to clean energy.",
     "source": "ScienceDaily",
-    "published": "2026-12-04T23:09:11+00:00",
-    "text_file": "state/sources/t059297f7.txt"
+    "published": "2026-12-04T23:09:11+00:00"
   },
   {
     "id": "tbaf74615",
@@ -500,8 +587,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
     "summary": "Once driven to the brink of extinction, one of the world’s heaviest insects is making a remarkable recovery in New Zealand. Conservationists have released more than 11,000 giant wētā into the wild, establishing new populations and offering hope for other endangered insects.",
     "source": "ScienceDaily",
-    "published": "2026-12-04T22:35:33+00:00",
-    "text_file": "state/sources/tbaf74615.txt"
+    "published": "2026-12-04T22:35:33+00:00"
   },
   {
     "id": "te3bdf0ef",
@@ -530,8 +616,7 @@
     "url": "https://www.space.com/entertainment/space-movies-shows/we-chat-to-fraggles-gobo-and-wembley-about-rockets-outer-space-and-spreading-holiday-cheer-in-apple-tvs-fraggle-rock-a-holiday-gift-video",
     "summary": "'It's frosty magic. We’ve got the glow grapes up here in the Great Hall and the pond is almost frozen'",
     "source": "Space.com",
-    "published": "2026-12-04T21:00:00+00:00",
-    "text_file": "state/sources/td43bcfd6.txt"
+    "published": "2026-12-04T21:00:00+00:00"
   },
   {
     "id": "tef024563",
@@ -618,8 +703,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
     "summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could offer a new target for treatment.",
     "source": "ScienceDaily",
-    "published": "2026-12-04T18:28:02+00:00",
-    "text_file": "state/sources/t7ac549db.txt"
+    "published": "2026-12-04T18:28:02+00:00"
   },
   {
     "id": "t4869494e",
@@ -628,8 +712,7 @@
     "url": "https://www.livescience.com/health/viruses-infections-disease/do-you-need-a-measles-booster-experts-say-some-adults-should-get-one",
     "summary": "Experts say that some U.S. adults should consider an additional dose of the measles vaccine in the face of recent outbreaks.",
     "source": "Live Science",
-    "published": "2026-12-04T18:20:00+00:00",
-    "text_file": "state/sources/t4869494e.txt"
+    "published": "2026-12-04T18:20:00+00:00"
   },
   {
     "id": "tf97d68c7",
@@ -638,8 +721,7 @@
     "url": "https://www.livescience.com/physics-mathematics/particle-physics/cern-physicists-glimpse-first-evidence-of-instantons-bizarre-quantum-tunneling-events-predicted-50-years-ago",
     "summary": "Physicists at CERN have just found the first experimental evidence that instantons, rare events in which quantum particles can tunnel through space, may really exist.",
     "source": "Live Science",
-    "published": "2026-12-04T18:14:36+00:00",
-    "text_file": "state/sources/tf97d68c7.txt"
+    "published": "2026-12-04T18:14:36+00:00"
   },
   {
     "id": "tad1ca51f",
@@ -650,15 +732,6 @@
     "source": "Scientific American",
     "published": "2026-12-04T18:00:00+00:00",
     "text_file": "state/sources/tad1ca51f.txt"
-  },
-  {
-    "id": "t6321bf40",
-    "origin": "feed",
-    "title": "Scientists discover fish from the 1800s still swimming in an American river",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
-    "summary": "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates. Remarkably, some of these fish have been alive since the dawn of the automobile, but their extraordinary longevity may be concealing a dangerous decline in reproduction.",
-    "source": "ScienceDaily",
-    "published": "2026-12-04T17:53:21+00:00"
   },
   {
     "id": "t6a251757",
@@ -698,15 +771,6 @@
     "source": "Mongabay",
     "published": "2026-12-04T16:53:20+00:00",
     "text_file": "state/sources/tf6b1f242.txt"
-  },
-  {
-    "id": "te186c4d9",
-    "origin": "feed",
-    "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
-    "summary": "Scientists have discovered that the brain closely tracks the unique shape of every breath, with subtle changes in breathing reflected in brainwaves associated with memory, emotion, and thinking. The findings reveal a previously underappreciated connection between breathing and the mind that could have important medical implications.",
-    "source": "ScienceDaily",
-    "published": "2026-12-04T16:48:15+00:00"
   },
   {
     "id": "t2e38a09d",
@@ -942,15 +1006,6 @@
     "published": "2026-12-04T13:54:10+00:00"
   },
   {
-    "id": "t9df437d9",
-    "origin": "feed",
-    "title": "SpaceX launches 4 Earth-observing radar satellites, and 1 mystery spacecraft, to orbit from Florida (video)",
-    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video",
-    "summary": "SpaceX launched five satellites to orbit from Florida this morning (Dec. 4). Four will study Earth in radar wavelengths, but little is known about the fifth.",
-    "source": "Space.com",
-    "published": "2026-12-04T13:41:46+00:00"
-  },
-  {
     "id": "t93047124",
     "origin": "feed",
     "title": "Long-term stewardship: the overlooked key to nature recovery",
@@ -1084,15 +1139,6 @@
     "text_file": "state/sources/t21065dcc.txt"
   },
   {
-    "id": "t81bc99e1",
-    "origin": "feed",
-    "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
-    "summary": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this switch strengthened bones in mice and has previously been shown to boost muscle strength.",
-    "source": "ScienceDaily",
-    "published": "2026-12-04T07:36:17+00:00"
-  },
-  {
     "id": "t66d11f3b",
     "origin": "feed",
     "title": "Landless at home: Indonesia’s unfulfilled promise to Papuans",
@@ -1130,15 +1176,6 @@
     "source": "The Conversation Indonesia",
     "published": "2026-12-04T04:54:48+00:00",
     "text_file": "state/sources/t5bbf254c.txt"
-  },
-  {
-    "id": "tdd9ae917",
-    "origin": "feed",
-    "title": "Two gorillas form an ingenious “living ladder” to outsmart an electric fence",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm",
-    "summary": "Two female gorillas have surprised researchers by repeatedly forming a “living ladder” to reach food that neither could access alone. One willingly positions herself as a platform while the other climbs onto her back to reach overhead branches. Remarkably, the gorillas rarely display close social bonds and do not always share the rewards of their teamwork.",
-    "source": "ScienceDaily",
-    "published": "2026-12-04T04:21:49+00:00"
   },
   {
     "id": "tc47d20e4",
@@ -1281,8 +1318,7 @@
     "url": "https://www.scientificamerican.com/article/tech-is-on-high-alert-over-encryption-threats-heres-what-you-need-to-know/",
     "summary": "On Wednesday the NSA and tech giants said that organizations need to immediately upgrade their encryption systems to new quantum-proof techniques",
     "source": "Scientific American",
-    "published": "2026-12-03T21:38:00+00:00",
-    "text_file": "state/sources/t39c08971.txt"
+    "published": "2026-12-03T21:38:00+00:00"
   },
   {
     "id": "t4654a5f3",
@@ -1301,15 +1337,6 @@
     "summary": "Young squid brain cells come from somewhere unexpected, a new study finds.",
     "source": "Live Science",
     "published": "2026-12-03T20:41:30+00:00"
-  },
-  {
-    "id": "tf0ce7d1a",
-    "origin": "feed",
-    "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
-    "summary": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators. The findings suggest that deadly threats from above may have helped shape the evolution of human cooperation and communication.",
-    "source": "ScienceDaily",
-    "published": "2026-12-03T19:37:21+00:00"
   },
   {
     "id": "tb8f7d1b1",
@@ -1331,15 +1358,6 @@
     "text_file": "state/sources/t80e0ec30.txt"
   },
   {
-    "id": "t92b65840",
-    "origin": "feed",
-    "title": "42,000 years ago, humans brought wallabies to a remote Indonesian island as 'a supply of fresh meat,' unearthed bones reveal",
-    "url": "https://www.livescience.com/archaeology/42-000-years-ago-humans-brought-wallabies-to-a-remote-indonesian-island-as-a-supply-of-fresh-meat-unearthed-bones-reveal",
-    "summary": "The discovery of 42,000-year-old wallaby bones on a remote Indonesian island reveals humans deliberately brought animals when island-hopping around Oceania.",
-    "source": "Live Science",
-    "published": "2026-12-03T19:00:00+00:00"
-  },
-  {
     "id": "te779df4a",
     "origin": "feed",
     "title": "These tiny bobtail squid have a bizarre method for growing their brains",
@@ -1358,15 +1376,6 @@
     "published": "2026-12-03T18:00:00+00:00"
   },
   {
-    "id": "t6186795d",
-    "origin": "feed",
-    "title": "Mars' widest volcano is surrounded by giant, underground glaciers — and they could be vital to future missions",
-    "url": "https://www.livescience.com/space/mars/mars-widest-volcano-is-surrounded-by-giant-underground-glaciers-and-they-could-be-vital-to-future-missions",
-    "summary": "Scientists have discovered 29 possible glaciers buried under rock and dust in Martian craters, offering clues to the planet's shifting climate and water reserves.",
-    "source": "Live Science",
-    "published": "2026-12-03T17:43:00+00:00"
-  },
-  {
     "id": "t3af75a5e",
     "origin": "feed",
     "title": "NASA spacecraft slingshots past Earth on its way to Jupiter’s icy moon Europa",
@@ -1383,15 +1392,6 @@
     "summary": "The looming retirement of the International Space Station could make the U.S. fall further behind China in ultracold atomic physics",
     "source": "Scientific American",
     "published": "2026-12-03T16:30:00+00:00"
-  },
-  {
-    "id": "tf7e7733e",
-    "origin": "feed",
-    "title": "November just ‘shattered’ another dire temperature record—the first month above 2 degrees C of warming",
-    "url": "https://www.scientificamerican.com/article/november-just-shattered-another-dire-temperature-record-the-first-month-above-2-degrees-c-of-warming/",
-    "summary": "The planet has surpassed two degrees Celsius above preindustrial levels for the first time on record, a milestone driven by El Niño",
-    "source": "Scientific American",
-    "published": "2026-12-03T15:00:00+00:00"
   },
   {
     "id": "t9a03d14f",
@@ -1781,6 +1781,16 @@
     "text_file": "state/sources/t89966423.txt"
   },
   {
+    "id": "t6cbf08d8",
+    "origin": "feed",
+    "title": "Pengadilan Padang Kabulkan Gugatan Warga soal Bencana Sumatera",
+    "url": "https://mongabay.co.id/2026/12/06/pengadilan-padang-kabulkan-gugatan-warga-soal-bencana-sumatera/",
+    "summary": "Pengadilan Tata Usaha Negara (PTUN) Padang mengabulkan sebagian gugatan warga terkait bencana Sumatera yang terjadi akhir 2025. Dalam sidang putusan Kamis (3/12/26) itu, majelis hakim menyatakan tidak dapat menerima seluruh eksepsi para tergugat dan mengabulkan gugatan para penggugat untuk sebagian. Majelis hakim dengan ketua Vivi Ayunita menilai sebagian tergugat (daftar lengkap para tergugat lih",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t6cbf08d8.txt"
+  },
+  {
     "id": "t17bffe74",
     "origin": "feed",
     "title": "Ketika Adat Menyelamatkan Jalak Bali dari Kepunahan",
@@ -1847,8 +1857,7 @@
     "url": "https://mongabay.co.id/2026/12/05/menanti-pengesahan-ruu-masyarakat-adat/",
     "summary": "Rukka Sombolinggi, tak henti-henti bertepuk tangan menyambut pandangan setiap fraksi mengenai Rancangan Undang-undang Masyarakat Adat (RUUMA) dari Balkon ruang Badan Legislasi (Baleg) Dewan Perwakilan Rakyat (DPR), siang itu (30/11/26). Dia mengenakan kain tenun khas Sumba. “Ewako… ewako… ewako,” teriak Rukka gunakan ungkapan penyemangat khas masyarakat Bugis, Sulawesi Selatan (Sulsel). Dia bersam",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t1d881573.txt"
+    "published": ""
   },
   {
     "id": "t3c5a68a0",
@@ -1883,15 +1892,6 @@
     "title": "Tiga Macan Dahan Terpantau di Kayan Mentarang, Berapa Jumlah Populasinya?",
     "url": "https://mongabay.co.id/2026/12/04/tiga-macan-dahan-terpantau-di-kayan-mentarang-berapa-jumlah-populasinya/",
     "summary": "Di tengah hutan Kalimantan Utara, tiga macan dahan kalimantan (Neofelis diardi borneensis) melintas di hadapan sebuah kamera trap. Perangkat itu merekam pergerakan mereka dalam satu bingkai. Sebuah peristiwa tidak biasa, mengingat satwa ini dikenal sulit dijumpai dan cenderung hidup menyendiri. Rekaman langka itu diunduh dari perangkat yang dipasang di kawasan Rian Tubu, Resor Mentarang Tubu, […] ",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "te6adb9b8",
-    "origin": "feed",
-    "title": "Tunikata, Hewan Laut yang Makan Tanpa Harus Bergerak",
-    "url": "https://mongabay.co.id/2026/12/04/tunikata-hewan-laut-yang-makan-tanpa-harus-bergerak/",
-    "summary": "Pernahkah Anda membayangkan seekor hewan yang menghabiskan hampir seluruh masa dewasanya dengan menempel pada batu atau permukaan benda di dasar laut? Meski terlihat seperti tumbuhan atau organisme tak bergerak, makhluk tersebut ternyata adalah hewan yang memiliki hubungan evolusi dengan manusia. Hewan unik ini dikenal sebagai tunikata atau tunicate, anggota kelompok Urochordata yang hidup di ling",
     "source": "Mongabay Indonesia",
     "published": ""
   }
