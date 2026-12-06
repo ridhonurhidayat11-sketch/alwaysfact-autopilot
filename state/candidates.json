@@ -1,5 +1,65 @@
 [
   {
+    "id": "t9eb913c6",
+    "origin": "feed",
+    "title": "Mengapa warga Korea Utara sangat jarang konsumsi daging sapi?",
+    "url": "https://www.bbc.com/indonesia/articles/ckr5gzp6jlz2o?at_medium=RSS&at_campaign=rss",
+    "summary": "Daging sapi yang boleh dimakan warga Korut hanyalah yang berasal dari sapi yang mati dengan sendirinya, bukan yang disembelih lalu diperjualbelikan, kata seorang warga negara itu.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-06T03:00:59+00:00",
+    "text_file": "state/sources/t9eb913c6.txt"
+  },
+  {
+    "id": "t2da74712",
+    "origin": "feed",
+    "title": "Polisi tetapkan tiga tersangka dan cari pelaku lain kasus penyerangan asrama mahasiswa Papua di Kendari",
+    "url": "https://www.bbc.com/indonesia/articles/c6174x9vyx1wo?at_medium=RSS&at_campaign=rss",
+    "summary": "Tiga orang itu disangka terlibat aksi kekerasan, pembakaran, hingga perusakan asrama mahasiswa Papua di kota itu, sehingga mengakibatkan dua mahasiswa tewas.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-06T02:52:05+00:00",
+    "text_file": "state/sources/t2da74712.txt"
+  },
+  {
+    "id": "t533a345a",
+    "origin": "feed",
+    "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos)",
+    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
+    "summary": "SpaceX launched another batch of classified satellites for the U.S. National Reconnaissance Office today (Dec. 5), adding to the agency's proliferated satellite intelligence operations.",
+    "source": "Space.com",
+    "published": "2026-12-06T02:37:57+00:00",
+    "text_file": "state/sources/t533a345a.txt"
+  },
+  {
+    "id": "t75ac3713",
+    "origin": "feed",
+    "title": "Simulations reveal what governs particle motion as a liquid approaches the glass transition",
+    "url": "https://phys.org/news/2026-12-simulations-reveal-particle-motion-liquid.html",
+    "summary": "Computer simulations by Dr. Shubham Kumar and professor Shinji Saito at the Institute for Molecular Science show that the local structure that controls when particles escape their \"cage\" of neighbors changes as a model supercooled liquid is tuned by density from \"strong\" to \"fragile\" behavior. In the strong regime, fluctuations in the jump rate were controlled by distance changes among a small gro",
+    "source": "Phys.org",
+    "published": "2026-12-06T01:30:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t7cc5be86",
+    "origin": "feed",
+    "title": "Five celestial events to look out for this winter",
+    "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
+    "summary": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
+    "source": "BBC Science",
+    "published": "2026-12-06T00:49:54+00:00",
+    "text_file": "state/sources/t7cc5be86.txt"
+  },
+  {
+    "id": "t11ccfd83",
+    "origin": "feed",
+    "title": "Meet the goats soft-launching Scottish-grown cashmere",
+    "url": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
+    "summary": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life.",
+    "source": "BBC Science",
+    "published": "2026-12-05T22:37:56+00:00",
+    "text_file": "state/sources/t11ccfd83.txt"
+  },
+  {
     "id": "t4a6104f0",
     "origin": "feed",
     "title": "Ancient brain region reveals an evolutionary home for diverse neural stem cells",
@@ -96,8 +156,7 @@
     "url": "https://phys.org/news/2026-12-portal-fantasies-readers-real-world.html",
     "summary": "One of the most anticipated movies of 2027 is \"The Magician's Nephew,\" the latest offering from filmmaker Greta Gerwig. The trailer is spectacular, promising a visually rich interpretation of C.S. Lewis' 1955 book: the story of two children's accidental journey from a London attic into an alternate universe.",
     "source": "Phys.org",
-    "published": "2026-12-05T16:00:02+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-05T16:00:02+00:00"
   },
   {
     "id": "t5fe14566",
@@ -236,15 +295,6 @@
     "text_file": "state/sources/t7ec0bc60.txt"
   },
   {
-    "id": "tee10788b",
-    "origin": "feed",
-    "title": "Icebreaker sails for Antarctica, where climate mysteries abound",
-    "url": "https://phys.org/news/2026-12-icebreaker-antarctica-climate-mysteries-abound.html",
-    "summary": "People often get sick on the way to Antarctica, as the formidable swells of the Southern Ocean make for a grueling weeklong crossing to the remote Dumont d'Urville scientific research station.",
-    "source": "Phys.org",
-    "published": "2026-12-05T10:41:00+00:00"
-  },
-  {
     "id": "t195f0578",
     "origin": "feed",
     "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
@@ -293,16 +343,6 @@
     "source": "BBC Science",
     "published": "2026-12-05T07:13:55+00:00",
     "text_file": "state/sources/t8073ef31.txt"
-  },
-  {
-    "id": "t2da74712",
-    "origin": "feed",
-    "title": "Polisi tetapkan tiga tersangka kasus penyerangan asrama mahasiswa Papua di Kendari",
-    "url": "https://www.bbc.com/indonesia/articles/c6174x9vyx1wo?at_medium=RSS&at_campaign=rss",
-    "summary": "Tiga orang itu disangka terlibat aksi kekerasan, pembakaran, hingga perusakan asrama mahasiswa Papua di kota itu, sehingga mengakibatkan dua mahasiswa tewas.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-05T06:24:18+00:00",
-    "text_file": "state/sources/t2da74712.txt"
   },
   {
     "id": "tde161bbb",
@@ -461,8 +501,7 @@
     "url": "https://www.space.com/space-exploration/private-blue-ghost-moon-lander-passes-critical-review-ahead-of-2029-launch-to-the-lunar-south-pole",
     "summary": "The company behind the first completely successful commercial moon landing mission just took a big step toward launching another one.",
     "source": "Space.com",
-    "published": "2026-12-04T20:00:00+00:00",
-    "text_file": "state/sources/t06ba4394.txt"
+    "published": "2026-12-04T20:00:00+00:00"
   },
   {
     "id": "t2c444658",
@@ -590,7 +629,7 @@
     "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests […]",
     "source": "NASA",
     "published": "2026-12-04T17:19:39+00:00",
-    "fetch_error": "HTTPError: HTTP Error 429: Too Many Requests"
+    "text_file": "state/sources/t25eda718.txt"
   },
   {
     "id": "tf6b1f242",
@@ -716,7 +755,7 @@
     "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all […]",
     "source": "NASA",
     "published": "2026-12-04T15:22:27+00:00",
-    "fetch_error": "HTTPError: HTTP Error 429: Too Many Requests"
+    "text_file": "state/sources/tef122db1.txt"
   },
   {
     "id": "tae5eaff0",
@@ -736,7 +775,7 @@
     "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond […]",
     "source": "NASA",
     "published": "2026-12-04T15:01:22+00:00",
-    "fetch_error": "HTTPError: HTTP Error 429: Too Many Requests"
+    "text_file": "state/sources/ta1bde539.txt"
   },
   {
     "id": "t6145b4b3",
@@ -891,8 +930,7 @@
     "url": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o?at_medium=RSS&at_campaign=rss",
     "summary": "Sightings of common dolphins in Scotland are 80 times higher than when monitoring began in 2003.",
     "source": "BBC Science",
-    "published": "2026-12-04T11:56:19+00:00",
-    "text_file": "state/sources/t6637dd77.txt"
+    "published": "2026-12-04T11:56:19+00:00"
   },
   {
     "id": "td0a576a7",
@@ -911,8 +949,7 @@
     "url": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss",
     "summary": "Laxmi Pandey told BBC Verify she believed she would die as floodwaters swept around her family's home.",
     "source": "BBC Science",
-    "published": "2026-12-04T11:37:49+00:00",
-    "text_file": "state/sources/ta1451f7f.txt"
+    "published": "2026-12-04T11:37:49+00:00"
   },
   {
     "id": "t9660604f",
@@ -931,15 +968,6 @@
     "summary": "Live Science spoke with America's most famous storm chaser Reed Timmer about his career.",
     "source": "Live Science",
     "published": "2026-12-04T11:16:21+00:00"
-  },
-  {
-    "id": "tbe0e979b",
-    "origin": "feed",
-    "title": "The Geminid meteor shower has begun! What to expect from one of the best shooting star displays of 2026",
-    "url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026",
-    "summary": "The Geminid meteor shower is active from Dec. 4-20, bringing the possibility of shooting stars to the autumn night sky.",
-    "source": "Space.com",
-    "published": "2026-12-04T11:00:00+00:00"
   },
   {
     "id": "t91782e96",
@@ -1034,15 +1062,6 @@
     "source": "The Conversation Indonesia",
     "published": "2026-12-04T07:00:21+00:00",
     "text_file": "state/sources/t66d11f3b.txt"
-  },
-  {
-    "id": "t0cafc2f0",
-    "origin": "feed",
-    "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
-    "url": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss",
-    "summary": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas.",
-    "source": "BBC Science",
-    "published": "2026-12-04T06:28:28+00:00"
   },
   {
     "id": "t0657bb1c",
@@ -1421,8 +1440,7 @@
     "url": "https://www.bbc.com/indonesia/articles/c6742ldk9yyxo?at_medium=RSS&at_campaign=rss",
     "summary": "Peristiwa itu disebut terjadi di rumah jabatan Bupati Kupang pada Rabu (11/11) malam. Korban diajak oleh dua orang kenalannya ke rumah dinas bupati dengan iming-iming mendapatkan pekerjaan.",
     "source": "BBC Indonesia",
-    "published": "2026-12-03T05:06:00+00:00",
-    "text_file": "state/sources/t719f94de.txt"
+    "published": "2026-12-03T05:06:00+00:00"
   },
   {
     "id": "te47ef747",
@@ -1604,15 +1622,6 @@
     "text_file": "state/sources/t41fd2f62.txt"
   },
   {
-    "id": "tb8d2951b",
-    "origin": "feed",
-    "title": "'Tuhan sa pu umur bukan sekarang' – Satu pemuda tewas ditembak bersama ibunya dalam operasi militer di Paniai, Papua",
-    "url": "https://www.bbc.com/indonesia/articles/ck1wr9l4x214o?at_medium=RSS&at_campaign=rss",
-    "summary": "Dua warga sipil ditembak di rumah mereka di Paniai, Papua Tengah, akhir November lalu. BBC berbicara dengan sejumlah saksi untuk mengungkap apa yang sebenarnya terjadi.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-02T08:53:53+00:00"
-  },
-  {
     "id": "tab7f8242",
     "origin": "feed",
     "title": "Meski berstatus bintang lima, Labuan Bajo tidak ramah bagi wisatawan dengan disabilitas",
@@ -1773,6 +1782,36 @@
     "text_file": "state/sources/t6c678603.txt"
   },
   {
+    "id": "t5501ee9f",
+    "origin": "feed",
+    "title": "Dari Kuliner ke Dunia Sains, Pecel Madiun Jadi Nama Spesies Cecak",
+    "url": "https://mongabay.co.id/2026/12/06/dari-kuliner-ke-dunia-sains-pecel-madiun-jadi-nama-spesies-cecak/",
+    "summary": "Pecel madiun ternyata tidak hanya dikenal sebagai kuliner khas Jawa Timur, tetapi juga menginspirasi nama spesies cecak yang baru ditemukan ilmuwan. Hewan tersebut dinamakan Cyrtodactylus pecelmadiun, anggota kelompok cecak jarilengkung yang memiliki karakteristik unik. Spesies ini dideskripsikan oleh para peneliti, termasuk Awal Riyanto dari Pusat Riset Biosistematika dan Evolusi, Badan Riset dan",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t5501ee9f.txt"
+  },
+  {
+    "id": "t9947a821",
+    "origin": "feed",
+    "title": "Koloni 1,8 Juta Kelelawar Buah Tinggal di Satu Gua Kapur yang Penuh Sesak",
+    "url": "https://mongabay.co.id/2026/12/06/koloni-18-juta-kelelawar-buah-tinggal-di-satu-gua-kapur-yang-penuh-sesak/",
+    "summary": "Kelelawar adalah satu-satunya kelompok mamalia yang mampu terbang sejati, dan jumlah spesiesnya lebih dari 1.300, menjadikannya kelompok mamalia terbesar kedua setelah hewan pengerat. Sebagian besar kelelawar memakan serangga, sedangkan kelelawar buah di wilayah tropis hidup dari buah, nektar, dan serbuk sari sehingga ikut menyerbukkan bunga dan menyebarkan biji. Pada siang hari, kelelawar beristi",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t9947a821.txt"
+  },
+  {
+    "id": "t7006420d",
+    "origin": "feed",
+    "title": "Opini: Jejak Kolonialisme Internal dan Ancaman Ecocide di Tanah Anim Ha",
+    "url": "https://mongabay.co.id/2026/12/05/opini-jejak-kolonialisme-internal-dan-ancaman-ecocide-di-tanah-anim-ha/",
+    "summary": "Anim Ha. Begitu orang Malind menyebut diri sekaligus tanah yang mereka huni di Merauke, Papua, berada di ujung timur Indonesia. Kini, sebagian besar tanah itu di ikat satu rencana besar: kawasan industri gula dan bioetanol yang menjangkau sekitar dua juta hektar di Papua Selatan. Data riset Trend Asia, terrangkum di Deutsche Welle Indonesia (Desember […] The post Opini: Jejak Kolonialisme Internal",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t7006420d.txt"
+  },
+  {
     "id": "t506860b7",
     "origin": "feed",
     "title": "Nestapa Warga di Balik Citra ‘Hijau’ Bioenergi dari Gorontalo",
@@ -1819,8 +1858,7 @@
     "url": "https://mongabay.co.id/2026/12/04/belasan-orang-tewas-akibat-longsor-tambang-emas-ilegal-di-pongkor-pembiaran-sejak-lama/",
     "summary": "Hujan deras melanda kawasan Gunung Butak, Desa Bantar Karet, Kecamatan Nanggung, Kabupaten Bogor, Jawa Barat, 23 November lalu. Akibatnya, Sungai Ciseureuh pun meluap dan merendam area tambang emas ilegal di kawasan Gunung Pongkor yang menyebabkan 26 penambang terjebak di dalamnya. Tim SAR gabungan mulai melakukan pencarian dan evakuasi korban – korban. Dari 26 orang […] The post Belasan Orang Tew",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/taac207ac.txt"
+    "published": ""
   },
   {
     "id": "t6a1463c9",
@@ -1829,8 +1867,7 @@
     "url": "https://mongabay.co.id/2026/12/04/opini-meretas-hasil-cop31-turki-ke-aksi-iklim-indonesia/",
     "summary": "Tirai Konferensi Perubahan Iklim PBB ke 31 (COP31 UNFCCC) di Antalya, Turki, baru saja selesai 20 November lalu. Konferensi ini mempertemukan 196 negara dan Uni Eropa. Namun dalam daftar delegasi sementara beberapa negara seperti Amerika Serikat, Israel, dan Myanmar, tidak mengirimkan delegasinya. Sebanyak 37 kepala negara (presiden/raja) dan 35 kepala pemerintahan (perdana menteri) tercatat hadir",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t6a1463c9.txt"
+    "published": ""
   },
   {
     "id": "t1bb2a0aa",
@@ -1839,8 +1876,7 @@
     "url": "https://mongabay.co.id/2026/12/04/tiga-macan-dahan-terpantau-di-kayan-mentarang-berapa-jumlah-populasinya/",
     "summary": "Di tengah hutan Kalimantan Utara, tiga macan dahan kalimantan (Neofelis diardi borneensis) melintas di hadapan sebuah kamera trap. Perangkat itu merekam pergerakan mereka dalam satu bingkai. Sebuah peristiwa tidak biasa, mengingat satwa ini dikenal sulit dijumpai dan cenderung hidup menyendiri. Rekaman langka itu diunduh dari perangkat yang dipasang di kawasan Rian Tubu, Resor Mentarang Tubu, […] ",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t1bb2a0aa.txt"
+    "published": ""
   },
   {
     "id": "te6adb9b8",
@@ -1857,33 +1893,6 @@
     "title": "Dampak El Niño Pada Primata Bisa Bertahan Puluhan Tahun",
     "url": "https://mongabay.co.id/2026/12/04/dampak-el-nino-pada-primata-bisa-bertahan-puluhan-tahun/",
     "summary": "Di tengah upaya penyelamatan orangutan terancam punah dan satwa liar lainnya dari kebakaran yang dipicu El Niño di Indonesia, sebuah kajian terbaru yang diterbitkan dalam jurnal Oryx menyoroti kekhawatiran terhadap dampak jangka pendek maupun panjang peristiwa iklim tersebut bagi primata di Asia Tenggara. “Primata mungkin dapat bertahan hidup dari kebakaran. Namun, hal itu tidak serta-merta […] Th",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t3645c964",
-    "origin": "feed",
-    "title": "Hukum dan Kebijakan Renggut Ruang Hidup Masyarakat Adat di Merauke",
-    "url": "https://mongabay.co.id/2026/12/04/hukum-dan-kebijakan-renggut-ruang-hidup-masyarakat-adat-di-merauke/",
-    "summary": "Hukum dan kebijakan telah jadi alat melegitimasi perampasan lahan dan penyingkiran masyarakat demi memfasilitasi kepentingan investor. Kondisi ini tergambar pada masyarakat adat di Merauke dan sekitarnya, Papua Selatan, yang tengah berhadapan dengan proyek strategis nasional (PSN) pangan-energi seluas lebih dari 2 juta hektar. Proyek deforestasi terbesar di dunia ini memicu kemiskinan struktural s",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "te1c1e877",
-    "origin": "feed",
-    "title": "Spesies Ular Beludak Baru Kalimantan Bercorak Mencolok, Ditemukan Warga di Hutan Putussibau",
-    "url": "https://mongabay.co.id/2026/12/03/spesies-ular-beludak-baru-kalimantan-bercorak-mencolok-ditemukan-warga-di-hutan-putussibau/",
-    "summary": "Pulau Kalimantan memiliki keanekaragaman ular yang sangat kaya. Berdasarkan daftar terbaru, pulau yang terbagi antara Indonesia, Malaysia, dan Brunei Darussalam ini dihuni 168 spesies ular, termasuk ular laut. Sebelum penelitian ini terbit, hanya tujuh di antaranya yang tergolong ular beludak, kelompok ular berbisa yang punya organ pendeteksi panas di antara mata dan lubang hidung (pit […] The pos",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t65a43b04",
-    "origin": "feed",
-    "title": "Menanti Hukuman Berat Pemain Lama Perburuan Gading Gajah Sumatera",
-    "url": "https://mongabay.co.id/2026/12/03/menanti-hukuman-berat-pemain-lama-perburuan-gading-gajah-sumatera/",
-    "summary": "Fadly, berambut cepak, hampir semua memutih. Selasa (13/10/26), dia memakai kaos tahanan biru berkerah. Warna hampir senada dengan celana sebatas mata kaki yang agak gembrong. Hari itu, Fadly menjalani sidang agenda mendengarkan keterangan saksi antar belasan terdakwa lainnya di Pengadilan Negeri Palalawan, Riau. Dia duduk barisan kursi paling depan, terdakwa lain, Rito Armada dan […] The post Men",
     "source": "Mongabay Indonesia",
     "published": ""
   }
