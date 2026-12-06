@@ -1,5 +1,65 @@
 [
   {
+    "id": "tbf683a8f",
+    "origin": "feed",
+    "title": "These scientists don’t want to see a US without salmon. ‘River hotels’ may be the key",
+    "url": "https://www.theguardian.com/us-news/2026/dec/06/sacramento-river-salmon",
+    "summary": "After humans upended the flow of the Sacramento River, a new generation of ecologists are managing the fish’s return Salmon once swam wild and free this California river – then precipitously declined. Can an innovative restoration project bring them back? ‘They’re swimming against the impossible’ Continue reading...",
+    "source": "The Guardian Science",
+    "published": "2026-12-06T15:00:57+00:00",
+    "text_file": "state/sources/tbf683a8f.txt"
+  },
+  {
+    "id": "ta81f0da0",
+    "origin": "feed",
+    "title": "Giraffe skulls reveal a surprising number of clues about their health and social life",
+    "url": "https://phys.org/news/2026-12-giraffe-skulls-reveal-clues-health.html",
+    "summary": "Giraffes are among Africa's most recognizable animals, with their extraordinary height, long necks and distinctive appearance. But surprisingly little is known about the diseases, injuries and developmental abnormalities that can affect their skulls.",
+    "source": "Phys.org",
+    "published": "2026-12-06T15:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "td96f2030",
+    "origin": "feed",
+    "title": "'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew",
+    "url": "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew",
+    "summary": "The 1991 'Trek' that waved farewell to the original USS Enterprise crew",
+    "source": "Space.com",
+    "published": "2026-12-06T15:00:00+00:00",
+    "text_file": "state/sources/td96f2030.txt"
+  },
+  {
+    "id": "td33ecb33",
+    "origin": "feed",
+    "title": "Rare Texas bison jump shows Southern Plains hunters drove herds off the same cliff for 3,000 years",
+    "url": "https://phys.org/news/2026-11-rare-texas-bison-southern-plains.html",
+    "summary": "For thousands of years, groups of Native Americans would drive frenzied herds of bison over cliff edges to their deaths. The gory massacre below would become a bounty of meat, fat and other spoils. Called bison jumping, the phenomenon is well known in the Northern Plains but almost completely absent in the Southern Plains.",
+    "source": "Phys.org",
+    "published": "2026-12-06T14:20:03+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t3b23d483",
+    "origin": "feed",
+    "title": "On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station",
+    "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026",
+    "summary": "On Dec. 6, 1998, astronauts on the space shuttle Endeavour officially began the construction of the International Space Station. Here's why it mattered.",
+    "source": "Space.com",
+    "published": "2026-12-06T14:07:22+00:00",
+    "text_file": "state/sources/t3b23d483.txt"
+  },
+  {
+    "id": "tc4483611",
+    "origin": "feed",
+    "title": "Scientists invent a molecular 'glue' to help restore viability of aging eggs",
+    "url": "https://www.livescience.com/health/reproductive-health/scientists-invent-a-molecular-glue-to-help-restore-viability-of-aging-eggs",
+    "summary": "A new glue called TALhesin aims to prevent chromosomal errors that become more likely in eggs as they age, hindering fertility.",
+    "source": "Live Science",
+    "published": "2026-12-06T13:00:00+00:00",
+    "text_file": "state/sources/tc4483611.txt"
+  },
+  {
     "id": "t6c8d8f38",
     "origin": "feed",
     "title": "One in five cancers may share the same hidden weakness",
@@ -192,7 +252,7 @@
   {
     "id": "t533a345a",
     "origin": "feed",
-    "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos)",
+    "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (video, photos)",
     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
     "summary": "SpaceX launched another batch of classified satellites for the U.S. National Reconnaissance Office today (Dec. 5), adding to the agency's proliferated satellite intelligence operations.",
     "source": "Space.com",
@@ -256,8 +316,7 @@
     "url": "https://phys.org/news/2026-12-jobs-ceramic-catalyst-carbon-dioxide.html",
     "summary": "What if carbon dioxide emitted by factories could be converted into valuable raw materials for chemical products rather than released into the atmosphere, and water could be split to produce hydrogen fuel when needed? A research team at the Korea Advanced Institute of Science and Technology (KAIST) has developed a catalyst capable of both functions. Its ability to operate stably while switching be",
     "source": "Phys.org",
-    "published": "2026-12-05T19:00:04+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-05T19:00:04+00:00"
   },
   {
     "id": "tc9cc3c8b",
@@ -266,8 +325,7 @@
     "url": "https://phys.org/news/2026-12-medieval-bloody-spectacles-witnesses-couldnt.html",
     "summary": "Recent attempts in the United States to livestream a public execution have attracted significant worldwide scrutiny. Amnesty International noted that only Afghanistan and Iran are known to have carried out public executions in 2025. In Britain, the last execution happened in 1964, while the last public execution, by hanging, was nearly a century earlier, in 1868.",
     "source": "Phys.org",
-    "published": "2026-12-05T19:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-05T19:00:01+00:00"
   },
   {
     "id": "t37f4fb65",
@@ -367,24 +425,6 @@
     "text_file": "state/sources/tc3a79201.txt"
   },
   {
-    "id": "t371f4e5d",
-    "origin": "feed",
-    "title": "How to save the Congo Basin's tropical forests from the wildfire fate of the Amazon",
-    "url": "https://phys.org/news/2026-12-congo-basin-tropical-forests-wildfire.html",
-    "summary": "The moment you step off the plane in Yaoundé, Cameroon, you smell smoke. Fire is used for almost everything here, from cooking and burning trash in cities to clearing farm fields in villages at the end of the dry seasons.",
-    "source": "Phys.org",
-    "published": "2026-12-05T13:00:06+00:00"
-  },
-  {
-    "id": "taf65e532",
-    "origin": "feed",
-    "title": "Microbial community successfully engineered to convert biomass into platform chemicals",
-    "url": "https://phys.org/news/2026-12-microbial-community-successfully-biomass-platform.html",
-    "summary": "Converting tough plant matter can require harsh chemical treatments and expensive added enzymes in order to access the energy stored within its cell walls. However, anaerobic fungi—like the kind in the guts of some herbivores—thrive without oxygen and excel at breaking down hardy grasses and other plant fibers.",
-    "source": "Phys.org",
-    "published": "2026-12-05T13:00:01+00:00"
-  },
-  {
     "id": "t39343935",
     "origin": "feed",
     "title": "'He's almost remedying a past evil': Archaeologist uses tunnels made by looters to find royal Maya tombs in Guatemala",
@@ -481,8 +521,7 @@
     "url": "https://www.livescience.com/technology/artificial-intelligence/ais-king-midas-problem-what-happens-when-theres-a-catastrophic-misalignment-between-human-prompts-and-ruthless-artificial-intelligence",
     "summary": "In the excerpt from God AI, author Toby Walsh considers the risk of the King Midas problem in artificial intelligence.",
     "source": "Live Science",
-    "published": "2026-12-05T09:00:00+00:00",
-    "text_file": "state/sources/t817fa76d.txt"
+    "published": "2026-12-05T09:00:00+00:00"
   },
   {
     "id": "t8073ef31",
@@ -596,8 +635,7 @@
     "url": "https://www.space.com/entertainment/space-movies-shows/how-brad-birds-ray-gunn-blends-art-deco-film-noir-jet-packs-and-laser-guns-to-build-the-sci-fi-megacity-of-metropia-interview",
     "summary": "'The idea of doing a retrofuturistic, Art Deco, film noir combination and the visual possibilities of it was a big draw for me.'",
     "source": "Space.com",
-    "published": "2026-12-04T22:00:00+00:00",
-    "text_file": "state/sources/te3bdf0ef.txt"
+    "published": "2026-12-04T22:00:00+00:00"
   },
   {
     "id": "tfc0df630",
@@ -606,8 +644,7 @@
     "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-4-2026",
     "summary": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous",
     "source": "Space.com",
-    "published": "2026-12-04T21:44:57+00:00",
-    "text_file": "state/sources/tfc0df630.txt"
+    "published": "2026-12-04T21:44:57+00:00"
   },
   {
     "id": "td43bcfd6",
@@ -861,15 +898,6 @@
     "published": "2026-12-04T15:33:59+00:00"
   },
   {
-    "id": "td74d460e",
-    "origin": "feed",
-    "title": "A stolen NASA moon rover wheel ended up for sale on Facebook — and landed a contractor in handcuffs",
-    "url": "https://www.space.com/space-exploration/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs",
-    "summary": "A former NASA contractor pleaded guilty after a wheel from the NASA VIPER mission was listed on Facebook, according to the U.S. Justice Department.",
-    "source": "Space.com",
-    "published": "2026-12-04T15:23:43+00:00"
-  },
-  {
     "id": "tef122db1",
     "origin": "feed",
     "title": "NASA, Italy to Provide Update on Moon Base Plans",
@@ -956,15 +984,6 @@
     "source": "New Scientist",
     "published": "2026-12-04T14:00:00+00:00",
     "text_file": "state/sources/t8cdcf338.txt"
-  },
-  {
-    "id": "t52fe6f24",
-    "origin": "feed",
-    "title": "'Alien Trilogy: Definitive Edition' is bringing the classic 90s sci-fi shooter to modern consoles and PC in 2027",
-    "url": "https://www.space.com/entertainment/space-games/alien-trilogy-definitive-edition-is-bringing-the-classic-90s-sci-fi-shooter-to-modern-consoles-and-pc-in-2027",
-    "summary": "The retro FPS experts at Nightdive Studios are visiting LV-426 next with a snazzy remaster of 1996's bug hunt.",
-    "source": "Space.com",
-    "published": "2026-12-04T14:00:00+00:00"
   },
   {
     "id": "tf2e859a5",
@@ -1330,15 +1349,6 @@
     "published": "2026-12-03T21:14:28+00:00"
   },
   {
-    "id": "t322dc9ad",
-    "origin": "feed",
-    "title": "The brain cells of baby squid grow in an unexpected place, study finds",
-    "url": "https://www.livescience.com/animals/squids/the-brain-cells-of-baby-squid-grow-in-an-unexpected-place-study-finds",
-    "summary": "Young squid brain cells come from somewhere unexpected, a new study finds.",
-    "source": "Live Science",
-    "published": "2026-12-03T20:41:30+00:00"
-  },
-  {
     "id": "tb8f7d1b1",
     "origin": "feed",
     "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
@@ -1590,8 +1600,7 @@
     "url": "https://www.theguardian.com/science/audio/2026/dec/02/did-anthropic-just-break-encryption-podcast",
     "summary": "For days, rumours circulated that leading AI companies were sitting on a ‘bombshell’ revelation about encryption, the process that keeps sensitive electronic information safe from prying eyes. On Monday, details finally emerged around a startling breakthrough in mathematics, and thus cryptography, by the company Anthropic . To find out what the breakthrough is and what it could mean for cybersecur",
     "source": "The Guardian Science",
-    "published": "2026-12-02T14:18:23+00:00",
-    "text_file": "state/sources/t32c6a196.txt"
+    "published": "2026-12-02T14:18:23+00:00"
   },
   {
     "id": "t5244a6ce",
@@ -1741,15 +1750,6 @@
     "source": "Quanta Magazine",
     "published": "2026-11-30T15:14:15+00:00",
     "text_file": "state/sources/tadacf68a.txt"
-  },
-  {
-    "id": "t033e61c1",
-    "origin": "feed",
-    "title": "This toxin is the leading suspect in the rise of colorectal cancer among under 50s - video",
-    "url": "https://www.theguardian.com/science/video/2026/nov/30/this-toxin-is-the-leading-suspect-in-the-rise-of-colorectal-cancer-among-under-50s-video",
-    "summary": "Exposure to a bacterial toxin in early life has emerged as a leading suspect in the rise of bowel cancer among the under 50s. Cases of early-onset bowel cancer have doubled in many countries in the past two decades, and while rising obesity and a fall in physical activity are contributors, researchers believe other factors must also be involved. Science editor and co-host Ian Sample tells Madelein",
-    "source": "The Guardian Science",
-    "published": "2026-11-30T14:36:56+00:00"
   },
   {
     "id": "te70d2493",
