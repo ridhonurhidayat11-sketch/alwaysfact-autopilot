@@ -1,5 +1,75 @@
 [
   {
+    "id": "t80dbe9e0",
+    "origin": "feed",
+    "title": "Kisah perempuan yang menghabiskan miliaran rupiah untuk mantan suami dan keluarganya, lalu mereka membunuhnya dengan kejam",
+    "url": "https://www.bbc.com/indonesia/articles/cj752e0n9kw5o?at_medium=RSS&at_campaign=rss",
+    "summary": "Kasus pembunuhan Abby Choi adalah salah satu kasus yang sangat menghebohkan Hong Kong.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-06T08:48:30+00:00",
+    "text_file": "state/sources/t80dbe9e0.txt"
+  },
+  {
+    "id": "t11ccfd83",
+    "origin": "feed",
+    "title": "Meet the goats soft-launching Scottish-grown cashmere",
+    "url": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
+    "summary": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life.",
+    "source": "BBC Science",
+    "published": "2026-12-06T08:02:46+00:00",
+    "text_file": "state/sources/t11ccfd83.txt"
+  },
+  {
+    "id": "t0dcd66bb",
+    "origin": "feed",
+    "title": "Rare butterfly's future 'can't be taken for granted'",
+    "url": "https://www.bbc.co.uk/news/articles/cvkg5lpgwnwxo?at_medium=RSS&at_campaign=rss",
+    "summary": "Experts warn the survival of Britain's swallowtail butterfly is under threat.",
+    "source": "BBC Science",
+    "published": "2026-12-06T06:30:24+00:00",
+    "text_file": "state/sources/t0dcd66bb.txt"
+  },
+  {
+    "id": "tc985a9e8",
+    "origin": "feed",
+    "title": "Zoo 'delighted' to announce birth of cheetah cubs",
+    "url": "https://www.bbc.co.uk/news/videos/cmgred8qwng4o?at_medium=RSS&at_campaign=rss",
+    "summary": "The as-yet unnamed brothers are welcomed by mum Jetts and dad Apollo.",
+    "source": "BBC Science",
+    "published": "2026-12-06T06:29:25+00:00",
+    "text_file": "state/sources/tc985a9e8.txt"
+  },
+  {
+    "id": "tcdc97f8b",
+    "origin": "feed",
+    "title": "'An extraordinary year' for UK weather",
+    "url": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss",
+    "summary": "While November was the first colder-than-average month since January, temperatures for most of the year have been much higher than normal.",
+    "source": "BBC Science",
+    "published": "2026-12-06T06:25:01+00:00",
+    "text_file": "state/sources/tcdc97f8b.txt"
+  },
+  {
+    "id": "t4575b19d",
+    "origin": "feed",
+    "title": "Ketika sebuah selfie berujung pada penemuan spesies teratai raksasa",
+    "url": "https://www.bbc.com/indonesia/articles/c6q8lywez9llo?at_medium=RSS&at_campaign=rss",
+    "summary": "Tak sengaja melihat sebuah foto di Instagram mengantarkan pada penemuan salah satu tumbuhan paling memikat yang pernah ada di alam.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-06T06:11:56+00:00",
+    "text_file": "state/sources/t4575b19d.txt"
+  },
+  {
+    "id": "t3308a36f",
+    "origin": "feed",
+    "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+    "summary": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this […]",
+    "source": "NASA",
+    "published": "2026-12-06T05:05:00+00:00",
+    "text_file": "state/sources/t3308a36f.txt"
+  },
+  {
     "id": "t9eb913c6",
     "origin": "feed",
     "title": "Mengapa warga Korea Utara sangat jarang konsumsi daging sapi?",
@@ -12,7 +82,7 @@
   {
     "id": "t2da74712",
     "origin": "feed",
-    "title": "Polisi tetapkan tiga tersangka dan cari pelaku lain kasus penyerangan asrama mahasiswa Papua di Kendari",
+    "title": "Polisi tetapkan tiga tersangka dan cari pelaku lain dalam kasus penyerangan asrama mahasiswa Papua di Kendari",
     "url": "https://www.bbc.com/indonesia/articles/c6174x9vyx1wo?at_medium=RSS&at_campaign=rss",
     "summary": "Tiga orang itu disangka terlibat aksi kekerasan, pembakaran, hingga perusakan asrama mahasiswa Papua di kota itu, sehingga mengakibatkan dua mahasiswa tewas.",
     "source": "BBC Indonesia",
@@ -48,16 +118,6 @@
     "source": "BBC Science",
     "published": "2026-12-06T00:49:54+00:00",
     "text_file": "state/sources/t7cc5be86.txt"
-  },
-  {
-    "id": "t11ccfd83",
-    "origin": "feed",
-    "title": "Meet the goats soft-launching Scottish-grown cashmere",
-    "url": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
-    "summary": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life.",
-    "source": "BBC Science",
-    "published": "2026-12-05T22:37:56+00:00",
-    "text_file": "state/sources/t11ccfd83.txt"
   },
   {
     "id": "t4a6104f0",
@@ -341,8 +401,7 @@
     "url": "https://www.bbc.co.uk/news/articles/cmzx93y7xkkyo?at_medium=RSS&at_campaign=rss",
     "summary": "The aim is to create a wildflower meadow called Bourneside for pollinators such as bees.",
     "source": "BBC Science",
-    "published": "2026-12-05T07:13:55+00:00",
-    "text_file": "state/sources/t8073ef31.txt"
+    "published": "2026-12-05T07:13:55+00:00"
   },
   {
     "id": "tde161bbb",
@@ -618,8 +677,7 @@
     "url": "https://www.bbc.co.uk/news/articles/c6x29095xnx0o?at_medium=RSS&at_campaign=rss",
     "summary": "He is calling for information on the grant approval process and a potential conflict of interest.",
     "source": "BBC Science",
-    "published": "2026-12-04T17:37:23+00:00",
-    "text_file": "state/sources/t5c814178.txt"
+    "published": "2026-12-04T17:37:23+00:00"
   },
   {
     "id": "t25eda718",
@@ -794,8 +852,7 @@
     "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
     "summary": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof.",
     "source": "BBC Science",
-    "published": "2026-12-04T14:52:51+00:00",
-    "text_file": "state/sources/t4db57cad.txt"
+    "published": "2026-12-04T14:52:51+00:00"
   },
   {
     "id": "t4e33ad8f",
@@ -924,15 +981,6 @@
     "text_file": "state/sources/t045df8d9.txt"
   },
   {
-    "id": "t6637dd77",
-    "origin": "feed",
-    "title": "Dolphin sightings off west coast of Scotland reach record levels",
-    "url": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o?at_medium=RSS&at_campaign=rss",
-    "summary": "Sightings of common dolphins in Scotland are 80 times higher than when monitoring began in 2003.",
-    "source": "BBC Science",
-    "published": "2026-12-04T11:56:19+00:00"
-  },
-  {
     "id": "td0a576a7",
     "origin": "feed",
     "title": "Astronomers watch as exoworlds collide",
@@ -1026,15 +1074,6 @@
     "published": "2026-12-04T10:00:00+00:00"
   },
   {
-    "id": "tc0205ff2",
-    "origin": "feed",
-    "title": "National Trust buys block of land on Jurassic Coast",
-    "url": "https://www.bbc.co.uk/news/articles/c3y0x9141nd5o?at_medium=RSS&at_campaign=rss",
-    "summary": "Lower Hogchester near Charmouth will be improved for wildlife and given circular walking routes.",
-    "source": "BBC Science",
-    "published": "2026-12-04T09:58:48+00:00"
-  },
-  {
     "id": "t21065dcc",
     "origin": "feed",
     "title": "Why are we shy, and can we change? - video",
@@ -1080,8 +1119,7 @@
     "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
     "summary": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
     "source": "NASA",
-    "published": "2026-12-04T05:01:00+00:00",
-    "text_file": "state/sources/tb672e0bf.txt"
+    "published": "2026-12-04T05:01:00+00:00"
   },
   {
     "id": "t5bbf254c",
@@ -1109,8 +1147,7 @@
     "url": "https://www.bbc.com/indonesia/articles/ckyvdgmqgr0eo?at_medium=RSS&at_campaign=rss",
     "summary": "Israel membantah laporan dari kantor hak asasi manusia PBB dan mengatakan pesan yang terkandung dalam laporan itu adalah \"terorisme menguntungkan\".",
     "source": "BBC Indonesia",
-    "published": "2026-12-04T04:09:49+00:00",
-    "text_file": "state/sources/tc47d20e4.txt"
+    "published": "2026-12-04T04:09:49+00:00"
   },
   {
     "id": "tf5f7c987",
@@ -1216,8 +1253,7 @@
     "url": "https://www.bbc.com/indonesia/articles/crgqxe1gxxwlo?at_medium=RSS&at_campaign=rss",
     "summary": "Sosiolog Universitas Muhammadiyah Malang, Rachmad Kristiono Dwi Susilo, menilai rangkaian peristiwa kericuhan mengindikasikan ada persoalan yang lebih dalam di Malang.",
     "source": "BBC Indonesia",
-    "published": "2026-12-03T23:55:44+00:00",
-    "text_file": "state/sources/ted3cf4b2.txt"
+    "published": "2026-12-03T23:55:44+00:00"
   },
   {
     "id": "tae54a084",
@@ -1311,15 +1347,6 @@
     "summary": "Scientists saw how hummingbird bobtail squid grow brains so quickly—they build the cells in specialized “neural fountains”",
     "source": "Scientific American",
     "published": "2026-12-03T19:00:00+00:00"
-  },
-  {
-    "id": "ta8b7409f",
-    "origin": "feed",
-    "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
-    "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
-    "summary": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launched roughly five years […]",
-    "source": "NASA",
-    "published": "2026-12-03T18:00:00+00:00"
   },
   {
     "id": "t47c78ce4",
@@ -1508,15 +1535,6 @@
     "published": "2026-12-03T00:00:00+00:00"
   },
   {
-    "id": "t8e508da2",
-    "origin": "feed",
-    "title": "Digugat ke MK, masih pantaskah Gibran terima uang pensiun dan tunjangan seumur hidup?",
-    "url": "https://www.bbc.com/indonesia/articles/cqrlg92g4xkxo?at_medium=RSS&at_campaign=rss",
-    "summary": "Uji materi tentang hak pensiun diharapkan bisa mengatur lebih rinci tentang kondisi presiden dan wakil presiden yang mundur di tengah jalan, dan terbelit kasus tertentu.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-02T23:51:13+00:00"
-  },
-  {
     "id": "tfafbe358",
     "origin": "feed",
     "title": "University of Iowa Scientists Find No Lead After Blast, Aligning With EPA Findings",
@@ -1592,15 +1610,6 @@
     "summary": "Roleplaying exercises show Europe and US ill-prepared to deal with catastrophic consequences of Amoc collapsing European officials, defence experts and aid workers have wargamed a near-term weakening or collapse of a vital Atlantic current, as mounting fossil fuel pollution forces societies to confront the prospect of breaching calamitous tipping points . The exercises, which were staged in four E",
     "source": "The Guardian Science",
     "published": "2026-12-02T12:42:25+00:00"
-  },
-  {
-    "id": "t3888d836",
-    "origin": "feed",
-    "title": "Warga Israel bakar dua gereja Palestina di Tepi Barat",
-    "url": "https://www.bbc.com/indonesia/articles/cmx2xejelkzwo?at_medium=RSS&at_campaign=rss",
-    "summary": "Dua gereja Palestina dirusak warga Israel. Para penyerang meninggalkan grafiti bertuliskan \"perang suci\".",
-    "source": "BBC Indonesia",
-    "published": "2026-12-02T11:16:08+00:00"
   },
   {
     "id": "t86a6edf8",
@@ -1772,14 +1781,14 @@
     "text_file": "state/sources/t89966423.txt"
   },
   {
-    "id": "t6c678603",
+    "id": "t17bffe74",
     "origin": "feed",
-    "title": "Apa itu rage bait? Konten provokatif yang sengaja memancing amarah",
-    "url": "https://www.antaranews.com/berita/5886031/apa-itu-rage-bait-konten-provokatif-yang-sengaja-memancing-amarah",
-    "summary": "Pengguna media sosial mungkin pernah menemukan unggahan yang terasa sengaja dibuat untuk memancing kemarahan. Mulai ...",
-    "source": "Antara Tekno",
-    "published": "2026-11-29T04:34:33+00:00",
-    "text_file": "state/sources/t6c678603.txt"
+    "title": "Ketika Adat Menyelamatkan Jalak Bali dari Kepunahan",
+    "url": "https://mongabay.co.id/2026/12/06/ketika-adat-menyelamatkan-jalak-bali-dari-kepunahan/",
+    "summary": "Pada 2001, jalak bali di alam liar dilaporkan tersisa hanya enam individu. Burung endemik Bali berbulu putih dengan kulit biru mencolok di sekitar mata ini nyaris menghilang. Namun, keterlibatan masyarakat dan aturan adat perlahan membawa harapan bagi pemulihannya. Jalak bali (Leucopsar rothschildi) sejak lama menjadi incaran perdagangan burung. Penampilannya dan kicauannya yang khas membuat satwa",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t17bffe74.txt"
   },
   {
     "id": "t5501ee9f",
@@ -1848,8 +1857,7 @@
     "url": "https://mongabay.co.id/2026/12/05/kepik-predator-alami-yang-bantu-petani-kendalikan-hama/",
     "summary": "Tubuhnya mungil, hampir bulat, dan memiliki warna cerah dengan bintik-bintik khas. Meski terlihat menggemaskan, kepik ternyata merupakan predator alami yang membantu petani mengendalikan hama tanaman tanpa harus selalu menggunakan pestisida kimia. Kepik atau Ladybug termasuk Famili Coccinellidae, kelompok kumbang yang terdiri lebih dari 6.000 spesies. Ukuran tubuhnya, umumnya berkisar 1-10 milimet",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t3c5a68a0.txt"
+    "published": ""
   },
   {
     "id": "taac207ac",
@@ -1884,15 +1892,6 @@
     "title": "Tunikata, Hewan Laut yang Makan Tanpa Harus Bergerak",
     "url": "https://mongabay.co.id/2026/12/04/tunikata-hewan-laut-yang-makan-tanpa-harus-bergerak/",
     "summary": "Pernahkah Anda membayangkan seekor hewan yang menghabiskan hampir seluruh masa dewasanya dengan menempel pada batu atau permukaan benda di dasar laut? Meski terlihat seperti tumbuhan atau organisme tak bergerak, makhluk tersebut ternyata adalah hewan yang memiliki hubungan evolusi dengan manusia. Hewan unik ini dikenal sebagai tunikata atau tunicate, anggota kelompok Urochordata yang hidup di ling",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "tf24822eb",
-    "origin": "feed",
-    "title": "Dampak El Niño Pada Primata Bisa Bertahan Puluhan Tahun",
-    "url": "https://mongabay.co.id/2026/12/04/dampak-el-nino-pada-primata-bisa-bertahan-puluhan-tahun/",
-    "summary": "Di tengah upaya penyelamatan orangutan terancam punah dan satwa liar lainnya dari kebakaran yang dipicu El Niño di Indonesia, sebuah kajian terbaru yang diterbitkan dalam jurnal Oryx menyoroti kekhawatiran terhadap dampak jangka pendek maupun panjang peristiwa iklim tersebut bagi primata di Asia Tenggara. “Primata mungkin dapat bertahan hidup dari kebakaran. Namun, hal itu tidak serta-merta […] Th",
     "source": "Mongabay Indonesia",
     "published": ""
   }
