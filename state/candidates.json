@@ -1,5 +1,15 @@
 [
   {
+    "id": "tf2adb76f",
+    "origin": "feed",
+    "title": "Elephant seal tracking suggests birds are more likely to carry bird flu between seal colonies",
+    "url": "https://phys.org/news/2026-12-elephant-tracking-birds-bird-flu.html",
+    "summary": "A new study published in Movement Ecology has drawn on one of the Southern Ocean's longest-running time series to investigate whether southern elephant seals could carry highly pathogenic H5N1 bird flu between breeding colonies. The findings suggest that seals could pass the virus to one another at sea, but that birds remain the most likely carriers over long distances.",
+    "source": "Phys.org",
+    "published": "2026-12-06T22:20:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
     "id": "tb4b14c61",
     "origin": "feed",
     "title": "Gaia observes the movements of galaxies—millions of light-years away",
@@ -76,8 +86,7 @@
     "url": "https://phys.org/news/2026-12-giraffe-skulls-reveal-clues-health.html",
     "summary": "Giraffes are among Africa's most recognizable animals, with their extraordinary height, long necks and distinctive appearance. But surprisingly little is known about the diseases, injuries and developmental abnormalities that can affect their skulls.",
     "source": "Phys.org",
-    "published": "2026-12-06T15:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-06T15:00:01+00:00"
   },
   {
     "id": "td96f2030",
@@ -334,15 +343,6 @@
     "summary": "The mammalian brain did not evolve uniformly. While the neocortex expanded in some lineages, older regions such as the hippocampal formation remained comparatively conserved. Basal radial glia (bRG), neural progenitor cells that support neocortical growth, are abundant in primates but rare in the mouse neocortex. However, whether bRG are found in other brain regions and how their abundance and div",
     "source": "Phys.org",
     "published": "2026-12-05T22:00:06+00:00"
-  },
-  {
-    "id": "tb51f8fd0",
-    "origin": "feed",
-    "title": "Why do animals investigate their dead? Horse study suggests a surprising answer",
-    "url": "https://phys.org/news/2026-12-animals-dead-horse.html",
-    "summary": "For centuries, accounts of animals' responses to death have captured the public imagination, from elephants investigating the bones of their own kind to primates carrying deceased infants.",
-    "source": "Phys.org",
-    "published": "2026-12-05T22:00:01+00:00"
   },
   {
     "id": "teccf8e87",
