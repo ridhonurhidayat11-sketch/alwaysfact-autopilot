@@ -1,0 +1,174 @@
+{
+ "topic_id": "tbaf74615",
+ "source_url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
+ "risk": "low",
+ "post": {
+  "topic": "Serangga raksasa Selandia Baru nyaris punah, kini kembali",
+  "image_query": "Deinacrida heteracantha wetapunga",
+  "pillar": "Hewan dan alam",
+  "hook_options": [
+   "Serangga raksasa kerabat jangkrik nyaris punah, lalu 11.000 dilepas",
+   "Serangga raksasa yang hampir lenyap kini kembali"
+  ],
+  "slides": [
+   {
+    "type": "hook",
+    "title": "Serangga raksasa kerabat jangkrik nyaris punah, lalu 11.000 dilepas",
+    "body": "Wētāpunga adalah serangga raksasa dari Selandia Baru, salah satu serangga terberat di dunia.",
+    "image_query": "Deinacrida heteracantha wetapunga",
+    "icon": "bulb",
+    "takeaway": "Serangga terberat itu hampir hilang, lalu pulih."
+   },
+   {
+    "type": "fact",
+    "title": "Dia kerabat belalang dan jangkrik",
+    "body": "Wētāpunga satu kelompok dengan **belalang dan jangkrik**, tapi dia termasuk yang terberat di dunia serangga.",
+    "image_query": "Deinacrida heteracantha wetapunga",
+    "icon": "magnifier",
+    "takeaway": "Ukurannya jauh melampaui jangkrik biasa."
+   },
+   {
+    "type": "fact",
+    "title": "Tinggal di satu pulau saja",
+    "body": "Hutan dibuka untuk lahan pertanian. Tikus dan stoat, hewan pemangsa pendatang, ikut menyerang. Akhirnya wētāpunga **hanya tersisa di satu pulau**.",
+    "image_query": "Little Barrier Island New Zealand",
+    "icon": "leaf",
+    "takeaway": "Pembukaan lahan dan pemangsa pendatang hampir menghabisinya."
+   },
+   {
+    "type": "fact",
+    "title": "Dibiakkan 15 tahun, 11.000 dilepas",
+    "body": "Kebun binatang dan penangkar membiakkan mereka. Hasilnya lebih dari 11.000 ekor dilepas ke pulau yang bebas pemangsa pendatang.",
+    "icon": "rocket",
+    "takeaway": "Lebih dari 11.000 wētā dilepas ke alam.",
+    "viz": {
+     "kind": "stat",
+     "value": "11.000+",
+     "label": "wētā dilepas",
+     "note": "selama program 15 tahun"
+    }
+   },
+   {
+    "type": "fact",
+    "title": "Sudah beranak-pinak sendiri",
+    "body": "Di dua pulau, **minimal empat generasi** lahir alami. Artinya mereka bisa bertahan tanpa dibantu manusia.",
+    "icon": "heart",
+    "takeaway": "Minimal empat generasi lahir alami.",
+    "viz": {
+     "kind": "stat",
+     "value": "4",
+     "label": "generasi lahir alami",
+     "note": "di pulau tempat mereka dilepas"
+    }
+   },
+   {
+    "type": "fact",
+    "title": "Kaitannya denganmu",
+    "body": "Hewan kecil yang tak dilirik pun bisa diselamatkan. Butuh waktu belasan tahun dan banyak orang yang peduli.",
+    "icon": "bulb",
+    "takeaway": "Hewan kecil pun layak diselamatkan."
+   },
+   {
+    "type": "cta",
+    "title": "Follow @alwaysfact_",
+    "body": "Kirim ke temanmu yang suka serangga, lalu follow @alwaysfact_ untuk fakta sains tiap hari.",
+    "icon": "bulb"
+   }
+  ],
+  "caption": "Serangga raksasa kerabat jangkrik nyaris punah, lalu 11.000 dilepas.\n\nWētāpunga dari Selandia Baru pernah hanya tersisa di satu pulau. Setelah program pembiakan 15 tahun, lebih dari 11.000 ekor dilepas dan minimal empat generasi lahir alami. Kirim ke temanmu dan follow @alwaysfact_!\n\nSumber: ScienceDaily (New Zealand Department of Conservation), 4 Desember 2026.",
+  "hashtags": [
+   "sains",
+   "faktaunik",
+   "hewan",
+   "serangga",
+   "konservasi",
+   "alwaysfact"
+  ],
+  "music_suggestions": [
+   "santai penasaran, tempo sedang",
+   "hangat instrumental, tempo pelan",
+   "ceria ringan, tempo sedang"
+  ],
+  "claims": [
+   {
+    "text": "Lebih dari 11.000 wētā raksasa sudah dibiakkan dan dilepas ke alam di Selandia Baru.",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm"
+   },
+   {
+    "text": "Wētāpunga termasuk serangga terberat di dunia, satu kelompok dengan belalang dan jangkrik.",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm"
+   },
+   {
+    "text": "Wētāpunga sempat hilang dari semua tempat kecuali satu pulau.",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm"
+   },
+   {
+    "text": "Pemangsa pendatang seperti tikus dan stoat memperparah kepunahannya.",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm"
+   },
+   {
+    "text": "Upaya pemulihan ini berjalan selama 15 tahun.",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm"
+   },
+   {
+    "text": "Minimal empat generasi wētāpunga lahir alami di pulau tempat mereka dilepas.",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm"
+   }
+  ]
+ },
+ "verdicts": [
+  {
+   "claim": 1,
+   "verdict": "supported",
+   "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
+   "quote": "By 2025, the combined efforts of Auckland Zoo and Butterfly Creek had resulted in more than 11,000 giant wētā being bred and released across eight islands",
+   "note": "kutipan persis dari teks tersimpan"
+  },
+  {
+   "claim": 2,
+   "verdict": "supported",
+   "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
+   "quote": "Wētāpunga (Deinacrida heteracantha) is the largest of New Zealand's giant wētā species and the heaviest insect in the order Orthoptera, which also includes grasshoppers and crickets.",
+   "note": "kutipan persis dari teks tersimpan"
+  },
+  {
+   "claim": 3,
+   "verdict": "supported",
+   "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
+   "quote": "Eventually, wētāpunga disappeared from every known location except Te Hauturu-o-Toi.",
+   "note": "kutipan persis dari teks tersimpan"
+  },
+  {
+   "claim": 4,
+   "verdict": "supported",
+   "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
+   "quote": "The arrival of introduced predators, including rats and stoats, further devastated its populations.",
+   "note": "kutipan persis dari teks tersimpan"
+  },
+  {
+   "claim": 5,
+   "verdict": "supported",
+   "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
+   "quote": "One of the world's heaviest insects is making a remarkable comeback thanks to an ambitious 15-year conservation effort in New Zealand.",
+   "note": "kutipan persis dari teks tersimpan"
+  },
+  {
+   "claim": 6,
+   "verdict": "supported",
+   "evidence_url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
+   "quote": "Extensive monitoring on Motuora and Tiritiri Matangi has confirmed that at least four generations of wētāpunga have been born naturally on the islands.",
+   "note": "kutipan persis dari teks tersimpan"
+  },
+  {
+   "claim": 0,
+   "verdict": "supported",
+   "note": "slides and caption say nothing stronger than the claims"
+  }
+ ]
+}
