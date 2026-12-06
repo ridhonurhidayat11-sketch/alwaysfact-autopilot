@@ -1,5 +1,65 @@
 [
   {
+    "id": "tb4b14c61",
+    "origin": "feed",
+    "title": "Gaia observes the movements of galaxies—millions of light-years away",
+    "url": "https://phys.org/news/2026-12-gaia-movements-galaxies-millions-years.html",
+    "summary": "Two billion stars. Hidden black holes and thousands of new exoplanets. Now the European Space Agency (ESA) is releasing the most detailed map of the Milky Way to date. The measurements even make it possible to study the movements of stars in galaxies millions of light-years away. Behind this mapping effort is Gaia, a European space telescope that, since its launch in 2013, has swept across the sky",
+    "source": "Phys.org",
+    "published": "2026-12-06T21:20:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t19d53e63",
+    "origin": "feed",
+    "title": "AI can be new beginning for science, say Nobel medicine laureates",
+    "url": "https://phys.org/news/2026-12-ai-science-nobel-medicine-laureates.html",
+    "summary": "Artificial intelligence can represent a new beginning for science and unlock discoveries, provided researchers use it as a tool rather than relying on it entirely, two winners of the 2026 Nobel Prize in medicine said Sunday.",
+    "source": "Phys.org",
+    "published": "2026-12-06T20:29:48+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t701f7252",
+    "origin": "feed",
+    "title": "How nickel water‑splitting electrodes work: Active layers seen in real time",
+    "url": "https://phys.org/news/2026-12-nickel-watersplitting-electrodes-layers-real.html",
+    "summary": "Researchers from the Interface Science Department at the Fritz Haber Institute of the Max Planck Society watched nickel electrodes in action during water splitting and identified which surface layers form during the activation and are present when oxygen is generated.",
+    "source": "Phys.org",
+    "published": "2026-12-06T20:00:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "teccdb149",
+    "origin": "feed",
+    "title": "How mega-earthquakes alter the seafloor in the Pacific Northwest",
+    "url": "https://phys.org/news/2026-12-mega-earthquakes-seafloor-pacific-northwest.html",
+    "summary": "Extending from Northern California through Oregon and Washington to British Columbia, the Cascadia Subduction Zone has a history of producing large earthquakes. A team of USGS and MBARI researchers combined ship-based, high-resolution seismic imaging with detailed seafloor maps from MBARI's autonomous robots to reveal the geological signs of recent earthquake-related deformation on the seafloor. U",
+    "source": "Phys.org",
+    "published": "2026-12-06T18:00:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t683b5613",
+    "origin": "feed",
+    "title": "Researchers gain rare access near Area 51 to search for Earth's earliest animals",
+    "url": "https://phys.org/news/2026-12-gain-rare-access-area-earth.html",
+    "summary": "University of Missouri scientists and collaborators have secured rare access to one of the nation's most restricted landscapes, where they will search for fossil evidence of some of Earth's earliest animals. For nearly 80 years, military operations and weapons testing have limited scientific access to the Nevada National Security Site (NNSS).",
+    "source": "Phys.org",
+    "published": "2026-12-06T17:30:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "ta08571fc",
+    "origin": "feed",
+    "title": "Peripheral vision allows people to coordinate with bird flocks in VR",
+    "url": "https://phys.org/news/2026-12-peripheral-vision-people-bird-flocks.html",
+    "summary": "When moving as a group, humans and other animals need to continuously adjust their movements to coordinate with those of others around them. The extent to which central and peripheral vision contribute to this process has so far proved difficult to explore experimentally.",
+    "source": "Phys.org",
+    "published": "2026-12-06T16:40:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
     "id": "tbf683a8f",
     "origin": "feed",
     "title": "These scientists don’t want to see a US without salmon. ‘River hotels’ may be the key",
@@ -36,8 +96,7 @@
     "url": "https://phys.org/news/2026-11-rare-texas-bison-southern-plains.html",
     "summary": "For thousands of years, groups of Native Americans would drive frenzied herds of bison over cliff edges to their deaths. The gory massacre below would become a bounty of meat, fat and other spoils. Called bison jumping, the phenomenon is well known in the Northern Plains but almost completely absent in the Southern Plains.",
     "source": "Phys.org",
-    "published": "2026-12-06T14:20:03+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-06T14:20:03+00:00"
   },
   {
     "id": "t3b23d483",
@@ -76,8 +135,7 @@
     "url": "https://phys.org/news/2026-12-tiny-chest-plates-spider-family.html",
     "summary": "The grasping arms of two whip spiders preserved in Brazilian limestone bristle with spines. Living members of their family have spines that form a pincer near the tip of each arm, an arrangement not seen in either fossil. The clue that paleontologists used to link the fossils to that family lay between the animals' legs, in a set of tiny plates.",
     "source": "Phys.org",
-    "published": "2026-12-06T12:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-06T12:00:01+00:00"
   },
   {
     "id": "t3416b40b",
@@ -182,7 +240,7 @@
   {
     "id": "tc985a9e8",
     "origin": "feed",
-    "title": "Zoo 'delighted' to announce birth of cheetah cubs",
+    "title": "Cheetah cubs born as part of zoo breeding programme",
     "url": "https://www.bbc.co.uk/news/videos/cmgred8qwng4o?at_medium=RSS&at_campaign=rss",
     "summary": "The as-yet unnamed brothers are welcomed by mum Jetts and dad Apollo.",
     "source": "BBC Science",
@@ -266,8 +324,7 @@
     "url": "https://phys.org/news/2026-12-simulations-reveal-particle-motion-liquid.html",
     "summary": "Computer simulations by Dr. Shubham Kumar and professor Shinji Saito at the Institute for Molecular Science show that the local structure that controls when particles escape their \"cage\" of neighbors changes as a model supercooled liquid is tuned by density from \"strong\" to \"fragile\" behavior. In the strong regime, fluctuations in the jump rate were controlled by distance changes among a small gro",
     "source": "Phys.org",
-    "published": "2026-12-06T01:30:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-06T01:30:01+00:00"
   },
   {
     "id": "t4a6104f0",
@@ -276,8 +333,7 @@
     "url": "https://phys.org/news/2026-12-ancient-brain-region-reveals-evolutionary.html",
     "summary": "The mammalian brain did not evolve uniformly. While the neocortex expanded in some lineages, older regions such as the hippocampal formation remained comparatively conserved. Basal radial glia (bRG), neural progenitor cells that support neocortical growth, are abundant in primates but rare in the mouse neocortex. However, whether bRG are found in other brain regions and how their abundance and div",
     "source": "Phys.org",
-    "published": "2026-12-05T22:00:06+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-05T22:00:06+00:00"
   },
   {
     "id": "tb51f8fd0",
@@ -286,8 +342,7 @@
     "url": "https://phys.org/news/2026-12-animals-dead-horse.html",
     "summary": "For centuries, accounts of animals' responses to death have captured the public imagination, from elephants investigating the bones of their own kind to primates carrying deceased infants.",
     "source": "Phys.org",
-    "published": "2026-12-05T22:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-05T22:00:01+00:00"
   },
   {
     "id": "teccf8e87",
@@ -298,34 +353,6 @@
     "source": "ScienceDaily",
     "published": "2026-12-05T21:29:51+00:00",
     "text_file": "state/sources/teccf8e87.txt"
-  },
-  {
-    "id": "tb7d1385f",
-    "origin": "feed",
-    "title": "How blood stem cells multiply while preserving their ability to transform into other cell types",
-    "url": "https://phys.org/news/2026-12-blood-stem-cells-ability-cell.html",
-    "summary": "Researchers at Kumamoto University have uncovered a mechanism that enables blood-forming stem cells to multiply while retaining their ability to produce all types of blood cells. By targeting a key metabolic enzyme, the team successfully expanded functional mouse blood stem cells approximately 500-fold in laboratory culture over 30 days. The findings, published in Nature Communications, could pave",
-    "source": "Phys.org",
-    "published": "2026-12-05T21:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t0f30a64a",
-    "origin": "feed",
-    "title": "Working two jobs: One ceramic catalyst switches between converting carbon dioxide and splitting water for hydrogen",
-    "url": "https://phys.org/news/2026-12-jobs-ceramic-catalyst-carbon-dioxide.html",
-    "summary": "What if carbon dioxide emitted by factories could be converted into valuable raw materials for chemical products rather than released into the atmosphere, and water could be split to produce hydrogen fuel when needed? A research team at the Korea Advanced Institute of Science and Technology (KAIST) has developed a catalyst capable of both functions. Its ability to operate stably while switching be",
-    "source": "Phys.org",
-    "published": "2026-12-05T19:00:04+00:00"
-  },
-  {
-    "id": "tc9cc3c8b",
-    "origin": "feed",
-    "title": "Medieval executions were bloody spectacles—but records show many witnesses couldn't stomach them",
-    "url": "https://phys.org/news/2026-12-medieval-bloody-spectacles-witnesses-couldnt.html",
-    "summary": "Recent attempts in the United States to livestream a public execution have attracted significant worldwide scrutiny. Amnesty International noted that only Afghanistan and Iran are known to have carried out public executions in 2025. In Britain, the last execution happened in 1964, while the last public execution, by hanging, was nearly a century earlier, in 1868.",
-    "source": "Phys.org",
-    "published": "2026-12-05T19:00:01+00:00"
   },
   {
     "id": "t37f4fb65",
@@ -348,15 +375,6 @@
     "text_file": "state/sources/tc9360c9b.txt"
   },
   {
-    "id": "t96ac50bf",
-    "origin": "feed",
-    "title": "Gaia unveils 2-billion-star map of our galaxy and beyond",
-    "url": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html",
-    "summary": "The European Space Agency's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission's 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of \"dormant\" black holes ever found lurking around other stars, and forms the most extensive survey of our galaxy and its surroundings.",
-    "source": "Phys.org",
-    "published": "2026-12-05T16:30:01+00:00"
-  },
-  {
     "id": "tf7e3f86f",
     "origin": "feed",
     "title": "Astronomers discover what may be the faintest supernova ever — and it's hiding a dead star's ghost",
@@ -367,15 +385,6 @@
     "text_file": "state/sources/tf7e3f86f.txt"
   },
   {
-    "id": "tcfa64f66",
-    "origin": "feed",
-    "title": "Portal fantasies make readers see the 'real world' in a different light",
-    "url": "https://phys.org/news/2026-12-portal-fantasies-readers-real-world.html",
-    "summary": "One of the most anticipated movies of 2027 is \"The Magician's Nephew,\" the latest offering from filmmaker Greta Gerwig. The trailer is spectacular, promising a visually rich interpretation of C.S. Lewis' 1955 book: the story of two children's accidental journey from a London attic into an alternate universe.",
-    "source": "Phys.org",
-    "published": "2026-12-05T16:00:02+00:00"
-  },
-  {
     "id": "t5fe14566",
     "origin": "feed",
     "title": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight",
@@ -384,15 +393,6 @@
     "source": "Space.com",
     "published": "2026-12-05T15:50:33+00:00",
     "text_file": "state/sources/t5fe14566.txt"
-  },
-  {
-    "id": "t22aaa738",
-    "origin": "feed",
-    "title": "Southwest China's 'missing millennia' may be due to absence of evidence, not evidence of absence",
-    "url": "https://phys.org/news/2026-12-southwest-china-millennia-due-absence.html",
-    "summary": "While civilizations along the Yellow and Yangtze rivers flourished during the mid-Holocene, areas in southwest (SW) China appear almost abandoned. No one is quite certain why so little archaeological evidence exists in SW China for this period, known as the \"missing millennia.\"",
-    "source": "Phys.org",
-    "published": "2026-12-05T15:20:01+00:00"
   },
   {
     "id": "t0121efe2",
