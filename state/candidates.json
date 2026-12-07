@@ -1,5 +1,55 @@
 [
   {
+    "id": "t1e30d611",
+    "origin": "feed",
+    "title": "Flora Carita Minuman Dewa: Mengapa tradisi tuak tetap hidup di Tuban?",
+    "url": "https://www.bbc.com/indonesia/articles/c142e71zyjzo?at_medium=RSS&at_campaign=rss",
+    "summary": "Tuak, minuman beralkohol tradisional hasil fermentasi nira pohon lontar di Tuban, Jawa Timur punya sejarah panjang di wilayah yang dikenal sebagai Bumi Wali.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-07T03:24:44+00:00",
+    "text_file": "state/sources/t1e30d611.txt"
+  },
+  {
+    "id": "t19faa9eb",
+    "origin": "feed",
+    "title": "Myanmar mining pollution sparks protests and policy shifts in Thailand",
+    "url": "https://news.mongabay.com/2026/12/myanmar-mining-pollution-sparks-protests-and-policy-shifts-in-thailand/",
+    "summary": "MAE SAI, Thailand — In an effort to curb the flow of river pollution stemming from unregulated mining sites in Myanmar, the Thai government has announced a ban on the export of four chemicals used in rare earth mining. The ban declared on Dec.1 applies to 15 Thai districts bordering Myanmar. The four chemicals — ammonium […]",
+    "source": "Mongabay",
+    "published": "2026-12-07T03:07:11+00:00",
+    "text_file": "state/sources/t19faa9eb.txt"
+  },
+  {
+    "id": "te2ba4f67",
+    "origin": "feed",
+    "title": "Ahli zoologi ungkap alasan ribuan burung Layang-Layang singgah di langit Jogja",
+    "url": "https://theconversation.com/ahli-zoologi-ungkap-alasan-ribuan-burung-layang-layang-singgah-di-langit-jogja-298454",
+    "summary": "Migrasi burung layang-layang membantu pengendalian serangga hama di daerah yang mereka singgahi.",
+    "source": "The Conversation Indonesia",
+    "published": "2026-12-07T02:26:04+00:00",
+    "text_file": "state/sources/te2ba4f67.txt"
+  },
+  {
+    "id": "t63114530",
+    "origin": "feed",
+    "title": "AI is writing police reports, but studies find it doesn't save time and can introduce errors even when reviewed",
+    "url": "https://phys.org/news/2026-12-ai-police-doesnt-errors.html",
+    "summary": "In October 2026, Australia's ABC News reported that an AI police report-writing tool claimed that someone with a hidden firearm had \"previously made threats against (a woman's) life.\" On body-camera footage, however, the woman said the opposite: There were \"no threats or anything like that,\" according to the officer who reviewed it. They caught the error while testing the tool on a past case.",
+    "source": "Phys.org",
+    "published": "2026-12-07T01:30:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tebeb7de7",
+    "origin": "feed",
+    "title": "Kesaksian istri mahasiswa Papua yang tewas di Kendari – 'Saya berharap keadilan untuk suami'",
+    "url": "https://www.bbc.com/indonesia/articles/ck4gn5y44yg8o?at_medium=RSS&at_campaign=rss",
+    "summary": "Sejumlah mahasiswa Papua di Kendari menuturkan kronologi kekerasan yang mereka alami, yang akhirnya memicu kerusuhan dan kematian puluhan orang di Tanah Papua.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-07T01:10:49+00:00",
+    "text_file": "state/sources/tebeb7de7.txt"
+  },
+  {
     "id": "tf2adb76f",
     "origin": "feed",
     "title": "Elephant seal tracking suggests birds are more likely to carry bird flu between seal colonies",
@@ -66,8 +116,7 @@
     "url": "https://phys.org/news/2026-12-peripheral-vision-people-bird-flocks.html",
     "summary": "When moving as a group, humans and other animals need to continuously adjust their movements to coordinate with those of others around them. The extent to which central and peripheral vision contribute to this process has so far proved difficult to explore experimentally.",
     "source": "Phys.org",
-    "published": "2026-12-06T16:40:02+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-06T16:40:02+00:00"
   },
   {
     "id": "tbf683a8f",
@@ -199,7 +248,7 @@
   {
     "id": "t80dbe9e0",
     "origin": "feed",
-    "title": "Kisah perempuan yang menghabiskan miliaran rupiah untuk mantan suami dan keluarganya, lalu mereka membunuhnya dengan kejam",
+    "title": "Kisah perempuan yang habiskan miliaran rupiah untuk mantan suami dan keluarganya, lalu mereka membunuhnya dengan kejam",
     "url": "https://www.bbc.com/indonesia/articles/cj752e0n9kw5o?at_medium=RSS&at_campaign=rss",
     "summary": "Kasus pembunuhan Abby Choi adalah salah satu kasus yang sangat menghebohkan Hong Kong.",
     "source": "BBC Indonesia",
@@ -334,15 +383,6 @@
     "summary": "Computer simulations by Dr. Shubham Kumar and professor Shinji Saito at the Institute for Molecular Science show that the local structure that controls when particles escape their \"cage\" of neighbors changes as a model supercooled liquid is tuned by density from \"strong\" to \"fragile\" behavior. In the strong regime, fluctuations in the jump rate were controlled by distance changes among a small gro",
     "source": "Phys.org",
     "published": "2026-12-06T01:30:01+00:00"
-  },
-  {
-    "id": "t4a6104f0",
-    "origin": "feed",
-    "title": "Ancient brain region reveals an evolutionary home for diverse neural stem cells",
-    "url": "https://phys.org/news/2026-12-ancient-brain-region-reveals-evolutionary.html",
-    "summary": "The mammalian brain did not evolve uniformly. While the neocortex expanded in some lineages, older regions such as the hippocampal formation remained comparatively conserved. Basal radial glia (bRG), neural progenitor cells that support neocortical growth, are abundant in primates but rare in the mouse neocortex. However, whether bRG are found in other brain regions and how their abundance and div",
-    "source": "Phys.org",
-    "published": "2026-12-05T22:00:06+00:00"
   },
   {
     "id": "teccf8e87",
@@ -511,8 +551,7 @@
     "url": "https://www.bbc.com/indonesia/articles/cmx20w7x0vn4o?at_medium=RSS&at_campaign=rss",
     "summary": "Akibat perang, ranjau darat yang tersebar di berbagai negara sulit untuk dibersihkan walau menyimpan risiko besar untuk keselamatan manusia. Tim peneliti memanfaatkan tikus untuk menyelesaikan persoalan ini.",
     "source": "BBC Indonesia",
-    "published": "2026-12-05T09:28:33+00:00",
-    "text_file": "state/sources/t3953cad6.txt"
+    "published": "2026-12-05T09:28:33+00:00"
   },
   {
     "id": "t817fa76d",
@@ -568,8 +607,7 @@
     "url": "https://www.bbc.com/indonesia/articles/cmwy0wepgw7no?at_medium=RSS&at_campaign=rss",
     "summary": "Dalam dua tahun belakangan, situasi perekonomian Indonesia dipandang tengah memburuk, tergambar lewat daya beli yang rendah, melemahnya nilai tukar rupiah, hingga masifnya pemutusan hubungan kerja. Di tengah itu, gelombang represi marak dijumpai. Apa korelasinya?",
     "source": "BBC Indonesia",
-    "published": "2026-12-05T02:13:24+00:00",
-    "text_file": "state/sources/t51820305.txt"
+    "published": "2026-12-05T02:13:24+00:00"
   },
   {
     "id": "t3ccd3910",
@@ -846,8 +884,7 @@
     "url": "https://news.mongabay.com/short-article/2026/12/africas-rarest-birds-just-hatched-in-uk-zoo/",
     "summary": "Five secretary bird chicks just hatched at the UK’s @chesterzoo for the very first time. This highly endangered species is one of Africa’s rarest birds… and this landmark breeding breakthrough is great news for the future of the species.",
     "source": "Mongabay",
-    "published": "2026-12-04T16:02:29+00:00",
-    "text_file": "state/sources/t76843701.txt"
+    "published": "2026-12-04T16:02:29+00:00"
   },
   {
     "id": "t7d3798a2",
@@ -1110,15 +1147,6 @@
     "source": "Scientific American",
     "published": "2026-12-04T11:00:00+00:00",
     "text_file": "state/sources/taad27861.txt"
-  },
-  {
-    "id": "tb7820f68",
-    "origin": "feed",
-    "title": "New legal model aims to get the crime of ecocide on the statute books in Latin America",
-    "url": "https://news.mongabay.com/2026/12/new-legal-model-aims-to-get-the-crime-of-ecocide-on-the-statute-books-in-latin-america/",
-    "summary": "A coalition of lawyers, academics and environmental groups launched (Oct. 1) a new Model Ecocide Law for Latin America that they hope will help to halt biodiversity loss across the region. According to Stop Ecocide International, the organization behind the project, offering legislators a ready-to-use framework they can adapt to their own legal systems will […]",
-    "source": "Mongabay",
-    "published": "2026-12-04T10:00:15+00:00"
   },
   {
     "id": "tf794df2d",
@@ -1480,15 +1508,6 @@
     "published": "2026-12-03T05:06:00+00:00"
   },
   {
-    "id": "te47ef747",
-    "origin": "feed",
-    "title": "Dipecat dari Polri, eks Kapolri Listyo Sigit tulis surat terbuka 'saya bukan pengkhianat' dari balik terali rutan Brimob",
-    "url": "https://www.bbc.com/indonesia/articles/cv0l3gywkgl3o?at_medium=RSS&at_campaign=rss",
-    "summary": "Eks Kapolri Jenderal Listyo Sigit Prabowo ditahan di Rumah Tahanan (Rutan) Mako Brimob, Kelapa Dua, Depok, dengan masa penahanan diperpanjang hingga 2 Januari 2027. Sebelumnya, Listyo telah dipecat secara tidak hormat dalam sidang etik Polri pada Senin (30/11).",
-    "source": "BBC Indonesia",
-    "published": "2026-12-03T04:39:34+00:00"
-  },
-  {
     "id": "t79f1bfb8",
     "origin": "feed",
     "title": "Diterima kerja tapi sulit isi presensi: Potret kerja ‘tak terlihat’ pegawai tunanetra",
@@ -1505,8 +1524,7 @@
     "url": "https://theconversation.com/sumatra-floods-one-year-on-women-carry-the-weight-of-an-unfinished-recovery-297843",
     "summary": "One year after Sumatra’s floods, roads are back, but homes and livelihoods remain in ruins — leaving women to carry a burden that should be shared by all.",
     "source": "The Conversation Indonesia",
-    "published": "2026-12-03T03:09:49+00:00",
-    "text_file": "state/sources/t92934838.txt"
+    "published": "2026-12-03T03:09:49+00:00"
   },
   {
     "id": "tf1496002",
@@ -1516,15 +1534,6 @@
     "summary": "Pekerjaan dan kehidupan pribadi selalu dipandang sebagai hal yang harus seimbang, maka banyak pekerja yang menyuarakan Work Life Balance. Bagaimana jika dilihat dari kacamata agama?",
     "source": "The Conversation Indonesia",
     "published": "2026-12-03T02:06:58+00:00"
-  },
-  {
-    "id": "t3b170020",
-    "origin": "feed",
-    "title": "Di tengah pemulihan pascabencana yang tersendat, ratusan kopdes dibangun di Aceh – 'Kalau untuk masyarakat, lebih baik jembatan dulu yang dibuat'",
-    "url": "https://www.bbc.com/indonesia/articles/c61k90g7wd1lo?at_medium=RSS&at_campaign=rss",
-    "summary": "Realita yang dialami masyarakat Aceh pascabencana dipenuhi kerikil. Setahun usai banjir, tidak sedikit dari mereka yang masih berhadapan dengan kemiskinan, keterbatasan, serta kesusahan dalam menata ulang kehidupannya. Sejauh mana negara meresponsnya?",
-    "source": "BBC Indonesia",
-    "published": "2026-12-03T01:19:49+00:00"
   },
   {
     "id": "t0f771935",
@@ -1724,15 +1733,6 @@
     "published": "2026-12-01T05:00:15+00:00"
   },
   {
-    "id": "td09b67a4",
-    "origin": "feed",
-    "title": "Saat padi menjadi saudara, menjualnya adalah pantangan: Cerita dari Donggala",
-    "url": "https://theconversation.com/saat-padi-menjadi-saudara-menjualnya-adalah-pantangan-cerita-dari-donggala-295566",
-    "summary": "Bagi kaum adat Nggolo, tanaman padi adalah saudara yang harus dirawat. Namun, pertanian cengkeh mengubah hubungan kekerabatan tersebut.",
-    "source": "The Conversation Indonesia",
-    "published": "2026-12-01T02:00:44+00:00"
-  },
-  {
     "id": "t1cb6f811",
     "origin": "feed",
     "title": "A nuclear explosion in space could devastate most of Earth’s satellites",
@@ -1761,24 +1761,34 @@
     "published": "2026-11-30T14:00:00+00:00"
   },
   {
-    "id": "t9b0bad30",
+    "id": "t551891cf",
     "origin": "feed",
-    "title": "Egg production kills more animals than beef, pork, and lamb combined",
-    "url": "https://ourworldindata.org/egg-production-kills-more-animals-than-beef-pork-and-lamb-combined",
-    "summary": "Technology now offers us the opportunity to prevent billions of these deaths.",
-    "source": "Our World in Data",
-    "published": "2026-11-30T00:00:00+00:00",
-    "text_file": "state/sources/t9b0bad30.txt"
+    "title": "Barang Bekas Jadi Alat Musik, Kreativitas Tanpa Batas Anak Muda Malang",
+    "url": "https://mongabay.co.id/2026/12/07/barang-bekas-jadi-alat-musik-kreativitas-tanpa-batas-anak-muda-malang/",
+    "summary": "Kaleng biskuit, panci bekas, tempurung kelapa, hingga potongan kayu yang hampir menjadi bahan bakar ternyata bisa menghasilkan alunan musik. Di tangan sejumlah perajin di Malang, Jawa Timur, benda-benda tersebut diubah menjadi instrumen musik dengan bentuk dan karakter suara yang unik. Salah satunya adalah Budi Ayin, perajin asal Desa Kalisongo, Kecamatan Dau, Kabupaten Malang. Dia membuat […] The",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t551891cf.txt"
   },
   {
-    "id": "t89966423",
+    "id": "t15e089c3",
     "origin": "feed",
-    "title": "We’re hiring a Communications and Editorial Officer",
-    "url": "https://ourworldindata.org/were-hiring-a-communications-and-editorial-officer",
-    "summary": "We’re looking for a new colleague to help us communicate our work and make sure it reaches the people who need it.",
-    "source": "Our World in Data",
-    "published": "2026-11-30T00:00:00+00:00",
-    "text_file": "state/sources/t89966423.txt"
+    "title": "Kalajengking Spesies Baru Ditemukan di Gurun Atacama yang Kering dan Dingin di Ketinggian 4.100 Meter",
+    "url": "https://mongabay.co.id/2026/12/07/kalajengking-spesies-baru-ditemukan-di-gurun-atacama-yang-kering-dan-dingin-di-ketinggian-4-100-meter/",
+    "summary": "Gurun Atacama di Chile bagian utara termasuk wilayah terkering di Bumi. Membentang di antara Pegunungan Andes dan Samudra Pasifik, kawasan ini memiliki curah hujan tahunan yang sangat sedikit, radiasi Matahari yang intens, dan suhu yang berubah drastis antara siang dan malam. Di bagian dataran tingginya, udara umumnya dingin, terutama setelah matahari terbenam. Dengan kondisi seperti […] The post ",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t15e089c3.txt"
+  },
+  {
+    "id": "t8af0ff10",
+    "origin": "feed",
+    "title": "Ada Sawit di Balik Kebakaran Gambut Jambi?",
+    "url": "https://mongabay.co.id/2026/12/07/ada-sawit-di-balik-kebakaran-gambut-jambi/",
+    "summary": "Kanal-kanal mulai menguras air gambut, perlahan sawit menggantikan hutan di Desa Sungai Aur, Kecamatan Kumpeh, Kabupaten Muaro Jambi,. Perubahan itu membawa petaka yang hampir datang setiap tahun. Pertengahan Oktober 2026, api membakar gambut kawasan trans Sungai Aur. Selama, sekitar sepekan, langit desa itu merah menyala setiap malam. Saniem panik melihat api membakar kebunnya. “Api itu […] The p",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t8af0ff10.txt"
   },
   {
     "id": "t6cbf08d8",
@@ -1827,8 +1837,7 @@
     "url": "https://mongabay.co.id/2026/12/05/opini-jejak-kolonialisme-internal-dan-ancaman-ecocide-di-tanah-anim-ha/",
     "summary": "Anim Ha. Begitu orang Malind menyebut diri sekaligus tanah yang mereka huni di Merauke, Papua, berada di ujung timur Indonesia. Kini, sebagian besar tanah itu di ikat satu rencana besar: kawasan industri gula dan bioetanol yang menjangkau sekitar dua juta hektar di Papua Selatan. Data riset Trend Asia, terrangkum di Deutsche Welle Indonesia (Desember […] The post Opini: Jejak Kolonialisme Internal",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t7006420d.txt"
+    "published": ""
   },
   {
     "id": "t506860b7",
@@ -1837,8 +1846,7 @@
     "url": "https://mongabay.co.id/2026/12/05/nestapa-warga-di-balik-citra-hijau-bioenergi-dari-gorontalo/",
     "summary": "Marten Laita benar-benar syok. Betapa tidak, sepulang dari pasar, dia mendapati kebunnya tak lagi utuh. Ragam tanaman yang jadi sumber penghidupan, seperti nangka, pisang, kakao hingga durian rata dengan tanah di 2012 silam. “Tanaman saya digusur alat berat,” katanya saat Mongabay temui di Desa Bubode, Kecamatan Tomilito, Kabupaten Gorontalo Utara, Gorontalo, pertengahan 2026. Meski peristiwa […] ",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t506860b7.txt"
+    "published": ""
   },
   {
     "id": "t88c84c70",
@@ -1847,8 +1855,7 @@
     "url": "https://mongabay.co.id/2026/12/05/gurita-raksasa-pasifik-hidup-sendiri-dari-menetas-hingga-akhir-hayat/",
     "summary": "Di alam, tidak semua hewan hidup berkelompok. Sebagian memilih berburu, beristirahat, dan membesarkan keturunan tanpa kehadiran sesamanya di sekitar. Pola hidup soliter ini ditemukan pada banyak kelompok hewan, dari mamalia darat hingga invertebrata laut, dan biasanya berkaitan dengan cara mencari makan, ketersediaan ruang, serta persaingan atas sumber daya. Di lautan, gurita sering dijadikan cont",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t88c84c70.txt"
+    "published": ""
   },
   {
     "id": "t1d881573",
@@ -1865,33 +1872,6 @@
     "title": "Kepik, Predator Alami yang Bantu Petani Kendalikan Hama",
     "url": "https://mongabay.co.id/2026/12/05/kepik-predator-alami-yang-bantu-petani-kendalikan-hama/",
     "summary": "Tubuhnya mungil, hampir bulat, dan memiliki warna cerah dengan bintik-bintik khas. Meski terlihat menggemaskan, kepik ternyata merupakan predator alami yang membantu petani mengendalikan hama tanaman tanpa harus selalu menggunakan pestisida kimia. Kepik atau Ladybug termasuk Famili Coccinellidae, kelompok kumbang yang terdiri lebih dari 6.000 spesies. Ukuran tubuhnya, umumnya berkisar 1-10 milimet",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "taac207ac",
-    "origin": "feed",
-    "title": "Belasan Orang Tewas akibat Longsor Tambang Emas Ilegal di Pongkor, Pembiaran Sejak Lama?",
-    "url": "https://mongabay.co.id/2026/12/04/belasan-orang-tewas-akibat-longsor-tambang-emas-ilegal-di-pongkor-pembiaran-sejak-lama/",
-    "summary": "Hujan deras melanda kawasan Gunung Butak, Desa Bantar Karet, Kecamatan Nanggung, Kabupaten Bogor, Jawa Barat, 23 November lalu. Akibatnya, Sungai Ciseureuh pun meluap dan merendam area tambang emas ilegal di kawasan Gunung Pongkor yang menyebabkan 26 penambang terjebak di dalamnya. Tim SAR gabungan mulai melakukan pencarian dan evakuasi korban – korban. Dari 26 orang […] The post Belasan Orang Tew",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t6a1463c9",
-    "origin": "feed",
-    "title": "Opini: Meretas Hasil COP31 Turki ke Aksi Iklim Indonesia",
-    "url": "https://mongabay.co.id/2026/12/04/opini-meretas-hasil-cop31-turki-ke-aksi-iklim-indonesia/",
-    "summary": "Tirai Konferensi Perubahan Iklim PBB ke 31 (COP31 UNFCCC) di Antalya, Turki, baru saja selesai 20 November lalu. Konferensi ini mempertemukan 196 negara dan Uni Eropa. Namun dalam daftar delegasi sementara beberapa negara seperti Amerika Serikat, Israel, dan Myanmar, tidak mengirimkan delegasinya. Sebanyak 37 kepala negara (presiden/raja) dan 35 kepala pemerintahan (perdana menteri) tercatat hadir",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t1bb2a0aa",
-    "origin": "feed",
-    "title": "Tiga Macan Dahan Terpantau di Kayan Mentarang, Berapa Jumlah Populasinya?",
-    "url": "https://mongabay.co.id/2026/12/04/tiga-macan-dahan-terpantau-di-kayan-mentarang-berapa-jumlah-populasinya/",
-    "summary": "Di tengah hutan Kalimantan Utara, tiga macan dahan kalimantan (Neofelis diardi borneensis) melintas di hadapan sebuah kamera trap. Perangkat itu merekam pergerakan mereka dalam satu bingkai. Sebuah peristiwa tidak biasa, mengingat satwa ini dikenal sulit dijumpai dan cenderung hidup menyendiri. Rekaman langka itu diunduh dari perangkat yang dipasang di kawasan Rian Tubu, Resor Mentarang Tubu, […] ",
     "source": "Mongabay Indonesia",
     "published": ""
   }
