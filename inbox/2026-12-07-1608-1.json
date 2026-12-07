@@ -1,0 +1,215 @@
+{
+ "topic_id": "t59b1c78a",
+ "source_url": "https://www.sciencenews.org/article/ai-question-languages-energy-english",
+ "risk": "low",
+ "post": {
+  "topic": "AI butuh tenaga 179 kali lebih besar kalau ditanya bahasa lain",
+  "image_query": "",
+  "pillar": "Benda sehari-hari yang rumit",
+  "hook_options": [
+   "AI butuh tenaga 179 kali lebih besar kalau ditanya bahasa lain",
+   "Tanya AI pakai bahasa lain, tenaganya bisa naik 179 kali"
+  ],
+  "slides": [
+   {
+    "type": "hook",
+    "title": "AI butuh tenaga 179 kali lebih besar kalau ditanya bahasa lain",
+    "body": "Qwen3-8B adalah AI buatan perusahaan Alibaba, dan peneliti mengujinya dengan soal sama dalam 122 bahasa."
+   },
+   {
+    "type": "fact",
+    "title": "Peneliti menguji satu AI dengan banyak bahasa",
+    "body": "AI menjawab lewat komputer yang makan listrik. Peneliti memberi **900 soal bacaan** yang sama, diterjemahkan ke 122 bahasa.",
+    "takeaway": "Soalnya sama, hanya bahasanya yang beda.",
+    "icon": "magnifier",
+    "viz": {
+     "kind": "stat",
+     "value": "122",
+     "label": "bahasa diuji",
+     "note": "900 soal yang sama"
+    }
+   },
+   {
+    "type": "fact",
+    "title": "Ada bahasa yang bikin AI boros sampai 179 kali",
+    "body": "Untuk satu jawaban, AI memakai energi **hingga 179 kali lebih banyak** dibanding saat memakai bahasa Inggris.",
+    "takeaway": "Bahasa pertanyaan ikut menentukan tenaga yang terpakai.",
+    "icon": "bolt",
+    "viz": {
+     "kind": "stat",
+     "value": "179x",
+     "label": "lebih boros",
+     "note": "dibanding bahasa Inggris"
+    }
+   },
+   {
+    "type": "compare",
+    "title": "Bahasa Inggris murah, Pashto Selatan mahal",
+    "body": "Satu jawaban bahasa Inggris memakai 19,5 joule, yaitu satuan energi. Di Pashto Selatan, angkanya **3.496 joule**.",
+    "takeaway": "Angkanya melonjak, tapi jawabannya malah lebih sering salah.",
+    "icon": "bolt",
+    "viz": {
+     "kind": "compare",
+     "items": [
+      {
+       "label": "Inggris",
+       "value": 19.5
+      },
+      {
+       "label": "Pashto Selatan",
+       "value": 3496
+      }
+     ],
+     "unit": "joule",
+     "caption": "Energi per jawaban"
+    }
+   },
+   {
+    "type": "fact",
+    "title": "Kenapa boros? AI memotong teks jadi potongan kecil",
+    "body": "AI memecah kalimat jadi potongan kecil, disebut token. Pashto Selatan butuh **sekitar 22 kali lebih banyak** potongan.",
+    "takeaway": "Makin banyak potongan, makin banyak tenaga.",
+    "icon": "atom",
+    "viz": {
+     "kind": "stat",
+     "value": "22x",
+     "label": "lebih banyak potongan teks",
+     "note": "Pashto Selatan vs Inggris"
+    }
+   },
+   {
+    "type": "fact",
+    "title": "Kaitannya denganmu: bahasa bisa menentukan biaya",
+    "body": "Boros berarti mahal. Peneliti menduga penutur bahasa jarang dipakai bisa **dikenai biaya lebih tinggi** atau kena batas lebih cepat.",
+    "takeaway": "Bisa jadi bahasa yang kamu pakai ikut menentukan harga.",
+    "icon": "globe"
+   },
+   {
+    "type": "fact",
+    "title": "Jawabannya pun lebih sering salah",
+    "body": "Di empat bahasa paling boros, AI menjawab benar **kurang dari setengah** soal. Di bahasa Inggris, hampir 95 persen benar.",
+    "takeaway": "Sudah boros, hasilnya malah lebih buruk.",
+    "icon": "magnifier",
+    "viz": {
+     "kind": "stat",
+     "value": "95%",
+     "label": "benar di bahasa Inggris",
+     "note": "empat bahasa terboros: kurang dari separuh"
+    }
+   },
+   {
+    "type": "cta",
+    "title": "Kirim ke temanmu yang suka ngobrol dengan AI",
+    "body": "Ikuti @alwaysfact_ untuk fakta sains yang sering terlewat. Kirim ke temanmu yang tiap hari memakai AI, dan simpan post ini."
+   }
+  ],
+  "caption": "Fakta sains: AI ternyata lebih boros listrik kalau ditanya pakai bahasa tertentu. Peneliti menguji satu AI dengan 900 soal yang sama dalam 122 bahasa. Hasilnya, energi per jawaban bisa sampai 179 kali lebih besar daripada bahasa Inggris, dan jawabannya sering lebih salah. Kirim ke temanmu yang tiap hari memakai AI!\n\nSumber: Science News (studi University of Michigan)",
+  "hashtags": [
+   "faktasains",
+   "ai",
+   "teknologi",
+   "sains",
+   "alwaysfact",
+   "belajarsains",
+   "tahukahkamu"
+  ],
+  "claims": [
+   {
+    "text": "Model AI Qwen3-8B memakai energi hingga 179 kali lebih besar per jawaban untuk bahasa non-Inggris dibanding bahasa Inggris.",
+    "source_name": "Science News",
+    "source_url": "https://www.sciencenews.org/article/ai-question-languages-energy-english"
+   },
+   {
+    "text": "Di empat bahasa yang paling boros energi, AI menjawab benar kurang dari setengah soal, sedangkan di bahasa Inggris hampir 95 persen benar.",
+    "source_name": "Science News",
+    "source_url": "https://www.sciencenews.org/article/ai-question-languages-energy-english"
+   },
+   {
+    "text": "Untuk bahasa Pashto Selatan, AI memakai 3.496 joule per jawaban.",
+    "source_name": "Science News",
+    "source_url": "https://www.sciencenews.org/article/ai-question-languages-energy-english"
+   },
+   {
+    "text": "Untuk bahasa Inggris, prosesor grafis AI memakai rata-rata 19,5 joule per jawaban.",
+    "source_name": "Science News",
+    "source_url": "https://www.sciencenews.org/article/ai-question-languages-energy-english"
+   },
+   {
+    "text": "Untuk bahasa Pashto Selatan, AI memakai sekitar 22 kali lebih banyak potongan teks (token) dibanding bahasa Inggris.",
+    "source_name": "Science News",
+    "source_url": "https://www.sciencenews.org/article/ai-question-languages-energy-english"
+   },
+   {
+    "text": "Peneliti memberi 900 soal bacaan pilihan ganda yang diterjemahkan ke 122 bahasa kepada Qwen3-8B.",
+    "source_name": "Science News",
+    "source_url": "https://www.sciencenews.org/article/ai-question-languages-energy-english"
+   },
+   {
+    "text": "Hasil studi menunjukkan pengguna bahasa yang jarang dipakai bisa dikenai biaya lebih mahal atau terkena batas pemakaian lebih cepat di AI gratis.",
+    "source_name": "Science News",
+    "source_url": "https://www.sciencenews.org/article/ai-question-languages-energy-english"
+   }
+  ],
+  "music_suggestions": [
+   "ceria santai tempo sedang",
+   "elektronik ringan penasaran",
+   "lo-fi tenang"
+  ]
+ },
+ "verdicts": [
+  {
+   "claim": 1,
+   "verdict": "supported",
+   "evidence_url": "https://www.sciencenews.org/article/ai-question-languages-energy-english",
+   "quote": "In a reading comprehension test, Alibaba’s Qwen3-8B model used up to 179 times as much energy per foreign language response as it did when responding in English.",
+   "note": "kutipan persis dari artikel"
+  },
+  {
+   "claim": 2,
+   "verdict": "supported",
+   "evidence_url": "https://www.sciencenews.org/article/ai-question-languages-energy-english",
+   "quote": "In each of the four languages that took the most energy, the model answered fewer than half of the hundreds of questions correctly, compared with nearly 95 percent in English",
+   "note": "kutipan persis dari artikel"
+  },
+  {
+   "claim": 3,
+   "verdict": "supported",
+   "evidence_url": "https://www.sciencenews.org/article/ai-question-languages-energy-english",
+   "quote": "In Southern Pashto, the model got about 40 percent of the questions right and used 3,496 joules per response.",
+   "note": "kutipan persis dari artikel"
+  },
+  {
+   "claim": 4,
+   "verdict": "supported",
+   "evidence_url": "https://www.sciencenews.org/article/ai-question-languages-energy-english",
+   "quote": "and its graphics processing unit used an average 19.5 joules per response.",
+   "note": "kutipan persis dari artikel"
+  },
+  {
+   "claim": 5,
+   "verdict": "supported",
+   "evidence_url": "https://www.sciencenews.org/article/ai-question-languages-energy-english",
+   "quote": "For Southern Pashto, the model used about 22 times as many tokens — about 3.7 million — as it did in English",
+   "note": "kutipan persis dari artikel"
+  },
+  {
+   "claim": 6,
+   "verdict": "supported",
+   "evidence_url": "https://www.sciencenews.org/article/ai-question-languages-energy-english",
+   "quote": "He and colleagues gave the same 900 multiple-choice reading questions translated into 122 languages to Qwen3-8B",
+   "note": "kutipan persis dari artikel"
+  },
+  {
+   "claim": 7,
+   "verdict": "supported",
+   "evidence_url": "https://www.sciencenews.org/article/ai-question-languages-energy-english",
+   "quote": "the study results suggest users of less widely spoken languages could be charged more for the same amount of use or be capped sooner when using free versions of AI tools.",
+   "note": "kutipan persis dari artikel"
+  },
+  {
+   "claim": 0,
+   "verdict": "supported",
+   "note": "slides and caption say nothing stronger than the claims"
+  }
+ ]
+}
