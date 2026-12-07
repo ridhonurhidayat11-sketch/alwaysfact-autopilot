@@ -1,0 +1,191 @@
+{
+  "topic": "Walabi hidup dibawa naik perahu ke pulau Indonesia 42.000 tahun lalu",
+  "image_query": "Notamacropus agilis agile wallaby",
+  "pillar": "Hewan dan alam",
+  "hook_options": [
+    "Walabi naik perahu 42.000 tahun lalu?",
+    "Siapa yang membawa walabi ke pulau Tanimbar?"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "title": "Walabi naik perahu 42.000 tahun lalu?",
+      "body": "Walabi adalah hewan berkantung mirip kanguru kecil, dan manusia purba membawanya hidup-hidup ke sebuah pulau di Indonesia timur.",
+      "image_query": "Notamacropus agilis agile wallaby",
+      "takeaway": "Manusia purba pernah berlayar bawa hewan hidup.",
+      "icon": "globe"
+    },
+    {
+      "type": "fact",
+      "title": "Pulau Fordata, Maluku",
+      "body": "Pulau Fordata ada di Kepulauan Tanimbar, Indonesia timur. Di sana, peneliti menggali sebuah ceruk batu dan menemukan tulang walabi dalam jumlah banyak.",
+      "image_query": "Tanimbar Islands",
+      "takeaway": "Tulang walabi ditemukan di Pulau Fordata.",
+      "icon": "magnifier"
+    },
+    {
+      "type": "fact",
+      "title": "Tidak mungkin sampai sendiri",
+      "body": "Walabi buruk dalam berenang jauh. Populasi alami terdekatnya **lebih dari 100 km** lewat laut lepas, kira-kira jarak Jakarta ke Bandung.",
+      "viz": {
+        "kind": "stat",
+        "value": "100+ km",
+        "label": "lautan lepas",
+        "note": "jarak walabi alami terdekat"
+      },
+      "takeaway": "Hewan itu pasti dibawa manusia.",
+      "icon": "droplet"
+    },
+    {
+      "type": "fact",
+      "title": "Bukan satu ekor nyasar",
+      "body": "Peneliti menemukan tulang dari **dua jenis** walabi yang berbeda. Artinya, mereka tidak datang sendirian dan sempat berkembang biak di sana.",
+      "viz": {
+        "kind": "stat",
+        "value": "2",
+        "label": "jenis walabi",
+        "note": "dari rahang dan gigi yang ditemukan"
+      },
+      "takeaway": "Dua jenis walabi dibawa ke pulau itu.",
+      "icon": "bulb"
+    },
+    {
+      "type": "fact",
+      "title": "Rekor yang mundur 20 ribu tahun",
+      "body": "Bukti manusia sengaja memindahkan hewan lewat laut kini **20 ribu tahun** lebih tua dari catatan sebelumnya.",
+      "viz": {
+        "kind": "stat",
+        "value": "20 ribu",
+        "label": "tahun lebih tua",
+        "note": "dari catatan sebelumnya"
+      },
+      "takeaway": "Pelaut purba lebih pintar dari dugaan kita.",
+      "icon": "clock"
+    },
+    {
+      "type": "fact",
+      "title": "Kaitannya denganmu",
+      "body": "Pulau itu sedikit hewan besar untuk diburu. Jadi walabi mungkin jadi stok daging hidup, mirip orang zaman sekarang memelihara ayam di belakang rumah.",
+      "takeaway": "Nenek moyang di Nusantara sudah pandai merencanakan makan.",
+      "icon": "leaf"
+    },
+    {
+      "type": "cta",
+      "title": "Ikuti @alwaysfact_",
+      "body": "Suka fakta yang bikin 'masa sih?' Ikuti @alwaysfact_. Kirim ke temanmu yang suka sejarah.",
+      "takeaway": "Follow dan bagikan ke temanmu.",
+      "icon": "heart"
+    }
+  ],
+  "caption": "Walabi naik perahu 42.000 tahun lalu? Ternyata manusia purba pernah membawa walabi hidup ke sebuah pulau di Indonesia timur, padahal lautnya lebih dari 100 km. Bayangkan perahu sederhana penuh hewan! Kirim ke temanmu yang suka sejarah.\n\nSumber: The Conversation Indonesia (studi jurnal Science, Kaharudin dkk.)",
+  "hashtags": [
+    "fakta",
+    "sains",
+    "sejarah",
+    "indonesia",
+    "hewan",
+    "arkeologi",
+    "alwaysfact"
+  ],
+  "claims": [
+    {
+      "text": "Sekitar 42 ribu tahun lalu, manusia berlayar ke pulau terpencil di Indonesia membawa walabi hidup.",
+      "source_name": "The Conversation Indonesia",
+      "source_url": "https://theconversation.com/42-000-tahun-lalu-pelaut-prasejarah-membawa-walabi-hidup-ke-pulau-terpencil-di-indonesia-298373"
+    },
+    {
+      "text": "Walabi tidak bisa sampai ke Pulau Fordata sendiri: populasi alami terdekatnya berjarak lebih dari 100 kilometer lewat laut lepas.",
+      "source_name": "The Conversation Indonesia",
+      "source_url": "https://theconversation.com/42-000-tahun-lalu-pelaut-prasejarah-membawa-walabi-hidup-ke-pulau-terpencil-di-indonesia-298373"
+    },
+    {
+      "text": "Peneliti menemukan tulang dari dua jenis walabi yang berbeda di situs tersebut.",
+      "source_name": "The Conversation Indonesia",
+      "source_url": "https://theconversation.com/42-000-tahun-lalu-pelaut-prasejarah-membawa-walabi-hidup-ke-pulau-terpencil-di-indonesia-298373"
+    },
+    {
+      "text": "Temuan ini membuat bukti manusia sengaja memindahkan hewan lewat laut mundur sekitar 20 ribu tahun dari catatan sebelumnya.",
+      "source_name": "The Conversation Indonesia",
+      "source_url": "https://theconversation.com/42-000-tahun-lalu-pelaut-prasejarah-membawa-walabi-hidup-ke-pulau-terpencil-di-indonesia-298373"
+    },
+    {
+      "text": "Pulau seperti Tanimbar hanya punya sedikit hewan darat besar untuk diburu.",
+      "source_name": "The Conversation Indonesia",
+      "source_url": "https://theconversation.com/42-000-tahun-lalu-pelaut-prasejarah-membawa-walabi-hidup-ke-pulau-terpencil-di-indonesia-298373"
+    },
+    {
+      "text": "Walabi adalah hewan darat yang buruk dalam berenang jarak jauh.",
+      "source_name": "The Conversation Indonesia",
+      "source_url": "https://theconversation.com/42-000-tahun-lalu-pelaut-prasejarah-membawa-walabi-hidup-ke-pulau-terpencil-di-indonesia-298373"
+    }
+  ],
+  "music_suggestions": [
+    "santai misterius, tempo pelan",
+    "petualangan ringan, tempo sedang",
+    "penasaran, tempo sedang"
+  ],
+  "id": "079",
+  "status": "queued",
+  "verification": [
+    {
+      "claim": 1,
+      "verdict": "supported",
+      "evidence_url": "https://theconversation.com/42-000-tahun-lalu-pelaut-prasejarah-membawa-walabi-hidup-ke-pulau-terpencil-di-indonesia-298373",
+      "quote": "Sekitar 42 ribu tahun lalu, manusia berlayar menuju sebuah pulau terpencil di Indonesia dengan membawa muatan yang tak biasa: walabi hidup.",
+      "note": "kutipan langsung dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 2,
+      "verdict": "supported",
+      "evidence_url": "https://theconversation.com/42-000-tahun-lalu-pelaut-prasejarah-membawa-walabi-hidup-ke-pulau-terpencil-di-indonesia-298373",
+      "quote": "Populasi alami terdekatnya berjarak lebih dari 100 kilometer melintasi lautan lepas, sehingga manusia dipastikan menjadi pihak yang mengangkut satwa tersebut ke pulau itu.",
+      "note": "kutipan langsung dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 3,
+      "verdict": "supported",
+      "evidence_url": "https://theconversation.com/42-000-tahun-lalu-pelaut-prasejarah-membawa-walabi-hidup-ke-pulau-terpencil-di-indonesia-298373",
+      "quote": "Kami mengidentifikasi dua spesies walabi yang berbeda dari fragmen rahang dan gigi yang ditemukan di lapisan endapan Elivavan.",
+      "note": "kutipan langsung dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 4,
+      "verdict": "supported",
+      "evidence_url": "https://theconversation.com/42-000-tahun-lalu-pelaut-prasejarah-membawa-walabi-hidup-ke-pulau-terpencil-di-indonesia-298373",
+      "quote": "Temuan ini memundurkan bukti paling awal yang pernah diketahui mengenai praktik manusia sengaja memindahkan hewan melintasi perairan sekitar 20 ribu tahun lebih tua dari catatan sebelumnya.",
+      "note": "kutipan langsung dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 5,
+      "verdict": "supported",
+      "evidence_url": "https://theconversation.com/42-000-tahun-lalu-pelaut-prasejarah-membawa-walabi-hidup-ke-pulau-terpencil-di-indonesia-298373",
+      "quote": "Pulau-pulau seperti Tanimbar hanya memiliki sedikit satwa darat berukuran besar untuk diburu.",
+      "note": "kutipan langsung dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 6,
+      "verdict": "supported",
+      "evidence_url": "https://theconversation.com/42-000-tahun-lalu-pelaut-prasejarah-membawa-walabi-hidup-ke-pulau-terpencil-di-indonesia-298373",
+      "quote": "Walabi adalah hewan darat yang buruk dalam berenang jarak jauh, sementara tidak pernah ada jembatan darat maupun jalur alami lain yang masuk akal bagi mereka untuk bisa mencapai Tanimbar.",
+      "note": "kutipan langsung dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 0,
+      "verdict": "supported",
+      "note": "slides and caption say nothing stronger than the claims"
+    }
+  ],
+  "origin": "routine",
+  "source_url": "https://theconversation.com/42-000-tahun-lalu-pelaut-prasejarah-membawa-walabi-hidup-ke-pulau-terpencil-di-indonesia-298373",
+  "topic_id": "tbef79529",
+  "image_credits": [
+    "Charles J. Sharp / CC BY-SA 4.0 (Wikimedia Commons)",
+    "Daderot / Public domain (Wikimedia Commons)"
+  ]
+}
