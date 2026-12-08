@@ -1,5 +1,35 @@
 [
   {
+    "id": "tca570f16",
+    "origin": "feed",
+    "title": "Stand-up comedy in the classroom can deepen ESL students' understanding of language, study shows",
+    "url": "https://phys.org/news/2026-12-comedy-classroom-deepen-esl-students.html",
+    "summary": "Learning a language in a classroom is one thing. Learning how it lives, breathes and laughs can add a depth of nuance that enriches second-language students in a way traditional teaching methods cannot, according to a new study by a Concordia researcher. The paper, published in Teaching English as a Second or Foreign Language--TESL-EJ, found that adult learners who watched and discussed comedy vid",
+    "source": "Phys.org",
+    "published": "2026-12-08T21:40:08+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t10122781",
+    "origin": "feed",
+    "title": "Engineers develop new AI tool to design conjugate drugs for future cancer therapies",
+    "url": "https://phys.org/news/2026-12-ai-tool-conjugate-drugs-future.html",
+    "summary": "One of the most promising approaches in cancer therapy is to combine two molecules into a single drug. Earlier this year, for instance, the U.S. Food and Drug Administration approved Veppanu, which uses one molecule to grab hold of a protein that drives certain forms of advanced breast cancer and another to recruit the cell's own machinery to destroy it.",
+    "source": "Phys.org",
+    "published": "2026-12-08T21:40:06+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t880b35c0",
+    "origin": "feed",
+    "title": "American satellites capture interior of China's mysterious Shenlong space plane (photos)",
+    "url": "https://www.space.com/space-exploration/launches-spacecraft/american-satellites-capture-interior-of-chinas-mysterious-shenlong-space-plane-photos",
+    "summary": "Two private American Earth-observing satellites have captured imagery of the interior of China's robotic Shenlong space plane, whose activities are shrouded in secrecy.",
+    "source": "Space.com",
+    "published": "2026-12-08T21:37:02+00:00",
+    "text_file": "state/sources/t880b35c0.txt"
+  },
+  {
     "id": "tf8feda68",
     "origin": "feed",
     "title": "NASA's Mars rovers close out the year with new milestones",
@@ -56,8 +86,7 @@
     "url": "https://phys.org/news/2026-12-selfdriving-electric-cars-slash-demand.html",
     "summary": "The air route between Melbourne and Sydney is the busiest in the country and one of the busiest in the world.",
     "source": "Phys.org",
-    "published": "2026-12-08T21:10:06+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-08T21:10:06+00:00"
   },
   {
     "id": "tab821c4c",
@@ -66,8 +95,7 @@
     "url": "https://phys.org/news/2026-12-uv-iron-common-alkenes-blocks.html",
     "summary": "Researchers from the National University of Singapore (NUS) have pioneered an iron-catalyzed photochemical transformation that converts readily available alkenes into alkylating reagents, enabling the formation of carbon-carbon (C–C) bonds with sulfur-containing compounds known as (hetero)aryl thiols.",
     "source": "Phys.org",
-    "published": "2026-12-08T21:10:03+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-08T21:10:03+00:00"
   },
   {
     "id": "t7c762d10",
@@ -115,24 +143,6 @@
     "summary": "For decades, chemists have been making uranium sandwiches, chemical compounds in which a uranium atom sits between carbon-based ring structures. These compounds help researchers study how the naturally occurring radioactive heavy metal forms chemical bonds.",
     "source": "Phys.org",
     "published": "2026-12-08T20:40:08+00:00"
-  },
-  {
-    "id": "t7842d765",
-    "origin": "feed",
-    "title": "Changing molecular shape dramatically enhances the solubility of plant polyphenols",
-    "url": "https://phys.org/news/2026-12-molecular-solubility-polyphenols.html",
-    "summary": "Resveratrol and piceatannol are plant-derived polyphenols with reported antioxidant, antitumor and anti-inflammatory activities. Their properties vary between cis and trans forms. Researchers from Meijo University, Japan, found differences in stability, crystallinity, solubility and biological activity. Notably, the cis forms exhibited dramatically higher solubility in both water and soybean oil, ",
-    "source": "Phys.org",
-    "published": "2026-12-08T20:40:06+00:00"
-  },
-  {
-    "id": "t4b865930",
-    "origin": "feed",
-    "title": "Satellite data point to rising fire activity in Africa's largest rainforest",
-    "url": "https://phys.org/news/2026-12-satellite-africa-largest-rainforest.html",
-    "summary": "Across Africa's Congo Basin, routine fires to clear small agricultural plots create numerous ignition points along forest edges. Scientists say that warmer, drier conditions and forest clearing could make it easier for these fires to spread, potentially triggering a cycle in which forests become increasingly vulnerable to burning again. The threat, already familiar across the Atlantic in the Amazo",
-    "source": "Phys.org",
-    "published": "2026-12-08T20:40:04+00:00"
   },
   {
     "id": "t89e22185",
@@ -588,8 +598,7 @@
     "url": "https://www.space.com/space-exploration/future-nasa-missions-face-safety-and-success-risks-after-goddard-cuts-report-says",
     "summary": "A congressionally mandated assessment warns that workforce reductions and accelerated campus consolidation have weakened NASA Goddard's scientific and technical capabilities.",
     "source": "Space.com",
-    "published": "2026-12-08T14:00:00+00:00",
-    "text_file": "state/sources/ta83a20e7.txt"
+    "published": "2026-12-08T14:00:00+00:00"
   },
   {
     "id": "ta828fe88",
@@ -1147,15 +1156,6 @@
     "source": "Live Science",
     "published": "2026-12-07T21:29:34+00:00",
     "text_file": "state/sources/t6a1e031b.txt"
-  },
-  {
-    "id": "tc52a3aa5",
-    "origin": "feed",
-    "title": "NASA unveils stunning 1st images from Nancy Grace Roman Space Telescope to reveal 'just how extraordinarily beautiful the universe really is'",
-    "url": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images",
-    "summary": "NASA revealed the first science images from its powerful Nancy Grace Roman Space Telescope today (Dec. 7), and they did not disappoint.",
-    "source": "Space.com",
-    "published": "2026-12-07T21:17:11+00:00"
   },
   {
     "id": "t8edabee4",
