@@ -1,23 +1,495 @@
 [
   {
-    "id": "t3048b0b1",
+    "id": "tf8feda68",
     "origin": "feed",
-    "title": "Do more experts mean higher-quality audits?",
-    "url": "https://phys.org/news/2026-12-experts-higher-quality.html",
-    "summary": "Adding more tax experts to an audit does not remove the risk of errors. That is a finding of a new study co-authored by Dr. Andrew Bauer from the School of Accounting and Finance at the University of Waterloo and published in The Accounting Review.",
+    "title": "NASA's Mars rovers close out the year with new milestones",
+    "url": "https://phys.org/news/2026-12-nasa-mars-rovers-year-milestones.html",
+    "summary": "NASA's two Mars rovers are closing out a year of records and new science. Perseverance became the farthest-traveled vehicle on another world, while Curiosity surpassed a vertical kilometer (0.62 miles) in its ascent of Mount Sharp and is set to break a longevity record before the new year. Along the way, Curiosity's team recently came across shiny flakes that offer more insights into the planet's ",
     "source": "Phys.org",
-    "published": "2026-12-08T15:40:09+00:00",
+    "published": "2026-12-08T21:30:06+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "te2a5a44f",
+    "id": "tfac9dd0f",
     "origin": "feed",
-    "title": "MeerKAT maps the Milky Way's heart and finds new pulsars",
-    "url": "https://phys.org/news/2026-12-meerkat-milky-heart-pulsars.html",
-    "summary": "The center of the Milky Way is a place of extremes: some 27,000 light-years away from Earth, it hosts the supermassive black hole Sagittarius A*, dense star clusters, molecular clouds and strong magnetic fields, all close together. Because dense dust blocks the view of optical telescopes, this region is one of the most important targets of radio astronomy. At the same time, the complex structure o",
+    "title": "Twisting molecular capsules reveal the hidden handedness of terpenoids with visible light",
+    "url": "https://phys.org/news/2026-12-molecular-capsules-reveal-hidden-handedness.html",
+    "summary": "Helical polyaromatic capsules offer a powerful molecular tool for detecting cryptochiral terpenoids, reports a research team from Institute of Science Tokyo. Using two kinds of capsules with different cavity sizes and shapes to encapsulate terpenoids in their induced helical cavities, the researchers were able to observe intense circular dichroism signals in the visible-light region, more than 140",
     "source": "Phys.org",
-    "published": "2026-12-08T15:40:07+00:00",
+    "published": "2026-12-08T21:30:04+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t88489abe",
+    "origin": "feed",
+    "title": "Anticancer drug's bacterial origins reveal an enzyme that rearranges atoms into a ring",
+    "url": "https://phys.org/news/2026-12-anticancer-drug-bacterial-reveal-enzyme.html",
+    "summary": "The anticancer drug 5-azacytidine, used to treat certain blood cancers, was first chemically synthesized in 1964. Two years later, researchers discovered that it is also naturally produced by a strain of an actinomycete, a type of bacterium. But how that strain produces the compound remained unknown for nearly 60 years until now.",
+    "source": "Phys.org",
+    "published": "2026-12-08T21:30:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t722c68b5",
+    "origin": "feed",
+    "title": "Low-dose radiation helps drug-carrying nanoparticles take advantage of tumor inflammation",
+    "url": "https://phys.org/news/2026-12-dose-drug-nanoparticles-advantage-tumor.html",
+    "summary": "A major challenge in cancer treatment is ensuring the intended drugs reach the tumors, which are often hidden behind blood vessel walls. Researchers at the University at Buffalo have discovered a potential solution: pairing tumors' natural inflammation with drug-carrying nanoparticles and low-dose radiation.",
+    "source": "Phys.org",
+    "published": "2026-12-08T21:20:08+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t5e8a5594",
+    "origin": "feed",
+    "title": "Managers give women less credit for empathy in rating performance, study shows",
+    "url": "https://phys.org/news/2026-12-women-credit-empathy.html",
+    "summary": "Emotional intelligence (EI), the term for a medley of skills ranging from self-awareness to navigating conflict to reading a room, is by some accounts more important to employers than traditional measures of intellect. Women in the workplace, though, are getting less credit than men for displaying certain attributes of EI, according to a new study co-led by a University of Maryland Robert H. Smith",
+    "source": "Phys.org",
+    "published": "2026-12-08T21:20:04+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t1231d919",
+    "origin": "feed",
+    "title": "How self‑driving electric cars could slash demand for domestic air travel—and cut emissions",
+    "url": "https://phys.org/news/2026-12-selfdriving-electric-cars-slash-demand.html",
+    "summary": "The air route between Melbourne and Sydney is the busiest in the country and one of the busiest in the world.",
+    "source": "Phys.org",
+    "published": "2026-12-08T21:10:06+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tab821c4c",
+    "origin": "feed",
+    "title": "UV light and iron help turn common alkenes into building blocks for new molecules",
+    "url": "https://phys.org/news/2026-12-uv-iron-common-alkenes-blocks.html",
+    "summary": "Researchers from the National University of Singapore (NUS) have pioneered an iron-catalyzed photochemical transformation that converts readily available alkenes into alkylating reagents, enabling the formation of carbon-carbon (C–C) bonds with sulfur-containing compounds known as (hetero)aryl thiols.",
+    "source": "Phys.org",
+    "published": "2026-12-08T21:10:03+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t7c762d10",
+    "origin": "feed",
+    "title": "From Germany to the Atacama Desert: First medium-sized telescope structures set to embark on their journey to CTAO-South",
+    "url": "https://phys.org/news/2026-12-germany-atacama-medium-sized-telescope.html",
+    "summary": "On Dec. 10, the structures of two medium-sized telescopes (MSTs), developed under the leadership of DESY, will begin their journey from the Port of Hamburg (Germany) to Chile, where they will become part of the Cherenkov Telescope Array Observatory's (CTAO's) southern array, CTAO-South.",
+    "source": "Phys.org",
+    "published": "2026-12-08T21:10:01+00:00"
+  },
+  {
+    "id": "tb3544c88",
+    "origin": "feed",
+    "title": "NASA Selects First Vendors for Space Weather Constellation",
+    "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+    "summary": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission operators better protect our society from its harmful […]",
+    "source": "NASA",
+    "published": "2026-12-08T21:00:31+00:00",
+    "text_file": "state/sources/tb3544c88.txt"
+  },
+  {
+    "id": "tccaccb1d",
+    "origin": "feed",
+    "title": "High-speed cameras can reveal how litter sinks, rises and drifts in rivers",
+    "url": "https://phys.org/news/2026-12-high-cameras-reveal-litter-drifts.html",
+    "summary": "Until now, it has been difficult to accurately determine how different types of litter move in rivers. Researchers from the Karlsruhe Institute of Technology (KIT) and Imperial College London have investigated the behavior of common litter items in water by filming more than 1,000 objects and analyzing their movements. The findings are expected to help improve calculations of how materials such as",
+    "source": "Phys.org",
+    "published": "2026-12-08T21:00:04+00:00"
+  },
+  {
+    "id": "t1837e04e",
+    "origin": "feed",
+    "title": "Ripples in spacetime from black hole collisions fail to reveal the secrets of event horizons",
+    "url": "https://www.space.com/astronomy/black-holes/ripples-in-spacetime-from-black-hole-collisions-fail-to-reveal-the-secrets-of-event-horizons",
+    "summary": "Ripples in space detected last year aren't a probe of the mysterious outer boundary of a black hole, the point of no return called the event horizon, as was previously hoped.",
+    "source": "Space.com",
+    "published": "2026-12-08T21:00:00+00:00",
+    "text_file": "state/sources/t1837e04e.txt"
+  },
+  {
+    "id": "t9947f0c8",
+    "origin": "feed",
+    "title": "Scientists serve up uranium sandwiches that reveal how the metal bonds with carbon rings",
+    "url": "https://phys.org/news/2026-12-scientists-uranium-sandwiches-reveal-metal.html",
+    "summary": "For decades, chemists have been making uranium sandwiches, chemical compounds in which a uranium atom sits between carbon-based ring structures. These compounds help researchers study how the naturally occurring radioactive heavy metal forms chemical bonds.",
+    "source": "Phys.org",
+    "published": "2026-12-08T20:40:08+00:00"
+  },
+  {
+    "id": "t7842d765",
+    "origin": "feed",
+    "title": "Changing molecular shape dramatically enhances the solubility of plant polyphenols",
+    "url": "https://phys.org/news/2026-12-molecular-solubility-polyphenols.html",
+    "summary": "Resveratrol and piceatannol are plant-derived polyphenols with reported antioxidant, antitumor and anti-inflammatory activities. Their properties vary between cis and trans forms. Researchers from Meijo University, Japan, found differences in stability, crystallinity, solubility and biological activity. Notably, the cis forms exhibited dramatically higher solubility in both water and soybean oil, ",
+    "source": "Phys.org",
+    "published": "2026-12-08T20:40:06+00:00"
+  },
+  {
+    "id": "t4b865930",
+    "origin": "feed",
+    "title": "Satellite data point to rising fire activity in Africa's largest rainforest",
+    "url": "https://phys.org/news/2026-12-satellite-africa-largest-rainforest.html",
+    "summary": "Across Africa's Congo Basin, routine fires to clear small agricultural plots create numerous ignition points along forest edges. Scientists say that warmer, drier conditions and forest clearing could make it easier for these fires to spread, potentially triggering a cycle in which forests become increasingly vulnerable to burning again. The threat, already familiar across the Atlantic in the Amazo",
+    "source": "Phys.org",
+    "published": "2026-12-08T20:40:04+00:00"
+  },
+  {
+    "id": "t89e22185",
+    "origin": "feed",
+    "title": "New ‘blind snake’ species honors an enslaved woman who helped restore Rio’s forest",
+    "url": "https://news.mongabay.com/2026/12/new-blind-snake-species-honors-an-enslaved-woman-who-helped-restore-rios-forest/",
+    "summary": "Under the soil of Rio de Janeiro’s mountains lives an animal that looks like an earthworm, has a skeleton, and can barely see. Scientists have named it Maria. Siphonops maria is a new species of caecilian, a group of legless, burrowing amphibians sometimes referred to as “blind snakes.” Researchers describe it in a study published […]",
+    "source": "Mongabay",
+    "published": "2026-12-08T20:38:13+00:00",
+    "text_file": "state/sources/t89e22185.txt"
+  },
+  {
+    "id": "td2d06e3c",
+    "origin": "feed",
+    "title": "'Zoom in!' Scientists urge you to explore amazing 1st images from the Roman Space Telescope",
+    "url": "https://www.space.com/astronomy/zoom-in-scientists-urge-you-to-explore-amazing-1st-images-from-the-roman-space-telescope",
+    "summary": "If there's one thing that scientists want you to do when exploring the first images from NASA's new Nancy Grace Roman Space Telescope, it's this: Zoom in!",
+    "source": "Space.com",
+    "published": "2026-12-08T20:30:00+00:00",
+    "text_file": "state/sources/td2d06e3c.txt"
+  },
+  {
+    "id": "t04bd7ad8",
+    "origin": "feed",
+    "title": "Earth's 'temporary moon' QQ8 drifts away from our planet into deep space",
+    "url": "https://www.space.com/astronomy/earth/earths-temporary-moon-qq8-drifts-away-from-our-planet-into-deep-space",
+    "summary": "A small space rock that had become a temporary companion of the Earth and moon has slipped free of our planet's gravitational grip after a seven-month-long visit.",
+    "source": "Space.com",
+    "published": "2026-12-08T20:00:00+00:00",
+    "text_file": "state/sources/t04bd7ad8.txt"
+  },
+  {
+    "id": "t35055d94",
+    "origin": "feed",
+    "title": "SpaceX’s Tennessee data center emits far more pollutants than reported, satellite readings show",
+    "url": "https://www.scientificamerican.com/article/spacexs-tennessee-data-center-emits-far-more-pollutants-than-reported-satellite-readings-show/",
+    "summary": "Power-hungry data centers are popping up all around the U.S. Researchers are now using satellite measurements to estimate some of the gas emissions from such projects—with worrisome results",
+    "source": "Scientific American",
+    "published": "2026-12-08T19:30:00+00:00",
+    "text_file": "state/sources/t35055d94.txt"
+  },
+  {
+    "id": "tde1a4986",
+    "origin": "feed",
+    "title": "NASA's Europa Clipper spacecraft makes final flyby of Earth, locking in 2030 arrival at Jupiter",
+    "url": "https://www.livescience.com/space/jupiter/nasas-europa-clipper-spacecraft-makes-final-flyby-of-earth-locking-in-2030-arrival-at-jupiter",
+    "summary": "The Europa Clipper spacecraft just got a final gravity assist from our planet before speeding off toward Jupiter in search of extraterrestrial life.",
+    "source": "Live Science",
+    "published": "2026-12-08T19:15:59+00:00",
+    "text_file": "state/sources/tde1a4986.txt"
+  },
+  {
+    "id": "tcc2be95a",
+    "origin": "feed",
+    "title": "Covid variants like perijove emerge in people with persistent infections",
+    "url": "https://www.newscientist.com/article/2603239-covid-variants-like-perijove-emerge-in-people-with-persistent-infections/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "summary": "New covid-19 variants like PJ.2.1, also known as perijove, emerge in “super-evolvers” – immunocompromised people with persistent infections",
+    "source": "New Scientist",
+    "published": "2026-12-08T19:00:00+00:00",
+    "text_file": "state/sources/tcc2be95a.txt"
+  },
+  {
+    "id": "tc79552c0",
+    "origin": "feed",
+    "title": "Mars was habitable multiple times in its history. Could life still be there?",
+    "url": "https://www.space.com/astronomy/mars/mars-was-habitable-multiple-times-in-its-history-could-life-still-be-there",
+    "summary": "Mars has had plentiful opportunities for life to arise over the Red Planet’s long history, but while those opportunities have grown more infrequent, some could still exist, a new review into Mars’ habitability has concluded.",
+    "source": "Space.com",
+    "published": "2026-12-08T19:00:00+00:00",
+    "text_file": "state/sources/tc79552c0.txt"
+  },
+  {
+    "id": "tf5bc8557",
+    "origin": "feed",
+    "title": "The Arctic Ocean is in such dire straits that it is becoming ‘corrosive,’ report warns",
+    "url": "https://www.scientificamerican.com/article/the-arctic-ocean-is-in-such-dire-straits-that-it-is-becoming-corrosive-report-warns/",
+    "summary": "High temperatures, melting sea ice and extreme ocean conditions threaten the northernmost region of our planet as never before",
+    "source": "Scientific American",
+    "published": "2026-12-08T19:00:00+00:00",
+    "text_file": "state/sources/tf5bc8557.txt"
+  },
+  {
+    "id": "t2a8a24c7",
+    "origin": "feed",
+    "title": "Astronomer discovers new dwarf planet with Anthropic’s Claude",
+    "url": "https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/",
+    "summary": "Called TESS TNO-2, the world had already been claimed by another team—but a single, simple Claude prompt allowed its independent discovery",
+    "source": "Scientific American",
+    "published": "2026-12-08T19:00:00+00:00",
+    "text_file": "state/sources/t2a8a24c7.txt"
+  },
+  {
+    "id": "tfcbd6fbd",
+    "origin": "feed",
+    "title": "Tomb Raider’s status as an all-time classic video game owes itself to this equation",
+    "url": "https://www.scientificamerican.com/article/tomb-raiders-status-as-an-all-time-classic-video-game-owes-itself-to-this-equation/",
+    "summary": "In 1843, a mathematician etched an equation on the side of a bridge. More than 100 years later, it helped create Tomb Raider",
+    "source": "Scientific American",
+    "published": "2026-12-08T19:00:00+00:00",
+    "text_file": "state/sources/tfcbd6fbd.txt"
+  },
+  {
+    "id": "tbb62a346",
+    "origin": "feed",
+    "title": "The Arctic Report Card Continues to Catalog a Warming World",
+    "url": "https://eos.org/assessments/the-arctic-report-card-continues-to-catalog-a-warming-world",
+    "summary": "The touchstone report marks its 20th year of publication with new key findings from the most rapidly warming region on our planet.",
+    "source": "Eos (AGU)",
+    "published": "2026-12-08T19:00:00+00:00",
+    "text_file": "state/sources/tbb62a346.txt"
+  },
+  {
+    "id": "t166e0385",
+    "origin": "feed",
+    "title": "The 2026 Arctic Report Card Shows Regional Contrasts and Grim Milestones",
+    "url": "https://eos.org/articles/the-2026-arctic-report-card-shows-regional-contrasts-and-grim-milestones",
+    "summary": "This year’s report on changes to the warming Arctic reveals concerning new records related to ice loss, tundra greenness, and ocean acidification.",
+    "source": "Eos (AGU)",
+    "published": "2026-12-08T19:00:00+00:00",
+    "text_file": "state/sources/t166e0385.txt"
+  },
+  {
+    "id": "tc8ffe712",
+    "origin": "feed",
+    "title": "Why are data centres such a big deal in Scotland?",
+    "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
+    "summary": "At least 21 huge data centres are planned in Scotland, causing significant concern for campaigners.",
+    "source": "BBC Science",
+    "published": "2026-12-08T18:33:33+00:00",
+    "text_file": "state/sources/tc8ffe712.txt"
+  },
+  {
+    "id": "t4e02b777",
+    "origin": "feed",
+    "title": "Scientists unveil a tiny pill that helps the body break down booze — they call it a 'sober-recovery electrocapsule'",
+    "url": "https://www.livescience.com/health/medicine-drugs/scientists-invent-an-experimental-pill-that-breaks-down-alcohol-in-the-body",
+    "summary": "In a proof-of-concept study, scientists showed that a tiny device could help sober up lab rats that had been intoxicated. Could it work for people?",
+    "source": "Live Science",
+    "published": "2026-12-08T18:20:00+00:00",
+    "text_file": "state/sources/t4e02b777.txt"
+  },
+  {
+    "id": "t9e5253bc",
+    "origin": "feed",
+    "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+    "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
+    "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Perseverance’s wheel tracks is visible at lower left. The panorama is composed of […]",
+    "source": "NASA",
+    "published": "2026-12-08T18:04:11+00:00",
+    "text_file": "state/sources/t9e5253bc.txt"
+  },
+  {
+    "id": "t6df8c2ad",
+    "origin": "feed",
+    "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+    "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+    "summary": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos. “The IMAP mission is giving […]",
+    "source": "NASA",
+    "published": "2026-12-08T18:00:51+00:00",
+    "text_file": "state/sources/t6df8c2ad.txt"
+  },
+  {
+    "id": "t71fb99af",
+    "origin": "feed",
+    "title": "Artificial hibernation could ‘reboot’ the brain to prevent epilepsy",
+    "url": "https://www.newscientist.com/article/2603288-artificial-hibernation-could-reboot-the-brain-to-prevent-epilepsy/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "summary": "Brain damage can cause epilepsy to emerge in adulthood, but a study in mice suggests that inducing hibernation can prevent the condition, raising hopes that this approach may one day work in people",
+    "source": "New Scientist",
+    "published": "2026-12-08T18:00:00+00:00",
+    "text_file": "state/sources/t71fb99af.txt"
+  },
+  {
+    "id": "t965439b2",
+    "origin": "feed",
+    "title": "As the Caspian Sea shrinks, conservation alone won’t save its seals (commentary)",
+    "url": "https://news.mongabay.com/2026/12/as-the-caspian-sea-shrinks-conservation-alone-wont-save-its-seals-commentary/",
+    "summary": "We can spend decades trying to save the endangered Caspian seal and still lose the sea beneath the species. A 2025 study projects that a 5-meter (16-foot) fall in sea level could make 57-81% of the seal’s current breeding area inaccessible. We can reduce bycatch, curb hunting, and protect breeding sites, but what happens when […]",
+    "source": "Mongabay",
+    "published": "2026-12-08T17:55:07+00:00",
+    "text_file": "state/sources/t965439b2.txt"
+  },
+  {
+    "id": "t6da5f385",
+    "origin": "feed",
+    "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
+    "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
+    "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi.” The composite was generated using 88 images taken by the rover’s Mastcam-Z instrument on Feb. 5, 2026, the 1,764th Martian day, or sol, of the mission. This is an enhanced-color version, which had its color bands processed to improve visual contrast […]",
+    "source": "NASA",
+    "published": "2026-12-08T17:50:34+00:00",
+    "text_file": "state/sources/t6da5f385.txt"
+  },
+  {
+    "id": "te2006abb",
+    "origin": "feed",
+    "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
+    "url": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/",
+    "summary": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock target nicknamed “Mafotini” on Oct. 4, 2026, the 1,999th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s 7-foot-long […]",
+    "source": "NASA",
+    "published": "2026-12-08T17:49:50+00:00",
+    "text_file": "state/sources/te2006abb.txt"
+  },
+  {
+    "id": "tcdc49a86",
+    "origin": "feed",
+    "title": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
+    "url": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/",
+    "summary": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock abrasion patch nicknamed “Pumbe” on Oct. 17, 2026, the 2,011th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s […]",
+    "source": "NASA",
+    "published": "2026-12-08T17:49:08+00:00",
+    "text_file": "state/sources/tcdc49a86.txt"
+  },
+  {
+    "id": "tfa289724",
+    "origin": "feed",
+    "title": "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
+    "url": "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/",
+    "summary": "Description Clean room technicians clean and inspect an Electra-Lite UHF radio transceiver on Dec. 6, 2018, during pre-launch preparations for NASA’s Perseverance Mars rover. Measuring about 8 by 5.2 by 4.3 inches (20.3 by 13.1 by 10.8 centimeters) and weighing about 6.6 pounds (3 kilograms), the compact gold-colored unit is one of two Electra-Lite radios […]",
+    "source": "NASA",
+    "published": "2026-12-08T17:48:26+00:00",
+    "text_file": "state/sources/tfa289724.txt"
+  },
+  {
+    "id": "taa23acf3",
+    "origin": "feed",
+    "title": "Perseverance Captures a Record-Breaking Drive",
+    "url": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/",
+    "summary": "Description NASA’s Perseverance Mars rover captured this movie showing the landscape where it set the record for greatest distance ever driven on another world. The rover reached a distance of 28.10 miles (45.22 kilometers) on Oct. 11, 2026, eclipsing the record of 28.06 miles (45.16 kilometers) set by NASA’s Opportunity rover, which explored Mars from […]",
+    "source": "NASA",
+    "published": "2026-12-08T17:47:41+00:00"
+  },
+  {
+    "id": "t9652222c",
+    "origin": "feed",
+    "title": "Curiosity’s Close-Up of the ‘Nazca’ Drill Hole",
+    "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/",
+    "summary": "Description NASA’s Curiosity Mars rover captured this close-up of the 49th successful hole it drilled on the Red Planet. The image of the hole and rock target, nicknamed “Nazca,” was captured Nov. 7, 2026, the 5,065th Martian day, or sol, of the mission. The rock surface includes crystal forms about the size of rolled oats […]",
+    "source": "NASA",
+    "published": "2026-12-08T17:46:49+00:00"
+  },
+  {
+    "id": "t6ca90901",
+    "origin": "feed",
+    "title": "Curiosity’s Close-up of Crystal Forms on ‘Nazca’",
+    "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-crystal-forms-on-nazca/",
+    "summary": "Description NASA’s Curiosity Mars rover captured this close-up look at bumpy crystal forms on a rock target nicknamed “Nazca” on Nov. 7, 2026, the 5,067th Martian day, or sol, of the mission. These crystal forms are not like the sparkling gemstones one sees in a cave on Earth. About the size of rolled oats or […]",
+    "source": "NASA",
+    "published": "2026-12-08T17:46:07+00:00"
+  },
+  {
+    "id": "ta75d7b0d",
+    "origin": "feed",
+    "title": "Mathematician reports eight ‘career-defining’ AI-assisted solutions",
+    "url": "https://www.newscientist.com/article/2603171-mathematician-reports-eight-career-defining-ai-assisted-solutions/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "summary": "Anthropic employee Levent Alpöge has posted unverified solutions to eight long-standing puzzles in number theory, adding to the avalanche of mathematical AI breakthroughs",
+    "source": "New Scientist",
+    "published": "2026-12-08T17:31:01+00:00",
+    "text_file": "state/sources/ta75d7b0d.txt"
+  },
+  {
+    "id": "tebef2ed1",
+    "origin": "feed",
+    "title": "Fearsome Velociraptor may actually be 4 different dinosaur species, study suggests",
+    "url": "https://www.livescience.com/animals/dinosaurs/fearsome-velociraptor-may-actually-be-4-different-dinosaur-species-study-suggests",
+    "summary": "The famed dinosaur Velociraptor mongoliensis is probably four species, and the technique that revealed this might uncover many other new species of dinosaurs.",
+    "source": "Live Science",
+    "published": "2026-12-08T17:10:26+00:00",
+    "text_file": "state/sources/tebef2ed1.txt"
+  },
+  {
+    "id": "tf75e5d2a",
+    "origin": "feed",
+    "title": "Swarm of injectable pacemakers could regulate heartbeats with fewer risks",
+    "url": "https://www.newscientist.com/article/2603152-swarm-of-injectable-pacemakers-could-regulate-heartbeats-with-fewer-risks/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "summary": "Pacemakers are generally safe, but can cause clots and infections. A study in a rat's heart suggests that injecting thousands of particles that regulate how it beats is an even less risky approach",
+    "source": "New Scientist",
+    "published": "2026-12-08T17:00:00+00:00",
+    "text_file": "state/sources/tf75e5d2a.txt"
+  },
+  {
+    "id": "t70e65aa1",
+    "origin": "feed",
+    "title": "SpaceX gets fired up for its next Starship launch with full duration upper stage engine test (video)",
+    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-gets-fired-up-for-its-next-starship-launch-with-full-duration-upper-stage-engine-test-video",
+    "summary": "SpaceX ignited all six engines on the Starship upper stage that will fly the giant rocket's next test mission, which could launch before Christmas.",
+    "source": "Space.com",
+    "published": "2026-12-08T17:00:00+00:00",
+    "text_file": "state/sources/t70e65aa1.txt"
+  },
+  {
+    "id": "t671bc548",
+    "origin": "feed",
+    "title": "No, the Riemann hypothesis proof is not ‘alien math’",
+    "url": "https://www.scientificamerican.com/article/no-the-riemann-hypothesis-proof-is-not-alien-math/",
+    "summary": "Despite reports of “alien math” that no human understands, the math community’s lively efforts to make sense of the proof are already well underway",
+    "source": "Scientific American",
+    "published": "2026-12-08T17:00:00+00:00",
+    "text_file": "state/sources/t671bc548.txt"
+  },
+  {
+    "id": "tf11cb539",
+    "origin": "feed",
+    "title": "Why India’s monsoon heat can be dangerous even when temperatures fall",
+    "url": "https://news.mongabay.com/short-article/2026/12/why-indias-monsoon-heat-can-be-dangerous-even-when-temperatures-fall/",
+    "summary": "BENGALURU, India (AP) — A study led by researchers at the University of Reading warns that most regions in India could face more than three times as many humid heat wave days by the end of the century if carbon pollution continues unabated. The study released Tuesday found that planet-warming gases were the main cause […]",
+    "source": "Mongabay",
+    "published": "2026-12-08T16:51:31+00:00",
+    "text_file": "state/sources/tf11cb539.txt"
+  },
+  {
+    "id": "t3fb36c6c",
+    "origin": "feed",
+    "title": "Huge clouds of river foam 'occurred naturally'",
+    "url": "https://www.bbc.co.uk/news/articles/cqx2x1ng03zlo?at_medium=RSS&at_campaign=rss",
+    "summary": "It comes after concerns were previously raised about pennywort in the same stretch of water.",
+    "source": "BBC Science",
+    "published": "2026-12-08T16:16:32+00:00",
+    "text_file": "state/sources/t3fb36c6c.txt"
+  },
+  {
+    "id": "t00486250",
+    "origin": "feed",
+    "title": "Genetic quirk allows horses to harness fart chemical for stamina, study finds",
+    "url": "https://www.theguardian.com/lifeandstyle/2026/dec/08/horses-energy-from-sulphur-study",
+    "summary": "Horsepower partly rests on ability to use substance better associated with noxious flatulence to make energy From the lean athletes of the racecourse to the majestic steed of Mr Darcy, the strength, speed and endurance of horses has long been prized. Now scientists say their legendary horsepower is partly fuelled by a decidedly unglamorous secret – a genetic quirk that allows them to harness a sub",
+    "source": "The Guardian Science",
+    "published": "2026-12-08T16:00:43+00:00",
+    "text_file": "state/sources/t00486250.txt"
+  },
+  {
+    "id": "tf900f50d",
+    "origin": "feed",
+    "title": "Five mysteries of the deep Earth – and how we’re digging up answers",
+    "url": "https://www.newscientist.com/article/2599968-five-mysteries-of-the-deep-earth-and-how-were-digging-up-answers/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "summary": "There is a surprising amount we still don't know about the dark interior of our planet, from what lies beneath volcanoes to how far down life survives",
+    "source": "New Scientist",
+    "published": "2026-12-08T16:00:00+00:00",
+    "text_file": "state/sources/tf900f50d.txt"
+  },
+  {
+    "id": "t11169693",
+    "origin": "feed",
+    "title": "Return of otters to Kuala Lumpur’s Klang River suggests urban cleanup progress",
+    "url": "https://news.mongabay.com/short-article/2026/12/return-of-otters-to-kuala-lumpurs-klang-river-suggests-urban-cleanup-progress/",
+    "summary": "Smooth-coated otters, a species classified as vulnerable to extinction, are increasingly being sighted along a river in Malaysia’s capital. The Klang River, which flows through Kuala Lumpur, was once designated a Class 5 polluted waterway — the worst rating under the national river classification. Years of remediation efforts have upgraded the Klang to Class 3, […]",
+    "source": "Mongabay",
+    "published": "2026-12-08T15:55:18+00:00",
+    "text_file": "state/sources/t11169693.txt"
+  },
+  {
+    "id": "t739f2f6a",
+    "origin": "feed",
+    "title": "How much Amazon deforestation have Mennonites caused? New analysis tallies the damage",
+    "url": "https://news.mongabay.com/2026/12/how-much-amazon-deforestation-have-mennonites-caused-new-analysis-tallies-the-damage/",
+    "summary": "Over the last 25 years, Mennonites have deforested nearly half a million hectares (1.2 million acres) of the Amazon Rainforest, according to a new analysis of satellite images. The conservative Christian group has established colonies dedicated to agriculture in Peru, Bolivia and Colombia, and has attempted to expand to other parts of the biome. Since […]",
+    "source": "Mongabay",
+    "published": "2026-12-08T15:49:44+00:00",
+    "text_file": "state/sources/t739f2f6a.txt"
   },
   {
     "id": "t5d41b9b9",
@@ -40,26 +512,6 @@
     "text_file": "state/sources/t6dea739f.txt"
   },
   {
-    "id": "ta6860880",
-    "origin": "feed",
-    "title": "Genetic links between Florida and Belize offer new clues for conservation of highly prized saltwater game fish",
-    "url": "https://phys.org/news/2026-12-genetic-links-florida-belize-clues.html",
-    "summary": "Separated by more than 1,000 kilometers (620 miles) of ocean, the populations of permit fish in Florida and Belize share a genetic connection. FIU scientists are now studying whether that link could hold clues to protecting the highly prized saltwater game fish.",
-    "source": "Phys.org",
-    "published": "2026-12-08T15:20:06+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t1cd75f7d",
-    "origin": "feed",
-    "title": "Greener cities tend to have lower death rates, but where greenery grows matters",
-    "url": "https://phys.org/news/2026-12-greener-cities-tend-death-greenery.html",
-    "summary": "Cities with more trees and parks tend to have lower death rates, but a new study by the Yale School of the Environment suggests that how evenly those green spaces are spread across the area matters.",
-    "source": "Phys.org",
-    "published": "2026-12-08T15:20:04+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
     "id": "tbc02bb38",
     "origin": "feed",
     "title": "Allow scientists to grow human embryos for 30 days, says Nuffield report",
@@ -70,26 +522,6 @@
     "text_file": "state/sources/tbc02bb38.txt"
   },
   {
-    "id": "t50c4cbe2",
-    "origin": "feed",
-    "title": "Early birds sing for love, even outside their established relationships",
-    "url": "https://phys.org/news/2026-12-early-birds-relationships.html",
-    "summary": "The dawn chorus sounds beautiful, but behind all that singing there may be a secret love life. A study of 78 songbird species shows that males of species in which extra-pair mating is more common start singing, on average, 30 to 40 minutes earlier. The findings are published in the journal Ecology Letters.",
-    "source": "Phys.org",
-    "published": "2026-12-08T15:00:06+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t35daf533",
-    "origin": "feed",
-    "title": "How program evaluators measure what the public gets from billions in research funding",
-    "url": "https://phys.org/news/2026-12-billions-funding.html",
-    "summary": "Every year, billions of dollars are spent on research funding in the United States. With so much money to keep track of, how do agencies determine whether these projects are delivering meaningful results?",
-    "source": "Phys.org",
-    "published": "2026-12-08T15:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
     "id": "t6621ef6b",
     "origin": "feed",
     "title": "NASA's Roman Space Telescope takes a stunning look at 'cosmic bubble gum' | Space photo of the day for Dec. 8, 2026",
@@ -98,43 +530,6 @@
     "source": "Space.com",
     "published": "2026-12-08T15:00:00+00:00",
     "text_file": "state/sources/t6621ef6b.txt"
-  },
-  {
-    "id": "t2f056f64",
-    "origin": "feed",
-    "title": "Microscope images reveal how fast bacteria grow on food over time",
-    "url": "https://phys.org/news/2026-12-microscope-images-reveal-fast-bacteria.html",
-    "summary": "When food spoils, the cause is often microbial growth on the food's surface. Reliable and efficient evaluation of microbial growth is therefore important for food quality control and shelf-life assessment. Unfortunately, there are a few problems with conventional evaluation methods.",
-    "source": "Phys.org",
-    "published": "2026-12-08T14:40:11+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t942a7df0",
-    "origin": "feed",
-    "title": "What can decades-old snake specimens tell us about venom?",
-    "url": "https://phys.org/news/2026-12-decades-snake-specimens-venom.html",
-    "summary": "There are more than 250,000 venomous species around the world, but scientists have long relied on live specimens to study venom composition. Yet extracting venom from a live specimen can be a dangerous, difficult or downright impossible pursuit, meaning scientists have a long way to go when it comes to understanding how venom evolves.",
-    "source": "Phys.org",
-    "published": "2026-12-08T14:40:07+00:00"
-  },
-  {
-    "id": "tba9df011",
-    "origin": "feed",
-    "title": "Play and plain language are among six ways volunteers support grieving children",
-    "url": "https://phys.org/news/2026-12-play-plain-language-ways-volunteers.html",
-    "summary": "Nearly 1 in 13 children in the United States will experience the death of a parent or sibling by the age of 18, and the extent to which children learn to manage their grief can have implications for the rest of their lives.",
-    "source": "Phys.org",
-    "published": "2026-12-08T14:20:05+00:00"
-  },
-  {
-    "id": "tbbced725",
-    "origin": "feed",
-    "title": "Vaccine shows promise in helping dogs fight 'silent killer'",
-    "url": "https://phys.org/news/2026-12-vaccine-dogs-silent-killer.html",
-    "summary": "Most dog owners have never heard of it. Veterinarians have no reliable way of diagnosing it. Yet Chagas disease affects more than 10% of dogs in parts of the southern U.S., silently causing damage that can lead to heart failure or sudden death.",
-    "source": "Phys.org",
-    "published": "2026-12-08T14:20:01+00:00"
   },
   {
     "id": "tc86efaac",
@@ -175,24 +570,6 @@
     "source": "The Guardian Science",
     "published": "2026-12-08T14:00:42+00:00",
     "text_file": "state/sources/tbbdd9962.txt"
-  },
-  {
-    "id": "tb297a033",
-    "origin": "feed",
-    "title": "Cold-air pool at Senjōgahara in Oku-Nikko reverses typical elevational patterns in forest phenology",
-    "url": "https://phys.org/news/2026-12-cold-air-pool-senjgahara-oku.html",
-    "summary": "Temperature exerts a strong impact on the timing of spring leaf emergence and autumn leaf coloration. In mountainous regions, temperatures generally decrease with increasing elevation, causing later spring leaf emergence and earlier autumn coloration at higher elevations. Nevertheless, on clear, calm nights, cold air flows downslope and accumulates in basins and valley bottoms, forming cold-air po",
-    "source": "Phys.org",
-    "published": "2026-12-08T14:00:05+00:00"
-  },
-  {
-    "id": "t2b43cce6",
-    "origin": "feed",
-    "title": "17 years of research strengthen evidence that climate change harms human health",
-    "url": "https://phys.org/news/2026-12-years-evidence-climate-human-health.html",
-    "summary": "In the summer of 2025, the U.S. Environmental Protection Agency (EPA) announced plans to rescind the 2009 Endangerment Finding, the agency's own scientific determination that carbon dioxide, methane and other climate-warming gases are a threat to Americans' public health.",
-    "source": "Phys.org",
-    "published": "2026-12-08T14:00:03+00:00"
   },
   {
     "id": "t2106e328",
@@ -251,8 +628,7 @@
     "url": "https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-reveals-how-the-universes-most-hellish-worlds-are-made",
     "summary": "Hot Jupiters are giant planets that orbit extremely close to their host stars, creating hellish conditions. Quite how they get there has been something of a mystery, one which may now be solved.",
     "source": "Space.com",
-    "published": "2026-12-08T13:00:00+00:00",
-    "text_file": "state/sources/tebb25df3.txt"
+    "published": "2026-12-08T13:00:00+00:00"
   },
   {
     "id": "tff99adc3",
@@ -295,26 +671,6 @@
     "text_file": "state/sources/t9e187bba.txt"
   },
   {
-    "id": "t9828a003",
-    "origin": "feed",
-    "title": "How gene-editing tech could make ultrarare diseases treatable",
-    "url": "https://www.scientificamerican.com/article/how-gene-editing-tech-could-make-ultrarare-diseases-treatable/",
-    "summary": "Once-rare “ N -of-1” trials are saving more lives every year",
-    "source": "Scientific American",
-    "published": "2026-12-08T12:00:00+00:00",
-    "text_file": "state/sources/t9828a003.txt"
-  },
-  {
-    "id": "t778c983b",
-    "origin": "feed",
-    "title": "What my BRCA2 result reveals about the limits of cancer genetic tests",
-    "url": "https://www.scientificamerican.com/article/what-my-brca2-result-reveals-about-the-limits-of-cancer-genetic-tests/",
-    "summary": "DNA panels now check dozens of genes for inherited cancer risk. Many people get results that even experts can’t yet interpret, and what those results mean can change",
-    "source": "Scientific American",
-    "published": "2026-12-08T12:00:00+00:00",
-    "text_file": "state/sources/t778c983b.txt"
-  },
-  {
     "id": "t6b3146e6",
     "origin": "feed",
     "title": "Why ovaries could be the key to longevity",
@@ -323,6 +679,24 @@
     "source": "Scientific American",
     "published": "2026-12-08T12:00:00+00:00",
     "text_file": "state/sources/t6b3146e6.txt"
+  },
+  {
+    "id": "t9828a003",
+    "origin": "feed",
+    "title": "How gene-editing tech could make ultrarare diseases treatable",
+    "url": "https://www.scientificamerican.com/article/how-gene-editing-tech-could-make-ultrarare-diseases-treatable/",
+    "summary": "Once-rare “ N -of-1” trials are saving more lives every year",
+    "source": "Scientific American",
+    "published": "2026-12-08T12:00:00+00:00"
+  },
+  {
+    "id": "t778c983b",
+    "origin": "feed",
+    "title": "What my BRCA2 result reveals about the limits of cancer genetic tests",
+    "url": "https://www.scientificamerican.com/article/what-my-brca2-result-reveals-about-the-limits-of-cancer-genetic-tests/",
+    "summary": "DNA panels now check dozens of genes for inherited cancer risk. Many people get results that even experts can’t yet interpret, and what those results mean can change",
+    "source": "Scientific American",
+    "published": "2026-12-08T12:00:00+00:00"
   },
   {
     "id": "t0b9a30db",
@@ -351,8 +725,7 @@
     "url": "https://www.newscientist.com/article/2603088-this-is-the-strangest-first-contact-story-you-will-ever-read-its-brilliant/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "The Strangers by Naomi Alderman is a bold and experimental piece of work: part-memoir, part science-fiction novel, and wholly itself, says Emily H. Wilson",
     "source": "New Scientist",
-    "published": "2026-12-08T11:00:00+00:00",
-    "text_file": "state/sources/t5f489eef.txt"
+    "published": "2026-12-08T11:00:00+00:00"
   },
   {
     "id": "ta7a3b958",
@@ -371,8 +744,7 @@
     "url": "https://www.space.com/astronomy/we-have-a-working-telescope-nasa-chief-says-the-1st-roman-space-telescope-images-are-amazing-and-a-big-relief",
     "summary": "NASA chief Jared Isaacman said he went through a gamut of emotions in the leadup to the Dec. 7 unveiling of the first science images from the Nancy Grace Roman Space Telescope.",
     "source": "Space.com",
-    "published": "2026-12-08T11:00:00+00:00",
-    "text_file": "state/sources/t309c72ec.txt"
+    "published": "2026-12-08T11:00:00+00:00"
   },
   {
     "id": "t032b90f7",
@@ -381,8 +753,7 @@
     "url": "https://www.scientificamerican.com/article/gravity-could-push-instead-of-pull-if-its-quantum/",
     "summary": "What goes up must come down. But what if it didn’t?",
     "source": "Scientific American",
-    "published": "2026-12-08T11:00:00+00:00",
-    "text_file": "state/sources/t032b90f7.txt"
+    "published": "2026-12-08T11:00:00+00:00"
   },
   {
     "id": "t2da74712",
@@ -401,8 +772,7 @@
     "url": "https://www.newscientist.com/article/2600362-is-having-red-hair-bad-for-your-health-our-fiery-haired-reporter-finds-out/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "The gene variants that give us red hair also have implications for health, from pain tolerance to risk of developing Parkinson's – and may even be becoming more common",
     "source": "New Scientist",
-    "published": "2026-12-08T10:30:00+00:00",
-    "text_file": "state/sources/t10bd1498.txt"
+    "published": "2026-12-08T10:30:00+00:00"
   },
   {
     "id": "taab26fa8",
@@ -421,8 +791,7 @@
     "url": "https://www.newscientist.com/article/2595047-2026-was-the-year-overshooting-1-5c-became-plan-a/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "\"Overshoot, peak, decline\" is the new mantra for emissions as the world struggles to keep the 1.5°C target alive",
     "source": "New Scientist",
-    "published": "2026-12-08T10:00:00+00:00",
-    "text_file": "state/sources/td755a993.txt"
+    "published": "2026-12-08T10:00:00+00:00"
   },
   {
     "id": "te80a92d4",
@@ -435,34 +804,13 @@
     "text_file": "state/sources/te80a92d4.txt"
   },
   {
-    "id": "t30456791",
-    "origin": "feed",
-    "title": "A galaxy with no stars could tell us what dark matter is",
-    "url": "https://www.newscientist.com/article/2602760-a-galaxy-with-no-stars-could-tell-us-what-dark-matter-is/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "When you think of a galaxy, you probably think of stars. But columnist Chanda Prescod-Weinstein considers strange, possibly starless ones that could help us solve a cosmic mystery",
-    "source": "New Scientist",
-    "published": "2026-12-08T09:00:00+00:00",
-    "text_file": "state/sources/t30456791.txt"
-  },
-  {
     "id": "t673edd5d",
     "origin": "feed",
     "title": "Kenyan conservancy Ol Pejeta names interim head following CEO’s arrest",
     "url": "https://news.mongabay.com/short-article/2026/12/kenyan-conservancy-ol-pejeta-names-interim-head-following-ceos-arrest/",
     "summary": "Kenyan wildlife conservancy Ol Pejeta has appointed its corporate affairs director Ken Kimani as interim leader, two weeks after authorities arrested CEO Justin Heath on suspicion of poaching and illegal possession of animal trophies. Heath stepped aside as CEO after detectives from the Kenyan Wildlife Service (KWS) and Department of Criminal Investigations detained him at […]",
     "source": "Mongabay",
-    "published": "2026-12-08T08:26:27+00:00",
-    "text_file": "state/sources/t673edd5d.txt"
-  },
-  {
-    "id": "tfb5b1298",
-    "origin": "feed",
-    "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
-    "summary": "APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Carina Nebula Complex […]",
-    "source": "NASA",
-    "published": "2026-12-08T08:16:43+00:00",
-    "text_file": "state/sources/tfb5b1298.txt"
+    "published": "2026-12-08T08:26:27+00:00"
   },
   {
     "id": "t7195e1ac",
@@ -471,8 +819,7 @@
     "url": "https://news.mongabay.com/short-article/2026/12/mongabays-amazon-microplastics-series-wins-un-correspondents-silver-award/",
     "summary": "When Mongabay contributor Tiago da Mota e Silva received an email requesting his banking information, telling him that he’d won a United Nations journalism prize, he assumed it was a scam. He spent about 10 minutes verifying that he had indeed won the silver prize for the Prince Albert II of Monaco U.N. Correspondents Association […]",
     "source": "Mongabay",
-    "published": "2026-12-08T08:14:27+00:00",
-    "text_file": "state/sources/t7195e1ac.txt"
+    "published": "2026-12-08T08:14:27+00:00"
   },
   {
     "id": "t260224f3",
@@ -501,8 +848,7 @@
     "url": "https://news.mongabay.com/2026/12/flying-blind-public-health-and-ecological-concerns-rise-as-west-africas-vultures-fall/",
     "summary": "Butchers in the Ethiopian capital, Addis Ababa, have typically left unusable parts of carcasses out in the open. Flocks of vultures would then descend on them daily for an easy meal, consuming meat, skin and internal organs that couldn’t be sold. But many of the vultures providing this efficient sanitation service have vanished, amidst a […]",
     "source": "Mongabay",
-    "published": "2026-12-08T07:14:38+00:00",
-    "text_file": "state/sources/t873beef2.txt"
+    "published": "2026-12-08T07:14:38+00:00"
   },
   {
     "id": "t6a8ab8a7",
@@ -525,16 +871,6 @@
     "text_file": "state/sources/t55de9c50.txt"
   },
   {
-    "id": "tc8ffe712",
-    "origin": "feed",
-    "title": "Why are data centres such a big deal in Scotland?",
-    "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
-    "summary": "At least 21 huge data centres are planned in Scotland, causing significant concern for campaigners.",
-    "source": "BBC Science",
-    "published": "2026-12-08T06:08:56+00:00",
-    "text_file": "state/sources/tc8ffe712.txt"
-  },
-  {
     "id": "tee29415c",
     "origin": "feed",
     "title": "Popular sweeteners may have hidden effects that last for generations",
@@ -551,8 +887,7 @@
     "url": "https://news.mongabay.com/2026/12/how-mongabay-became-more-than-i-imagined/",
     "summary": "I grew up in a family that prioritized travel. It was by no means extravagant: my mother was a travel agent, enabling us to have opportunities that we wouldn’t otherwise have had. My favorite places tended to be the ones with lots of frogs and lizards, though the garden pots on our porch were where […]",
     "source": "Mongabay",
-    "published": "2026-12-08T04:28:34+00:00",
-    "text_file": "state/sources/tf0bc4beb.txt"
+    "published": "2026-12-08T04:28:34+00:00"
   },
   {
     "id": "t18aca3ae",
@@ -561,8 +896,7 @@
     "url": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/",
     "summary": "SEOUL — On a winter night in February 2025, Kate and her husband took an evening stroll along the South Korean capital’s snow-covered Seongnae Creek, a tributary that flows into the Han River. But their saunter was disrupted by abrupt splashes in the water. Upon further investigation, the couple learned that there was an innocuous […]",
     "source": "Mongabay",
-    "published": "2026-12-08T04:00:58+00:00",
-    "text_file": "state/sources/t18aca3ae.txt"
+    "published": "2026-12-08T04:00:58+00:00"
   },
   {
     "id": "tf20750b6",
@@ -623,16 +957,6 @@
     "published": "2026-12-08T00:25:16+00:00"
   },
   {
-    "id": "tfee0fb9b",
-    "origin": "feed",
-    "title": "Extend 14-day limit on embryo research to 30 days, says ethics body",
-    "url": "https://www.newscientist.com/article/2602919-extend-14-day-limit-on-embryo-research-to-30-days-says-ethics-body/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "Most countries don't permit research on human embryos to continue beyond 14 days, but the limit should be extended to 30 days, says the Nuffield Council on Bioethics in the UK",
-    "source": "New Scientist",
-    "published": "2026-12-08T00:01:00+00:00",
-    "text_file": "state/sources/tfee0fb9b.txt"
-  },
-  {
     "id": "t1145f264",
     "origin": "feed",
     "title": "Festive wishes from Nature",
@@ -673,6 +997,16 @@
     "text_file": "state/sources/t82ecadac.txt"
   },
   {
+    "id": "t02cfb896",
+    "origin": "feed",
+    "title": "One-step azetidine synthesis by C(sp 3 )–H amination of free amines",
+    "url": "https://www.nature.com/articles/s41586-026-11516-1",
+    "summary": "",
+    "source": "Nature",
+    "published": "2026-12-08T00:00:00+00:00",
+    "text_file": "state/sources/t02cfb896.txt"
+  },
+  {
     "id": "te471c0c2",
     "origin": "feed",
     "title": "Clinical guidelines should flag pivotal trials",
@@ -683,14 +1017,23 @@
     "text_file": "state/sources/te471c0c2.txt"
   },
   {
+    "id": "t76c67200",
+    "origin": "feed",
+    "title": "Found: supervolcano’s secret magma stash",
+    "url": "https://www.nature.com/articles/d41586-026-03983-3",
+    "summary": "",
+    "source": "Nature",
+    "published": "2026-12-08T00:00:00+00:00",
+    "text_file": "state/sources/t76c67200.txt"
+  },
+  {
     "id": "t98737c43",
     "origin": "feed",
     "title": "AI should free workers, not overburden them",
     "url": "https://www.nature.com/articles/d41586-026-04005-y",
     "summary": "",
     "source": "Nature",
-    "published": "2026-12-08T00:00:00+00:00",
-    "text_file": "state/sources/t98737c43.txt"
+    "published": "2026-12-08T00:00:00+00:00"
   },
   {
     "id": "t65fd0647",
@@ -699,8 +1042,16 @@
     "url": "https://www.nature.com/articles/d41586-026-03977-1",
     "summary": "",
     "source": "Nature",
-    "published": "2026-12-08T00:00:00+00:00",
-    "text_file": "state/sources/t65fd0647.txt"
+    "published": "2026-12-08T00:00:00+00:00"
+  },
+  {
+    "id": "t6c9b9939",
+    "origin": "feed",
+    "title": "A universal log for medical AI",
+    "url": "https://www.nature.com/articles/s41586-026-11510-7",
+    "summary": "",
+    "source": "Nature",
+    "published": "2026-12-08T00:00:00+00:00"
   },
   {
     "id": "t3e710744",
@@ -712,28 +1063,10 @@
     "published": "2026-12-08T00:00:00+00:00"
   },
   {
-    "id": "tc72d21cd",
+    "id": "t33f8afd0",
     "origin": "feed",
-    "title": "The world is facing a critical shortage of metals — these rock-eating microbes could help",
-    "url": "https://www.nature.com/articles/d41586-026-03961-9",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-08T00:00:00+00:00"
-  },
-  {
-    "id": "t93b53212",
-    "origin": "feed",
-    "title": "Accelerating extinction risk for reef-building corals",
-    "url": "https://www.nature.com/articles/d41586-026-03618-7",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-08T00:00:00+00:00"
-  },
-  {
-    "id": "t4c272eab",
-    "origin": "feed",
-    "title": "Author Correction: Estimation and mapping of the missing heritability of human phenotypes",
-    "url": "https://www.nature.com/articles/s41586-026-11508-1",
+    "title": "Fast-warming Arctic sets record for greenness in 2026",
+    "url": "https://www.nature.com/articles/d41586-026-04018-7",
     "summary": "",
     "source": "Nature",
     "published": "2026-12-08T00:00:00+00:00"
@@ -745,18 +1078,7 @@
     "url": "https://www.space.com/entertainment/space-movies-shows/watch-klara-and-the-sun-online-stream-the-kazuo-ishiguro-adaptation-from-anywhere",
     "summary": "How to watch \"Klara and the Sun\", the sci-fi adaptation starring Jenna Ortega, Amy Adams and Natasha Lyonne. Cheapest options, where to watch in US, UK, Canada, Australia and beyond.",
     "source": "Space.com",
-    "published": "2026-12-08T00:00:00+00:00",
-    "text_file": "state/sources/taf432eda.txt"
-  },
-  {
-    "id": "tfe97bc12",
-    "origin": "feed",
-    "title": "NASA’s Roman Space Telescope First Images Revealed",
-    "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
-    "summary": "NASA administrator Jared Isaacman presents one of the first images from NASA’s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed views yet of celestial scenes in […]",
-    "source": "NASA",
-    "published": "2026-12-07T23:12:16+00:00",
-    "text_file": "state/sources/tfe97bc12.txt"
+    "published": "2026-12-08T00:00:00+00:00"
   },
   {
     "id": "t057396bb",
@@ -775,17 +1097,7 @@
     "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-7-2026",
     "summary": "On Dec. 7, 1972, NASA launched the last crew to land on the moon with the Apollo 17 mission. Here's why it mattered.",
     "source": "Space.com",
-    "published": "2026-12-07T22:09:30+00:00",
-    "text_file": "state/sources/t5db044f9.txt"
-  },
-  {
-    "id": "t5c91ab92",
-    "origin": "feed",
-    "title": "Wolves like ‘Guy Fieri’ that coexist with Indigenous groups may live longer, study suggests",
-    "url": "https://news.mongabay.com/short-article/2026/12/wolves-like-guy-fieri-that-coexist-with-indigenous-groups-may-live-longer-study-suggests/",
-    "summary": "Biologists believe wolves live up to 6 years old on average, but scientists recently documented an 11-year-old wolf in coastal British Columbia, Canada. The finding may offer researchers insights into wolf longevity and the role older animals play in their packs, according to a new study. The wolf, nicknamed “Guy Fieri” after the famous American […]",
-    "source": "Mongabay",
-    "published": "2026-12-07T21:42:41+00:00"
+    "published": "2026-12-07T22:09:30+00:00"
   },
   {
     "id": "ta25e294a",
@@ -824,8 +1136,7 @@
     "url": "https://www.scientificamerican.com/article/speculation-swirls-around-chinese-test-of-space-based-weapon-system/",
     "summary": "Even if the test was a success, experts say, a wide-scale deployment may be years away",
     "source": "Scientific American",
-    "published": "2026-12-07T21:30:00+00:00",
-    "text_file": "state/sources/t09f8cd5e.txt"
+    "published": "2026-12-07T21:30:00+00:00"
   },
   {
     "id": "t6a1e031b",
@@ -844,36 +1155,17 @@
     "url": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images",
     "summary": "NASA revealed the first science images from its powerful Nancy Grace Roman Space Telescope today (Dec. 7), and they did not disappoint.",
     "source": "Space.com",
-    "published": "2026-12-07T21:17:11+00:00",
-    "text_file": "state/sources/tc52a3aa5.txt"
+    "published": "2026-12-07T21:17:11+00:00"
   },
   {
     "id": "t8edabee4",
     "origin": "feed",
-    "title": "Nancy Grace Roman telescope shows off its 'superpowers' with stunning debut photos of the universe",
+    "title": "NASA's brand new Roman telescope shows off its 'superpowers' in stunning debut photos of the universe",
     "url": "https://www.livescience.com/space/astronomy/nancy-grace-roman-telescope-shows-off-its-superpowers-in-stunning-debut-photos-of-the-universe",
     "summary": "On Dec. 7, NASA revealed the debut images from the Nancy Grace Roman Space Telescope. With some spanning 10 billion pixels, \"there is no screen on Earth capable of displaying them at full resolution,\" the agency said.",
     "source": "Live Science",
     "published": "2026-12-07T21:09:53+00:00",
     "text_file": "state/sources/t8edabee4.txt"
-  },
-  {
-    "id": "tc9e6b78d",
-    "origin": "feed",
-    "title": "Ice shuts schools in Serbia as cold snap grips southeastern Europe",
-    "url": "https://news.mongabay.com/short-article/2026/12/ice-shuts-schools-in-serbia-as-cold-snap-grips-southeastern-europe/",
-    "summary": "BELGRADE, Serbia (AP) — Many schools and university departments in Serbia canceled classes on Monday after icy weather over the weekend caused hundreds of traffic accidents and filled emergency rooms across the Balkan country. The cold snap also froze a lake in Bosnia and brought snow to the hills around Athens, including to Mount Parnitha […]",
-    "source": "Mongabay",
-    "published": "2026-12-07T20:52:40+00:00"
-  },
-  {
-    "id": "t26c83b0d",
-    "origin": "feed",
-    "title": "The Nancy Grace Roman Space Telescope has released astounding first images",
-    "url": "https://www.newscientist.com/article/2603044-the-roman-space-telescope-has-released-astounding-first-images/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "The first science images from the Nancy Grace Roman Space Telescope reveal both the nearby and distant universe in unprecedented and stunning detail",
-    "source": "New Scientist",
-    "published": "2026-12-07T20:51:08+00:00"
   },
   {
     "id": "tec629413",
@@ -892,103 +1184,7 @@
     "url": "https://www.scientificamerican.com/article/first-images-from-nasas-roman-space-telescope-kick-off-new-astronomical-era/",
     "summary": "NASA’s newest observatory showcases unprecedented views of bright stars, stellar nurseries, the Milky Way’s heart and countless numbers of far-distant galaxies",
     "source": "Scientific American",
-    "published": "2026-12-07T20:45:00+00:00",
-    "text_file": "state/sources/t614e0ecc.txt"
-  },
-  {
-    "id": "tdb9b358c",
-    "origin": "feed",
-    "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-    "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-    "summary": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Geophysical Union Annual Meeting in San Francisco. “The […]",
-    "source": "NASA",
-    "published": "2026-12-07T20:37:09+00:00",
-    "text_file": "state/sources/tdb9b358c.txt"
-  },
-  {
-    "id": "td0da4563",
-    "origin": "feed",
-    "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
-    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
-    "summary": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
-    "source": "NASA",
-    "published": "2026-12-07T20:36:30+00:00",
-    "text_file": "state/sources/td0da4563.txt"
-  },
-  {
-    "id": "tcfb36465",
-    "origin": "feed",
-    "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
-    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
-    "summary": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
-    "source": "NASA",
-    "published": "2026-12-07T20:36:13+00:00",
-    "text_file": "state/sources/tcfb36465.txt"
-  },
-  {
-    "id": "td95b3948",
-    "origin": "feed",
-    "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
-    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
-    "summary": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.",
-    "source": "NASA",
-    "published": "2026-12-07T20:34:40+00:00",
-    "text_file": "state/sources/td95b3948.txt"
-  },
-  {
-    "id": "t59066b94",
-    "origin": "feed",
-    "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
-    "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
-    "summary": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
-    "source": "NASA",
-    "published": "2026-12-07T20:32:40+00:00",
-    "text_file": "state/sources/t59066b94.txt"
-  },
-  {
-    "id": "tfc3ed583",
-    "origin": "feed",
-    "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
-    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
-    "summary": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.",
-    "source": "NASA",
-    "published": "2026-12-07T20:31:28+00:00"
-  },
-  {
-    "id": "t3a153cbe",
-    "origin": "feed",
-    "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
-    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
-    "summary": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation time to reveal its dense “bar” of stars in all its glory.",
-    "source": "NASA",
-    "published": "2026-12-07T20:31:11+00:00"
-  },
-  {
-    "id": "t81041bdb",
-    "origin": "feed",
-    "title": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
-    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
-    "summary": "Explore this billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope, capturing a star-studded section of the Carina Nebula Complex. Roman assembled this high-resolution mini mosaic in just 9 hours.",
-    "source": "NASA",
-    "published": "2026-12-07T20:30:27+00:00"
-  },
-  {
-    "id": "t9800265c",
-    "origin": "feed",
-    "title": "1st trailer for 'The Simpsons vs. The Future' drops, spoofing 'Avengers: Doomsday' with Homer as Captain America and Bart as Thor (video)",
-    "url": "https://www.space.com/entertainment/space-movies-shows/1st-trailer-for-the-simpsons-vs-the-future-drops-spoofing-avengers-doomsday-with-homer-as-captain-america-and-bart-as-thor-video",
-    "summary": "Homer's Captain America teams up with Bart's Thor for an electrifying parody",
-    "source": "Space.com",
-    "published": "2026-12-07T19:55:48+00:00"
-  },
-  {
-    "id": "t3bc56865",
-    "origin": "feed",
-    "title": "How one trafficked gorilla shows that wildlife crime is everyone’s business (commentary)",
-    "url": "https://news.mongabay.com/2026/12/how-one-trafficked-gorilla-shows-why-wildlife-crime-is-everyones-business-commentary/",
-    "summary": "“Bili” is a young trafficked gorilla who was only a few months old when Nigerian customs officers seized her in Lagos after investigators posing as buyers caught two men who had brought her from the north of the country. She spent the next three years at Drill Ranch, a primate rescue and rehabilitation sanctuary in […]",
-    "source": "Mongabay",
-    "published": "2026-12-07T19:25:14+00:00"
+    "published": "2026-12-07T20:45:00+00:00"
   },
   {
     "id": "t9edefa96",
@@ -997,99 +1193,7 @@
     "url": "https://www.livescience.com/animals/spiders-arachnids/glow-in-the-dark-scorpion-found-in-the-atacama-desert-is-a-never-before-seen-species",
     "summary": "Nighttime surveys in Chile's Atacama Desert have revealed a previously undescribed species of scorpion, Brachistosternus ascotan , which was named after a nearby salt flat.",
     "source": "Live Science",
-    "published": "2026-12-07T19:20:13+00:00",
-    "text_file": "state/sources/t9edefa96.txt"
-  },
-  {
-    "id": "t7f0440a4",
-    "origin": "feed",
-    "title": "Kelvin waves from the Super El Niño are about to push California’s sea levels even higher",
-    "url": "https://www.scientificamerican.com/article/kelving-waves-from-the-super-el-nino-are-about-to-push-californias-sea-levels-even-higher/",
-    "summary": "More coastal erosion and flooding could be in store over the next few weeks",
-    "source": "Scientific American",
-    "published": "2026-12-07T18:08:00+00:00"
-  },
-  {
-    "id": "t5602d9aa",
-    "origin": "feed",
-    "title": "When did humans first start collecting souvenirs and mementoes?",
-    "url": "https://www.newscientist.com/article/2602538-when-did-humans-first-start-collecting-souvenirs-and-mementoes/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "Keepsakes play a key role in our abilities to form memories and tell our own autobiographical story. Columnist Michael Marshall finds that ancient humans may have been gathering memory-laden items for 500,000 years",
-    "source": "New Scientist",
-    "published": "2026-12-07T18:00:00+00:00"
-  },
-  {
-    "id": "t332c42c7",
-    "origin": "feed",
-    "title": "Watch China's Tianwen-2 asteroid probe collect rare samples from Earth's 'mini-moon' Kamo'oalewa (video)",
-    "url": "https://www.space.com/space-exploration/asteroid-comet-missions/watch-chinas-tianwen-2-asteroid-probe-collect-rare-samples-from-earths-mini-moon-kamooalewa-video",
-    "summary": "China has now become the third nation to collect samples of an asteroid in space after its Tianwen-2 probe grabbed a piece of Earth's quasi-moon, Kamo'oalewa.",
-    "source": "Space.com",
-    "published": "2026-12-07T17:19:31+00:00"
-  },
-  {
-    "id": "t6856e8f0",
-    "origin": "feed",
-    "title": "80% of all insects are tropical but rarely studied: Why are they so ignored?",
-    "url": "https://news.mongabay.com/2026/12/80-of-all-insects-are-tropical-but-rarely-studied-why-are-they-so-ignored/",
-    "summary": "Shawan Chowdhury’s favorite insect is tropical Asia’s orange oakleaf butterfly, or Kallima inachus, which he said “looks remarkably like a dried leaf when its wings are closed.” It’s an evolutionary marvel and also one of millions of insects that make the tropics their home — the majority of which are poorly known, or utterly unknown, […]",
-    "source": "Mongabay",
-    "published": "2026-12-07T17:08:47+00:00"
-  },
-  {
-    "id": "t96083a21",
-    "origin": "feed",
-    "title": "Did you solve it? This biker puzzle is a ride!",
-    "url": "https://www.theguardian.com/science/2026/dec/07/did-you-solve-it-this-biker-puzzle-is-a-ride",
-    "summary": "The answer to today’s puzzle Earlier today I set you a puzzle by Cornell University emeritus professor and biker Michael Todd . Here it is again with the solution. Continue reading...",
-    "source": "The Guardian Science",
-    "published": "2026-12-07T17:00:35+00:00",
-    "text_file": "state/sources/t96083a21.txt"
-  },
-  {
-    "id": "t62131bb8",
-    "origin": "feed",
-    "title": "Vagus nerve stimulation may reduce epilepsy seizures via the gut microbiome",
-    "url": "https://www.newscientist.com/article/2602921-vagus-nerve-stimulation-may-reduce-epilepsy-seizures-via-the-gut-microbiome/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "Vagus nerve stimulation can prevent seizures in people with epilepsy, and now we may have a clearer idea of how it works",
-    "source": "New Scientist",
-    "published": "2026-12-07T17:00:00+00:00"
-  },
-  {
-    "id": "t4485a9e3",
-    "origin": "feed",
-    "title": "A Chinese spacecraft just took a bite out of one of Earth’s ‘quasi-moons’",
-    "url": "https://www.scientificamerican.com/article/a-chinese-spacecraft-just-took-a-bite-out-of-one-of-earths-quasi-moons/",
-    "summary": "Collecting a sample from the asteroid Kamoʻoalewa demonstrates China’s advancing space science abilities",
-    "source": "Scientific American",
-    "published": "2026-12-07T16:52:00+00:00"
-  },
-  {
-    "id": "tb54fd4ba",
-    "origin": "feed",
-    "title": "SpaceX launches 32 internet satellites to orbit — but they aren't Starlinks (video)",
-    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-eutelsat-oneweb-internet-satellites-vandenberg",
-    "summary": "SpaceX launched 32 satellites to orbit from California on Monday (Dec. 7), kicking off the \"renewal\" of a European internet constellation.",
-    "source": "Space.com",
-    "published": "2026-12-07T16:10:08+00:00"
-  },
-  {
-    "id": "tccc899dc",
-    "origin": "feed",
-    "title": "How Venus spun out into a scorched hellhole",
-    "url": "https://www.scientificamerican.com/article/how-venus-spun-out-into-a-scorched-hellhole/",
-    "summary": "Venus may have once been habitable, but today it’s the worst place in the solar system. A new study hints at how the planet’s climate spun out of control—literally",
-    "source": "Scientific American",
-    "published": "2026-12-07T16:00:00+00:00"
-  },
-  {
-    "id": "tce5de759",
-    "origin": "feed",
-    "title": "In India, uncertain fish catch affects fisherwomen’s identity and mental health",
-    "url": "https://news.mongabay.com/short-article/2026/12/in-india-uncertain-fish-catch-affects-fisherwomens-identity-and-mental-health/",
-    "summary": "Along India’s southeastern coast, environmental changes and declining fish catches are driving women from fishing communities to work as babysitters, housemaids and cooks. This shift is affecting the women’s social and cultural identity and mental health, reports contributor Shradha Triveni for Mongabay India. For years, fisherwomen like Pottu Lakshmi purchased fresh catch at local harbors […]",
-    "source": "Mongabay",
-    "published": "2026-12-07T15:41:09+00:00"
+    "published": "2026-12-07T19:20:13+00:00"
   },
   {
     "id": "t4ecd930c",
@@ -1100,15 +1204,6 @@
     "source": "Quanta Magazine",
     "published": "2026-12-07T15:30:54+00:00",
     "text_file": "state/sources/t4ecd930c.txt"
-  },
-  {
-    "id": "t4a9bdb46",
-    "origin": "feed",
-    "title": "Russian cargo spacecraft spotted over Africa on its way to the ISS | Space photo of the day for Dec. 7, 2026",
-    "url": "https://www.space.com/space-exploration/international-space-station/russian-cargo-spacecraft-spotted-over-africa-on-its-way-to-the-iss-space-photo-of-the-day-for-dec-7-2026",
-    "summary": "Russia's Progress 97 cargo spacecraft makes its way to the ISS above Algeria on Nov. 26, 2026.",
-    "source": "Space.com",
-    "published": "2026-12-07T15:00:00+00:00"
   },
   {
     "id": "t01549ef3",
@@ -1147,8 +1242,7 @@
     "url": "https://eos.org/articles/monitoring-methods-may-be-missing-port-pollution",
     "summary": "A new technique uses satellite instruments to detect methane levels surrounding the Los Angeles and Long Beach ports.",
     "source": "Eos (AGU)",
-    "published": "2026-12-07T13:55:07+00:00",
-    "text_file": "state/sources/t6ad593ee.txt"
+    "published": "2026-12-07T13:55:07+00:00"
   },
   {
     "id": "td2234431",
@@ -1157,8 +1251,7 @@
     "url": "https://eos.org/articles/floridas-hurricane-data-used-to-predict-debris-movements",
     "summary": "A new model, Debris-Cast, uses data from Hurricanes Helene and Milton to accurately predict where hurricane debris will end up.",
     "source": "Eos (AGU)",
-    "published": "2026-12-07T13:51:12+00:00",
-    "text_file": "state/sources/td2234431.txt"
+    "published": "2026-12-07T13:51:12+00:00"
   },
   {
     "id": "t9b13d5ab",
@@ -1179,40 +1272,12 @@
     "published": "2026-12-07T13:45:09+00:00"
   },
   {
-    "id": "tbbd8f487",
-    "origin": "feed",
-    "title": "Pollution and collision risks: Opponents look to overturn approval of 1 million SpaceX data-center satellites",
-    "url": "https://www.space.com/space-exploration/satellites/pollution-and-collision-risks-opponents-look-to-overturn-approval-of-1-million-spacex-data-center-satellites",
-    "summary": "Opponents in the U.S. and abroad are looking for ways to overturn the Federal Communications Commission's decision to grant SpaceX a license to deploy one million orbital data centers.",
-    "source": "Space.com",
-    "published": "2026-12-07T13:00:00+00:00"
-  },
-  {
     "id": "taabbcfda",
     "origin": "feed",
     "title": "Mummy label with drawing of Horus: A 2,000-year-old 'toe tag' that accompanied a mummy from the embalmer to the cemetery",
     "url": "https://www.livescience.com/archaeology/ancient-egyptians/mummy-label-with-drawing-of-horus-a-2-000-year-old-toe-tag-that-accompanied-a-mummy-from-the-embalmer-to-the-cemetery",
     "summary": "Mummy labels in Roman-era Egypt included information about the deceased and were affixed to their corpse, like an ancient toe tag.",
     "source": "Live Science",
-    "published": "2026-12-07T11:00:00+00:00",
-    "text_file": "state/sources/taabbcfda.txt"
-  },
-  {
-    "id": "t793300d2",
-    "origin": "feed",
-    "title": "What counts as alive? These million-year-old microbes test the limit",
-    "url": "https://www.scientificamerican.com/article/what-counts-as-alive-these-million-year-old-microbes-test-the-limit/",
-    "summary": "These organisms can survive for eons, but they almost never reproduce",
-    "source": "Scientific American",
-    "published": "2026-12-07T11:00:00+00:00"
-  },
-  {
-    "id": "t99237d07",
-    "origin": "feed",
-    "title": "El Niño fuels California flooding as global temperatures hit record highs",
-    "url": "https://www.scientificamerican.com/podcast/episode/el-nino-fuels-california-flooding-as-global-temperatures-hit-record-highs/",
-    "summary": "Record heat, rising flu and a bridge for cougars",
-    "source": "Scientific American",
     "published": "2026-12-07T11:00:00+00:00"
   },
   {
@@ -1222,8 +1287,7 @@
     "url": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss",
     "summary": "Recovery is driven by legal protections, reduced pollution and wider conservation, an environmental body says.",
     "source": "BBC Science",
-    "published": "2026-12-07T10:51:08+00:00",
-    "text_file": "state/sources/t12970d60.txt"
+    "published": "2026-12-07T10:51:08+00:00"
   },
   {
     "id": "t79c8925b",
@@ -1242,8 +1306,7 @@
     "url": "https://www.livescience.com/animals/land-mammals/whats-the-difference-between-a-possum-and-an-opossum",
     "summary": "Possums and opossums are marsupials with nearly identical names. But beyond that, their similarities are strictly superficial.",
     "source": "Live Science",
-    "published": "2026-12-07T10:00:00+00:00",
-    "text_file": "state/sources/tcd188845.txt"
+    "published": "2026-12-07T10:00:00+00:00"
   },
   {
     "id": "t704283a0",
@@ -1362,15 +1425,6 @@
     "text_file": "state/sources/tebeb7de7.txt"
   },
   {
-    "id": "t2b7a0269",
-    "origin": "feed",
-    "title": "Versatile antibody defangs two types of snake-venom toxins",
-    "url": "https://www.nature.com/articles/d41586-026-03901-7",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-07T00:00:00+00:00"
-  },
-  {
     "id": "t467543f2",
     "origin": "feed",
     "title": "AI leaders say they want transparency — here’s one metric they could start with",
@@ -1397,15 +1451,6 @@
     "summary": "Hidden in the Gaia space telescope's incredible new map of the Milky Way are 23 newfound \"dormant\" black holes, including the closest black hole to Earth ever detected.",
     "source": "Live Science",
     "published": "2026-12-06T11:00:00+00:00"
-  },
-  {
-    "id": "t871f05be",
-    "origin": "feed",
-    "title": "How many black holes are in the Milky Way?",
-    "url": "https://www.livescience.com/space/black-holes/how-many-black-holes-are-in-the-milky-way",
-    "summary": "Scientists have observed only a tiny fraction of the black holes predicted to exist. How many are there in our galaxy?",
-    "source": "Live Science",
-    "published": "2026-12-06T10:00:00+00:00"
   },
   {
     "id": "t80dbe9e0",
@@ -1435,15 +1480,6 @@
     "published": "2026-12-06T03:00:59+00:00"
   },
   {
-    "id": "tf7e3f86f",
-    "origin": "feed",
-    "title": "Astronomers discover what may be the faintest supernova ever — and it's hiding a dead star's ghost",
-    "url": "https://www.livescience.com/space/astronomy/the-faintest-supernova-ever-discovered-may-be-hiding-a-dead-stars-ghost-new-study-suggests",
-    "summary": "One of the dimmest supernovas ever observed was too weak to destroy its star, new research finds. Astronomers think the blast must have left behind a ghost that they cannot yet see.",
-    "source": "Live Science",
-    "published": "2026-12-05T16:30:00+00:00"
-  },
-  {
     "id": "tedeb89a4",
     "origin": "feed",
     "title": "Germany returns ‘lost’ stone age artefacts stolen from Greece by Nazi official",
@@ -1451,15 +1487,6 @@
     "summary": "More than 8,000 objects, thought to be missing for decades, were excavated from cave near Thebes during occupation The German state of Saxony-Anhalt has returned more than 8,000 stone age artefacts excavated by a Nazi archaeologist from a cave in Greece near Thebes in 1941, Greek authorities have said. For decades the artefacts, which consist of 8,086 stone and three bone objects, 29 pottery shard",
     "source": "The Guardian Science",
     "published": "2026-12-05T14:07:48+00:00"
-  },
-  {
-    "id": "tc3a79201",
-    "origin": "feed",
-    "title": "A rift system in southern Africa was frozen for 100 million years — it just woke up",
-    "url": "https://www.livescience.com/planet-earth/geology/a-rift-system-in-southern-africa-was-frozen-for-100-million-years-it-just-woke-up",
-    "summary": "A rift system that snakes beneath one of the most geologically stable parts of Africa has reawakened after being dormant for 100 million years.",
-    "source": "Live Science",
-    "published": "2026-12-05T14:00:00+00:00"
   },
   {
     "id": "t37e3c6c5",
@@ -1508,15 +1535,6 @@
     "published": "2026-12-04T19:10:40+00:00"
   },
   {
-    "id": "tfa10a3a2",
-    "origin": "feed",
-    "title": "Cuts and Closures Compromised Goddard’s Mission",
-    "url": "https://eos.org/research-and-developments/cuts-and-closures-compromised-goddards-mission",
-    "summary": "The recent loss of workforce and rapid consolidation of facilities and infrastructure has compromised GSFC’s ability to safely and successfully shepherd future missions and meet the goals set for it by NASA.",
-    "source": "Eos (AGU)",
-    "published": "2026-12-04T18:58:06+00:00"
-  },
-  {
     "id": "tb81f698d",
     "origin": "feed",
     "title": "Join us for #CoralsWeek 2026",
@@ -1525,15 +1543,6 @@
     "source": "NOAA",
     "published": "2026-12-04T18:50:53+00:00",
     "text_file": "state/sources/tb81f698d.txt"
-  },
-  {
-    "id": "t6a251757",
-    "origin": "feed",
-    "title": "New Constraints on Thwaites Glacier’s Subglacial Materials",
-    "url": "https://eos.org/editor-highlights/new-constraints-on-thwaites-glaciers-subglacial-materials",
-    "summary": "Active seismic surveys reveal widespread sediment with greatly varying properties beneath Thwaites Glacier at a site critical for the future stability of the West Antarctic Ice Sheet.",
-    "source": "Eos (AGU)",
-    "published": "2026-12-04T17:39:01+00:00"
   },
   {
     "id": "ta77a1789",
@@ -1700,7 +1709,7 @@
     "origin": "feed",
     "title": "Test NOAA News Item",
     "url": "https://www.noaa.gov/news/test-noaa-news-item",
-    "summary": "Test NOAA News Item Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam non leo eu diam feugiat pellentesque. In non nisl odio. In molestie faucibus velit, vel tempor justo convallis quis. Nulla imperdiet nisi sed mattis tincidunt. Nunc viverra tincidunt mi vulputate fringilla. Aliquam facilisis neque sit amet diam porta rhoncus. Suspendisse a rutrum quam, et semper odio. Nam elit ipsum, ",
+    "summary": "Test NOAA News Item Subtitle - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam non leo eu diam feugiat pellentesque. In non nisl odio. In molestie faucibus velit, vel tempor justo convallis quis. Nulla imperdiet nisi sed mattis tincidunt. Nunc viverra tincidunt mi vulputate fringilla. Aliquam facilisis neque sit amet diam porta rhoncus. Suspendisse a rutrum quam, et semper odio. Nam e",
     "source": "NOAA",
     "published": "2026-12-02T16:45:23+00:00",
     "text_file": "state/sources/t5a4614ad.txt"
@@ -1733,15 +1742,6 @@
     "source": "Our World in Data",
     "published": "2026-12-02T00:00:00+00:00",
     "text_file": "state/sources/t33b612f1.txt"
-  },
-  {
-    "id": "tbd1d117c",
-    "origin": "feed",
-    "title": "A newfound compound may slow the rampage of a brain-eating amoeba",
-    "url": "https://www.sciencenews.org/article/marine-compound-brain-eating-amoeba",
-    "summary": "A deep-sea bacteria compound inhibited growth of the amoeba in cell experiments, raising hope for a new treatment for the rare but often deadly infection.",
-    "source": "Science News",
-    "published": "2026-12-01T16:00:00+00:00"
   },
   {
     "id": "t0a16c173",
