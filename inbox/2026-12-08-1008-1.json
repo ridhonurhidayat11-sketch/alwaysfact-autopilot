@@ -1,0 +1,147 @@
+{
+ "topic_id": "tdb9b358c",
+ "source_url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+ "risk": "low",
+ "post": {
+  "topic": "Teleskop baru NASA memotret langit dalam 9 jam, dulu butuh sebulan",
+  "image_query": "Carina Nebula",
+  "pillar": "Alam semesta dan fisika",
+  "hook_options": [
+   "Foto langit ini dibuat 9 jam, dulu butuh sebulan",
+   "Teleskop baru NASA memotret langit 9 jam, bukan sebulan"
+  ],
+  "slides": [
+   {
+    "type": "hook",
+    "title": "Foto langit ini dibuat 9 jam, dulu butuh sebulan",
+    "body": "Teleskop Roman adalah teleskop luar angkasa baru milik NASA yang baru saja merilis foto pertamanya.",
+    "image_query": "Carina Nebula",
+    "icon": "rocket"
+   },
+   {
+    "type": "fact",
+    "title": "Kenalan dulu: teleskop Roman",
+    "body": "NASA meluncurkannya pada 30 Agustus. Tugasnya memotret langit seluas mungkin dengan sangat cepat.",
+    "takeaway": "Roman dibuat untuk memotret langit luas dengan cepat.",
+    "icon": "rocket"
+   },
+   {
+    "type": "fact",
+    "title": "Satu foto, lebih dari 10 miliar piksel",
+    "body": "Piksel adalah titik kecil penyusun gambar. Foto terbesar Roman punya **lebih dari 10 miliar** titik.",
+    "takeaway": "Fotonya sangat detail dan sangat besar.",
+    "viz": {
+     "kind": "stat",
+     "value": "10 miliar+",
+     "label": "piksel",
+     "note": "pada foto terbesar Roman"
+    }
+   },
+   {
+    "type": "compare",
+    "title": "9 jam melawan lebih dari sebulan",
+    "body": "Roman menyusun foto awan gas bintang Carina dalam **9 jam**. Teleskop sebelumnya butuh lebih dari sebulan.",
+    "takeaway": "Pekerjaan sebulan kini selesai dalam sehari.",
+    "viz": {
+     "kind": "stat",
+     "value": "9 jam",
+     "label": "waktu Roman",
+     "note": "teleskop lama: lebih dari sebulan"
+    }
+   },
+   {
+    "type": "fact",
+    "title": "Bisa menembus debu antariksa",
+    "body": "Roman memakai cahaya inframerah, yaitu cahaya yang tak terlihat mata. Cahaya itu menembus debu yang menghalangi teleskop biasa.",
+    "image_query": "Carina Nebula",
+    "takeaway": "Debu tak lagi menutupi isi awan bintang.",
+    "icon": "magnifier"
+   },
+   {
+    "type": "fact",
+    "title": "Kaitannya denganmu",
+    "body": "Kamu bisa menunggu foto-foto baru dari luar angkasa lebih cepat. Dunia sains sekarang jauh lebih singkat menunggu hasil.",
+    "takeaway": "Penemuan baru tentang langit bisa datang lebih cepat.",
+    "icon": "bulb"
+   },
+   {
+    "type": "cta",
+    "title": "Ikuti @alwaysfact_ dan kirim ke temanmu",
+    "body": "Kirim ke temanmu yang suka melihat langit malam. Ikuti @alwaysfact_ untuk fakta sains lainnya.",
+    "icon": "heart"
+   }
+  ],
+  "caption": "Fakta sains: teleskop luar angkasa baru NASA memotret satu bagian langit dalam 9 jam, padahal teleskop sebelumnya butuh lebih dari sebulan. Foto terbesarnya berisi lebih dari 10 miliar piksel.\n\nKirim ke temanmu yang suka melihat langit malam!\n\nSumber: NASA (Nancy Grace Roman Space Telescope).",
+  "hashtags": [
+   "faktasains",
+   "luarangkasa",
+   "nasa",
+   "teleskop",
+   "astronomi",
+   "sains",
+   "alwaysfact"
+  ],
+  "claims": [
+   {
+    "text": "Teleskop Roman diluncurkan pada 30 Agustus.",
+    "source_name": "NASA",
+    "source_url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+   },
+   {
+    "text": "Foto terbesar Roman berisi lebih dari 10 miliar piksel.",
+    "source_name": "NASA",
+    "source_url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+   },
+   {
+    "text": "Roman menyusun foto awan gas bintang Carina dalam 9 jam, sedangkan teleskop sebelumnya butuh lebih dari sebulan.",
+    "source_name": "NASA",
+    "source_url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+   },
+   {
+    "text": "Roman memakai cahaya inframerah yang menembus debu yang menghalangi teleskop biasa.",
+    "source_name": "NASA",
+    "source_url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+   }
+  ],
+  "music_suggestions": [
+   "tenang dan penuh rasa kagum, tempo lambat",
+   "synth luas bernuansa luar angkasa, tempo sedang",
+   "piano lembut dan penasaran, tempo sedang"
+  ]
+ },
+ "verdicts": [
+  {
+   "claim": 1,
+   "verdict": "supported",
+   "evidence_url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+   "quote": "Roman launched Aug. 30, beginning a journey to explore the mysteries of dark energy, dark matter, and other worlds at massive scale and speed.",
+   "note": "kutipan langsung dari rilis NASA"
+  },
+  {
+   "claim": 2,
+   "verdict": "supported",
+   "evidence_url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+   "quote": "Its first images , the largest of which contains more than 10 billion pixels, show how seeing the bigger picture with Roman offers cosmic context in ways that have never been possible before.",
+   "note": "kutipan langsung dari rilis NASA"
+  },
+  {
+   "claim": 3,
+   "verdict": "supported",
+   "evidence_url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+   "quote": "Roman assembled this mini mosaic in 9 hours; previous telescopes would have taken more than a month to cover such a large swath in similar resolution.",
+   "note": "kutipan langsung dari rilis NASA"
+  },
+  {
+   "claim": 4,
+   "verdict": "supported",
+   "evidence_url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+   "quote": "The observatory’s infrared vision peers through dust that blocks optical telescopes, revealing more of the nebula’s structure.",
+   "note": "kutipan langsung dari rilis NASA"
+  },
+  {
+   "claim": 0,
+   "verdict": "supported",
+   "note": "slides and caption say nothing stronger than the claims"
+  }
+ ]
+}
