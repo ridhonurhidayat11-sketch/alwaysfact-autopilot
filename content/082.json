@@ -1,0 +1,169 @@
+{
+  "topic": "Rumahmu ternyata penuh tamu liar: lebih dari 2.000 jenis hewan tercatat",
+  "image_query": "house centipede",
+  "pillar": "Hewan dan alam",
+  "hook_options": [
+    "Kamu tidak pernah tinggal sendirian di rumahmu",
+    "Rumahmu penuh tamu yang tidak kamu undang"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "title": "Kamu tidak pernah tinggal sendirian di rumahmu",
+      "body": "Peneliti mengumpulkan foto hewan liar yang masuk ke rumah, kantor, dan sekolah, dan jumlahnya ternyata sangat banyak.",
+      "image_query": "house centipede",
+      "icon": "magnifier",
+      "takeaway": "Rumah kita ternyata ramai oleh hewan liar."
+    },
+    {
+      "type": "fact",
+      "title": "Ada proyek khusus yang memotret tamu tak diundang",
+      "body": "Namanya Never Home Alone. Relawan memotret hewan liar di dalam ruangan, lalu peneliti mengumpulkan fotonya.",
+      "icon": "bulb",
+      "takeaway": "Fotomu bisa membantu sains."
+    },
+    {
+      "type": "fact",
+      "title": "Lebih dari 2.000 jenis hewan",
+      "body": "Itu jumlah hewan yang tercatat tinggal atau sekadar mampir di dalam gedung di **Amerika Serikat dan Kanada**.",
+      "viz": {
+        "kind": "stat",
+        "value": "2.000+",
+        "label": "jenis hewan",
+        "note": "tercatat di dalam ruangan"
+      },
+      "icon": "magnifier",
+      "takeaway": "Jumlahnya jauh lebih banyak dari dugaan kebanyakan orang."
+    },
+    {
+      "type": "fact",
+      "title": "Juara tamu rumah: kepik dan kelabang",
+      "body": "Tiga yang paling sering dilaporkan: **kumbang kepik Asia**, kepik bau, dan kelabang rumah. Laba-laba juga masuk 10 besar.",
+      "image_query": "Asian lady beetle",
+      "takeaway": "Serangga dan laba-laba paling sering jadi teman serumah."
+    },
+    {
+      "type": "fact",
+      "title": "Lalat kecil di kamar mandi ada di mana-mana",
+      "body": "Lalat kecil kamar mandi, hama yang suka dekat saluran air, tampaknya ditemukan di banyak tempat.",
+      "image_query": "Psychodidae moth fly",
+      "takeaway": "Dekat saluran air, tamu kecil ini sering muncul."
+    },
+    {
+      "type": "fact",
+      "title": "Kadang tamunya jauh lebih besar",
+      "body": "Pada September 2018, seekor **buaya aligator** masuk ke garasi rumah di pinggiran kota Tampa, Amerika Serikat.",
+      "image_query": "American alligator",
+      "icon": "bolt",
+      "takeaway": "Hewan besar pun kadang nyasar ke dalam rumah."
+    },
+    {
+      "type": "fact",
+      "title": "Apa artinya buatmu",
+      "body": "Menemukan hewan liar di dalam rumah ternyata sangat sering terjadi. Kamu tidak sendirian.",
+      "icon": "heart",
+      "takeaway": "Hewan liar di dalam rumah itu sering terjadi."
+    },
+    {
+      "type": "cta",
+      "title": "Ikuti @alwaysfact_ untuk fakta sains lainnya",
+      "body": "Kirim ke temanmu yang paling takut kecoak atau laba-laba, lalu ikuti @alwaysfact_ dan simpan post ini."
+    }
+  ],
+  "caption": "Fakta sains: ternyata rumahmu ramai oleh hewan liar. Peneliti memeriksa lebih dari 23.000 foto dan mencatat lebih dari 2.000 jenis hewan yang tinggal atau sekadar mampir di dalam gedung. Kirim ke temanmu yang takut serangga!\n\nSumber: Science News (sciencenews.org), studi di jurnal Ecology",
+  "hashtags": [
+    "faktasains",
+    "alwaysfact",
+    "hewan",
+    "serangga",
+    "rumah",
+    "sains",
+    "fakta",
+    "edukasi"
+  ],
+  "claims": [
+    {
+      "text": "Lebih dari 2.000 jenis hewan tercatat tinggal atau sekadar mampir di rumah dan ruang dalam gedung di Amerika Serikat dan Kanada.",
+      "source_name": "Science News",
+      "source_url": "https://www.sciencenews.org/article/never-home-alone-critters-indoors-database"
+    },
+    {
+      "text": "Peneliti memeriksa lebih dari 23.000 foto hewan liar yang ditemukan di dalam ruangan, dari Mei 1996 sampai April 2024.",
+      "source_name": "Science News",
+      "source_url": "https://www.sciencenews.org/article/never-home-alone-critters-indoors-database"
+    },
+    {
+      "text": "Tiga hewan yang paling sering dilaporkan di dalam rumah adalah kumbang kepik Asia, kepik bau marmer cokelat, dan kelabang rumah.",
+      "source_name": "Science News",
+      "source_url": "https://www.sciencenews.org/article/never-home-alone-critters-indoors-database"
+    },
+    {
+      "text": "Lalat kecil kamar mandi, hama yang biasa ada dekat saluran air, tampaknya ditemukan di mana-mana.",
+      "source_name": "Science News",
+      "source_url": "https://www.sciencenews.org/article/never-home-alone-critters-indoors-database"
+    },
+    {
+      "text": "Seekor buaya aligator Amerika pernah masuk ke garasi rumah di pinggiran Tampa pada September 2018.",
+      "source_name": "Science News",
+      "source_url": "https://www.sciencenews.org/article/never-home-alone-critters-indoors-database"
+    }
+  ],
+  "music_suggestions": [
+    "santai penasaran, tempo sedang",
+    "ringan jenaka, tempo cepat",
+    "tenang misterius, tempo lambat"
+  ],
+  "id": "082",
+  "status": "queued",
+  "verification": [
+    {
+      "claim": 1,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencenews.org/article/never-home-alone-critters-indoors-database",
+      "quote": "More than 2,000 species have been documented dwelling in — or briefly dropping into — homes and other indoor spaces across the United States and Canada",
+      "note": "quote verbatim dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 2,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencenews.org/article/never-home-alone-critters-indoors-database",
+      "quote": "Allf and colleagues scoured more than 23,000 iNaturalist records of wild organisms found inside from May 1996 to April 2024.",
+      "note": "quote verbatim dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 3,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencenews.org/article/never-home-alone-critters-indoors-database",
+      "quote": "The three mostly commonly reported species were the Asian lady beetle, brown marmorated stink bug and house centipede.",
+      "note": "quote verbatim dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 4,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencenews.org/article/never-home-alone-critters-indoors-database",
+      "quote": "Bathroom moth flies, a common pest found near drains, seem to be all over, says Allf",
+      "note": "quote verbatim dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 5,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencenews.org/article/never-home-alone-critters-indoors-database",
+      "quote": "An American alligator invaded a suburban Tampa, Fla., garage in September 2018",
+      "note": "quote verbatim dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 0,
+      "verdict": "supported",
+      "note": "slides and caption say nothing stronger than the claims"
+    }
+  ],
+  "origin": "routine",
+  "source_url": "https://www.sciencenews.org/article/never-home-alone-critters-indoors-database",
+  "topic_id": "t6dea739f",
+  "image_credits": []
+}
