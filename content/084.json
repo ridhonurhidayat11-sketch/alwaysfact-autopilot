@@ -1,0 +1,177 @@
+{
+  "topic": "Pesawat NASA Mars Odyssey pensiun setelah 25 tahun di Mars",
+  "image_query": "Mars Odyssey spacecraft",
+  "pillar": "Alam semesta dan fisika",
+  "hook_options": [
+    "Pesawat NASA ini sudah 25 tahun di Mars, kini pensiun",
+    "Setelah 25 tahun, pesawat NASA di Mars akhirnya berhenti"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "title": "Pesawat NASA ini sudah 25 tahun di Mars, kini pensiun",
+      "body": "Mars Odyssey adalah pesawat NASA yang mengorbit planet Mars sejak 2001 dan baru saja resmi mengakhiri tugasnya.",
+      "image_query": "Mars Odyssey spacecraft",
+      "icon": "rocket"
+    },
+    {
+      "type": "fact",
+      "title": "Dia berangkat tahun 2001",
+      "body": "Mars Odyssey diluncurkan April 2001 dan mulai mengitari Mars pada **Oktober tahun yang sama**.",
+      "takeaway": "Berangkat 2001, baru berhenti sekarang.",
+      "icon": "rocket",
+      "image_query": "Mars Odyssey spacecraft"
+    },
+    {
+      "type": "fact",
+      "title": "Tugasnya memetakan permukaan Mars",
+      "body": "Dia memetakan bahan penyusun tanah dan batu di Mars, sambil mencari es air yang tersembunyi di dekat kutub.",
+      "takeaway": "Dia mencari es air di Mars.",
+      "icon": "magnifier",
+      "image_query": "Mars south polar region"
+    },
+    {
+      "type": "fact",
+      "title": "Rekor: paling lama bekerja di Mars",
+      "body": "Selama lebih dari **25 tahun**, tidak ada pesawat lain yang bertahan lebih lama mengorbit Mars.",
+      "takeaway": "Pesawat paling awet di Mars.",
+      "icon": "clock",
+      "viz": {
+        "kind": "stat",
+        "value": "25+",
+        "label": "tahun di Mars",
+        "note": "rekor pesawat di Mars"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Roda pengatur arahnya rusak",
+      "body": "Pesawat ini punya empat roda pengatur arah, yaitu bagian yang menjaga posisinya tetap benar. Dia butuh minimal tiga agar tetap jalan.",
+      "takeaway": "Empat roda, minimal tiga yang harus sehat.",
+      "icon": "atom"
+    },
+    {
+      "type": "fact",
+      "title": "Bahan bakarnya akhirnya habis",
+      "body": "Roda yang rusak membuat pesawat memakai sisa bahan bakar untuk mengatur arah. Kini bahan bakar itu habis, jadi NASA mengakhiri misinya.",
+      "takeaway": "Bahan bakar habis, misi selesai.",
+      "icon": "flame"
+    },
+    {
+      "type": "fact",
+      "title": "Artinya buat kamu",
+      "body": "Mesin buatan manusia bisa kerja lebih dari 25 tahun di planet lain. Pesawat setua ini pun akhirnya butuh pensiun.",
+      "takeaway": "Alat luar angkasa bisa awet sangat lama.",
+      "icon": "bulb"
+    },
+    {
+      "type": "cta",
+      "title": "Mau fakta sains tiap hari?",
+      "body": "Ikuti @alwaysfact_ dan kirim ke temanmu yang suka luar angkasa.",
+      "icon": "heart"
+    }
+  ],
+  "caption": "Pesawat NASA ini bekerja di Mars lebih dari 25 tahun, lalu akhirnya pensiun. Mars Odyssey berangkat April 2001. Dia memetakan permukaan Mars dan mencari es air. Roda pengatur arahnya rusak, bahan bakarnya habis, dan NASA mengakhiri misinya. Kirim ke temanmu yang suka luar angkasa!\n\nSumber: Space.com",
+  "hashtags": [
+    "sains",
+    "faktasains",
+    "nasa",
+    "mars",
+    "luarangkasa",
+    "antariksa",
+    "alwaysfact"
+  ],
+  "claims": [
+    {
+      "text": "Mars Odyssey adalah pesawat yang paling lama bekerja di Mars, lebih dari 25 tahun mengorbit planet itu, dan misinya kini berakhir.",
+      "source_name": "Space.com",
+      "source_url": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet"
+    },
+    {
+      "text": "Mars Odyssey diluncurkan April 2001 dan memasuki orbit Mars pada Oktober tahun yang sama.",
+      "source_name": "Space.com",
+      "source_url": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet"
+    },
+    {
+      "text": "Mars Odyssey memetakan unsur kimia dan mineral di permukaan Mars serta mencari es air di dekat kutub.",
+      "source_name": "Space.com",
+      "source_url": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet"
+    },
+    {
+      "text": "Mars Odyssey punya empat roda pengatur arah dan butuh minimal tiga agar tetap berfungsi.",
+      "source_name": "Space.com",
+      "source_url": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet"
+    },
+    {
+      "text": "Bahan bakar Mars Odyssey habis sehingga NASA mengakhiri misinya.",
+      "source_name": "Space.com",
+      "source_url": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet"
+    }
+  ],
+  "music_suggestions": [
+    "tenang dan penuh rasa ingin tahu, tempo lambat",
+    "elektronik ringan bernuansa luar angkasa, tempo sedang",
+    "piano lembut penuh haru, tempo lambat"
+  ],
+  "id": "084",
+  "status": "queued",
+  "verification": [
+    {
+      "claim": 1,
+      "verdict": "supported",
+      "evidence_url": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet",
+      "quote": "After more than 25 years in orbit around the Red Planet, the mission of the longest-running spacecraft at Mars has come to an end.",
+      "note": "direct",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 2,
+      "verdict": "supported",
+      "evidence_url": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet",
+      "quote": "NASA's Mars Odyssey spacecraft launched in April 2001 and entered orbit around Mars in October of that year.",
+      "note": "direct",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 3,
+      "verdict": "supported",
+      "evidence_url": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet",
+      "quote": "the Odyssey orbiter mapped out the chemical elements and minerals scattered across Mars' surface, hunting for signs of water ice that might be hiding beneath the surface at the Red Planet's polar regions",
+      "note": "direct",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 4,
+      "verdict": "supported",
+      "evidence_url": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet",
+      "quote": "Odyssey has four of them, and needs at least three to keep functioning.",
+      "note": "direct",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 5,
+      "verdict": "supported",
+      "evidence_url": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet",
+      "quote": "But that fuel has now run out, leaving NASA with no choice but to end the orbiter's mission.",
+      "note": "direct",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 0,
+      "verdict": "supported",
+      "note": "slides and caption say nothing stronger than the claims"
+    }
+  ],
+  "origin": "routine",
+  "source_url": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet",
+  "topic_id": "ta9f425d8",
+  "image_credits": [
+    "NASA/JPL-Caltech/ASU / Public domain (Wikimedia Commons)",
+    "NASA/KSC / Public domain (Wikimedia Commons)",
+    "NASA/JPL / NASA media (public domain unless noted) (NASA)",
+    "NASA/JPL/Arizona State University / NASA media (public domain unless noted) (NASA)",
+    "NASA/JPL/ASU / NASA media (public domain unless noted) (NASA)",
+    "NASA/KSC / Public domain (Wikimedia Commons)",
+    "NASA/JPL-Caltech/University of Arizona / Public domain (Wikimedia Commons)"
+  ]
+}
