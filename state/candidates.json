@@ -1,5 +1,65 @@
 [
   {
+    "id": "t5935820e",
+    "origin": "feed",
+    "title": "Bangladesh’s Livestock Ministry proposes wildlife farming law, raising concerns over conservation",
+    "url": "https://news.mongabay.com/2026/12/bangladeshs-livestock-ministry-proposes-wildlife-farming-law-raising-concerns-over-conservation/",
+    "summary": "Surprising many officials attending a government meeting on Nov. 19, the Ministry of Fisheries and Livestock of Bangladesh, which is not mandated to oversee wildlife affairs, proposed a new law to legalize commercial farming of varied wildlife and empower its specialized department to regulate licensing commercial farms and monitor the captive breeding and trade of […]",
+    "source": "Mongabay",
+    "published": "2026-12-09T09:27:20+00:00",
+    "text_file": "state/sources/t5935820e.txt"
+  },
+  {
+    "id": "t1bf5de19",
+    "origin": "feed",
+    "title": "Arctic tundra reaches record greenness as winter sea ice hits a new low",
+    "url": "https://phys.org/news/2026-12-arctic-tundra-greenness-winter-sea.html",
+    "summary": "As fossil fuels heat the planet, the Arctic's frozen lands are greener than ever, its floating winter ice hit a record low and its seas are acidifying fast, a benchmark report abandoned by the Trump administration said Tuesday.",
+    "source": "Phys.org",
+    "published": "2026-12-09T09:24:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t89406f58",
+    "origin": "feed",
+    "title": "What impact do universities have on local economic mobility and inequality?",
+    "url": "https://phys.org/news/2026-12-impact-universities-local-economic-mobility.html",
+    "summary": "New research published in Economic Inquiry has found that the presence of universities in counties has led to greater local economic mobility but more income inequality among residents, with the latter primarily due to rising top incomes rather than falling incomes at the bottom of the local income distribution.",
+    "source": "Phys.org",
+    "published": "2026-12-09T08:10:04+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "ta105397a",
+    "origin": "feed",
+    "title": "The 3 November 2025 landslide-induced derailment of a passenger train at Shap in northern England",
+    "url": "https://eos.org/thelandslideblog/shap-raib-1",
+    "summary": "The Rail Accident Investigation Board has released a report into a landslide that caused the derailment of a passenger train travelling at over 130 km/h. At 06:10 on 3 November 2025, a passenger train travelling at 134 km/h struck a landslide close to Shap Summit in Cumbria, England. The train derailed, causing five injuries. Fortunately, […]",
+    "source": "Eos (AGU)",
+    "published": "2026-12-09T07:41:43+00:00",
+    "text_file": "state/sources/ta105397a.txt"
+  },
+  {
+    "id": "t75800c1c",
+    "origin": "feed",
+    "title": "There is growing evidence that the AMOC is already weakening",
+    "url": "https://www.newscientist.com/article/2596817-there-is-growing-evidence-that-the-amoc-is-already-weakening/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "summary": "Global warming will decelerate ocean circulation at some point, and mounting evidence demonstrates the slow-down of the AMOC has already begun",
+    "source": "New Scientist",
+    "published": "2026-12-09T07:00:00+00:00",
+    "text_file": "state/sources/t75800c1c.txt"
+  },
+  {
+    "id": "tb631a87a",
+    "origin": "feed",
+    "title": "Analysis finds 10 lands used by uncontacted peoples with the most intact primary forests",
+    "url": "https://news.mongabay.com/custom-story/2026/12/analysis-finds-10-lands-used-by-uncontacted-peoples-with-the-most-intact-primary-forests/",
+    "summary": "Since 2025, Mongabay has been investigating primary forests across lands used by uncontacted peoples around the world. The goal was to answer the following questions: Which primary forests used by uncontacted peoples are facing the least threats? Which are the most intact? With the help of national Indigenous organizations and experts, we compiled public information […]",
+    "source": "Mongabay",
+    "published": "2026-12-09T06:15:00+00:00",
+    "text_file": "state/sources/tb631a87a.txt"
+  },
+  {
     "id": "t7714a665",
     "origin": "feed",
     "title": "Scotland's climate risk outpacing preparedness, advisors warn",
@@ -17,7 +77,7 @@
     "summary": "In 2025, Mongabay embarked on a project to uncover forest loss across lands used by uncontacted peoples around the world. With the help of national Indigenous organizations and experts, we compiled public information on areas where the presence of uncontacted peoples — better known as peoples living in voluntary isolation — has been confirmed, and […]",
     "source": "Mongabay",
     "published": "2026-12-09T06:00:00+00:00",
-    "text_file": "state/sources/tcfbddd18.txt"
+    "fetch_error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
     "id": "td21b6ca8",
@@ -156,8 +216,7 @@
     "url": "https://phys.org/news/2026-12-seafood-dollars-nutrients-sustainable-food.html",
     "summary": "A cod caught off the coast of Iceland could end up on two dinner tables thousands of miles apart—its filet served in a restaurant in the United States and its dried head used in a pot of soup in Nigeria. For Nordic fish processors, these heads are as much an exportable product with an established market as filets.",
     "source": "Phys.org",
-    "published": "2026-12-09T02:30:02+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-09T02:30:02+00:00"
   },
   {
     "id": "t809c20e3",
@@ -176,8 +235,7 @@
     "url": "https://phys.org/news/2026-12-sands-grain-sand-reveal-earth.html",
     "summary": "As millions of Australians head to the beach this summer, they may be walking over tiny fragments of history that hold the secrets of vanished mountains, ancient rivers and landscapes that disappeared hundreds of millions of years ago.",
     "source": "Phys.org",
-    "published": "2026-12-09T02:00:04+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-09T02:00:04+00:00"
   },
   {
     "id": "t726d394f",
@@ -257,24 +315,6 @@
     "text_file": "state/sources/t1c26273d.txt"
   },
   {
-    "id": "tefa832da",
-    "origin": "feed",
-    "title": "Using computer science to help predict the perfect pitch",
-    "url": "https://phys.org/news/2026-12-science-pitch.html",
-    "summary": "Computer science graduate student Sreeya Batta's willingness to explore new fields took her, unexpectedly, onto the baseball field.",
-    "source": "Phys.org",
-    "published": "2026-12-09T01:00:01+00:00"
-  },
-  {
-    "id": "t27b108af",
-    "origin": "feed",
-    "title": "Second law of thermodynamics links fluid flow, Newtonian gravity and the Schrödinger equation",
-    "url": "https://phys.org/news/2026-12-law-thermodynamics-links-fluid-newtonian.html",
-    "summary": "In a paper published in Physics of Fluids, Mátyás Szücs (BME, HUN-REN Wigner RCP) and Péter Ván (HUN-REN Wigner RCP, BME) show that the equations of ordinary fluids and of self-gravitating gas clouds, as well as the fundamental equation of quantum mechanics, the Schrödinger equation, can be derived within a single framework from the second law of thermodynamics. Theories so far regarded as indepen",
-    "source": "Phys.org",
-    "published": "2026-12-09T00:40:04+00:00"
-  },
-  {
     "id": "t01e42466",
     "origin": "feed",
     "title": "'Aceh akan terus berisik, bendera putih tetap kami kibarkan' – Kaum muda Aceh merespons setahun bencana Sumatra",
@@ -303,6 +343,16 @@
     "source": "BBC Science",
     "published": "2026-12-09T00:00:08+00:00",
     "text_file": "state/sources/td5f7e6f1.txt"
+  },
+  {
+    "id": "tfffbdb06",
+    "origin": "feed",
+    "title": "AI’s water use is colossal — scientists are now revealing just how big",
+    "url": "https://www.nature.com/articles/d41586-026-04017-8",
+    "summary": "",
+    "source": "Nature",
+    "published": "2026-12-09T00:00:00+00:00",
+    "text_file": "state/sources/tfffbdb06.txt"
   },
   {
     "id": "ta7ab4d24",
@@ -648,8 +698,7 @@
     "url": "https://news.mongabay.com/short-article/2026/12/why-indias-monsoon-heat-can-be-dangerous-even-when-temperatures-fall/",
     "summary": "BENGALURU, India (AP) — A study led by researchers at the University of Reading warns that most regions in India could face more than three times as many humid heat wave days by the end of the century if carbon pollution continues unabated. The study released Tuesday found that planet-warming gases were the main cause […]",
     "source": "Mongabay",
-    "published": "2026-12-08T16:51:31+00:00",
-    "text_file": "state/sources/tf11cb539.txt"
+    "published": "2026-12-08T16:51:31+00:00"
   },
   {
     "id": "t3fb36c6c",
@@ -688,8 +737,7 @@
     "url": "https://news.mongabay.com/short-article/2026/12/return-of-otters-to-kuala-lumpurs-klang-river-suggests-urban-cleanup-progress/",
     "summary": "Smooth-coated otters, a species classified as vulnerable to extinction, are increasingly being sighted along a river in Malaysia’s capital. The Klang River, which flows through Kuala Lumpur, was once designated a Class 5 polluted waterway — the worst rating under the national river classification. Years of remediation efforts have upgraded the Klang to Class 3, […]",
     "source": "Mongabay",
-    "published": "2026-12-08T15:55:18+00:00",
-    "text_file": "state/sources/t11169693.txt"
+    "published": "2026-12-08T15:55:18+00:00"
   },
   {
     "id": "t739f2f6a",
@@ -824,8 +872,7 @@
     "url": "https://www.newscientist.com/article/2603084-uk-social-media-ban-may-force-tech-companies-to-drop-infinite-scrolling/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "The UK will ban children from using any social media platform that uses likes, infinite feeds or recommendation algorithms from 26 May 2027. But platforms that drop these sorts of features could escape the ban",
     "source": "New Scientist",
-    "published": "2026-12-08T13:14:14+00:00",
-    "text_file": "state/sources/t65d66d85.txt"
+    "published": "2026-12-08T13:14:14+00:00"
   },
   {
     "id": "tebb25df3",
@@ -989,15 +1036,6 @@
     "published": "2026-12-08T10:08:52+00:00"
   },
   {
-    "id": "td755a993",
-    "origin": "feed",
-    "title": "2026 was the year overshooting the 1.5°C climate target became Plan A",
-    "url": "https://www.newscientist.com/article/2595047-2026-was-the-year-overshooting-1-5c-became-plan-a/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "\"Overshoot, peak, decline\" is the new mantra for emissions as the world struggles to keep the 1.5°C target alive",
-    "source": "New Scientist",
-    "published": "2026-12-08T10:00:00+00:00"
-  },
-  {
     "id": "te80a92d4",
     "origin": "feed",
     "title": "Tragedi punahnya burung trulek jawa, apa penyebabnya?",
@@ -1006,24 +1044,6 @@
     "source": "The Conversation Indonesia",
     "published": "2026-12-08T09:37:13+00:00",
     "text_file": "state/sources/te80a92d4.txt"
-  },
-  {
-    "id": "t673edd5d",
-    "origin": "feed",
-    "title": "Kenyan conservancy Ol Pejeta names interim head following CEO’s arrest",
-    "url": "https://news.mongabay.com/short-article/2026/12/kenyan-conservancy-ol-pejeta-names-interim-head-following-ceos-arrest/",
-    "summary": "Kenyan wildlife conservancy Ol Pejeta has appointed its corporate affairs director Ken Kimani as interim leader, two weeks after authorities arrested CEO Justin Heath on suspicion of poaching and illegal possession of animal trophies. Heath stepped aside as CEO after detectives from the Kenyan Wildlife Service (KWS) and Department of Criminal Investigations detained him at […]",
-    "source": "Mongabay",
-    "published": "2026-12-08T08:26:27+00:00"
-  },
-  {
-    "id": "t7195e1ac",
-    "origin": "feed",
-    "title": "Mongabay’s Amazon microplastics series wins UN correspondents’ silver award",
-    "url": "https://news.mongabay.com/short-article/2026/12/mongabays-amazon-microplastics-series-wins-un-correspondents-silver-award/",
-    "summary": "When Mongabay contributor Tiago da Mota e Silva received an email requesting his banking information, telling him that he’d won a United Nations journalism prize, he assumed it was a scam. He spent about 10 minutes verifying that he had indeed won the silver prize for the Prince Albert II of Monaco U.N. Correspondents Association […]",
-    "source": "Mongabay",
-    "published": "2026-12-08T08:14:27+00:00"
   },
   {
     "id": "t260224f3",
@@ -1197,8 +1217,7 @@
     "url": "https://www.nature.com/articles/d41586-026-03983-3",
     "summary": "",
     "source": "Nature",
-    "published": "2026-12-08T00:00:00+00:00",
-    "text_file": "state/sources/t76c67200.txt"
+    "published": "2026-12-08T00:00:00+00:00"
   },
   {
     "id": "t98737c43",
@@ -1232,15 +1251,6 @@
     "origin": "feed",
     "title": "How to advance universal health coverage in the poorest countries",
     "url": "https://www.nature.com/articles/d41586-026-03965-5",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-08T00:00:00+00:00"
-  },
-  {
-    "id": "t33f8afd0",
-    "origin": "feed",
-    "title": "Fast-warming Arctic sets record for greenness in 2026",
-    "url": "https://www.nature.com/articles/d41586-026-04018-7",
     "summary": "",
     "source": "Nature",
     "published": "2026-12-08T00:00:00+00:00"
@@ -1375,8 +1385,7 @@
     "url": "https://eos.org/articles/coreless-exoplanets-might-not-be-so-exotic-after-all",
     "summary": "Under the right conditions, the interiors of rocky exoplanets might be fully mixed together instead of separated into layers.",
     "source": "Eos (AGU)",
-    "published": "2026-12-07T13:59:23+00:00",
-    "text_file": "state/sources/t7c24873c.txt"
+    "published": "2026-12-07T13:59:23+00:00"
   },
   {
     "id": "t6ad593ee",
@@ -1574,15 +1583,6 @@
     "published": "2026-12-04T19:43:56+00:00"
   },
   {
-    "id": "t47a63e10",
-    "origin": "feed",
-    "title": "Trump Signs BAAJA, Making Sweeping Changes to Energy Permitting",
-    "url": "https://eos.org/research-and-developments/trump-signs-baaja-making-sweeping-changes-to-energy-permitting",
-    "summary": "Is it a a “much-needed update to permitting laws” or will it inflict “permanent, sweeping damage” on environmental laws?",
-    "source": "Eos (AGU)",
-    "published": "2026-12-04T19:10:40+00:00"
-  },
-  {
     "id": "tb81f698d",
     "origin": "feed",
     "title": "Join us for #CoralsWeek 2026",
@@ -1641,15 +1641,6 @@
     "source": "Science News",
     "published": "2026-12-04T14:00:00+00:00",
     "text_file": "state/sources/t122e315a.txt"
-  },
-  {
-    "id": "t21065dcc",
-    "origin": "feed",
-    "title": "Why are we shy, and can we change? - video",
-    "url": "https://www.theguardian.com/science/video/2026/dec/04/why-are-we-shy-and-can-we-change-video",
-    "summary": "As Christmas party season approaches, the shy among us may be dreading the intense pressure to socialise at drinks, dinners and secret Santa swaps. It got the Science Weekly team thinking, what is shyness? And is it something you can overcome? Madeleine Finlay explains what she has discovered about shyness to co-host and science editor Ian Sample, with help from Louis A Schmidt, professor in the d",
-    "source": "The Guardian Science",
-    "published": "2026-12-04T09:56:01+00:00"
   },
   {
     "id": "t66d11f3b",
@@ -1744,6 +1735,15 @@
     "text_file": "state/sources/t5a4614ad.txt"
   },
   {
+    "id": "t4856d1de",
+    "origin": "feed",
+    "title": "Did Anthropic just break encryption? - video",
+    "url": "https://www.theguardian.com/science/video/2026/dec/02/did-anthropic-just-break-encryption-video",
+    "summary": "For days, rumours circulated that leading AI companies were sitting on a ‘bombshell’ revelation about encryption, the process that keeps sensitive electronic information safe from prying eyes. On Monday, details finally emerged around a startling breakthrough in mathematics, and thus cryptography, by the company Anthropic . To find out what the breakthrough is and what it could mean for cybersecur",
+    "source": "The Guardian Science",
+    "published": "2026-12-02T16:31:52+00:00"
+  },
+  {
     "id": "t1f9d98a3",
     "origin": "feed",
     "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
@@ -1752,15 +1752,6 @@
     "source": "Quanta Magazine",
     "published": "2026-12-02T14:55:39+00:00",
     "text_file": "state/sources/t1f9d98a3.txt"
-  },
-  {
-    "id": "t41fd2f62",
-    "origin": "feed",
-    "title": "Gaia has now spotted 26 hidden black holes by tracking stars",
-    "url": "https://www.sciencenews.org/article/gaia-spotted-26-hidden-black-holes-star",
-    "summary": "Dormant black holes are nearly impossible to spot. Europe’s Gaia observatory has just revealed 23 of the hidden beasts, adding to earlier finds.",
-    "source": "Science News",
-    "published": "2026-12-02T09:00:00+00:00"
   },
   {
     "id": "tac1350c3",
