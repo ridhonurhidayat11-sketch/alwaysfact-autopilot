@@ -1,0 +1,149 @@
+{
+ "topic_id": "t04bd7ad8",
+ "source_url": "https://www.space.com/astronomy/earth/earths-temporary-moon-qq8-drifts-away-from-our-planet-into-deep-space",
+ "risk": "low",
+ "post": {
+  "topic": "Bumi sempat punya 'bulan kedua' selama 225 hari, kini sudah pergi",
+  "image_query": "Asteroid",
+  "pillar": "space",
+  "hook_options": [
+   "Bumi sempat punya bulan kedua, lalu kehilangannya",
+   "Bumi punya bulan kedua selama 225 hari"
+  ],
+  "slides": [
+   {
+    "type": "hook",
+    "title": "Bumi sempat punya bulan kedua, lalu kehilangannya",
+    "body": "Batu angkasa bernama 2026 QQ8 sempat ikut mengitari Bumi selama berbulan-bulan, lalu pergi.",
+    "image_query": "Asteroid",
+    "takeaway": "Bumi baru saja ditinggal 'bulan mini'.",
+    "icon": "planet"
+   },
+   {
+    "type": "fact",
+    "title": "Namanya 2026 QQ8, batu kecil dari angkasa",
+    "body": "Ini bukan bulan sungguhan. Ini batu angkasa kecil, yaitu asteroid, yang sempat ditarik gravitasi Bumi.",
+    "takeaway": "Gravitasi Bumi bisa menahan batu angkasa sementara.",
+    "icon": "planet"
+   },
+   {
+    "type": "fact",
+    "title": "Ukurannya cuma sebesar mobil kecil",
+    "body": "Lebarnya sekitar 1,3 sampai 2,5 meter. Setara satu sampai dua sepeda motor yang diparkir berderet.",
+    "takeaway": "Sangat kecil dibanding Bulan kita.",
+    "icon": "magnifier",
+    "viz": {
+     "kind": "stat",
+     "value": "1,3-2,5 m",
+     "label": "lebar batu QQ8",
+     "note": "menurut dua studi baru"
+    }
+   },
+   {
+    "type": "fact",
+    "title": "Ia tinggal sekitar 225 hari",
+    "body": "Ia ditangkap gravitasi Bumi pada 26 April. Lalu lepas pada 7 Desember, sekitar tujuh bulan kemudian.",
+    "takeaway": "Tamu angkasa ini menginap kurang dari setahun.",
+    "icon": "clock",
+    "viz": {
+     "kind": "stat",
+     "value": "225 hari",
+     "label": "lamanya mengitari Bumi",
+     "note": "26 April sampai 7 Desember"
+    }
+   },
+   {
+    "type": "fact",
+    "title": "Sempat dikira sampah dari misi Apollo",
+    "body": "Awalnya ada yang menduga ini sisa peralatan misi Apollo. Dua studi baru memastikan ia benda alami.",
+    "takeaway": "Ternyata batu alami, bukan sampah buatan manusia.",
+    "icon": "magnifier"
+   },
+   {
+    "type": "fact",
+    "title": "Langka: baru kelima yang pernah tercatat",
+    "body": "Menurut tim peneliti, ini baru benda alami kelima yang pernah terikat sementara pada Bumi.",
+    "takeaway": "Kejadian ini sangat jarang.",
+    "icon": "bulb"
+   },
+   {
+    "type": "cta",
+    "title": "Ikuti @alwaysfact_ untuk fakta langit lainnya",
+    "body": "Kirim ke temanmu yang suka langit malam. Follow @alwaysfact_ supaya tidak ketinggalan fakta sains tiap hari.",
+    "icon": "rocket"
+   }
+  ],
+  "caption": "Bumi sempat punya 'bulan kedua' selama 225 hari, lalu kehilangannya. Batu angkasa 2026 QQ8 selebar sekitar 1,3 sampai 2,5 meter ini ditangkap gravitasi Bumi pada 26 April dan lepas pada 7 Desember. Ia baru benda alami kelima yang pernah tercatat terikat sementara pada Bumi. Follow @alwaysfact_ dan kirim ke temanmu!\n\nSumber: Space.com",
+  "hashtags": [
+   "sains",
+   "luarangkasa",
+   "asteroid",
+   "bulan",
+   "faktaunik",
+   "alwaysfact",
+   "astronomi"
+  ],
+  "claims": [
+   {
+    "text": "Batu angkasa 2026 QQ8 lebarnya sekitar 1,3 sampai 2,5 meter menurut dua studi baru.",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/astronomy/earth/earths-temporary-moon-qq8-drifts-away-from-our-planet-into-deep-space"
+   },
+   {
+    "text": "Batu itu ditangkap gravitasi Bumi pada 26 April dan diperkirakan lepas pada 7 Desember, setelah sekitar 225 hari.",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/astronomy/earth/earths-temporary-moon-qq8-drifts-away-from-our-planet-into-deep-space"
+   },
+   {
+    "text": "Dua studi baru memastikan batu itu benda alami, setelah sempat diduga sisa peralatan misi Apollo.",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/astronomy/earth/earths-temporary-moon-qq8-drifts-away-from-our-planet-into-deep-space"
+   },
+   {
+    "text": "Batu itu baru benda alami kelima yang pernah ditemukan terikat sementara pada Bumi.",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/astronomy/earth/earths-temporary-moon-qq8-drifts-away-from-our-planet-into-deep-space"
+   }
+  ],
+  "music_suggestions": [
+   "misterius tenang tempo lambat",
+   "ambient luar angkasa tempo sedang",
+   "penasaran ringan tempo sedang"
+  ]
+ },
+ "verdicts": [
+  {
+   "claim": 1,
+   "verdict": "supported",
+   "evidence_url": "https://www.space.com/astronomy/earth/earths-temporary-moon-qq8-drifts-away-from-our-planet-into-deep-space",
+   "quote": "The small object, designated 2026 QQ8, is about 4 to 8 feet (1.3 to 2.5 meters) across, according to two new studies.",
+   "note": "ukuran dari artikel"
+  },
+  {
+   "claim": 2,
+   "verdict": "supported",
+   "evidence_url": "https://www.space.com/astronomy/earth/earths-temporary-moon-qq8-drifts-away-from-our-planet-into-deep-space",
+   "quote": "Orbital calculations show it was captured by Earth's gravity on April 26 and predicted to have escaped early on Dec. 7, after about 225 days.",
+   "note": "tanggal dan durasi"
+  },
+  {
+   "claim": 3,
+   "verdict": "supported",
+   "evidence_url": "https://www.space.com/astronomy/earth/earths-temporary-moon-qq8-drifts-away-from-our-planet-into-deep-space",
+   "quote": "Two new studies have confirmed it to be a natural object, through detailed astrometric and photometric analyses.",
+   "note": "konfirmasi alami"
+  },
+  {
+   "claim": 4,
+   "verdict": "supported",
+   "evidence_url": "https://www.space.com/astronomy/earth/earths-temporary-moon-qq8-drifts-away-from-our-planet-into-deep-space",
+   "quote": "It is only the fifth natural object ever found temporarily bound to Earth, according to Fedorets' team.",
+   "note": "kelima"
+  },
+  {
+   "claim": 0,
+   "verdict": "supported",
+   "note": "slides and caption say nothing stronger than the claims"
+  }
+ ]
+}
