@@ -1,5 +1,95 @@
 [
   {
+    "id": "t7714a665",
+    "origin": "feed",
+    "title": "Scotland's climate risk outpacing preparedness, advisors warn",
+    "url": "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o?at_medium=RSS&at_campaign=rss",
+    "summary": "The Climate Change Committee says progress is being made but not quickly enough to meet the growing threat.",
+    "source": "BBC Science",
+    "published": "2026-12-09T06:04:41+00:00",
+    "text_file": "state/sources/t7714a665.txt"
+  },
+  {
+    "id": "tcfbddd18",
+    "origin": "feed",
+    "title": "New global analysis maps lands used by uncontacted peoples with the most forest loss",
+    "url": "https://news.mongabay.com/custom-story/2026/12/new-global-analysis-maps-lands-used-by-uncontacted-peoples-with-the-most-forest-loss/",
+    "summary": "In 2025, Mongabay embarked on a project to uncover forest loss across lands used by uncontacted peoples around the world. With the help of national Indigenous organizations and experts, we compiled public information on areas where the presence of uncontacted peoples — better known as peoples living in voluntary isolation — has been confirmed, and […]",
+    "source": "Mongabay",
+    "published": "2026-12-09T06:00:00+00:00",
+    "text_file": "state/sources/tcfbddd18.txt"
+  },
+  {
+    "id": "td21b6ca8",
+    "origin": "feed",
+    "title": "NASA rilis foto-foto pertama alam semesta yang diabadikan teleskop supercanggih – 'Betapa luar biasa keindahan alam semesta'",
+    "url": "https://www.bbc.com/indonesia/articles/cmn90p3xnrljo?at_medium=RSS&at_campaign=rss",
+    "summary": "Foto-foto pertama yang dihasilkan teleskop generasi terbaru NASA yang sangat canggih telah dirilis, dan hasilnya benar-benar menakjubkan.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-09T05:43:48+00:00",
+    "text_file": "state/sources/td21b6ca8.txt"
+  },
+  {
+    "id": "t56d2c82d",
+    "origin": "feed",
+    "title": "IEU-CEPA berpeluang bebaskan tarif ekspor ke Eropa, tapi apakah petani kecil menikmati manfaatnya?",
+    "url": "https://theconversation.com/ieu-cepa-berpeluang-bebaskan-tarif-ekspor-ke-eropa-tapi-apakah-petani-kecil-menikmati-manfaatnya-297535",
+    "summary": "Hanya 6% lahan petani kecil yang sudah terdata secara formal untuk bisa berpatisipasi.",
+    "source": "The Conversation Indonesia",
+    "published": "2026-12-09T05:06:57+00:00",
+    "text_file": "state/sources/t56d2c82d.txt"
+  },
+  {
+    "id": "tdec938f2",
+    "origin": "feed",
+    "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
+    "summary": "APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view […]",
+    "source": "NASA",
+    "published": "2026-12-09T05:05:00+00:00",
+    "text_file": "state/sources/tdec938f2.txt"
+  },
+  {
+    "id": "t594b60ff",
+    "origin": "feed",
+    "title": "Hunting for Hidden Fires in the Amazon",
+    "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+    "summary": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
+    "source": "NASA",
+    "published": "2026-12-09T05:01:00+00:00",
+    "text_file": "state/sources/t594b60ff.txt"
+  },
+  {
+    "id": "t3385ca83",
+    "origin": "feed",
+    "title": "Man starts seeing his cat’s eyes on human faces after brain surgery",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261208005142.htm",
+    "summary": "A rare neurological condition causes a man to see features of his cat on human faces, revealing a surprising way in which the brain blends memory with reality. Scientists are using AI to recreate his extraordinary visual experiences and better understand the brain’s mysterious face-processing mechanisms.",
+    "source": "ScienceDaily",
+    "published": "2026-12-09T04:22:14+00:00",
+    "text_file": "state/sources/t3385ca83.txt"
+  },
+  {
+    "id": "t07c487c2",
+    "origin": "feed",
+    "title": "Why do we think red wine is good for our health? It started with the 'French paradox'",
+    "url": "https://phys.org/news/2026-12-red-wine-good-health-french.html",
+    "summary": "Red wine contains antioxidants. The French drink it and apparently have healthy hearts. Surely there's something in that?",
+    "source": "Phys.org",
+    "published": "2026-12-09T04:20:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t4e0b3593",
+    "origin": "feed",
+    "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
+    "summary": "Scientists have discovered that hidden sound waves may help explain why the Sun’s outer atmosphere becomes mysteriously hotter farther from its surface. These waves appear to work alongside magnetic waves like a two-stage rocket, heating and launching the solar wind into space at extraordinary speeds.",
+    "source": "ScienceDaily",
+    "published": "2026-12-09T03:53:33+00:00",
+    "text_file": "state/sources/t4e0b3593.txt"
+  },
+  {
     "id": "t458a45e1",
     "origin": "feed",
     "title": "Why dividing poverty up into categories could slow the search for solutions",
@@ -38,6 +128,16 @@
     "source": "Phys.org",
     "published": "2026-12-09T03:00:01+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t2ea15f9c",
+    "origin": "feed",
+    "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
+    "summary": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain the quantum effect needed to amplify neutrinos. Even more intriguingly, neutrinos possess a kind of quantum “anti-memory” that works against the formation of a concentrated beam. The ",
+    "source": "ScienceDaily",
+    "published": "2026-12-09T02:50:20+00:00",
+    "text_file": "state/sources/t2ea15f9c.txt"
   },
   {
     "id": "t888d7ad5",
@@ -86,8 +186,7 @@
     "url": "https://phys.org/news/2026-12-oil-contaminants-doesnt-toxicity.html",
     "summary": "As oil production and transport continue to expand in Canada, it's increasingly important to understand the environmental consequences in the event of infrastructure failures or oil spills. Given the sheer molecular complexity of oil, studying its behavior and its toxicity in the environment is no easy task.",
     "source": "Phys.org",
-    "published": "2026-12-09T02:00:02+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-09T02:00:02+00:00"
   },
   {
     "id": "t1d1968ed",
@@ -174,15 +273,6 @@
     "summary": "In a paper published in Physics of Fluids, Mátyás Szücs (BME, HUN-REN Wigner RCP) and Péter Ván (HUN-REN Wigner RCP, BME) show that the equations of ordinary fluids and of self-gravitating gas clouds, as well as the fundamental equation of quantum mechanics, the Schrödinger equation, can be derived within a single framework from the second law of thermodynamics. Theories so far regarded as indepen",
     "source": "Phys.org",
     "published": "2026-12-09T00:40:04+00:00"
-  },
-  {
-    "id": "tb95e5ff3",
-    "origin": "feed",
-    "title": "Which Christmas tree is greenest? An expert assesses cut, rented and plastic trees",
-    "url": "https://phys.org/news/2026-12-christmas-tree-greenest-expert-rented.html",
-    "summary": "With such a long list of things to do at Christmas, renting a tree can look like a good choice. A live, potted Christmas tree is dropped off at your home and picked up afterward, allowing you to check another job off your to-do list while feeling good about not contributing to the tree graveyards that pop up across the country every January.",
-    "source": "Phys.org",
-    "published": "2026-12-09T00:40:02+00:00"
   },
   {
     "id": "t01e42466",
@@ -461,8 +551,7 @@
     "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
     "summary": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos. “The IMAP mission is giving […]",
     "source": "NASA",
-    "published": "2026-12-08T18:00:51+00:00",
-    "text_file": "state/sources/t6df8c2ad.txt"
+    "published": "2026-12-08T18:00:51+00:00"
   },
   {
     "id": "t71fb99af",
@@ -491,8 +580,7 @@
     "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
     "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi.” The composite was generated using 88 images taken by the rover’s Mastcam-Z instrument on Feb. 5, 2026, the 1,764th Martian day, or sol, of the mission. This is an enhanced-color version, which had its color bands processed to improve visual contrast […]",
     "source": "NASA",
-    "published": "2026-12-08T17:50:34+00:00",
-    "text_file": "state/sources/t6da5f385.txt"
+    "published": "2026-12-08T17:50:34+00:00"
   },
   {
     "id": "te2006abb",
@@ -502,24 +590,6 @@
     "summary": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock target nicknamed “Mafotini” on Oct. 4, 2026, the 1,999th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s 7-foot-long […]",
     "source": "NASA",
     "published": "2026-12-08T17:49:50+00:00"
-  },
-  {
-    "id": "tcdc49a86",
-    "origin": "feed",
-    "title": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
-    "url": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/",
-    "summary": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock abrasion patch nicknamed “Pumbe” on Oct. 17, 2026, the 2,011th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s […]",
-    "source": "NASA",
-    "published": "2026-12-08T17:49:08+00:00"
-  },
-  {
-    "id": "tfa289724",
-    "origin": "feed",
-    "title": "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
-    "url": "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/",
-    "summary": "Description Clean room technicians clean and inspect an Electra-Lite UHF radio transceiver on Dec. 6, 2018, during pre-launch preparations for NASA’s Perseverance Mars rover. Measuring about 8 by 5.2 by 4.3 inches (20.3 by 13.1 by 10.8 centimeters) and weighing about 6.6 pounds (3 kilograms), the compact gold-colored unit is one of two Electra-Lite radios […]",
-    "source": "NASA",
-    "published": "2026-12-08T17:48:26+00:00"
   },
   {
     "id": "ta75d7b0d",
@@ -628,8 +698,7 @@
     "url": "https://news.mongabay.com/2026/12/how-much-amazon-deforestation-have-mennonites-caused-new-analysis-tallies-the-damage/",
     "summary": "Over the last 25 years, Mennonites have deforested nearly half a million hectares (1.2 million acres) of the Amazon Rainforest, according to a new analysis of satellite images. The conservative Christian group has established colonies dedicated to agriculture in Peru, Bolivia and Colombia, and has attempted to expand to other parts of the biome. Since […]",
     "source": "Mongabay",
-    "published": "2026-12-08T15:49:44+00:00",
-    "text_file": "state/sources/t739f2f6a.txt"
+    "published": "2026-12-08T15:49:44+00:00"
   },
   {
     "id": "t5d41b9b9",
@@ -842,8 +911,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/12/261202040707.htm",
     "summary": "Scientists at University College London have uncovered a natural mechanism that helps the body switch off inflammation, potentially opening the door to safer treatments for arthritis, heart disease, and other chronic conditions. The researchers discovered that tiny fat-derived molecules called epoxy-oxylipins act as natural brakes on the immune system, preventing the excessive buildup of immune ce",
     "source": "ScienceDaily",
-    "published": "2026-12-08T11:16:57+00:00",
-    "text_file": "state/sources/t0b9a30db.txt"
+    "published": "2026-12-08T11:16:57+00:00"
   },
   {
     "id": "t505c5cb5",
@@ -978,15 +1046,6 @@
     "text_file": "state/sources/t290d47dd.txt"
   },
   {
-    "id": "t873beef2",
-    "origin": "feed",
-    "title": "Public health and ecological concerns rise as West Africa’s vultures fall",
-    "url": "https://news.mongabay.com/2026/12/flying-blind-public-health-and-ecological-concerns-rise-as-west-africas-vultures-fall/",
-    "summary": "Butchers in the Ethiopian capital, Addis Ababa, have typically left unusable parts of carcasses out in the open. Flocks of vultures would then descend on them daily for an easy meal, consuming meat, skin and internal organs that couldn’t be sold. But many of the vultures providing this efficient sanitation service have vanished, amidst a […]",
-    "source": "Mongabay",
-    "published": "2026-12-08T07:14:38+00:00"
-  },
-  {
     "id": "t6a8ab8a7",
     "origin": "feed",
     "title": "Kisah ibu terima email dari anaknya yang 42 tahun sebelumnya dikabarkan meninggal",
@@ -1013,8 +1072,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/12/261203013104.htm",
     "summary": "Scientists discovered that sucralose and stevia can disrupt gut bacteria and alter metabolic health markers in mice, with some effects persisting for two generations. Sucralose produced particularly lasting changes linked to inflammation and impaired blood sugar regulation, raising questions about its long-term safety in humans.",
     "source": "ScienceDaily",
-    "published": "2026-12-08T04:37:14+00:00",
-    "text_file": "state/sources/tee29415c.txt"
+    "published": "2026-12-08T04:37:14+00:00"
   },
   {
     "id": "tf20750b6",
@@ -1023,8 +1081,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
     "summary": "Scientists have developed an innovative technology that uses hydrogen and palladium nanoparticles to break apart notoriously persistent forever chemicals. The system removed more than 90% of six tested PFAS compounds while chemically dismantling much of their extraordinarily durable structure.",
     "source": "ScienceDaily",
-    "published": "2026-12-08T03:20:21+00:00",
-    "text_file": "state/sources/tf20750b6.txt"
+    "published": "2026-12-08T03:20:21+00:00"
   },
   {
     "id": "t53564eae",
@@ -1053,8 +1110,7 @@
     "url": "https://www.bbc.com/indonesia/articles/cvp86186g58ro?at_medium=RSS&at_campaign=rss",
     "summary": "Penanganan bencana di tiga provinsi di Sumatra ditandai dengan klaim serta retorika bahwa pemerintah mampu menuntaskan segala persoalan di lapangan. Apa yang dilontarkan negara, ternyata, tidak selalu menggambarkan situasi sebenarnya.",
     "source": "BBC Indonesia",
-    "published": "2026-12-08T00:58:50+00:00",
-    "text_file": "state/sources/t2d7b9e31.txt"
+    "published": "2026-12-08T00:58:50+00:00"
   },
   {
     "id": "tf7428314",
@@ -1205,8 +1261,7 @@
     "url": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo?at_medium=RSS&at_campaign=rss",
     "summary": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
     "source": "BBC Science",
-    "published": "2026-12-07T23:02:57+00:00",
-    "text_file": "state/sources/t057396bb.txt"
+    "published": "2026-12-07T23:02:57+00:00"
   },
   {
     "id": "ta25e294a",
@@ -1304,15 +1359,6 @@
     "text_file": "state/sources/t4ecd930c.txt"
   },
   {
-    "id": "t01549ef3",
-    "origin": "feed",
-    "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-    "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-    "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
-    "source": "BBC Science",
-    "published": "2026-12-07T14:50:45+00:00"
-  },
-  {
     "id": "t59b1c78a",
     "origin": "feed",
     "title": "Ask AI the same question in another language and its energy use can soar",
@@ -1397,33 +1443,6 @@
     "published": "2026-12-07T10:00:00+00:00"
   },
   {
-    "id": "t704283a0",
-    "origin": "feed",
-    "title": "Stretching diamonds unlocks a hidden quantum power",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
-    "summary": "Tiny imperfections in diamonds could become the foundation for a new generation of ultra-sensitive quantum sensors. Researchers discovered that stretching or compressing diamond predictably alters the light emitted by these defects, effectively turning them into microscopic measuring instruments.",
-    "source": "ScienceDaily",
-    "published": "2026-12-07T09:43:30+00:00"
-  },
-  {
-    "id": "t2eb82b19",
-    "origin": "feed",
-    "title": "A natural antibiotic disarms a deadly fungus without killing it",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm",
-    "summary": "Researchers have discovered that a naturally occurring bacterial antibiotic called gladiolin can effectively switch off the aggressive behavior of a potentially deadly fungus. It tricks Candida albicans into rapidly exhausting its glucose supply, forcing it to return to a less harmful form. Gladiolin also boosts the power of an existing antifungal drug, potentially reducing the need for toxic dose",
-    "source": "ScienceDaily",
-    "published": "2026-12-07T09:35:53+00:00"
-  },
-  {
-    "id": "te6672626",
-    "origin": "feed",
-    "title": "Uranus and Neptune look like twins, but their origins may be worlds apart",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261201200725.htm",
-    "summary": "Uranus and Neptune may look like planetary twins, but their hidden chemistry suggests they have remarkably different origins. Using atmospheric observations and sophisticated computer models, an international team of researchers discovered that Neptune’s deep atmosphere appears significantly richer in oxygen than Uranus’s. This surprising chemical difference suggests the two ice giants may not hav",
-    "source": "ScienceDaily",
-    "published": "2026-12-07T09:28:44+00:00"
-  },
-  {
     "id": "t2923cbe1",
     "origin": "feed",
     "title": "Daftar 'kecurangan' Manchester City dipublikasikan, siapa saja yang disebut dan apa kesalahan mereka?",
@@ -1488,8 +1507,7 @@
     "url": "https://theconversation.com/ahli-zoologi-ungkap-alasan-ribuan-burung-layang-layang-singgah-di-langit-jogja-298454",
     "summary": "Migrasi burung layang-layang membantu pengendalian serangga hama di daerah yang mereka singgahi.",
     "source": "The Conversation Indonesia",
-    "published": "2026-12-07T02:26:04+00:00",
-    "text_file": "state/sources/te2ba4f67.txt"
+    "published": "2026-12-07T02:26:04+00:00"
   },
   {
     "id": "tebeb7de7",
@@ -1527,15 +1545,6 @@
     "summary": "Kasus pembunuhan Abby Choi adalah salah satu kasus yang sangat menghebohkan Hong Kong.",
     "source": "BBC Indonesia",
     "published": "2026-12-06T08:48:30+00:00"
-  },
-  {
-    "id": "t4575b19d",
-    "origin": "feed",
-    "title": "Ketika sebuah selfie berujung pada penemuan spesies teratai raksasa",
-    "url": "https://www.bbc.com/indonesia/articles/c6q8lywez9llo?at_medium=RSS&at_campaign=rss",
-    "summary": "Tak sengaja melihat sebuah foto di Instagram mengantarkan pada penemuan salah satu tumbuhan paling memikat yang pernah ada di alam.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-06T06:11:56+00:00"
   },
   {
     "id": "tedeb89a4",
@@ -1697,15 +1706,6 @@
     "published": "2026-12-03T14:00:00+00:00"
   },
   {
-    "id": "t639b5de2",
-    "origin": "feed",
-    "title": "57% tenaga kesehatan Indonesia pakai AI saat bekerja, tapi bagaimana jika jawabannya menyesatkan?",
-    "url": "https://theconversation.com/57-tenaga-kesehatan-indonesia-pakai-ai-saat-bekerja-tapi-bagaimana-jika-jawabannya-menyesatkan-293694",
-    "summary": "AI sudah masuk ke dunia kerja tenaga kesehatan Indonesia. Yang dibutuhkan saat ini adalah pedoman dan pelatihan penggunaan AI yang aman.",
-    "source": "The Conversation Indonesia",
-    "published": "2026-12-03T08:00:47+00:00"
-  },
-  {
     "id": "tb0a5244c",
     "origin": "feed",
     "title": "The best science, tech and nature books of 2026",
@@ -1761,6 +1761,16 @@
     "summary": "Dormant black holes are nearly impossible to spot. Europe’s Gaia observatory has just revealed 23 of the hidden beasts, adding to earlier finds.",
     "source": "Science News",
     "published": "2026-12-02T09:00:00+00:00"
+  },
+  {
+    "id": "tac1350c3",
+    "origin": "feed",
+    "title": "Pembangkit Listrik Panas Bumi Dieng, dari Risiko Krisis Air sampai Kesehatan Warga",
+    "url": "https://mongabay.co.id/2026/12/09/pembangkit-listrik-panas-bumi-dieng-dari-risiko-krisis-air-sampai-kesehatan-warga/",
+    "summary": "Setelah sekian tahun mata airnya tercemar, warga Desa Sikunang, Kecamatan Kejajar, Kabupaten Wonosobo, Jawa Tengah, baru bisa tenang kembali setahun terakhir karena kondisi air sudah membaik . Sebelumnya, air tercemar itu berwarna kuning, berbau karat, dan rasanya sedikit asam. Tak aman untuk menyiram tanaman pertanian, apalagi konsumsi. Meski begitu, warga tetap waswas, air kembali tercemar […] T",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/tac1350c3.txt"
   },
   {
     "id": "t8a7a572a",
@@ -1829,8 +1839,7 @@
     "url": "https://mongabay.co.id/2026/12/08/bukan-di-pohon-pinang-asal-kalimantan-ini-berbuah-di-dalam-tanah/",
     "summary": "Di tengah hutan Kalimantan Barat, sekelompok babi hutan terlihat menggali tanah di sekitar pohon palem. Di balik tanah yang tersingkap, muncul buah-buah kecil berwarna merah cerah. Siapa sangka, peristiwa sederhana ini mengantarkan ilmuwan pada penemuan tumbuhan dengan cara berkembang biak yang sangat langka. Tumbuhan tersebut adalah Pinanga subterranea, spesies pinang yang mampu menghasilkan bung",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/tc44599f4.txt"
+    "published": ""
   },
   {
     "id": "t1e597744",
@@ -1865,15 +1874,6 @@
     "title": "Kisah Zulvan Zaviery, Berawal dari Motret Burung Kini Penjaga Terdepan Hutan Enggano",
     "url": "https://mongabay.co.id/2026/12/07/kisah-zulvan-zaviery-berawal-dari-motret-burung-kini-penjaga-terdepan-hutan-enggano/",
     "summary": "Di tengah Hutan Adat Danau Pulau, Pulau Enggano, Bengkulu, Zulvan Zaviery mengarahkan kameranya ke tajuk pepohonan. Seekor uncal enggano (Macropygia cinnamomea) tampak bertengger di ranting, sementara burung kacamata enggano (Zosterops salvadorii) bergerak lincah di antara dedaunan. Bagi Zulvan, mengamati burung bukan sekadar hobi. Sejak 2008, dia mendedikasikan waktunya untuk mendokumentasikan se",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t551891cf",
-    "origin": "feed",
-    "title": "Barang Bekas Jadi Alat Musik, Kreativitas Tanpa Batas Anak Muda Malang",
-    "url": "https://mongabay.co.id/2026/12/07/barang-bekas-jadi-alat-musik-kreativitas-tanpa-batas-anak-muda-malang/",
-    "summary": "Kaleng biskuit, panci bekas, tempurung kelapa, hingga potongan kayu yang hampir menjadi bahan bakar ternyata bisa menghasilkan alunan musik. Di tangan sejumlah perajin di Malang, Jawa Timur, benda-benda tersebut diubah menjadi instrumen musik dengan bentuk dan karakter suara yang unik. Salah satunya adalah Budi Ayin, perajin asal Desa Kalisongo, Kecamatan Dau, Kabupaten Malang. Dia membuat […] The",
     "source": "Mongabay Indonesia",
     "published": ""
   }
