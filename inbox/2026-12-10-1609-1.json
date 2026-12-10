@@ -1,0 +1,162 @@
+{
+ "topic_id": "tc3caf126",
+ "source_url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-is-a-cosmic-mystery-and-its-days-may-be-numbered",
+ "risk": "low",
+ "post": {
+  "topic": "Hujan meteor Geminid: bintang jatuh dari butir pasir",
+  "image_query": "Geminid meteor shower",
+  "pillar": "Alam semesta dan fisika",
+  "hook_options": [
+   "Hujan meteor Geminid puncak malam ini, asalnya tak biasa",
+   "Bintang jatuh yang kamu lihat ternyata cuma sebesar butir pasir"
+  ],
+  "slides": [
+   {
+    "type": "hook",
+    "title": "Hujan meteor Geminid puncak malam ini, asalnya tak biasa",
+    "body": "Geminid adalah hujan meteor, yaitu banyak garis cahaya di langit malam, yang puncaknya 13–14 Desember.",
+    "image_query": "Geminid meteor shower",
+    "icon": "planet"
+   },
+   {
+    "type": "fact",
+    "title": "Bintang jatuh itu bukan bintang",
+    "body": "Garis cahaya itu berasal dari **puing kecil** di luar angkasa yang terbakar saat masuk ke udara Bumi.",
+    "takeaway": "Yang kamu lihat adalah puing yang terbakar.",
+    "icon": "flame",
+    "image_query": "meteor streak night sky"
+   },
+   {
+    "type": "fact",
+    "title": "Ukurannya cuma sebesar butir pasir",
+    "body": "Kebanyakan meteor hanya sebesar **butir pasir besar sampai kerikil kecil**. Kecil, tapi terlihat dari jauh.",
+    "takeaway": "Seukuran pasir sampai kerikil, tapi bersinar.",
+    "icon": "bulb",
+    "viz": {
+     "kind": "steps",
+     "items": [
+      "Butir pasir besar",
+      "Kerikil kecil"
+     ],
+     "caption": "Kisaran ukuran puing penyebab garis cahaya"
+    }
+   },
+   {
+    "type": "fact",
+    "title": "Kecepatannya sampai 72 km per detik",
+    "body": "Puing itu melesat antara 11 dan **72 km per detik**, lalu habis terbakar di ketinggian 60 sampai 120 km.",
+    "takeaway": "Secepat itu, lalu habis terbakar di langit.",
+    "icon": "bolt",
+    "viz": {
+     "kind": "stat",
+     "value": "72 km",
+     "label": "per detik",
+     "note": "kecepatan tertinggi"
+    }
+   },
+   {
+    "type": "fact",
+    "title": "Asalnya tak biasa: asteroid",
+    "body": "Kebanyakan hujan meteor berasal dari komet. Geminid berbeda: asalnya **asteroid**, yaitu bongkahan batu di luar angkasa.",
+    "takeaway": "Geminid berasal dari asteroid, bukan komet.",
+    "icon": "rocket"
+   },
+   {
+    "type": "fact",
+    "title": "Kaitannya denganmu",
+    "body": "Puncaknya malam 13–14 Desember. Cari tempat gelap, jauh dari lampu kota, dan tunggu sebentar. Tak perlu teleskop.",
+    "takeaway": "Cukup mata dan langit yang gelap.",
+    "icon": "globe"
+   },
+   {
+    "type": "cta",
+    "title": "Kirim ke temanmu, ajak lihat bareng",
+    "body": "Follow @alwaysfact_ untuk fakta sains yang sering terlewat, dan kirim post ini ke temanmu."
+   }
+  ],
+  "caption": "Bintang jatuh ternyata cuma puing sebesar butir pasir. Geminid, hujan meteor yang puncaknya 13–14 Desember, asalnya dari asteroid, bukan komet. Kirim ke temanmu yang suka lihat langit!\n\nSumber: Space.com (Joe Rao), 10 Desember 2026.",
+  "hashtags": [
+   "sains",
+   "faktasains",
+   "hujanmeteor",
+   "geminid",
+   "astronomi",
+   "luarangkasa",
+   "alwaysfact"
+  ],
+  "claims": [
+   {
+    "text": "Hujan meteor Geminid mencapai puncaknya pada malam 13–14 Desember.",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-is-a-cosmic-mystery-and-its-days-may-be-numbered"
+   },
+   {
+    "text": "Kebanyakan garis cahaya meteor berasal dari partikel sebesar butir pasir besar sampai kerikil kecil.",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-is-a-cosmic-mystery-and-its-days-may-be-numbered"
+   },
+   {
+    "text": "Partikel itu melesat 11 sampai 72 km per detik dan habis terbakar di ketinggian 60 sampai 120 km.",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-is-a-cosmic-mystery-and-its-days-may-be-numbered"
+   },
+   {
+    "text": "Berbeda dari kebanyakan hujan meteor, Geminid berasal dari asteroid, bukan komet.",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-is-a-cosmic-mystery-and-its-days-may-be-numbered"
+   },
+   {
+    "text": "Bumi melewati aliran puing yang sama pada waktu yang sama setiap tahun.",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-is-a-cosmic-mystery-and-its-days-may-be-numbered"
+   }
+  ],
+  "music_suggestions": [
+   "Misterius pelan, synth ambient",
+   "Santai, piano lembut",
+   "Penasaran, tempo sedang"
+  ]
+ },
+ "verdicts": [
+  {
+   "claim": 1,
+   "verdict": "supported",
+   "evidence_url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-is-a-cosmic-mystery-and-its-days-may-be-numbered",
+   "quote": "One of the best meteor showers of the year, the December Geminids, will reach its peak overnight on Dec. 13—14.",
+   "note": "kutipan dari teks tersimpan"
+  },
+  {
+   "claim": 2,
+   "verdict": "supported",
+   "evidence_url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-is-a-cosmic-mystery-and-its-days-may-be-numbered",
+   "quote": "The particles responsible for most of the streaks of light we see are quite small, ranging in size from large sand grains to small pebbles.",
+   "note": "kutipan dari teks tersimpan"
+  },
+  {
+   "claim": 3,
+   "verdict": "supported",
+   "evidence_url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-is-a-cosmic-mystery-and-its-days-may-be-numbered",
+   "quote": "Usually arriving at speeds that range between 7 and 45 miles (11 and 72 km) per second, they vaporize at altitudes of about 37 to 75 miles (60 to 120 km) in the upper atmosphere.",
+   "note": "kutipan dari teks tersimpan"
+  },
+  {
+   "claim": 4,
+   "verdict": "supported",
+   "evidence_url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-is-a-cosmic-mystery-and-its-days-may-be-numbered",
+   "quote": "Unlike most meteor showers, the Geminids originate from an asteroid rather than a comet.",
+   "note": "kutipan dari teks tersimpan"
+  },
+  {
+   "claim": 5,
+   "verdict": "supported",
+   "evidence_url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-is-a-cosmic-mystery-and-its-days-may-be-numbered",
+   "quote": "Earth's orbit carries us through the same meteor streams at the same times every year.",
+   "note": "kutipan dari teks tersimpan"
+  },
+  {
+   "claim": 0,
+   "verdict": "supported",
+   "note": "slides and caption say nothing stronger than the claims"
+  }
+ ]
+}
