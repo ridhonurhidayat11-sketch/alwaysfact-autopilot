@@ -1,0 +1,200 @@
+{
+  "topic": "Ulat kecil di anggur ternyata ikut membuat wine",
+  "image_query": "Drosophila suzukii",
+  "pillar": "Hewan dan alam",
+  "hook_options": [
+    "Ulat kecil di buah anggur ternyata ikut membuat wine",
+    "Anggur berulat bisa berisi sejuta kali lebih banyak ragi"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "title": "Ulat kecil di buah anggur ternyata ikut membuat wine",
+      "body": "Wine dibuat dari anggur yang difermentasi, dan peneliti di Prancis menemukan ulat lalat buah mungkin ikut berperan di dalamnya.",
+      "image_query": "Drosophila suzukii",
+      "takeaway": "Ulat lalat buah mungkin ikut berjasa di balik wine.",
+      "icon": "bulb"
+    },
+    {
+      "type": "fact",
+      "title": "Wine butuh ragi, jamur super kecil",
+      "body": "Ragi adalah jamur yang terlalu kecil untuk dilihat mata. Ia memakan gula di sari anggur dan menghasilkan alkohol.",
+      "takeaway": "Tanpa ragi, anggur tidak jadi wine.",
+      "icon": "bacteria"
+    },
+    {
+      "type": "fact",
+      "title": "Dari mana ragi itu datang?",
+      "body": "Tahun 1872 Louis Pasteur menunjukkan ragi datang dari luar anggur. Asal pastinya lama jadi misteri.",
+      "takeaway": "Selama puluhan tahun, asal ragi wine belum jelas.",
+      "icon": "magnifier"
+    },
+    {
+      "type": "fact",
+      "title": "Ulat membuat ragi meledak jumlahnya",
+      "body": "Di dalam anggur yang dihuni ulat lalat buah, jumlah ragi tertentu naik hingga sejuta kali lipat.",
+      "takeaway": "Ulat kecil, efek raksasa untuk ragi.",
+      "icon": "burst",
+      "viz": {
+        "kind": "stat",
+        "value": "1 juta x",
+        "label": "lebih banyak ragi",
+        "note": "maksimal, di anggur yang ada ulatnya"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Angkanya setelah 15 hari",
+      "body": "Anggur berulat berisi 1 miliar sel ragi per mililiter sari. Anggur tanpa ulat hanya 10.000.",
+      "takeaway": "Selisihnya 100.000 kali lipat.",
+      "icon": "flask",
+      "viz": {
+        "kind": "stat",
+        "value": "1 miliar",
+        "label": "sel ragi per mililiter sari",
+        "note": "anggur berulat, dibanding 10.000 tanpa ulat"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Satu anggur, ribuan liter",
+      "body": "Satu anggur berulat bisa menyediakan ragi untuk membuat 10.000 liter wine. Itu setara ratusan galon air minum.",
+      "takeaway": "Satu buah kecil cukup untuk ragi sebanyak itu.",
+      "icon": "droplet",
+      "viz": {
+        "kind": "stat",
+        "value": "10.000",
+        "label": "liter wine",
+        "note": "dari ragi satu anggur berulat"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Buat kamu: serangga kecil itu penting",
+      "body": "Peneliti belum tahu pasti kenapa ulat bisa begini. Dugaannya, ulat membuat zat gizi dan udara lebih mudah dijangkau ragi.",
+      "takeaway": "Serangga kecil sering punya peran tersembunyi.",
+      "icon": "leaf"
+    },
+    {
+      "type": "cta",
+      "title": "Ikuti @alwaysfact_",
+      "body": "Follow @alwaysfact_ untuk fakta sains yang sering terlewat. Kirim ke temanmu yang suka wine atau suka penasaran.",
+      "icon": "heart"
+    }
+  ],
+  "caption": "Ulat kecil di buah anggur ternyata mungkin ikut berjasa membuat wine.\n\nPeneliti di Prancis menemukan ulat lalat buah menaikkan jumlah ragi, jamur super kecil pembuat wine, hingga sejuta kali lipat. Satu anggur berulat bisa menyediakan ragi untuk 10.000 liter wine. Cara kerjanya belum pasti. Kirim ke temanmu ya!\n\nSumber: New Scientist, studi di Proceedings of the Royal Society B (2026).",
+  "hashtags": [
+    "sains",
+    "faktaunik",
+    "alwaysfact",
+    "serangga",
+    "alam",
+    "ragi",
+    "anggur",
+    "edukasi"
+  ],
+  "claims": [
+    {
+      "text": "Ulat lalat buah di dalam anggur menaikkan jumlah ragi wine tertentu hingga sejuta kali lipat.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2603572-fruit-fly-maggots-may-be-a-vital-part-of-winemaking/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+    },
+    {
+      "text": "Pada hari ke-15, anggur berulat berisi rata-rata 1 miliar sel ragi per mililiter sari, dibanding hanya 10.000 pada anggur lain.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2603572-fruit-fly-maggots-may-be-a-vital-part-of-winemaking/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+    },
+    {
+      "text": "Satu anggur berulat bisa menyediakan ragi yang cukup untuk memicu produksi 10.000 liter wine.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2603572-fruit-fly-maggots-may-be-a-vital-part-of-winemaking/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+    },
+    {
+      "text": "Ragi adalah jamur mikroskopis yang memakan gula di sari anggur dan menghasilkan alkohol.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2603572-fruit-fly-maggots-may-be-a-vital-part-of-winemaking/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+    },
+    {
+      "text": "Tahun 1872 Louis Pasteur menunjukkan bahwa ragi pembuat wine datang dari luar anggur.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2603572-fruit-fly-maggots-may-be-a-vital-part-of-winemaking/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+    },
+    {
+      "text": "Belum jelas bagaimana ulat berpengaruh; peneliti menduga terowongan di daging anggur memudahkan ragi mendapat zat gizi dan oksigen.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2603572-fruit-fly-maggots-may-be-a-vital-part-of-winemaking/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+    }
+  ],
+  "music_suggestions": [
+    "santai penasaran, tempo sedang",
+    "lembut misterius, tempo lambat",
+    "ceria ringan, tempo sedang"
+  ],
+  "id": "085",
+  "status": "queued",
+  "verification": [
+    {
+      "claim": 1,
+      "verdict": "supported",
+      "evidence_url": "https://www.newscientist.com/article/2603572-fruit-fly-maggots-may-be-a-vital-part-of-winemaking/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "quote": "Fruit fly larvae that grow inside grapes boost populations of certain wine yeasts by up to a million-fold",
+      "note": "kutipan langsung dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 2,
+      "verdict": "supported",
+      "evidence_url": "https://www.newscientist.com/article/2603572-fruit-fly-maggots-may-be-a-vital-part-of-winemaking/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "quote": "By day 15, the maggot-infested grapes contained an average of 1 billion yeast cells per millilitre of juice, compared with a mere 10,000 in the other grapes.",
+      "note": "kutipan langsung dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 3,
+      "verdict": "supported",
+      "evidence_url": "https://www.newscientist.com/article/2603572-fruit-fly-maggots-may-be-a-vital-part-of-winemaking/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "quote": "A single infested grape could provide enough yeast to spur the production of 10,000 litres of wine",
+      "note": "kutipan langsung dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 4,
+      "verdict": "supported",
+      "evidence_url": "https://www.newscientist.com/article/2603572-fruit-fly-maggots-may-be-a-vital-part-of-winemaking/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "quote": "These microscopic fungi feed on the sugars in grape juice, causing them to produce alcohol",
+      "note": "kutipan langsung dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 5,
+      "verdict": "supported",
+      "evidence_url": "https://www.newscientist.com/article/2603572-fruit-fly-maggots-may-be-a-vital-part-of-winemaking/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "quote": "In 1872, Louis Pasteur showed that the yeasts responsible for wine fermentation come from outside the grapes",
+      "note": "kutipan langsung dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 6,
+      "verdict": "supported",
+      "evidence_url": "https://www.newscientist.com/article/2603572-fruit-fly-maggots-may-be-a-vital-part-of-winemaking/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "quote": "Although it is unclear how the maggots have this effect, the researchers suggest that their tunneling through grape flesh makes nutrients and oxygen more accessible to yeasts.",
+      "note": "kutipan langsung dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 0,
+      "verdict": "supported",
+      "note": "slides and caption say nothing stronger than the claims"
+    }
+  ],
+  "origin": "routine",
+  "source_url": "https://www.newscientist.com/article/2603572-fruit-fly-maggots-may-be-a-vital-part-of-winemaking/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+  "topic_id": "ta1c348ea",
+  "image_credits": [
+    "Katja Schulz / CC BY 4.0 (Wikimedia Commons)",
+    "Katja Schulz / CC BY 4.0 (Wikimedia Commons)",
+    "Martin Hauser / CC BY 3.0 de (Wikimedia Commons)",
+    "Sascha Nun / CC BY 4.0 (Wikimedia Commons)",
+    "Martin Hauser / CC BY 3.0 de (Wikimedia Commons)"
+  ]
+}
