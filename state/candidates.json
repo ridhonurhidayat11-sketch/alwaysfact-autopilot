@@ -1,92 +1,208 @@
 [
   {
-    "id": "tb93e6097",
+    "id": "t2dd1192e",
     "origin": "feed",
-    "title": "tRNA deficiency causes thermo-sensitive genic male sterility in rice",
-    "url": "https://phys.org/news/2026-12-trna-deficiency-thermo-sensitive-genic.html",
-    "summary": "Transfer RNA (tRNA) is a core adapter molecule that links a specific codon in mRNA with its corresponding amino acid during protein synthesis. Conventionally, tRNA was regarded merely as a passive component of the translational machinery.",
+    "title": "Rogue moons: The next frontier of habitability?",
+    "url": "https://phys.org/news/2026-12-rogue-moons-frontier-habitability.html",
+    "summary": "Rogue or free-floating planets (FFPs) are planets that roam interstellar space and are not attached to any solar system. Astronomers think many of them are ejected early in a solar system's life, when planets are still forming and shifting around. Researchers have pondered how they might be habitable and have explored different hypotheses for how that might be possible.",
     "source": "Phys.org",
-    "published": "2026-12-09T21:40:12+00:00",
+    "published": "2026-12-10T00:20:04+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "t33ad992e",
+    "id": "t1326ce8a",
     "origin": "feed",
-    "title": "Human-AI teams strike the best balance of creativity and variety in story experiment",
-    "url": "https://phys.org/news/2026-12-human-ai-teams-creativity-variety.html",
-    "summary": "Given a creative writing prompt, people and artificial intelligence agents together may achieve a better balance of creativity and diversity than either on its own, new Cornell-led research finds. Published Dec. 8 in the Proceedings of the National Academy of Sciences, the international team's study is among the first to investigate in a controlled setting how individual interaction with AI influe",
+    "title": "How ancient 'jumping genes' gave proteins new abilities",
+    "url": "https://phys.org/news/2026-12-ancient-genes-gave-proteins-abilities.html",
+    "summary": "Nearly half of our genome consists of DNA from \"jumping genes\": genetic sequences that have, or once had, the ability to move or copy themselves into new locations in the genome. These are known as \"transposable elements,\" and for decades they were dismissed as genomic parasites, notorious for disrupting other genes.",
     "source": "Phys.org",
-    "published": "2026-12-09T21:40:10+00:00",
+    "published": "2026-12-10T00:20:01+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "t3e24ec02",
+    "id": "t14c92d86",
     "origin": "feed",
-    "title": "Radio telescopes catch plasma clumps colliding in a black hole jet",
-    "url": "https://phys.org/news/2026-12-radio-telescopes-plasma-clumps-colliding.html",
-    "summary": "An international research team from Japan, South Korea, China, Russia, and Italy has observed a faster clump of plasma catching up with a slower one in the jet of the active galaxy 3C 111, accompanied by an increase in radio brightness. Collisions of this kind have long been predicted theoretically, but observing them near black holes has been difficult because of limits on image resolution and ob",
+    "title": "What 800 years of coastal change can tell us about Britain's future",
+    "url": "https://phys.org/news/2026-12-years-coastal-britain-future.html",
+    "summary": "A University of East Anglia (UEA) study tracing eight centuries of coastal transformation reveals how communities adapted to erosion, flooding and a shifting landscape. The research offers a rare long-term perspective on how environmental pressures reshape coastlines, livelihoods and settlements over generations.",
     "source": "Phys.org",
-    "published": "2026-12-09T21:40:01+00:00",
+    "published": "2026-12-10T00:10:06+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "tac7a52ea",
+    "id": "t0c8a356e",
     "origin": "feed",
-    "title": "NIR single-photon sources created at preselected locations mark a new step toward quantum communication",
-    "url": "https://phys.org/news/2026-12-nir-photon-sources-preselected-quantum.html",
-    "summary": "Quantum communication technologies require light sources capable of emitting single particles of light, known as photons, exactly where they are needed. Conventional light sources, such as incandescent bulbs, LEDs and lasers, emit vast numbers of photons simultaneously, making it essential to develop technologies that can control light with far greater precision.",
+    "title": "King penguin genome offers insights into wildlife adaptation to climate change",
+    "url": "https://phys.org/news/2026-12-king-penguin-genome-insights-wildlife.html",
+    "summary": "Scientists have created the most complete king penguin genome to date, opening new opportunities to study how wildlife adapts to climate change and other environmental pressures.",
     "source": "Phys.org",
-    "published": "2026-12-09T21:30:02+00:00",
+    "published": "2026-12-10T00:10:01+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t6506ff4d",
+    "origin": "feed",
+    "title": "Fierce Spinosaurus dinosaurs bit each other's faces, rare jawbone riddled with bite marks reveals",
+    "url": "https://www.livescience.com/animals/dinosaurs/fierce-spinosaurus-dinosaurs-bit-each-others-faces-rare-jawbone-riddled-with-bite-marks-reveals",
+    "summary": "A fossilized jawbone riddled with healed bite marks provides the first direct evidence that Spinosaurus fought members of its own species.",
+    "source": "Live Science",
+    "published": "2026-12-10T00:05:00+00:00",
+    "text_file": "state/sources/t6506ff4d.txt"
+  },
+  {
+    "id": "t39ca52a0",
+    "origin": "feed",
+    "title": "Sleep hacks have kept people awake for centuries, global study suggests",
+    "url": "https://phys.org/news/2026-12-hacks-people-centuries-global.html",
+    "summary": "From \"good rulers don't sleep\" myths to deadly drugs, humans have been meddling with sleep for centuries. Today's viral sleep hacks are part of a long, troubled history explored by a major new global cultural history of sleep and dreaming.",
+    "source": "Phys.org",
+    "published": "2026-12-10T00:00:05+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t5b4a3857",
+    "origin": "feed",
+    "title": "The importance of fly larvae in winemaking",
+    "url": "https://phys.org/news/2026-12-importance-fly-larvae-winemaking.html",
+    "summary": "An interdisciplinary team of INRAE researchers has demonstrated for the first time that fly larvae found inside grapes drive the proliferation of wine yeasts. Published in the Proceedings of the Royal Society B: Biological Sciences, the findings shed new light on the origins of the grape microbiota, which helps shape the distinctive characteristics of wines.",
+    "source": "Phys.org",
+    "published": "2026-12-09T23:50:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "ta92255e4",
+    "origin": "feed",
+    "title": "Federal cuts severely disrupted Great Lakes research and monitoring",
+    "url": "https://phys.org/news/2026-12-federal-severely-disrupted-great-lakes.html",
+    "summary": "The health of the Great Lakes and of communities across the region has been put at risk due to federal staffing cuts and administrative restrictions enacted in 2025. That's according to a new report from the University of Michigan Water Center and the International Association for Great Lakes Research, or IAGLR. The report is the first comprehensive analysis of how U.S. federal staffing cuts and r",
+    "source": "Phys.org",
+    "published": "2026-12-09T23:40:04+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "td13712d0",
+    "origin": "feed",
+    "title": "Stacked nanosheets produce laser-like emission at ultralow power",
+    "url": "https://phys.org/news/2026-12-stacked-nanosheets-laser-emission-ultralow.html",
+    "summary": "An advanced material developed by UCLA researchers produced continuous, laser-like emission at room temperature. The basis for the material, a semiconductor called molybdenum disulfide, interacts strongly with light when formed into an atomically thin sheet. The researchers showed that this property can be retained in a film made of many such sheets.",
+    "source": "Phys.org",
+    "published": "2026-12-09T23:40:01+00:00"
+  },
+  {
+    "id": "t3ffabb07",
+    "origin": "feed",
+    "title": "New transfer method brings graphene electronics closer to large-scale manufacturing",
+    "url": "https://phys.org/news/2026-12-method-graphene-electronics-closer-large.html",
+    "summary": "Graphene has long been regarded as a promising material for the electronics and quantum technologies of the future. However, one major obstacle has been the production of larger areas of graphene that meet the required quality standards and can be transferred to electronic components. Now, researchers at Chalmers University of Technology and the University of Gothenburg in Sweden have developed a ",
+    "source": "Phys.org",
+    "published": "2026-12-09T23:30:01+00:00"
+  },
+  {
+    "id": "t727b84ed",
+    "origin": "feed",
+    "title": "When AI isn't sure: Mapping the uncertainty of electron microscopy AI in 3D",
+    "url": "https://phys.org/news/2026-12-ai-isnt-uncertainty-electron-microscopy.html",
+    "summary": "The Korea Research Institute of Standards and Science (KRISS) announced that it has developed a technology that uses a three-dimensional (3D) map to show not only the results of artificial intelligence (AI) analysis of cell images taken with an electron microscope but also the regions the AI itself flags as uncertain. By pinpointing the areas that researchers need to double-check, the technology i",
+    "source": "Phys.org",
+    "published": "2026-12-09T23:20:06+00:00"
+  },
+  {
+    "id": "t3ec8eac7",
+    "origin": "feed",
+    "title": "Antarctica's highest mountains traced to Texas",
+    "url": "https://phys.org/news/2026-12-antarctica-highest-mountains-texas.html",
+    "summary": "Long before they were covered in ice, Antarctica's highest mountains were connected to Texas. A team of geologists from The University of Texas at Austin has uncovered evidence that the Ellsworth Mountains of West Antarctica, the highest on the continent, and parts of West and Central Texas have a common origin dating back hundreds of millions of years.",
+    "source": "Phys.org",
+    "published": "2026-12-09T23:20:04+00:00"
+  },
+  {
+    "id": "t1deff045",
+    "origin": "feed",
+    "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
+    "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
+    "summary": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school focused on place-based learning, contributing to this study – which was part […]",
+    "source": "NASA",
+    "published": "2026-12-09T23:16:19+00:00",
+    "text_file": "state/sources/t1deff045.txt"
+  },
+  {
+    "id": "t236010fc",
+    "origin": "feed",
+    "title": "Burkina Faso withdraws from extractive industries transparency group",
+    "url": "https://news.mongabay.com/short-article/2026/12/burkina-faso-withdraws-from-extractive-industries-transparency-group/",
+    "summary": "Burkina Faso, a Western African country, has withdrawn from the Extractive Industries Transparency Initiative (EITI), an international organization that promotes revenue transparency in the management of natural resources. “This decision is part of the ongoing institutional reorganization, aimed at strengthening national control over mining sector revenues and ensuring transparency adapted to the ",
+    "source": "Mongabay",
+    "published": "2026-12-09T23:07:19+00:00",
+    "text_file": "state/sources/t236010fc.txt"
+  },
+  {
+    "id": "t4598cf75",
+    "origin": "feed",
+    "title": "Chandra confirms record-breaking black hole pair",
+    "url": "https://phys.org/news/2026-12-chandra-black-hole-pair.html",
+    "summary": "Astronomers found direct evidence for the closest confirmed pair of supermassive black holes in the young universe using NASA's Chandra X-ray Observatory, according to newly published research. These cosmic giants appear to be only 570 light-years apart, the smallest separation of any confirmed black hole pair at that distance, which corresponds to a time when the universe was about 2 billion year",
+    "source": "Phys.org",
+    "published": "2026-12-09T23:00:11+00:00"
+  },
+  {
+    "id": "t37c53b3c",
+    "origin": "feed",
+    "title": "'Somehow, Dark Helmet has returned!' as 'Spaceballs: The New One' drops 1st tantalizing trailer and poster (video)",
+    "url": "https://www.space.com/entertainment/space-movies-shows/somehow-dark-helmet-has-returned-as-spaceballs-the-new-one-drops-1st-tantalizing-trailer-and-poster-video",
+    "summary": "\"It does feel like we could really win an award with this one\"",
+    "source": "Space.com",
+    "published": "2026-12-09T22:37:30+00:00",
+    "text_file": "state/sources/t37c53b3c.txt"
+  },
+  {
+    "id": "t92b5534e",
+    "origin": "feed",
+    "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+    "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+    "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) award […]",
+    "source": "NASA",
+    "published": "2026-12-09T21:58:09+00:00",
+    "text_file": "state/sources/t92b5534e.txt"
+  },
+  {
+    "id": "ta2b59908",
+    "origin": "feed",
+    "title": "China's secret space plane spotted by US satellite — revealing first view of its interior",
+    "url": "https://www.livescience.com/space/space-exploration/chinas-secret-space-plane-was-just-spotted-by-a-us-satellite-revealing-the-first-interior-view",
+    "summary": "The inside of China's secretive space plane was imaged by a Vantor satellite, showing the payload doors wide open.",
+    "source": "Live Science",
+    "published": "2026-12-09T21:48:32+00:00",
+    "text_file": "state/sources/ta2b59908.txt"
+  },
+  {
+    "id": "t6692c479",
+    "origin": "feed",
+    "title": "Making mRNA vaccines look 'young' can trick older immune systems into working better",
+    "url": "https://www.livescience.com/health/medicine-drugs/making-mrna-vaccines-look-young-can-trick-older-immune-systems-into-working-better",
+    "summary": "A new proof-of-concept study explores a potential way to make mRNA vaccines work better for older adults.",
+    "source": "Live Science",
+    "published": "2026-12-09T21:45:00+00:00",
+    "text_file": "state/sources/t6692c479.txt"
+  },
+  {
+    "id": "te6ea1d67",
+    "origin": "feed",
+    "title": "Scientists Measuring Earth’s Radiation Budget Face a Data Discontinuity",
+    "url": "https://eos.org/research-and-developments/scientists-measuring-earths-radiation-budget-face-a-data-discontinuity",
+    "summary": "Data discontinuity challenges scientists’ ability to discern long-term trends in ERB. Methods to fill potential data gaps have uncertainty on the order of decade-scale trends.",
+    "source": "Eos (AGU)",
+    "published": "2026-12-09T21:44:25+00:00",
+    "text_file": "state/sources/te6ea1d67.txt"
   },
   {
     "id": "t1c4e3b28",
     "origin": "feed",
-    "title": "How elliptic curve cryptography works and why AI could break it",
+    "title": "This is the math problem that has the NSA and AI start-ups worried",
     "url": "https://www.scientificamerican.com/article/how-elliptic-curve-cryptography-works-and-why-ai-could-break-it/",
     "summary": "The NSA is urging developers to adopt quantum-resistant encryption. But the more immediate threat is AI",
     "source": "Scientific American",
     "published": "2026-12-09T21:30:00+00:00",
     "text_file": "state/sources/t1c4e3b28.txt"
-  },
-  {
-    "id": "tec0e30e3",
-    "origin": "feed",
-    "title": "DNA rewrites the history of dogs: The roots of modern breeds trace back to the Middle Ages",
-    "url": "https://phys.org/news/2026-12-dna-rewrites-history-dogs-roots.html",
-    "summary": "For decades, scientists have sought to reconstruct the history of modern dogs. While both the origins of European dogs and the recent development of modern breeds were relatively well understood, one key question remained unanswered: When did European dogs begin to diverge into the different breeds we know today?",
-    "source": "Phys.org",
-    "published": "2026-12-09T21:20:06+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t9dcfaef6",
-    "origin": "feed",
-    "title": "Heat plus high humidity may have negative health impacts on bumble bees",
-    "url": "https://phys.org/news/2026-12-high-humidity-negative-health-impacts.html",
-    "summary": "Humans might not be the only ones complaining \"it's not the heat, it's the humidity\"—hot and muggy conditions may also have negative effects on bumble bees, according to a study led by researchers at Penn State. The paper, published in the Proceedings of the Royal Society B: Biological Sciences, found that heat waves increased food consumption, weight gains and offspring production in bumble bee c",
-    "source": "Phys.org",
-    "published": "2026-12-09T21:20:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "te2da3a88",
-    "origin": "feed",
-    "title": "Online review research shifts from broad questions of trust to what makes reviews credible",
-    "url": "https://phys.org/news/2026-12-online-shifts-broad-credible.html",
-    "summary": "Research into online consumer reviews has become increasingly specialized, moving from broad questions of trust toward more detailed investigations of credibility, social influence and purchasing behavior, according to research published in the International Journal of Electronic Marketing and Retailing.",
-    "source": "Phys.org",
-    "published": "2026-12-09T21:10:06+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t95760b1a",
-    "origin": "feed",
-    "title": "How a soil microbe defends itself in a toxin-filled environment",
-    "url": "https://phys.org/news/2026-12-soil-microbe-defends-toxin-environment.html",
-    "summary": "The same evolutionary processes occurring in our gut microbiome are also raging at the plant root, where soil microbes try to adapt to and survive an onslaught of molecules being produced by other bacteria and plants.",
-    "source": "Phys.org",
-    "published": "2026-12-09T21:10:01+00:00"
   },
   {
     "id": "t5d3fc078",
@@ -99,40 +215,14 @@
     "text_file": "state/sources/t5d3fc078.txt"
   },
   {
-    "id": "t37380f1f",
+    "id": "t6e3051d6",
     "origin": "feed",
-    "title": "No shopping around: We humans are more like foragers",
-    "url": "https://phys.org/news/2026-12-humans-foragers.html",
-    "summary": "Every week, Becket Ebitz buys bananas. He doesn't stop to ask whether he should buy oranges instead. He just buys the bananas. And that pattern typifies human decision-making, said Ebitz, a professor in Université de Montréal's Department of Neuroscience.",
-    "source": "Phys.org",
-    "published": "2026-12-09T21:00:06+00:00"
-  },
-  {
-    "id": "tf4b2d422",
-    "origin": "feed",
-    "title": "Doubling the genome can help animals survive extreme environmental stress",
-    "url": "https://phys.org/news/2026-12-genome-animals-survive-extreme-environmental.html",
-    "summary": "Doubling an animal's entire genome generally comes at a huge cost, but new research has found that, under certain conditions, it may also offer a remarkable survival advantage. The study, published in Nature Communications by researchers from Trinity's School of Genetics and Microbiology, found that microscopic worms with four sets of chromosomes were dramatically more likely to survive severe col",
-    "source": "Phys.org",
-    "published": "2026-12-09T20:50:04+00:00"
-  },
-  {
-    "id": "td9f0106e",
-    "origin": "feed",
-    "title": "Loneliness and bullying among challenges facing children with additional needs in elementary schools",
-    "url": "https://phys.org/news/2026-12-loneliness-bullying-children-additional-elementary.html",
-    "summary": "Children with additional needs are more likely to experience loneliness and bullying at school, according to the latest Children's School Lives report.",
-    "source": "Phys.org",
-    "published": "2026-12-09T20:50:01+00:00"
-  },
-  {
-    "id": "t7f2c6860",
-    "origin": "feed",
-    "title": "Photosynthetic protein factories share striking family likeness",
-    "url": "https://phys.org/news/2026-12-photosynthetic-protein-factories-family.html",
-    "summary": "Researchers have made new discoveries about the molecular machinery powering photosynthesis, highlighting a surprisingly deep similarity between plants and bacteria.",
-    "source": "Phys.org",
-    "published": "2026-12-09T20:40:07+00:00"
+    "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+    "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
+    "summary": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
+    "source": "NASA",
+    "published": "2026-12-09T20:41:16+00:00",
+    "text_file": "state/sources/t6e3051d6.txt"
   },
   {
     "id": "t2e5128ff",
@@ -261,8 +351,7 @@
     "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
     "summary": "NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday. The agency’s fourth economic impact report also shows that, with an investment of less than one-half of 1% of the federal budget, […]",
     "source": "NASA",
-    "published": "2026-12-09T18:14:54+00:00",
-    "text_file": "state/sources/t27ea6dd9.txt"
+    "published": "2026-12-09T18:14:54+00:00"
   },
   {
     "id": "t82af0a5a",
@@ -378,8 +467,7 @@
     "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
     "summary": "NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec. 3, using our home planet’s gravity for a boost on its way to the Jupiter system. The spacecraft will conduct dozens of flybys of Jupiter’s moon Europa after entering orbit around the giant planet in April 2030, using its suite of […]",
     "source": "NASA",
-    "published": "2026-12-09T17:33:54+00:00",
-    "text_file": "state/sources/t233b6ec0.txt"
+    "published": "2026-12-09T17:33:54+00:00"
   },
   {
     "id": "t60ea5fc2",
@@ -398,26 +486,7 @@
     "url": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
     "summary": "Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system. This sequence of observations of the spacecraft was taken about 36 hours after its gravity assist by the Wafer-Scale camera for […]",
     "source": "NASA",
-    "published": "2026-12-09T17:30:08+00:00",
-    "text_file": "state/sources/t521a2769.txt"
-  },
-  {
-    "id": "t2c61191f",
-    "origin": "feed",
-    "title": "NASA’s Europa Clipper Captures Crescent Earth",
-    "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth/",
-    "summary": "Description NASA’s Europa Clipper captured an image of crescent Earth during its flyby of our home planet on Dec. 3, 2026, using one of its two stellar reference units, also called a star tracker. The spacecraft used Earth’s gravity to alter its trajectory and increase velocity on the way to the Jupiter system, where it […]",
-    "source": "NASA",
-    "published": "2026-12-09T17:29:13+00:00"
-  },
-  {
-    "id": "tfbd96c7f",
-    "origin": "feed",
-    "title": "NASA’s Europa Clipper Captures Earth in Infrared During Flyby",
-    "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby/",
-    "summary": "Description NASA’s Europa Clipper captured this infrared image of Earth with its Europa Thermal Imaging System (E-THEMIS) on Dec. 3, 2026, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on the way to the Jupiter system. This picture is composed of dozens of individual frames recorded by E-THEMIS […]",
-    "source": "NASA",
-    "published": "2026-12-09T17:28:00+00:00"
+    "published": "2026-12-09T17:30:08+00:00"
   },
   {
     "id": "tc9a24cb8",
@@ -530,15 +599,6 @@
     "text_file": "state/sources/tff917304.txt"
   },
   {
-    "id": "t3a82ddd7",
-    "origin": "feed",
-    "title": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
-    "url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/",
-    "summary": "NASA’s EXCITE scientific balloon mission has completed preparations for a multiday flight from Antarctica.",
-    "source": "NASA",
-    "published": "2026-12-09T15:37:07+00:00"
-  },
-  {
     "id": "t0b0c2ab5",
     "origin": "feed",
     "title": "Using apps to detect skin cancer? Proceed with caution",
@@ -555,8 +615,7 @@
     "url": "https://www.space.com/astronomy/exoplanets/the-james-webb-space-telescope-may-have-just-discovered-the-1st-known-moons-outside-of-our-solar-system",
     "summary": "Using the James Webb Space Telescope, astronomers may have discovered three newborn exomoons around a Jupiter-sized world in the Orion Nebula.",
     "source": "Space.com",
-    "published": "2026-12-09T15:18:55+00:00",
-    "text_file": "state/sources/ta0ec6932.txt"
+    "published": "2026-12-09T15:18:55+00:00"
   },
   {
     "id": "t8bde886f",
@@ -584,8 +643,7 @@
     "url": "https://news.mongabay.com/short-article/2026/12/women-ranger-units-in-zimbabwe-south-africa-partner-to-share-experiences/",
     "summary": "Two women-led antipoaching initiatives in Southern Africa — Zimbabwe’s Akashinga and South Africa’s Black Mambas — have partnered to make wildlife patrolling more effective. In a statement issued Dec. 4, the groups announced a collaboration that will see their rangers train together, exchange visits, and share experiences in wildlife protection. According to the joint public […]",
     "source": "Mongabay",
-    "published": "2026-12-09T14:42:58+00:00",
-    "text_file": "state/sources/t427f797b.txt"
+    "published": "2026-12-09T14:42:58+00:00"
   },
   {
     "id": "t1ce21cf5",
@@ -620,7 +678,7 @@
   {
     "id": "t5c805be8",
     "origin": "feed",
-    "title": "In Brazil, restoration projects helps communities lead on conservation",
+    "title": "In Brazil, restoration projects help communities lead on conservation",
     "url": "https://news.mongabay.com/2026/12/in-brazil-restoration-projects-helps-communities-lead-on-conservation/",
     "summary": "Only the eldest in Tutóia remember the lushness of the mangroves and the wildlife beeming within, before the forests were largely cleared to make way for salt production in the early 20th century. Maria Elena Vieira lives in the municipality on the coastline of the state of Maranhão in Brazil and has only heard stories […]",
     "source": "Mongabay",
@@ -722,15 +780,6 @@
     "text_file": "state/sources/t88fe0d55.txt"
   },
   {
-    "id": "td1069422",
-    "origin": "feed",
-    "title": "Two sea cucumber species may live a lot longer than fisheries models assumed: Study",
-    "url": "https://news.mongabay.com/2026/12/two-sea-cucumber-species-may-live-a-lot-longer-than-fisheries-models-assumed-study/",
-    "summary": "Two commercially harvested species of sea cucumber may live decades longer than previously known, according to a pair of recent studies conducted in the Great Barrier Reef. The findings of the two studies, on the leopardfish (Bohadschia argus) and black teatfish (Holothuria whitmaei), respectively, could affect how sea cucumber fisheries are managed, since lifespan is […]",
-    "source": "Mongabay",
-    "published": "2026-12-09T11:35:56+00:00"
-  },
-  {
     "id": "t4902443d",
     "origin": "feed",
     "title": "El Niño is causing Earth’s CO2 levels to rise twice as fast",
@@ -777,8 +826,7 @@
     "url": "https://www.livescience.com/health/a-woman-swallowed-a-pair-of-scissors-that-lodged-in-her-intestines-for-5-years-diagnostic-dilemma",
     "summary": "In an unusual medical case, a woman swallowed scissors, and the object remained in her gastrointestinal tract for years without causing serious issues.",
     "source": "Live Science",
-    "published": "2026-12-09T11:00:00+00:00",
-    "text_file": "state/sources/t65ebc8cc.txt"
+    "published": "2026-12-09T11:00:00+00:00"
   },
   {
     "id": "t786c86f8",
@@ -1072,8 +1120,7 @@
     "url": "https://www.livescience.com/animals/fish/watch-a-deep-sea-black-devil-anglerfish-slurp-up-its-prey-in-first-of-its-kind-footage",
     "summary": "Scientists have recorded the first-ever footage of a deep-sea anglerfish feeding, revealing how the elusive predator uses its enormous jaws and powerful suction mechanism to swallow its meals.",
     "source": "Live Science",
-    "published": "2026-12-08T22:11:20+00:00",
-    "text_file": "state/sources/t5fcd6e52.txt"
+    "published": "2026-12-08T22:11:20+00:00"
   },
   {
     "id": "t99d016de",
@@ -1083,15 +1130,6 @@
     "summary": "On Dec. 8, 1990, NASA's Galileo spacecraft flew by Earth on its way to Jupiter. Here's why the gravity boost flyby mattered for the spacecraft.",
     "source": "Space.com",
     "published": "2026-12-08T22:06:32+00:00"
-  },
-  {
-    "id": "t880b35c0",
-    "origin": "feed",
-    "title": "American satellites capture interior of China's mysterious Shenlong space plane (photos)",
-    "url": "https://www.space.com/space-exploration/launches-spacecraft/american-satellites-capture-interior-of-chinas-mysterious-shenlong-space-plane-photos",
-    "summary": "Two private American Earth-observing satellites have captured imagery of the interior of China's robotic Shenlong space plane, whose activities are shrouded in secrecy.",
-    "source": "Space.com",
-    "published": "2026-12-08T21:37:02+00:00"
   },
   {
     "id": "t35055d94",
@@ -1109,8 +1147,7 @@
     "url": "https://www.livescience.com/space/jupiter/nasas-europa-clipper-spacecraft-makes-final-flyby-of-earth-locking-in-2030-arrival-at-jupiter",
     "summary": "The Europa Clipper spacecraft just got a final gravity assist from our planet before speeding off toward Jupiter in search of extraterrestrial life.",
     "source": "Live Science",
-    "published": "2026-12-08T19:15:59+00:00",
-    "text_file": "state/sources/tde1a4986.txt"
+    "published": "2026-12-08T19:15:59+00:00"
   },
   {
     "id": "tf5bc8557",
@@ -1252,8 +1289,7 @@
     "url": "https://eos.org/articles/new-model-pinpoints-harmful-levels-of-arsenic-in-drinking-water",
     "summary": "Researchers fed local geological data into a new model, producing high-resolution maps that predict arsenic contamination.",
     "source": "Eos (AGU)",
-    "published": "2026-12-08T14:08:37+00:00",
-    "text_file": "state/sources/tc86efaac.txt"
+    "published": "2026-12-08T14:08:37+00:00"
   },
   {
     "id": "t1863087f",
@@ -1339,15 +1375,6 @@
     "published": "2026-12-08T11:07:32+00:00"
   },
   {
-    "id": "ta7a3b958",
-    "origin": "feed",
-    "title": "China's secretive Tianwen-2 probe snags first samples from Earth's mysterious 'quasi-moon'",
-    "url": "https://www.livescience.com/space/space-exploration/chinas-secretive-tianwen-2-probe-snags-first-samples-from-earths-mysterious-quasi-moon",
-    "summary": "China's Tianwen-2 spacecraft has successfully collected material from the tiny asteroid Kamo'oalewa, which may be a long-lost chunk of Earth's moon. The samples could finally solve the mystery of the space rock's origins.",
-    "source": "Live Science",
-    "published": "2026-12-08T11:00:00+00:00"
-  },
-  {
     "id": "t71991db8",
     "origin": "feed",
     "title": "World experts wargamed climate breakdown. Are we prepared? – podcast",
@@ -1376,15 +1403,6 @@
     "source": "The Conversation Indonesia",
     "published": "2026-12-08T09:37:13+00:00",
     "text_file": "state/sources/te80a92d4.txt"
-  },
-  {
-    "id": "t260224f3",
-    "origin": "feed",
-    "title": "Near-identical twin spirals spin side by side in Canadian fjord",
-    "url": "https://www.livescience.com/planet-earth/near-identical-twin-spirals-spin-side-by-side-in-canadian-fjord-earth-from-space",
-    "summary": "A 2022 satellite photo shows a pair of adjacent spirals in Cañon Fiord, on Canada's Ellesmere Island. The whirls are a perfect match in size and shape but contain very different swirling materials.",
-    "source": "Live Science",
-    "published": "2026-12-08T08:00:00+00:00"
   },
   {
     "id": "t290d47dd",
@@ -1463,15 +1481,6 @@
     "published": "2026-12-07T21:32:50+00:00"
   },
   {
-    "id": "t6a1e031b",
-    "origin": "feed",
-    "title": "Gold-covered wreaths discovered in lavish 2,200-year-old burial mound the length of a football field in Romania",
-    "url": "https://www.livescience.com/archaeology/gold-covered-wreaths-discovered-in-lavish-2-200-year-old-burial-mound-the-length-of-a-football-field-in-romania",
-    "summary": "Archaeologists have unearthed six gold-covered wreaths crafted to look like myrtle and ivy, likely given to the deceased as grave goods more than two millennia ago.",
-    "source": "Live Science",
-    "published": "2026-12-07T21:29:34+00:00"
-  },
-  {
     "id": "tec629413",
     "origin": "feed",
     "title": "Nasa releases stunning first images from Nancy Grace Roman telescope",
@@ -1517,15 +1526,6 @@
     "summary": "Under the right conditions, the interiors of rocky exoplanets might be fully mixed together instead of separated into layers.",
     "source": "Eos (AGU)",
     "published": "2026-12-07T13:59:23+00:00"
-  },
-  {
-    "id": "t6ad593ee",
-    "origin": "feed",
-    "title": "Monitoring Methods May Be Missing Port Pollution",
-    "url": "https://eos.org/articles/monitoring-methods-may-be-missing-port-pollution",
-    "summary": "A new technique uses satellite instruments to detect methane levels surrounding the Los Angeles and Long Beach ports.",
-    "source": "Eos (AGU)",
-    "published": "2026-12-07T13:55:07+00:00"
   },
   {
     "id": "t79c8925b",
