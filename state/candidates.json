@@ -1,43 +1,188 @@
 [
   {
-    "id": "t2dd1192e",
+    "id": "tb1b4caa6",
     "origin": "feed",
-    "title": "Rogue moons: The next frontier of habitability?",
-    "url": "https://phys.org/news/2026-12-rogue-moons-frontier-habitability.html",
-    "summary": "Rogue or free-floating planets (FFPs) are planets that roam interstellar space and are not attached to any solar system. Astronomers think many of them are ejected early in a solar system's life, when planets are still forming and shifting around. Researchers have pondered how they might be habitable and have explored different hypotheses for how that might be possible.",
+    "title": "New absorber unlocks high-performance mid-infrared lasers",
+    "url": "https://phys.org/news/2026-12-absorber-high-mid-infrared-lasers.html",
+    "summary": "A newly developed vanadium dioxide (VO₂)-based dynamic saturable absorber enables the generation of high-energy, high-peak-power mid-infrared laser pulses at low pump power. The researchers also developed a battery-powered portable prototype that operated stably in outdoor conditions.",
     "source": "Phys.org",
-    "published": "2026-12-10T00:20:04+00:00",
+    "published": "2026-12-10T03:40:01+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "t1326ce8a",
+    "id": "t74326515",
     "origin": "feed",
-    "title": "How ancient 'jumping genes' gave proteins new abilities",
-    "url": "https://phys.org/news/2026-12-ancient-genes-gave-proteins-abilities.html",
-    "summary": "Nearly half of our genome consists of DNA from \"jumping genes\": genetic sequences that have, or once had, the ability to move or copy themselves into new locations in the genome. These are known as \"transposable elements,\" and for decades they were dismissed as genomic parasites, notorious for disrupting other genes.",
+    "title": "Kenapa Indonesia sulit lepas dari kepemimpinan yang buruk?",
+    "url": "https://theconversation.com/kenapa-indonesia-sulit-lepas-dari-kepemimpinan-yang-buruk-297994",
+    "summary": "Feodalisme, patriarki, dan neoliberalisme menormalisasi kepemimpinan buruk di Indonesia. Perlu kepemimpinan yang lebih setara, inklusif, dan akuntabel.",
+    "source": "The Conversation Indonesia",
+    "published": "2026-12-10T03:33:06+00:00",
+    "text_file": "state/sources/t74326515.txt"
+  },
+  {
+    "id": "t53c17562",
+    "origin": "feed",
+    "title": "Knowledge gaps may jeopardize nature conservation",
+    "url": "https://phys.org/news/2026-12-knowledge-gaps-jeopardize-nature.html",
+    "summary": "Ecosystems function as a unified whole. While, for example, some organisms active above the ground act as pollinators to ensure plant reproduction, many underground organisms function as decomposers in the nutrient cycle. Both functions are vital to the ecosystem as a whole. Despite this inseparable connection, ecological research has historically often viewed these two worlds in isolation.",
     "source": "Phys.org",
-    "published": "2026-12-10T00:20:01+00:00",
+    "published": "2026-12-10T03:20:01+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "t14c92d86",
+    "id": "t2da74712",
     "origin": "feed",
-    "title": "What 800 years of coastal change can tell us about Britain's future",
-    "url": "https://phys.org/news/2026-12-years-coastal-britain-future.html",
-    "summary": "A University of East Anglia (UEA) study tracing eight centuries of coastal transformation reveals how communities adapted to erosion, flooding and a shifting landscape. The research offers a rare long-term perspective on how environmental pressures reshape coastlines, livelihoods and settlements over generations.",
+    "title": "Delapan mahasiswa Papua di Kendari jadi tersangka – Bagaimana posisi korban dan pelaku dalam penyerangan asrama yang picu kerusuhan di Papua?",
+    "url": "https://www.bbc.com/indonesia/articles/c6174x9vyx1wo?at_medium=RSS&at_campaign=rss",
+    "summary": "Mahasiswa Papua yang menjadi penyintas serangan massa ke asrama di Nduga protes karena menganggap \"korban dijadikan pelaku\".",
+    "source": "BBC Indonesia",
+    "published": "2026-12-10T03:10:55+00:00",
+    "text_file": "state/sources/t2da74712.txt"
+  },
+  {
+    "id": "tbef5b5b7",
+    "origin": "feed",
+    "title": "Researchers develop atmospheric-pressure process to produce plastic feedstock from sawdust",
+    "url": "https://phys.org/news/2026-12-atmospheric-pressure-plastic-feedstock-sawdust.html",
+    "summary": "Korean researchers have improved a production process that converts discarded wood sawdust into a feedstock for plastics. The team succeeded in producing a bioplastic feedstock with a purity of over 99% while reducing the number of high-pressure reactions and purification steps required in conventional wood-based production processes.",
     "source": "Phys.org",
-    "published": "2026-12-10T00:10:06+00:00",
+    "published": "2026-12-10T03:00:03+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "t0c8a356e",
+    "id": "t7eeadcbb",
     "origin": "feed",
-    "title": "King penguin genome offers insights into wildlife adaptation to climate change",
-    "url": "https://phys.org/news/2026-12-king-penguin-genome-insights-wildlife.html",
-    "summary": "Scientists have created the most complete king penguin genome to date, opening new opportunities to study how wildlife adapts to climate change and other environmental pressures.",
+    "title": "Crowding history controls collective mechanics and muscle formation in myoblasts",
+    "url": "https://phys.org/news/2026-12-crowding-history-mechanics-muscle-formation.html",
+    "summary": "A research team led by Professor K Jimmy Hsia, now at the Eastern Institute of Technology (EIT), Ningbo, China, together with collaborators at Nanyang Technological University (NTU), Singapore, has shown that the mechanical and functional state of crowded cell layers depends not only on how densely cells are packed but also on how that crowded state is reached.",
     "source": "Phys.org",
-    "published": "2026-12-10T00:10:01+00:00",
+    "published": "2026-12-10T02:40:02+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tb4c32127",
+    "origin": "feed",
+    "title": "APP’s expanding pulp mill raises fears of more forest loss and fires in Indonesia",
+    "url": "https://news.mongabay.com/2026/12/apps-expanding-pulp-mill-raises-fears-of-more-forest-loss-and-fires-in-indonesia/",
+    "summary": "As Indonesia’s largest pulp producer prepares to expand its flagship mill in South Sumatra, environmental groups warn that rising demand for wood could put further pressure on natural forests and peatlands already vulnerable to fires. Asia Pulp and Paper (APP) is preparing to open two new pulp lines at its mill in Ogan Komering Ilir […]",
+    "source": "Mongabay",
+    "published": "2026-12-10T02:26:05+00:00",
+    "text_file": "state/sources/tb4c32127.txt"
+  },
+  {
+    "id": "t90eecfb8",
+    "origin": "feed",
+    "title": "NASA's EXCITE balloon mission ready for Antarctic flight",
+    "url": "https://phys.org/news/2026-12-nasa-balloon-mission-ready-antarctic.html",
+    "summary": "NASA's EXCITE (EXoplanet Climate Infrared TElescope) scientific balloon mission has completed preparations for a multiday flight from Antarctica to study the atmospheres of exoplanets, or worlds beyond our solar system. It will launch during NASA's austral summer 2026–2027 Antarctica Long-Duration Balloon campaign, near McMurdo Station, which is operated by the National Science Foundation.",
+    "source": "Phys.org",
+    "published": "2026-12-10T02:20:04+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t5d903b84",
+    "origin": "feed",
+    "title": "‘Bullying’ bukan persoalan anak nakal, tapi ekosistem yang bermasalah",
+    "url": "https://theconversation.com/bullying-bukan-persoalan-anak-nakal-tapi-ekosistem-yang-bermasalah-298730",
+    "summary": "'Bullying' lahir dari gagalnya sistem di lingkungan untuk membentuk ekosistem yang sehat. Alih-alih menyelesaikan masalah, solusi individual dapat berpotensi menimbulkan trauma kolektif.",
+    "source": "The Conversation Indonesia",
+    "published": "2026-12-10T02:01:31+00:00",
+    "text_file": "state/sources/t5d903b84.txt"
+  },
+  {
+    "id": "tf2fa8933",
+    "origin": "feed",
+    "title": "When the pressure is on: Honors students examine the science behind peak performance",
+    "url": "https://phys.org/news/2026-12-pressure-honors-students-science-peak.html",
+    "summary": "For an athlete competing in front of thousands of spectators, a firefighter responding to an emergency or a student preparing for a final exam, the ability to perform under pressure can make all the difference. But what happens to the mind and body when the pressure is on? And what factors influence our ability to perform successfully in stressful situations?",
+    "source": "Phys.org",
+    "published": "2026-12-10T02:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tfd37d52f",
+    "origin": "feed",
+    "title": "Team identifies factors controlling charge separation in an H₂ evolution photocatalyst",
+    "url": "https://phys.org/news/2026-12-team-factors-evolution-photocatalyst.html",
+    "summary": "Researchers from LIMNO and the Osterloh Group at the University of California, Davis, paired up to identify factors controlling the separation of photogenerated charge carriers in a strontium titanate photocatalyst doped with rhodium (Rh) and lanthanum (La)—one of the most important photocatalysts for hydrogen evolution. Their article is now published in the journal EES Solar.",
+    "source": "Phys.org",
+    "published": "2026-12-10T01:40:04+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t480b0253",
+    "origin": "feed",
+    "title": "AI chatbots may just give political advice we want to hear, study finds",
+    "url": "https://phys.org/news/2026-12-ai-chatbots-political-advice.html",
+    "summary": "Before American forces captured Venezuelan President Nicolás Maduro, President Donald Trump reportedly sought advice from an unusual source: an AI chatbot.",
+    "source": "Phys.org",
+    "published": "2026-12-10T01:20:01+00:00"
+  },
+  {
+    "id": "teddc47f6",
+    "origin": "feed",
+    "title": "Webb survey spots unexpected flares on young worlds and three possible moons",
+    "url": "https://phys.org/news/2026-12-webb-survey-unexpected-flares-young.html",
+    "summary": "Young planets across the galaxy harbor important clues to how different types of planets form and evolve—clues that could help us better understand our own solar system's history. Previously, however, astronomers were constrained to spotting and studying these planets one system at a time.",
+    "source": "Phys.org",
+    "published": "2026-12-10T01:00:06+00:00"
+  },
+  {
+    "id": "ta25d422b",
+    "origin": "feed",
+    "title": "The Ph.D. that took more than 50 years: Graduate completes study of ancient Greek money",
+    "url": "https://phys.org/news/2026-12-phd-years-ancient-greek-money.html",
+    "summary": "Alumnus Rob Hepworth has graduated with a Ph.D. from the University of Birmingham—more than 50 years after starting his doctoral thesis on ancient Greek coinage. Hepworth studied ancient history and archaeology as an undergraduate at Birmingham in the late 1960s and stayed at the university in 1972 to start a doctorate on the history of the Boiotian Confederacy, which was the leading Greek power i",
+    "source": "Phys.org",
+    "published": "2026-12-10T01:00:04+00:00"
+  },
+  {
+    "id": "t00d2bf4e",
+    "origin": "feed",
+    "title": "Jika terpilih menjadi wapres Prabowo, apa peran Amran dan Sugiono?",
+    "url": "https://www.bbc.com/indonesia/articles/c6x2w1378ydro?at_medium=RSS&at_campaign=rss",
+    "summary": "Pemilihan wapres dengan anggaran puluhan miliar akan berlangsung, Jumat (11/12). Apa saja yang perlu diketahui terkait peristiwa itu?",
+    "source": "BBC Indonesia",
+    "published": "2026-12-10T00:58:05+00:00",
+    "text_file": "state/sources/t00d2bf4e.txt"
+  },
+  {
+    "id": "t9830e748",
+    "origin": "feed",
+    "title": "Moroccan meteorite hints at how water-bearing asteroids formed their own heavy carbon",
+    "url": "https://phys.org/news/2026-12-moroccan-meteorite-hints-asteroids-heavy.html",
+    "summary": "A meteorite that landed in a Moroccan desert two years ago has revealed new insights into how water and carbon—including unusually heavy carbon that scientists often use to track biological processes—changed over time inside the asteroids that may have brought them to Earth, a new Yale-led study finds.",
+    "source": "Phys.org",
+    "published": "2026-12-10T00:50:01+00:00"
+  },
+  {
+    "id": "ta0642345",
+    "origin": "feed",
+    "title": "Just in time for the holidays, study explores pros and cons of 'returnless partial refunds' when you buy online",
+    "url": "https://phys.org/news/2026-12-holidays-explores-pros-cons-returnless.html",
+    "summary": "Online platforms face a dilemma every time a customer wants to return a product: Should they require the item to be shipped back for a full refund, putting the customer through a time-consuming and frustrating process that may reduce satisfaction and future spending? Or should they issue a full refund while allowing the customer to keep the goods, sparing the customer that hassle but bearing the f",
+    "source": "Phys.org",
+    "published": "2026-12-10T00:40:06+00:00"
+  },
+  {
+    "id": "t541a7115",
+    "origin": "feed",
+    "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
+    "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
+    "summary": "The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.",
+    "source": "BBC Science",
+    "published": "2026-12-10T00:31:09+00:00",
+    "text_file": "state/sources/t541a7115.txt"
+  },
+  {
+    "id": "tae1f2a80",
+    "origin": "feed",
+    "title": "Why this super El Niño is raising new questions about our changing climate",
+    "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+    "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
+    "source": "BBC Science",
+    "published": "2026-12-10T00:27:23+00:00",
+    "text_file": "state/sources/tae1f2a80.txt"
   },
   {
     "id": "t6506ff4d",
@@ -48,72 +193,6 @@
     "source": "Live Science",
     "published": "2026-12-10T00:05:00+00:00",
     "text_file": "state/sources/t6506ff4d.txt"
-  },
-  {
-    "id": "t39ca52a0",
-    "origin": "feed",
-    "title": "Sleep hacks have kept people awake for centuries, global study suggests",
-    "url": "https://phys.org/news/2026-12-hacks-people-centuries-global.html",
-    "summary": "From \"good rulers don't sleep\" myths to deadly drugs, humans have been meddling with sleep for centuries. Today's viral sleep hacks are part of a long, troubled history explored by a major new global cultural history of sleep and dreaming.",
-    "source": "Phys.org",
-    "published": "2026-12-10T00:00:05+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t5b4a3857",
-    "origin": "feed",
-    "title": "The importance of fly larvae in winemaking",
-    "url": "https://phys.org/news/2026-12-importance-fly-larvae-winemaking.html",
-    "summary": "An interdisciplinary team of INRAE researchers has demonstrated for the first time that fly larvae found inside grapes drive the proliferation of wine yeasts. Published in the Proceedings of the Royal Society B: Biological Sciences, the findings shed new light on the origins of the grape microbiota, which helps shape the distinctive characteristics of wines.",
-    "source": "Phys.org",
-    "published": "2026-12-09T23:50:02+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "ta92255e4",
-    "origin": "feed",
-    "title": "Federal cuts severely disrupted Great Lakes research and monitoring",
-    "url": "https://phys.org/news/2026-12-federal-severely-disrupted-great-lakes.html",
-    "summary": "The health of the Great Lakes and of communities across the region has been put at risk due to federal staffing cuts and administrative restrictions enacted in 2025. That's according to a new report from the University of Michigan Water Center and the International Association for Great Lakes Research, or IAGLR. The report is the first comprehensive analysis of how U.S. federal staffing cuts and r",
-    "source": "Phys.org",
-    "published": "2026-12-09T23:40:04+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "td13712d0",
-    "origin": "feed",
-    "title": "Stacked nanosheets produce laser-like emission at ultralow power",
-    "url": "https://phys.org/news/2026-12-stacked-nanosheets-laser-emission-ultralow.html",
-    "summary": "An advanced material developed by UCLA researchers produced continuous, laser-like emission at room temperature. The basis for the material, a semiconductor called molybdenum disulfide, interacts strongly with light when formed into an atomically thin sheet. The researchers showed that this property can be retained in a film made of many such sheets.",
-    "source": "Phys.org",
-    "published": "2026-12-09T23:40:01+00:00"
-  },
-  {
-    "id": "t3ffabb07",
-    "origin": "feed",
-    "title": "New transfer method brings graphene electronics closer to large-scale manufacturing",
-    "url": "https://phys.org/news/2026-12-method-graphene-electronics-closer-large.html",
-    "summary": "Graphene has long been regarded as a promising material for the electronics and quantum technologies of the future. However, one major obstacle has been the production of larger areas of graphene that meet the required quality standards and can be transferred to electronic components. Now, researchers at Chalmers University of Technology and the University of Gothenburg in Sweden have developed a ",
-    "source": "Phys.org",
-    "published": "2026-12-09T23:30:01+00:00"
-  },
-  {
-    "id": "t727b84ed",
-    "origin": "feed",
-    "title": "When AI isn't sure: Mapping the uncertainty of electron microscopy AI in 3D",
-    "url": "https://phys.org/news/2026-12-ai-isnt-uncertainty-electron-microscopy.html",
-    "summary": "The Korea Research Institute of Standards and Science (KRISS) announced that it has developed a technology that uses a three-dimensional (3D) map to show not only the results of artificial intelligence (AI) analysis of cell images taken with an electron microscope but also the regions the AI itself flags as uncertain. By pinpointing the areas that researchers need to double-check, the technology i",
-    "source": "Phys.org",
-    "published": "2026-12-09T23:20:06+00:00"
-  },
-  {
-    "id": "t3ec8eac7",
-    "origin": "feed",
-    "title": "Antarctica's highest mountains traced to Texas",
-    "url": "https://phys.org/news/2026-12-antarctica-highest-mountains-texas.html",
-    "summary": "Long before they were covered in ice, Antarctica's highest mountains were connected to Texas. A team of geologists from The University of Texas at Austin has uncovered evidence that the Ellsworth Mountains of West Antarctica, the highest on the continent, and parts of West and Central Texas have a common origin dating back hundreds of millions of years.",
-    "source": "Phys.org",
-    "published": "2026-12-09T23:20:04+00:00"
   },
   {
     "id": "t1deff045",
@@ -134,15 +213,6 @@
     "source": "Mongabay",
     "published": "2026-12-09T23:07:19+00:00",
     "text_file": "state/sources/t236010fc.txt"
-  },
-  {
-    "id": "t4598cf75",
-    "origin": "feed",
-    "title": "Chandra confirms record-breaking black hole pair",
-    "url": "https://phys.org/news/2026-12-chandra-black-hole-pair.html",
-    "summary": "Astronomers found direct evidence for the closest confirmed pair of supermassive black holes in the young universe using NASA's Chandra X-ray Observatory, according to newly published research. These cosmic giants appear to be only 570 light-years apart, the smallest separation of any confirmed black hole pair at that distance, which corresponds to a time when the universe was about 2 billion year",
-    "source": "Phys.org",
-    "published": "2026-12-09T23:00:11+00:00"
   },
   {
     "id": "t37c53b3c",
@@ -521,9 +591,9 @@
   {
     "id": "t2b64a998",
     "origin": "feed",
-    "title": "Watch live: BepiColombo's 2 orbiters to separate at Mercury today",
+    "title": "2 orbiters of European-Japanese BepiColombo mission separate at Mercury",
     "url": "https://www.space.com/space-exploration/missions/watch-live-bepicolombos-2-orbiters-to-separate-at-mercury-today",
-    "summary": "The two spacecraft that comprise the BepiColombo mission are scheduled to separate in orbit around Mercury today (Dec. 9), marking another big milestone for the European-Japanese project.",
+    "summary": "The two spacecraft that comprise the BepiColombo mission separated in orbit around Mercury today (Dec. 9), marking another big milestone for the European-Japanese project.",
     "source": "Space.com",
     "published": "2026-12-09T17:00:00+00:00",
     "text_file": "state/sources/t2b64a998.txt"
@@ -545,8 +615,7 @@
     "url": "https://news.mongabay.com/2026/12/a-year-after-cyclone-ditwah-thousands-of-sri-lankans-still-live-in-landslide-prone-areas/",
     "summary": "Passara, SRI LANKA – When Cyclone Ditwah struck Sri Lanka in November 2025, the most devastating impact was experienced by the island’s Central Highlands. Though Vimalakumar Vishviya, a resident of Passara, a small town in the region’s Badulla district, was fortunate enough to escape a landslide, her house was left severely cracked and the area […]",
     "source": "Mongabay",
-    "published": "2026-12-09T16:26:37+00:00",
-    "text_file": "state/sources/tceddd46f.txt"
+    "published": "2026-12-09T16:26:37+00:00"
   },
   {
     "id": "tafc36c8b",
@@ -749,15 +818,6 @@
     "source": "BBC Indonesia",
     "published": "2026-12-09T12:10:03+00:00",
     "text_file": "state/sources/t7fed2db0.txt"
-  },
-  {
-    "id": "t633121b3",
-    "origin": "feed",
-    "title": "Scanning forest canopy offers insights into gaps in Peruvian bird conservation",
-    "url": "https://news.mongabay.com/2026/12/scanning-forest-canopy-offers-insights-into-gaps-in-peruvian-bird-conservation/",
-    "summary": "In 2017, researchers mapped the chemical makeup of Peru’s Andean-Amazonian forests using aerial scans, providing an in-depth look at how these areas differ and function. Now, a recent study has used that work to enable a far better understanding of how birds use these habitats — with potential conservation implications. “The major findings are that […]",
-    "source": "Mongabay",
-    "published": "2026-12-09T12:00:58+00:00"
   },
   {
     "id": "t259d7f7a",
@@ -1203,8 +1263,7 @@
     "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
     "summary": "At least 21 huge data centres are planned in Scotland, causing significant concern for campaigners.",
     "source": "BBC Science",
-    "published": "2026-12-08T18:33:33+00:00",
-    "text_file": "state/sources/tc8ffe712.txt"
+    "published": "2026-12-08T18:33:33+00:00"
   },
   {
     "id": "t4e02b777",
@@ -1234,16 +1293,6 @@
     "published": "2026-12-08T17:00:00+00:00"
   },
   {
-    "id": "t3fb36c6c",
-    "origin": "feed",
-    "title": "Huge clouds of river foam 'occurred naturally'",
-    "url": "https://www.bbc.co.uk/news/articles/cqx2x1ng03zlo?at_medium=RSS&at_campaign=rss",
-    "summary": "It comes after concerns were previously raised about pennywort in the same stretch of water.",
-    "source": "BBC Science",
-    "published": "2026-12-08T16:16:32+00:00",
-    "text_file": "state/sources/t3fb36c6c.txt"
-  },
-  {
     "id": "t00486250",
     "origin": "feed",
     "title": "Genetic quirk allows horses to harness fart chemical for stamina, study finds",
@@ -1252,15 +1301,6 @@
     "source": "The Guardian Science",
     "published": "2026-12-08T16:00:43+00:00",
     "text_file": "state/sources/t00486250.txt"
-  },
-  {
-    "id": "t5d41b9b9",
-    "origin": "feed",
-    "title": "AI told the BBC how to build and detonate a bomb",
-    "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
-    "summary": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
-    "source": "BBC Science",
-    "published": "2026-12-08T15:35:55+00:00"
   },
   {
     "id": "t6dea739f",
@@ -1366,15 +1406,6 @@
     "published": "2026-12-08T11:16:57+00:00"
   },
   {
-    "id": "t505c5cb5",
-    "origin": "feed",
-    "title": "'Serious concerns' over drone factory expansion plans",
-    "url": "https://www.bbc.co.uk/news/articles/cq4gnd4p5vnzo?at_medium=RSS&at_campaign=rss",
-    "summary": "Some Semley residents say they fear for their safety over plans to expand a military drone factory.",
-    "source": "BBC Science",
-    "published": "2026-12-08T11:07:32+00:00"
-  },
-  {
     "id": "t71991db8",
     "origin": "feed",
     "title": "World experts wargamed climate breakdown. Are we prepared? – podcast",
@@ -1383,16 +1414,6 @@
     "source": "The Guardian Science",
     "published": "2026-12-08T10:57:16+00:00",
     "text_file": "state/sources/t71991db8.txt"
-  },
-  {
-    "id": "t2da74712",
-    "origin": "feed",
-    "title": "Polisi tetapkan delapan tersangka baru dalam kasus penyerangan asrama mahasiswa Papua di Kendari",
-    "url": "https://www.bbc.com/indonesia/articles/c6174x9vyx1wo?at_medium=RSS&at_campaign=rss",
-    "summary": "Delapan tersangka baru dalam kasus kekerasan di Kendari merupakan mahasiswa Papua yang dalam satu pekan terakhir mengungsi di Polda Sultra. Penetapan tersangka ini diprotes para mahasiswa Papua lainnya di Kendari.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-08T10:41:25+00:00",
-    "text_file": "state/sources/t2da74712.txt"
   },
   {
     "id": "te80a92d4",
@@ -1420,8 +1441,7 @@
     "url": "https://www.bbc.com/indonesia/articles/cmglrdx186x1o?at_medium=RSS&at_campaign=rss",
     "summary": "Diane Sheehan melahirkan anak pertamanya pada 1976. Dia diberi tahu bahwa bayinya meninggal saat persalinan. Empat dekade kemudian, ia menemukan bahwa anaknya ternyata masih hidup. Kisahnya merupakan salah satu dari puluhan ribu kasus adopsi paksa di Australia.",
     "source": "BBC Indonesia",
-    "published": "2026-12-08T06:57:34+00:00",
-    "text_file": "state/sources/t6a8ab8a7.txt"
+    "published": "2026-12-08T06:57:34+00:00"
   },
   {
     "id": "t55de9c50",
@@ -1562,8 +1582,7 @@
     "url": "https://theconversation.com/42-000-tahun-lalu-pelaut-prasejarah-membawa-walabi-hidup-ke-pulau-terpencil-di-indonesia-298373",
     "summary": "Mengapa repot-repot membawa walabi menyeberangi lautan?",
     "source": "The Conversation Indonesia",
-    "published": "2026-12-07T07:01:09+00:00",
-    "text_file": "state/sources/tbef79529.txt"
+    "published": "2026-12-07T07:01:09+00:00"
   },
   {
     "id": "t334f08c0",
@@ -1581,8 +1600,7 @@
     "url": "https://theconversation.com/stop-the-wedding-beberapa-hewan-pun-tak-harus-kawin-untuk-bertahan-hidup-297658",
     "summary": "Tidak semua hewan butuh pasangan untuk berkembang biak. Lewat mekanisme partenogenesis, kutu air, komodo, hingga tawon mampu menghasilkan keturunan tanpa proses perkawinan.",
     "source": "The Conversation Indonesia",
-    "published": "2026-12-07T05:02:51+00:00",
-    "text_file": "state/sources/t21ce8406.txt"
+    "published": "2026-12-07T05:02:51+00:00"
   },
   {
     "id": "t1e30d611",
@@ -1601,15 +1619,6 @@
     "summary": "Migrasi burung layang-layang membantu pengendalian serangga hama di daerah yang mereka singgahi.",
     "source": "The Conversation Indonesia",
     "published": "2026-12-07T02:26:04+00:00"
-  },
-  {
-    "id": "tebeb7de7",
-    "origin": "feed",
-    "title": "Kesaksian istri mahasiswa Papua yang tewas di Kendari – 'Saya berharap keadilan untuk suami'",
-    "url": "https://www.bbc.com/indonesia/articles/ck4gn5y44yg8o?at_medium=RSS&at_campaign=rss",
-    "summary": "Sejumlah mahasiswa Papua di Kendari menuturkan kronologi kekerasan yang mereka alami, yang akhirnya memicu kerusuhan dan kematian puluhan orang di Tanah Papua.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-07T01:10:49+00:00"
   },
   {
     "id": "t467543f2",
@@ -1707,24 +1716,6 @@
     "published": "2026-12-04T07:00:21+00:00"
   },
   {
-    "id": "t5bbf254c",
-    "origin": "feed",
-    "title": "Saat kepercayaan berubah jadi bumerang: Bagaimana teman dan keluarga ikut menyebarkan hoaks di media sosial",
-    "url": "https://theconversation.com/saat-kepercayaan-berubah-jadi-bumerang-bagaimana-teman-dan-keluarga-ikut-menyebarkan-hoaks-di-media-sosial-298260",
-    "summary": "Sebuah eksperimen pada pengguna media sosial membuktikan bahwa pesan palsu jauh lebih mungkin disebarkan ulang ketika dikirim oleh teman atau keluarga dekat.",
-    "source": "The Conversation Indonesia",
-    "published": "2026-12-04T04:54:48+00:00"
-  },
-  {
-    "id": "tf5f7c987",
-    "origin": "feed",
-    "title": "CAPTCHA jadi modus penipuan baru: Ini yang perlu diketahui",
-    "url": "https://theconversation.com/captcha-jadi-modus-penipuan-baru-ini-yang-perlu-diketahui-297591",
-    "summary": "Sebagian besar dari kita mengerjakan tes verifikasi “bukan robot” tanpa berpikir panjang. Di sinilah letak bahayanya.",
-    "source": "The Conversation Indonesia",
-    "published": "2026-12-04T02:14:27+00:00"
-  },
-  {
     "id": "t80e0ec30",
     "origin": "feed",
     "title": "People may have sailed the seas with wallabies in tow 42,000 years ago",
@@ -1741,6 +1732,16 @@
     "summary": "Ghana ended treatment with chloroquine decades ago when the malaria parasite gained resistance. Now it may be susceptible to the drug again.",
     "source": "Science News",
     "published": "2026-12-03T14:00:00+00:00"
+  },
+  {
+    "id": "t9fb61b62",
+    "origin": "feed",
+    "title": "TPL Kena Kasus Dugaan Pemalsuan Laporan Bubur Kertas",
+    "url": "https://mongabay.co.id/2026/12/10/tpl-kena-kasus-dugaan-pemalsuan-laporan-bubur-kertas/",
+    "summary": "PT Toba Pulp Lestari (TPL) kembali berurusan dengan hukum. Kejaksaan Agung menetapkan perusahaan taipan Sukanto Tanoto itu sebagai tersangka manipulasi kode Harmonized System (HS) code sepanjang 2008-2025, September lalu. Aksi yang berpotensi merugikan negara sekitar Rp2 triliun itu menurut pakar hukum juga perlu menjerat tersangka individunya. Penyidik menduga TPL memanipulasi kode HS produk pulp",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t9fb61b62.txt"
   },
   {
     "id": "tc6b11558",
@@ -1809,8 +1810,7 @@
     "url": "https://mongabay.co.id/2026/12/08/gumuk-jember-benteng-penahan-angin-yang-kian-tergerus/",
     "summary": "Latif Mukhtar, warga Dusun Paluombo, Desa Sumbersalak, Jember, Jawa Timur (Jatim) ingat betul ketika angin kencang menerjang wilayahnya, 8 November 2026. Lebih dari 45 tahun tinggal di kampungnya, belum pernah dia mendapati angin sekencang itu. “Banyak rumah rusak, terutama di bagian atap. Genting-genting terbang terbawa angin,” kata lelaki kelahiran 1971 itu. Latif tak tahu pasti […] The post Gum",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t0a16c173.txt"
+    "published": ""
   },
   {
     "id": "t1af77f8c",
@@ -1845,15 +1845,6 @@
     "title": "Apakah Bunga Matahari Mengikuti Pergerakan Matahari?",
     "url": "https://mongabay.co.id/2026/12/08/apakah-bunga-matahari-mengikuti-pergerakan-matahari/",
     "summary": "Pernahkah Anda memperhatikan bagaimana bunga matahari mengikuti pergerakan matahari? Pada pagi hari, tanaman ini menghadap ke timur, kemudian perlahan bergerak mengikuti matahari menuju barat. Menariknya, saat malam tiba, bunga matahari muda kembali menghadap ke timur, seolah bersiap menyambut cahaya pertama keesokan harinya. Fenomena tersebut dikenal sebagai heliotropisme, yaitu kemampuan tumbuha",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "ta9a83323",
-    "origin": "feed",
-    "title": "Berapa Lama Laron Hidup? Sebagian Hanya Beberapa Hari, Sebagian Lebih dari 20 Tahun",
-    "url": "https://mongabay.co.id/2026/12/07/berapa-lama-laron-hidup-sebagian-hanya-beberapa-hari-sebagian-lebih-dari-20-tahun/",
-    "summary": "Di awal musim hujan seperti sekarang ini, laron sering terlihat beterbangan di sekitar lampu rumah, dan pada pagi harinya yang tersisa hanya sayap-sayap yang rontok di lantai. Banyak orang menganggap bahwa itu adalah keseluruhan siklus hidup laron yang singkat. Anggapan itu sebagian benar tetapi ternyata tidak lengkap, sebab laron adalah rayap bersayap, yaitu tahap reproduktif […] The post Berapa ",
     "source": "Mongabay Indonesia",
     "published": ""
   }
