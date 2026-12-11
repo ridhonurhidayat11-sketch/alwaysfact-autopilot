@@ -1,23 +1,405 @@
 [
   {
-    "id": "t9dbc3ea0",
+    "id": "t42c39bde",
     "origin": "feed",
-    "title": "Fresh look at a Brazilian fossil sheds light on how bird and crocodile lineages diverged",
-    "url": "https://phys.org/news/2026-12-fresh-brazilian-fossil-bird-crocodile.html",
-    "summary": "Birds and crocodiles share common ancestors: Both belong to a group known as archosaurs, which originated more than 250 million years ago and also includes the extinct dinosaurs. However, exactly how the evolutionary lineages of crocodiles and birds diverged is not yet fully understood. Fossils from this early period of Earth's history are rare, and their evolutionary relationships are often debat",
+    "title": "Newly identified Zanzibar tree hyrax already at risk of extinction",
+    "url": "https://phys.org/news/2026-12-newly-zanzibar-tree-hyrax-extinction.html",
+    "summary": "A new study published in Annales Zoologici Fennici suggests that the Zanzibar tree hyrax is a distinct species rather than a subspecies of the eastern tree hyrax. This small relative of elephants is threatened with extinction, and researchers say immediate action is needed to protect it.",
     "source": "Phys.org",
-    "published": "2026-12-11T15:40:08+00:00",
+    "published": "2026-12-11T21:40:06+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "td7014dfd",
+    "id": "tb83688ee",
     "origin": "feed",
-    "title": "Is your dog your best friend?",
-    "url": "https://phys.org/news/2026-12-dog-friend.html",
-    "summary": "When my dog, Zola, suddenly died, I didn't just lose a daily routine; I lost the subtle anchor that was holding my days together. As a researcher studying human-animal connections, I know the data on pet attachment and grief well. Adjusting to Zola's absence made that research painfully visceral: Without her familiar presence waiting for me to feed her and head out on walks with her, I felt listle",
+    "title": "Hello, Earth, goodbye, Earth. The Europa Clipper's parting shots of our planet",
+    "url": "https://phys.org/news/2026-12-earth-goodbye-europa-clipper-shots.html",
+    "summary": "Earth is a spacecraft instrument technician's dream. We understand our planet's properties so well that there's no better place to test and calibrate spacecraft instruments. Many spacecraft take advantage of this fact, and NASA's Europa Clipper is the most recent mission to do so on its recent flyby of our planet.",
     "source": "Phys.org",
-    "published": "2026-12-11T15:40:01+00:00",
+    "published": "2026-12-11T21:40:02+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "te2076666",
+    "origin": "feed",
+    "title": "Finding sharks unknown to science but familiar to fishers",
+    "url": "https://news.mongabay.com/short-article/2026/12/finding-sharks-unknown-to-science-but-familiar-to-fishers-3/",
+    "summary": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. A fisherman in Sri Lanka once promised David Ebert that if he came back the next morning, he would have a particular shark waiting for him. Ebert, a Californian marine biologist from the U.S., had shown the fisherman […]",
+    "source": "Mongabay",
+    "published": "2026-12-11T21:23:07+00:00",
+    "text_file": "state/sources/te2076666.txt"
+  },
+  {
+    "id": "t5b1f67bb",
+    "origin": "feed",
+    "title": "Swiss lake mud helps uncover signs of microbial life from 2.7 billion years ago",
+    "url": "https://phys.org/news/2026-12-swiss-lake-mud-uncover-microbial.html",
+    "summary": "Several billion years ago, the oceans contained very little oxygen. How, then, did the microbes living in them respire? Clues may lie in the mud at the bottom of lakes today. In oxygen-depleted environments, some microorganisms use a substance dissolved in the water—sulfate—to respire. In doing so, they release reduced sulfur, which can react with iron to form tiny grains of a mineral known as pyr",
+    "source": "Phys.org",
+    "published": "2026-12-11T21:20:06+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t29cf64ab",
+    "origin": "feed",
+    "title": "Hera's asteroids glimpsed in alignment",
+    "url": "https://phys.org/news/2026-12-hera-asteroids-glimpsed-alignment.html",
+    "summary": "Two asteroids seem to become one in these latest images from the European Space Agency's Hera mission for planetary defense. The 151-m-diameter (495-foot-diameter) Dimorphos moonlet appears like a mound on the surface of the 730-m-diameter (2,400-foot-diameter) Didymos asteroid it orbits—but in fact the pair are a kilometer (0.6 miles) apart from each other in space.",
+    "source": "Phys.org",
+    "published": "2026-12-11T21:20:04+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tb77462a5",
+    "origin": "feed",
+    "title": "On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century",
+    "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026",
+    "summary": "On Dec. 11, 1972, Apollo 17 became the last mission to land humans on the moon in the 20th century. Here's why it mattered.",
+    "source": "Space.com",
+    "published": "2026-12-11T21:01:24+00:00",
+    "text_file": "state/sources/tb77462a5.txt"
+  },
+  {
+    "id": "tb2c4205a",
+    "origin": "feed",
+    "title": "Asteroid sleuths identify 6,200 new prospects in Rubin Observatory data",
+    "url": "https://phys.org/news/2026-12-asteroid-sleuths-prospects-rubin-observatory.html",
+    "summary": "Astronomers have added 6,200 objects to their list of potentially new asteroids and comets, thanks to an automated search program that sifted through millions of observations made by the Vera C. Rubin Observatory in just one month.",
+    "source": "Phys.org",
+    "published": "2026-12-11T21:00:06+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t07db7ae4",
+    "origin": "feed",
+    "title": "Microbial DNA damage tracks layer age in a Laos stalagmite that grew over 38,000 years",
+    "url": "https://phys.org/news/2026-12-microbial-dna-tracks-layer-age.html",
+    "summary": "Speleothems are more than mineral deposits. They can harbor a molecular archive of past microbial communities. This is demonstrated by a new study led by Friedrich Schiller University Jena and now published in Nature Communications. The researchers showed that microbial DNA preserved in the different growth layers of a stalagmite changes systematically with age, providing clues to the samples' chr",
+    "source": "Phys.org",
+    "published": "2026-12-11T21:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t8beffb7e",
+    "origin": "feed",
+    "title": "Too cold for meteors? How to make your camera watch the Geminid meteor shower for you",
+    "url": "https://www.space.com/stargazing/too-cold-for-meteors-how-to-make-your-camera-watch-the-geminid-meteor-shower-for-you",
+    "summary": "The Geminid meteor shower peaks overnight on Dec. 13–14. Here's how to capture shooting stars without spending hours out in the cold.",
+    "source": "Space.com",
+    "published": "2026-12-11T21:00:00+00:00",
+    "text_file": "state/sources/t8beffb7e.txt"
+  },
+  {
+    "id": "t1b6b630f",
+    "origin": "feed",
+    "title": "Wildlife officials dart an escaped tiger in India but it evades capture again",
+    "url": "https://news.mongabay.com/short-article/2026/12/wildlife-officials-dart-an-escaped-tiger-in-india-but-it-evades-capture-again/",
+    "summary": "NEW DELHI (AP) — Wildlife officials have struck an escaped tiger with a tranquilizer dart, but it has evaded capture again. The 12-year-old tiger escaped from a rescue center in Chennai, Tamil Nadu, last Saturday. Rescuers are using elephants, thermal imaging drones and live bait to track the tiger. The search has sparked social media […]",
+    "source": "Mongabay",
+    "published": "2026-12-11T20:50:48+00:00",
+    "text_file": "state/sources/t1b6b630f.txt"
+  },
+  {
+    "id": "t4bec6c26",
+    "origin": "feed",
+    "title": "How encryption works, and why AI has cryptographers worried",
+    "url": "https://www.scientificamerican.com/article/how-encryption-works-and-why-ai-has-cryptographers-worried/",
+    "summary": "AI is getting better at solving the kinds of math problems we count on to keep our digital secrets safe. What does that mean for the future of cryptography?",
+    "source": "Scientific American",
+    "published": "2026-12-11T20:43:00+00:00",
+    "text_file": "state/sources/t4bec6c26.txt"
+  },
+  {
+    "id": "tb01935b2",
+    "origin": "feed",
+    "title": "Antiferromagnetic orders show distinct ultrafast spin dynamics under laser excitation",
+    "url": "https://phys.org/news/2026-12-antiferromagnetic-distinct-ultrafast-dynamics-laser.html",
+    "summary": "Researchers have found that two distinct types of antiferromagnetic order in YVO3 thin films exhibit markedly different spin dynamics under the same ultrafast laser excitation conditions.",
+    "source": "Phys.org",
+    "published": "2026-12-11T20:40:08+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "td64b7740",
+    "origin": "feed",
+    "title": "Electrons gain a speed limit as simulated graphene cools below 10 kelvin",
+    "url": "https://phys.org/news/2026-12-electrons-gain-limit-simulated-graphene.html",
+    "summary": "Solid-state physicist Lukas Janssen and his postdoctoral researcher Zi Hong Liu explore how electrons behave in solids. They simulated bilayer graphene: two stacked layers of carbon, each just one atom thick. When the simulated material is cooled below 10 kelvin, its electrons begin to behave as though they are governed by Einstein's theory of relativity.",
+    "source": "Phys.org",
+    "published": "2026-12-11T20:40:06+00:00"
+  },
+  {
+    "id": "t884800c7",
+    "origin": "feed",
+    "title": "Chaotic quantum systems could make the most precise stopwatches",
+    "url": "https://phys.org/news/2026-12-chaotic-quantum-precise-stopwatches.html",
+    "summary": "When many particles in a quantum system are interacting with one another, information that starts out in one area can spread through the rest of the system. Before long, it becomes extremely difficult to recover the information from any one part—a hallmark of quantum chaos. Even so, a small part of the system can act as a \"stopwatch\" if its state changes often enough to tell one moment apart from ",
+    "source": "Phys.org",
+    "published": "2026-12-11T20:20:06+00:00"
+  },
+  {
+    "id": "ta0cd723d",
+    "origin": "feed",
+    "title": "In Ghana, canoes double as ocean observatories",
+    "url": "https://phys.org/news/2026-12-ghana-canoes-ocean-observatories.html",
+    "summary": "Jefferson Ocansey has spent his life fishing Ghana's coastal waters by canoe, chasing anchovies, sardines and mackerel on trips that can stretch five days and 200 miles (about 322 km) from shore. He is one of 12,000 canoe fishers in Ghana, part of an industry that provides an essential, affordable protein source for millions across coastal West Africa, but one that comes with the risk of long days",
+    "source": "Phys.org",
+    "published": "2026-12-11T20:20:02+00:00"
+  },
+  {
+    "id": "t52e2a043",
+    "origin": "feed",
+    "title": "Ancient toothed whale fossil reveals new clues to how dolphins evolved",
+    "url": "https://phys.org/news/2026-12-ancient-toothed-whale-fossil-reveals.html",
+    "summary": "The discovery of a previously unknown species of ancient toothed whale in New Zealand is helping scientists better understand the origins of modern whales and dolphins and the evolution of one of nature's most sophisticated biological sonar systems—echolocation.",
+    "source": "Phys.org",
+    "published": "2026-12-11T20:00:06+00:00"
+  },
+  {
+    "id": "t9b4e580e",
+    "origin": "feed",
+    "title": "Children grow up in an unequal world—and that leaves its mark",
+    "url": "https://phys.org/news/2026-12-children-unequal-world.html",
+    "summary": "Some people live in a large house, go on vacation every year and wear expensive clothing—and some people don't. Why do such disparities exist in the first place? You don't have to be an adult to notice the differences between the rich and the poor. New research by developmental and educational scientist Eddie Brummelman of the University of Amsterdam (UvA) shows that children become aware of econo",
+    "source": "Phys.org",
+    "published": "2026-12-11T20:00:04+00:00"
+  },
+  {
+    "id": "t5da5767a",
+    "origin": "feed",
+    "title": "Historical Wind Tunnel Gallery",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of […]",
+    "source": "NASA",
+    "published": "2026-12-11T19:22:28+00:00",
+    "text_file": "state/sources/t5da5767a.txt"
+  },
+  {
+    "id": "t782e5681",
+    "origin": "feed",
+    "title": "Hannukah in space! NASA astronaut spins a dreidel aboard the International Space Station (video)",
+    "url": "https://www.space.com/space-exploration/human-spaceflight/hannukah-in-space-nasa-astronaut-spins-a-dreidel-aboard-the-international-space-station-video",
+    "summary": "Happy Hanukkah!",
+    "source": "Space.com",
+    "published": "2026-12-11T19:00:00+00:00",
+    "text_file": "state/sources/t782e5681.txt"
+  },
+  {
+    "id": "t14742b6a",
+    "origin": "feed",
+    "title": "The Guardian view on extending human embryo research: consensus is unlikely, but there is a way forward | Editorial",
+    "url": "https://www.theguardian.com/commentisfree/2026/dec/11/the-guardian-view-on-extending-human-embryo-research-consensus-is-unlikely-but-there-is-a-way-forward",
+    "summary": "The 1984 Warnock report was the starting point for the UK’s landmark embryo research legislation. A similar process is now needed This week the influential Nuffield Council on Bioethics came out in favour of redrawing one of the most consequential scientific red lines established in the 20th century. It recommended that the UK government “start the process of legal reform now” to more than double ",
+    "source": "The Guardian Science",
+    "published": "2026-12-11T18:07:26+00:00",
+    "text_file": "state/sources/t14742b6a.txt"
+  },
+  {
+    "id": "t070f12e1",
+    "origin": "feed",
+    "title": "Watch the Geminid meteor shower peak online with these free livestreams",
+    "url": "https://www.space.com/stargazing/meteor-showers/watch-the-geminid-meteor-shower-peak-online-with-these-free-livestreams",
+    "summary": "Tens of shooting stars could be visible each hour as the Geminid meteor shower hits peak activity overnight on Dec. 13-14. Here's how to watch all the action online.",
+    "source": "Space.com",
+    "published": "2026-12-11T18:00:00+00:00",
+    "text_file": "state/sources/t070f12e1.txt"
+  },
+  {
+    "id": "tb30b5018",
+    "origin": "feed",
+    "title": "Over-exercising may accelerate ageing across multiple organs",
+    "url": "https://www.newscientist.com/article/2604139-over-exercising-may-accelerate-ageing-across-multiple-organs/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "summary": "Mice that did vigorous exercise for about 9 hours a week, the equivalent of around 11 to 15 hours a week in people, showed signs of accelerated ageing, but it's unclear whether this effect persists",
+    "source": "New Scientist",
+    "published": "2026-12-11T17:50:46+00:00",
+    "text_file": "state/sources/tb30b5018.txt"
+  },
+  {
+    "id": "taed53419",
+    "origin": "feed",
+    "title": "Scientists call out Anthropic, OpenAI, saying preventing AI from code breaking is riskier in the long term",
+    "url": "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/",
+    "summary": "A group of cryptography experts say preventing researchers from using models such as Claude to crack codes makes it harder to find new vulnerabilities",
+    "source": "Scientific American",
+    "published": "2026-12-11T17:30:00+00:00",
+    "text_file": "state/sources/taed53419.txt"
+  },
+  {
+    "id": "t17026b17",
+    "origin": "feed",
+    "title": "Largest-ever search for alien life ends on hopeful note: 'There's no reason to stop.'",
+    "url": "https://www.livescience.com/space/extraterrestrial-life/2-trillion-stars-and-no-one-home-largest-ever-search-for-alien-intelligence-turns-up-empty-but-leaves-astronomers-hopeful",
+    "summary": "Astronomers searched 2 trillion stars in thousands of galaxies for signs of alien intelligence in the largest-ever SETI survey of its kind. Despite a null result, the survey left researchers hopeful.",
+    "source": "Live Science",
+    "published": "2026-12-11T17:25:54+00:00",
+    "text_file": "state/sources/t17026b17.txt"
+  },
+  {
+    "id": "td89ecae9",
+    "origin": "feed",
+    "title": "China's oldest complete iron armor discovered near Terracotta Army — and it was in a lavish burial near the emperor's tomb",
+    "url": "https://www.livescience.com/archaeology/ancient-china/chinas-oldest-complete-iron-armor-discovered-near-terracotta-army-and-it-was-in-a-lavish-burial-near-the-emperors-tomb",
+    "summary": "Archaeologists have uncovered what is likely China's oldest complete suit of iron armor, raising questions about how the first emperor's real soldiers were equipped for battle.",
+    "source": "Live Science",
+    "published": "2026-12-11T17:07:15+00:00",
+    "text_file": "state/sources/td89ecae9.txt"
+  },
+  {
+    "id": "taed6a4f2",
+    "origin": "feed",
+    "title": "Will there be clear skies for the peak of the Geminid meteor shower?",
+    "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+    "summary": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
+    "source": "BBC Science",
+    "published": "2026-12-11T17:06:23+00:00",
+    "text_file": "state/sources/taed6a4f2.txt"
+  },
+  {
+    "id": "ta33f0d86",
+    "origin": "feed",
+    "title": "Basic Object Motion",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its attitude. In general, the motion of any object involves […]",
+    "source": "NASA",
+    "published": "2026-12-11T17:05:34+00:00",
+    "text_file": "state/sources/ta33f0d86.txt"
+  },
+  {
+    "id": "teff0be95",
+    "origin": "feed",
+    "title": "Motion of Free Falling Object",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of […]",
+    "source": "NASA",
+    "published": "2026-12-11T17:04:57+00:00",
+    "text_file": "state/sources/teff0be95.txt"
+  },
+  {
+    "id": "te38876fa",
+    "origin": "feed",
+    "title": "Free Fall without Air Resistance",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g: \\[\\LARGE W=m\\cdot g\\ \\] Free Falling the value of g is ",
+    "source": "NASA",
+    "published": "2026-12-11T17:04:40+00:00",
+    "text_file": "state/sources/te38876fa.txt"
+  },
+  {
+    "id": "te2073fb2",
+    "origin": "feed",
+    "title": "Falling Object with Air Resistance",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the gravita",
+    "source": "NASA",
+    "published": "2026-12-11T17:04:24+00:00",
+    "text_file": "state/sources/te2073fb2.txt"
+  },
+  {
+    "id": "td6cdd79b",
+    "origin": "feed",
+    "title": "Aircraft Motion – Newton’s first law",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the […]",
+    "source": "NASA",
+    "published": "2026-12-11T17:03:30+00:00",
+    "text_file": "state/sources/td6cdd79b.txt"
+  },
+  {
+    "id": "tc2535ec0",
+    "origin": "feed",
+    "title": "Aircraft Translations",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another. And an object can rotate, or change its attitude. In general, the motion of an object […]",
+    "source": "NASA",
+    "published": "2026-12-11T17:03:11+00:00",
+    "text_file": "state/sources/tc2535ec0.txt"
+  },
+  {
+    "id": "t7fa4b034",
+    "origin": "feed",
+    "title": "Airplane Parts and Function",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a […]",
+    "source": "NASA",
+    "published": "2026-12-11T17:02:03+00:00"
+  },
+  {
+    "id": "t0105148a",
+    "origin": "feed",
+    "title": "Fuselage",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which has been chosen as a representative aircraft. Fuselage The fuselage, or body […]",
+    "source": "NASA",
+    "published": "2026-12-11T17:01:46+00:00"
+  },
+  {
+    "id": "t4921b025",
+    "origin": "feed",
+    "title": "Winglets",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Winglets Factors of Aerodynamic Drag There are many factors which influence the amount of aerodynamic drag which a body generates. Drag depends on the shape, size, and inclination, of the object, and on flow conditions of the air passing the object. For a three dimensional wing, there is an additional component of drag, called induced drag, or drag due to lift. Indu",
+    "source": "NASA",
+    "published": "2026-12-11T17:01:11+00:00"
+  },
+  {
+    "id": "t0e0b8559",
+    "origin": "feed",
+    "title": "Not guilty! Black holes may not kill their galaxies after all",
+    "url": "https://www.space.com/astronomy/black-holes/not-guilty-black-holes-may-not-kill-their-galaxies-after-all",
+    "summary": "Everyone loves a twist in a murder mystery, and this one is a doozy! Black holes may not cut off star formation, thus \"killing\" their host galaxies at all, 13 years of astronomical data have shown.",
+    "source": "Space.com",
+    "published": "2026-12-11T17:00:00+00:00",
+    "text_file": "state/sources/t0e0b8559.txt"
+  },
+  {
+    "id": "t9c8c6bf9",
+    "origin": "feed",
+    "title": "The race to talk to animals now has a $10-million XPRIZE",
+    "url": "https://www.scientificamerican.com/article/the-race-to-talk-to-animals-now-has-a-10-million-xprize/",
+    "summary": "A new XPRIZE aims to achieve two-way communication with wild animals in three years. But is the competition putting speed ahead of good science?",
+    "source": "Scientific American",
+    "published": "2026-12-11T17:00:00+00:00",
+    "text_file": "state/sources/t9c8c6bf9.txt"
+  },
+  {
+    "id": "t625141f7",
+    "origin": "feed",
+    "title": "Rare mutation in man with exceptional memory boosts recall when engineered into mice",
+    "url": "https://www.newscientist.com/article/2604124-rare-mutation-in-man-with-exceptional-memory-boosts-recall-when-engineered-into-mice/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "summary": "A man's \"highly superior\" memory has largely been pinpointed to a rare genetic mutation, which seemed to improve the recall of mice that were engineered to carry it",
+    "source": "New Scientist",
+    "published": "2026-12-11T16:53:58+00:00",
+    "text_file": "state/sources/t625141f7.txt"
+  },
+  {
+    "id": "t6372549b",
+    "origin": "feed",
+    "title": "The AI Avalanche Continues to Sweep Over Math",
+    "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+    "summary": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta Magazine",
+    "source": "Quanta Magazine",
+    "published": "2026-12-11T16:15:03+00:00",
+    "text_file": "state/sources/t6372549b.txt"
+  },
+  {
+    "id": "tbbe1c7a0",
+    "origin": "feed",
+    "title": "This gene makes roller pigeons do backflips",
+    "url": "https://www.sciencenews.org/article/glrx2-gene-roller-pigeons-backflips",
+    "summary": "Multiple breeds of roller pigeons do spontaneous backflips, even in the air. The cause may be a broken gene.",
+    "source": "Science News",
+    "published": "2026-12-11T16:00:00+00:00",
+    "text_file": "state/sources/tbbe1c7a0.txt"
+  },
+  {
+    "id": "t09fbc960",
+    "origin": "feed",
+    "title": "A new study shows how male hormones protect the prostate — and it may help improve cancer therapy",
+    "url": "https://www.livescience.com/health/cancer/a-new-study-shows-how-male-hormones-protect-the-prostate-and-it-may-help-improve-cancer-therapy",
+    "summary": "New research reveals how treatments that block male hormones fight prostate cancer.",
+    "source": "Live Science",
+    "published": "2026-12-11T16:00:00+00:00",
+    "text_file": "state/sources/t09fbc960.txt"
   },
   {
     "id": "t100927cd",
@@ -34,110 +416,10 @@
     "origin": "feed",
     "title": "Fusion reactor in China smashes duration power record",
     "url": "https://www.newscientist.com/article/2603880-fusion-reactor-in-china-smashes-duration-power-record/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "Energy Singularity says it has achieved a record-breaking plasma reaction that lasted for over three hours",
+    "summary": "Energy Singularity says it has achieved a record-breaking plasma reaction that lasted for over 3 hours",
     "source": "New Scientist",
     "published": "2026-12-11T15:32:05+00:00",
     "text_file": "state/sources/t089c5d9c.txt"
-  },
-  {
-    "id": "t53446b0a",
-    "origin": "feed",
-    "title": "A robot's quest for cake reveals how people decide which details can wait",
-    "url": "https://phys.org/news/2026-12-robot-quest-cake-reveals-people.html",
-    "summary": "Getting to a faraway city rarely starts with the details. Instead of planning every movement of your legs, you first pick the main part of the journey—say, the fastest train to your destination—and only later work out how to get to the station. This strategy, called hierarchical planning, splits a big problem into smaller subtasks and solves them one at a time.",
-    "source": "Phys.org",
-    "published": "2026-12-11T15:20:07+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t946be8d9",
-    "origin": "feed",
-    "title": "Fishing pressure linked to shifts in reef species interactions",
-    "url": "https://phys.org/news/2026-12-fishing-pressure-linked-shifts-reef.html",
-    "summary": "Marine scientists have found that shark and large predatory fish habitats overlapped more extensively in an area where sharks have been heavily fished, which could have significant consequences for reef ecosystems. Lead author Laura-Marie Dehne, a Ph.D. student from The University of Western Australia's School of Biological Sciences and Oceans Institute, conducted the research in affiliation with ",
-    "source": "Phys.org",
-    "published": "2026-12-11T15:20:02+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t9df50904",
-    "origin": "feed",
-    "title": "Mass Flow Choking",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/mass-flow-choking/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Mass Flow Choking Conservation of Mass The conservation of mass is a fundamental concept of physics. Within some problem domains, the amount of mass remains constant; mass is neither created nor destroyed. The mass of any object is simply the volume that the object occupies times the density of the object. For a fluid (a liquid or a gas) the […]",
-    "source": "NASA",
-    "published": "2026-12-11T15:19:52+00:00",
-    "text_file": "state/sources/t9df50904.txt"
-  },
-  {
-    "id": "t6869b787",
-    "origin": "feed",
-    "title": "Compressible Area Ratio Interactive",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/compressible-area-ratio-interactive/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Compressible Area Ratio Interactive Calorically Perfect Gas Conservation of Mass and Mass Flow Rate The conservation of mass is a fundamental concept of physics. Within some problem domain, the amount of mass remains constant; mass is neither created nor destroyed. The mass of any object is simply the volume that the object occupies times the density of the object. ",
-    "source": "NASA",
-    "published": "2026-12-11T15:19:22+00:00",
-    "text_file": "state/sources/t6869b787.txt"
-  },
-  {
-    "id": "t44ead7e7",
-    "origin": "feed",
-    "title": "Supersonic Wedge Flow Simulation",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/supersonic-wedge-flow-simulation/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Supersonic Wedge Flow Interactive Gas Molecules As an object moves through a gas, the gas molecules are deflected around the object. If the speed of the object is much less than the speed of sound of the gas, the density of the gas remains constant and the flow of gas can be described […]",
-    "source": "NASA",
-    "published": "2026-12-11T15:18:38+00:00",
-    "text_file": "state/sources/t44ead7e7.txt"
-  },
-  {
-    "id": "t59328661",
-    "origin": "feed",
-    "title": "Supersonic Cone Flow Interactive",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/supersonic-cone-flow-interactive/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Supersonic Cone Flow Interactive Gas Molecules As an object moves through a gas, the gas molecules are deflected around the object. If the speed of the object is much less than the speed of sound of the gas, the density of the gas remains constant and the flow of gas can […]",
-    "source": "NASA",
-    "published": "2026-12-11T15:18:19+00:00",
-    "text_file": "state/sources/t59328661.txt"
-  },
-  {
-    "id": "t6b1ef9fb",
-    "origin": "feed",
-    "title": "Close Black Hole Pair Confirmed by Chandra",
-    "url": "https://www.nasa.gov/image-article/close-black-hole-pair-confirmed-by-chandra/",
-    "summary": "This artist’s concept released Dec. 9, 2026, depicts the system called MG B2016+112. Deep observations from Chandra, coupled with optical data taken with the Very Large Telescope’s Multi Instrument Spectroscopic Explorer (MUSE) instrument, have revealed that MG B2016+112 contains two supermassive black holes only about 570 light-years apart. Read more about this record-breaking duo. Image […]",
-    "source": "NASA",
-    "published": "2026-12-11T15:17:44+00:00",
-    "text_file": "state/sources/t6b1ef9fb.txt"
-  },
-  {
-    "id": "t30bd3af6",
-    "origin": "feed",
-    "title": "Lightning Strike",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lightning-strike/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Lightning Strike Air is a gas, and a very important property of any gas is the speed of sound through the gas. The speed of “sound” is actually the speed of transmission of a small disturbance through the gas. Sound is a sensation created in the human brain in response to sensory inputs from the inner ear. The speed of […]",
-    "source": "NASA",
-    "published": "2026-12-11T15:13:17+00:00",
-    "text_file": "state/sources/t30bd3af6.txt"
-  },
-  {
-    "id": "tf1dec7cd",
-    "origin": "feed",
-    "title": "Work",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/work/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Work Thermodynamics Thermodynamics is a branch of physics that deals with the energy and work of a system. Thermodynamics deals only with the large-scale response of a system which we can observe and measure in experiments. As aerodynamicists, we are most interested in the thermodynamics of propulsion systems and high-speed flows. The first law of thermodynamics […]",
-    "source": "NASA",
-    "published": "2026-12-11T15:12:08+00:00",
-    "text_file": "state/sources/tf1dec7cd.txt"
-  },
-  {
-    "id": "tb3a65e26",
-    "origin": "feed",
-    "title": "Two-faced 'Janus' gel helps zinc batteries last longer by keeping water where it helps",
-    "url": "https://phys.org/news/2026-12-janus-gel-zinc-batteries-longer.html",
-    "summary": "Water has two faces inside a battery. At the cathode (+), it acts as a \"tonic\" that boosts performance, but at the anode (−), it becomes a \"poison\" that eats away at the metal. Researchers in South Korea have addressed this dilemma by creating a two-faced \"Janus\" hydrogel in a single step, with one side that attracts water and another that repels it.",
-    "source": "Phys.org",
-    "published": "2026-12-11T15:00:09+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
     "id": "taecd1096",
@@ -148,16 +430,6 @@
     "source": "The Guardian Science",
     "published": "2026-12-11T15:00:08+00:00",
     "text_file": "state/sources/taecd1096.txt"
-  },
-  {
-    "id": "tc19caa19",
-    "origin": "feed",
-    "title": "Forget the light bulb moment: Study shows why great ideas are built through trial and error",
-    "url": "https://phys.org/news/2026-12-bulb-moment-great-ideas-built.html",
-    "summary": "New research published in Organization Studies has revealed how 3D printers and other technologies are transforming entrepreneurship, helping people turn ambitious ideas into reality while showing why setbacks can lead to breakthroughs.",
-    "source": "Phys.org",
-    "published": "2026-12-11T15:00:04+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
     "id": "tedc023b0",
@@ -176,54 +448,7 @@
     "url": "https://www.space.com/astronomy/earth/europa-clipper-probe-looks-back-at-earth-on-its-way-to-jupiter-system-space-photo-of-the-day-for-dec-11-2026",
     "summary": "NASA's Europa Clipper mission captured these images of Earth during its gravity assist maneuver on Dec. 3, 2026.",
     "source": "Space.com",
-    "published": "2026-12-11T15:00:00+00:00",
-    "text_file": "state/sources/t5d1fbbed.txt"
-  },
-  {
-    "id": "tf65e3b4c",
-    "origin": "feed",
-    "title": "Forces on a Rocket",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-rocket/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Forces on a Rocket The study of rockets is an excellent way for students to learn the basics of forces and the response of an object to external forces. The motion of an object in response to an external force was first accurately described over 300 years ago by Sir Isaac […]",
-    "source": "NASA",
-    "published": "2026-12-11T14:57:54+00:00"
-  },
-  {
-    "id": "t585a7b2e",
-    "origin": "feed",
-    "title": "Particle accelerator test points to simpler cooling for future machines",
-    "url": "https://phys.org/news/2026-12-particle-simpler-cooling-future-machines.html",
-    "summary": "For more than three decades, a silvery metal called niobium has reigned supreme as the material of choice for building new particle accelerators. Tons of this material have been used to build and upgrade unique and powerful research machines across the nation, from Virginia to California, and around the world, from Switzerland to India.",
-    "source": "Phys.org",
-    "published": "2026-12-11T14:57:36+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t6e04dd2b",
-    "origin": "feed",
-    "title": "Rocket Weight",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rocket-weight/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Rocket Weight Weight Weight is the force generated by the gravitational attraction on the rocket. We are more familiar with weight than with the other forces acting on a rocket, because each of us has our own weight which we can measure every morning on the bathroom scale. We know when […]",
-    "source": "NASA",
-    "published": "2026-12-11T14:57:20+00:00"
-  },
-  {
-    "id": "tc9c6a842",
-    "origin": "feed",
-    "title": "Rocket Aerodynamics",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rocket-aerodynamics/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Rocket Aerodynamics Aerodynamic Forces Aerodynamic forces are generated and act on a rocket as it flies through the air. Forces are vector quantities having both a magnitude and a direction. The magnitude of the aerodynamic forces depends on the shape, size and velocity of the rocket and some properties of the air through which it flies. By convention, the single ae",
-    "source": "NASA",
-    "published": "2026-12-11T14:57:05+00:00"
-  },
-  {
-    "id": "t797b2004",
-    "origin": "feed",
-    "title": "Juking the stats: A new model examines police misreporting of crimes",
-    "url": "https://phys.org/news/2026-12-juking-stats-police-misreporting-crimes.html",
-    "summary": "Anyone familiar with HBO's crime show \"The Wire\" likely remembers the often-discussed concept of \"juking the stats,\" in which police commanders push for lower reporting of felonies to reflect an artificial drop in crime. Though based on true stories gathered by former Baltimore Sun reporter and show writer David Simon, \"The Wire\" is a fictionalized drama. But the practice of manipulating crime dat",
-    "source": "Phys.org",
-    "published": "2026-12-11T14:40:01+00:00"
+    "published": "2026-12-11T15:00:00+00:00"
   },
   {
     "id": "t19cea76a",
@@ -252,26 +477,7 @@
     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-classified-spy-satellite-nrol-53",
     "summary": "SpaceX sent a classified mission for the U.S. National Reconnaissance Office to orbit today (Dec. 11), continuing a string of national security launches for the company.",
     "source": "Space.com",
-    "published": "2026-12-11T14:21:20+00:00",
-    "text_file": "state/sources/tb06ac1b7.txt"
-  },
-  {
-    "id": "t82500ced",
-    "origin": "feed",
-    "title": "Rock patterns on moon reveal hidden history, scientists find",
-    "url": "https://phys.org/news/2026-12-patterns-moon-reveal-hidden-history.html",
-    "summary": "NASA scientists studied how rocks are distributed across the moon's nearside lava plains to figure out what that pattern could reveal about a region's geologic history. Using estimates of how rocky the surface is, based on surface temperature measurements from NASA's LRO (Lunar Reconnaissance Orbiter), and referencing existing maps that estimate surface ages by counting craters in LRO images, rese",
-    "source": "Phys.org",
-    "published": "2026-12-11T14:20:06+00:00"
-  },
-  {
-    "id": "tb54fbd55",
-    "origin": "feed",
-    "title": "A star crossing a black hole's gas disk may trigger recurring X-ray bursts",
-    "url": "https://phys.org/news/2026-12-star-black-hole-gas-disk.html",
-    "summary": "Intermittent blips detected by X-ray satellites—emanating from the centers of galaxies—have long been a mystery. The puzzle, once thought unexplainable, has likely been solved with advanced numerical simulations.",
-    "source": "Phys.org",
-    "published": "2026-12-11T14:20:04+00:00"
+    "published": "2026-12-11T14:21:20+00:00"
   },
   {
     "id": "t12e96e3f",
@@ -290,26 +496,7 @@
     "url": "https://www.space.com/entertainment/space-games/every-space-and-sci-fi-game-at-the-game-awards-2026",
     "summary": "Another year and another batch of good-looking space and sci-fi games worth keeping tabs on after gaming's biggest night.",
     "source": "Space.com",
-    "published": "2026-12-11T14:00:22+00:00",
-    "text_file": "state/sources/t937db0a3.txt"
-  },
-  {
-    "id": "t1013fc50",
-    "origin": "feed",
-    "title": "Lizards prefer to poop seeds in sunny spots, helping light-seeking plants get out of the shade",
-    "url": "https://phys.org/news/2026-12-lizards-poop-seeds-sunny.html",
-    "summary": "By eating fruit and later pooping out the seeds somewhere else, lizards play a significant role in seed dispersal, aiding in the spread of plants. Many species of lizards also like to bask in sunny, open habitats, which helps these ectothermic animals regulate their body temperature.",
-    "source": "Phys.org",
-    "published": "2026-12-11T14:00:08+00:00"
-  },
-  {
-    "id": "t62bff2e1",
-    "origin": "feed",
-    "title": "Japanese pickle waste has probiotic effects on broiler chicks",
-    "url": "https://phys.org/news/2026-12-japanese-pickle-probiotic-effects-broiler.html",
-    "summary": "Broiler chicks fed commercial chicken feed supplemented with 1% Hiroshimana old pickle (HOP) consume less feed but gain about as much weight as chicks fed plain commercial feed, a research team at Hiroshima University has shown. The HOP-supplemented chicks also had beneficial changes linked to nutrient absorption in the microscopic structure of the inner lining of their intestines. HOP is a fermen",
-    "source": "Phys.org",
-    "published": "2026-12-11T14:00:02+00:00"
+    "published": "2026-12-11T14:00:22+00:00"
   },
   {
     "id": "t45498801",
@@ -328,8 +515,7 @@
     "url": "https://www.space.com/entertainment/space-movies-shows/how-to-watch-dune-part-one-and-two-online-stream-the-denis-villeneuve-sci-fi-films-from-anywhere",
     "summary": "How to watch \"Dune\" 1 and 2, Denis Villeneuve's adaptations of the Frank Herbert sci-fi epic, released in 2021 and 2024 and starring Timothee Chalamet as Paul Atreides.",
     "source": "Space.com",
-    "published": "2026-12-11T14:00:00+00:00",
-    "text_file": "state/sources/tc5dd3f11.txt"
+    "published": "2026-12-11T14:00:00+00:00"
   },
   {
     "id": "tf87fb77f",
@@ -368,8 +554,7 @@
     "url": "https://www.space.com/space-exploration/satellites/wow-japanese-space-junk-probe-gets-within-50-feet-of-discarded-rocket-body-video",
     "summary": "Astroscale just released stunning new imagery of the close approach its ADRAS-J probe made to a defunct rocket body in 2024, as a salute to the recently deceased spacecraft.",
     "source": "Space.com",
-    "published": "2026-12-11T13:00:00+00:00",
-    "text_file": "state/sources/t6c404599.txt"
+    "published": "2026-12-11T13:00:00+00:00"
   },
   {
     "id": "t92e204dc",
@@ -452,15 +637,6 @@
     "text_file": "state/sources/tfc671d93.txt"
   },
   {
-    "id": "t6004bc76",
-    "origin": "feed",
-    "title": "Processing a 10-billion-pixel picture: How the Roman Space Telescope's gorgeous images are made",
-    "url": "https://www.space.com/astronomy/processing-a-10-billion-pixel-picture-how-the-roman-space-telescopes-gorgeous-images-are-made",
-    "summary": "\"As a team, we are trying to make sure that the image we put out to the public is the truest representation of the sky possible.\"",
-    "source": "Space.com",
-    "published": "2026-12-11T11:00:00+00:00"
-  },
-  {
     "id": "t86a72a1d",
     "origin": "feed",
     "title": "Zachary Mason’s Fabrications uses short stories to explore the inner lives of advanced artificial intelligence",
@@ -473,7 +649,7 @@
   {
     "id": "tb4fbc2a2",
     "origin": "feed",
-    "title": "Negligence or cover up? Solving the mystery of Europe’s missing supernova",
+    "title": "Negligence or cover-up? Solving the mystery of Europe’s missing supernova",
     "url": "https://www.newscientist.com/article/2590719-negligence-or-cover-up-solving-the-mystery-of-europes-missing-supernova/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "In the year 1054, half the world's astronomers told of a star exploding in the sky. Nearly a millennium later, researchers think they may know why the other half kept quiet",
     "source": "New Scientist",
@@ -567,8 +743,7 @@
     "url": "https://news.mongabay.com/2026/12/hit-by-rising-seas-a-pacific-island-community-is-left-stranded-by-lack-of-climate-funds/",
     "summary": "Ursula Rakova has been to six U.N. climate summits. She skipped the seventh. As delegates flew to Antalya, Türkiye, in November for the 2026 U.N. climate conference, known as COP31, she stayed home in Bougainville, Papua New Guinea. A seat at the negotiating table would have been worth the trip, she said. Another round of […]",
     "source": "Mongabay",
-    "published": "2026-12-11T07:00:30+00:00",
-    "text_file": "state/sources/t9552e0b6.txt"
+    "published": "2026-12-11T07:00:30+00:00"
   },
   {
     "id": "t5b428f12",
@@ -577,8 +752,7 @@
     "url": "https://www.newscientist.com/article/2593996-dark-matter-may-have-finally-been-detected-this-year/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "Dark matter is one of the universe’s most puzzling and enduring mysteries, and in 2026 researchers at the LUX-ZEPLIN detector may have finally found a particle of it",
     "source": "New Scientist",
-    "published": "2026-12-11T07:00:00+00:00",
-    "text_file": "state/sources/t5b428f12.txt"
+    "published": "2026-12-11T07:00:00+00:00"
   },
   {
     "id": "tdca8e39f",
@@ -617,8 +791,7 @@
     "url": "https://www.newscientist.com/article/2603658-spectacular-geminid-meteor-shower-will-peak-in-intensity-this-weekend/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "This weekend, the Geminid meteor shower will reach full intensity and the conveniently waxing crescent moon will reduce light pollution and boost visibility",
     "source": "New Scientist",
-    "published": "2026-12-11T06:00:00+00:00",
-    "text_file": "state/sources/t8ac5eb32.txt"
+    "published": "2026-12-11T06:00:00+00:00"
   },
   {
     "id": "t4d089cac",
@@ -637,8 +810,7 @@
     "url": "https://news.mongabay.com/short-article/2026/12/international-mountain-day-celebrating-life-in-the-worlds-highest-places/",
     "summary": "December 11 is International Mountain Day. Created by the Food and Agriculture Organization of the U.N., the day is intended to raise awareness about mountains, their importance to life, and the challenges they face. Mongabay has extensively covered these themes. These are just some of the stories we reported on this year: Among the sacred […]",
     "source": "Mongabay",
-    "published": "2026-12-11T05:13:52+00:00",
-    "text_file": "state/sources/tb1c1a289.txt"
+    "published": "2026-12-11T05:13:52+00:00"
   },
   {
     "id": "t5c1f41bd",
@@ -698,24 +870,6 @@
     "text_file": "state/sources/t53564eae.txt"
   },
   {
-    "id": "t5bb60ef2",
-    "origin": "feed",
-    "title": "Indonesia’s burned-out landscapes now face flood risks as wildfires make way for monsoon",
-    "url": "https://news.mongabay.com/2026/12/indonesias-burned-out-landscapes-now-face-flood-risks-as-wildfires-make-way-for-monsoon/",
-    "summary": "JAKARTA — After months of devastating fires fueled by El Niño across much of Indonesia, officials are now bracing for flooding disasters as seasonal rains begin to inundate areas parched by prolonged drought. “Statistics for November over the past five years show that rainfall is the most frequent disaster,” said Berton Panjaitan, a spokesperson for […]",
-    "source": "Mongabay",
-    "published": "2026-12-11T01:00:30+00:00"
-  },
-  {
-    "id": "t862475ca",
-    "origin": "feed",
-    "title": "Indigenous villages turn against solar plant project in the Philippines, report finds",
-    "url": "https://news.mongabay.com/2026/12/indigenous-villages-turn-against-solar-plant-project-in-the-philippines-report-finds/",
-    "summary": "More than three decades after the 1991 eruption of Mount Pinatubo displaced Ayta communities in northern Philippines, resettled families say a solar project is cutting them off from the mountains where they rebuilt their lives, according to a grassroots environment and community assessment. “Our culture is in the trees and the forest,” Ayta leader Trolie […]",
-    "source": "Mongabay",
-    "published": "2026-12-11T00:46:43+00:00"
-  },
-  {
     "id": "t25c66628",
     "origin": "feed",
     "title": "Cara mengubah status perkawinan dan pekerjaan di KTP, ini syaratnya",
@@ -734,6 +888,46 @@
     "source": "Antara Tekno",
     "published": "2026-12-11T00:21:52+00:00",
     "text_file": "state/sources/tea5d3cb7.txt"
+  },
+  {
+    "id": "t2a03f390",
+    "origin": "feed",
+    "title": "Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
+    "url": "https://www.nature.com/articles/s41586-026-11528-x",
+    "summary": "",
+    "source": "Nature",
+    "published": "2026-12-11T00:00:00+00:00",
+    "text_file": "state/sources/t2a03f390.txt"
+  },
+  {
+    "id": "t0ff38f60",
+    "origin": "feed",
+    "title": "How humpback whales beat the heat in tropical waters",
+    "url": "https://www.nature.com/articles/d41586-026-03995-z",
+    "summary": "",
+    "source": "Nature",
+    "published": "2026-12-11T00:00:00+00:00",
+    "text_file": "state/sources/t0ff38f60.txt"
+  },
+  {
+    "id": "t3d855858",
+    "origin": "feed",
+    "title": "Briefing Chat: Live from the world’s biggest AI conference",
+    "url": "https://www.nature.com/articles/d41586-026-04071-2",
+    "summary": "",
+    "source": "Nature",
+    "published": "2026-12-11T00:00:00+00:00",
+    "text_file": "state/sources/t3d855858.txt"
+  },
+  {
+    "id": "te41253e6",
+    "origin": "feed",
+    "title": "Surge in delayed grant renewals at NIH linked to political screening",
+    "url": "https://www.nature.com/articles/d41586-026-04062-3",
+    "summary": "",
+    "source": "Nature",
+    "published": "2026-12-11T00:00:00+00:00",
+    "text_file": "state/sources/te41253e6.txt"
   },
   {
     "id": "tfdbc3431",
@@ -766,6 +960,15 @@
     "text_file": "state/sources/tbcb54bbb.txt"
   },
   {
+    "id": "td47fd2ee",
+    "origin": "feed",
+    "title": "Tracking microplastics in wild ecosystems",
+    "url": "https://www.nature.com/articles/d41586-026-03691-y",
+    "summary": "",
+    "source": "Nature",
+    "published": "2026-12-11T00:00:00+00:00"
+  },
+  {
     "id": "t8893b477",
     "origin": "feed",
     "title": "Ketika produsen tahu-tempe mogok produksi – Mengapa harga kedelai naik dan apa dampaknya bagi konsumen?",
@@ -783,42 +986,6 @@
     "summary": "Humpbacks weather big swings in temperature as they migrate from Alaska to Hawaii, but their massive flukes and flippers could help shed huge amounts of heat",
     "source": "New Scientist",
     "published": "2026-12-10T23:00:00+00:00"
-  },
-  {
-    "id": "t0069d08e",
-    "origin": "feed",
-    "title": "'Spaceballs: The New One': 20 movie references and callbacks we spotted in the hilarious new trailer",
-    "url": "https://www.space.com/entertainment/space-movies-shows/spaceballs-the-new-one-20-movie-references-and-callbacks-we-spotted-in-the-hilarious-new-trailer",
-    "summary": "The sequel to the 1987 sci-fi spoof has \"Dune\", \"Avatar\", the \"Star Wars\" sequels, and more in its sights.",
-    "source": "Space.com",
-    "published": "2026-12-10T22:34:43+00:00"
-  },
-  {
-    "id": "t1ee03c85",
-    "origin": "feed",
-    "title": "The mystery of a distant 'dead' galaxy deepens as its cause of death is called into question",
-    "url": "https://www.space.com/astronomy/galaxies/the-mystery-of-a-distant-dead-galaxy-deepens-as-its-cause-of-death-is-called-into-question",
-    "summary": "Astronomers have discovered that a distant galaxy \"died\" long before its time, ceasing star birth while abundant building blocks for growth remained.",
-    "source": "Space.com",
-    "published": "2026-12-10T22:00:00+00:00"
-  },
-  {
-    "id": "t7da39e2c",
-    "origin": "feed",
-    "title": "10,000 Starship launches per year? Audacious cadence won't affect air travel, SpaceX says",
-    "url": "https://www.space.com/space-exploration/launches-spacecraft/10-000-starship-launches-per-year-audacious-cadence-wont-affect-air-travel-spacex-says",
-    "summary": "SpaceX wants to start launching its Starship megarocket more than 10,000 times per year by 2030, a bold cadence that the company says won't interfere with air travel.",
-    "source": "Space.com",
-    "published": "2026-12-10T21:46:26+00:00"
-  },
-  {
-    "id": "tf754989a",
-    "origin": "feed",
-    "title": "On this day in space! Dec. 10, 1977: The Soviet Union launches the 1st long-duration crewed spaceflight to the Salyut 6 space station",
-    "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-10-2026",
-    "summary": "On Dec. 10, 1977, the Soviet union launched the first crew to complete a long-duration mission to the Salyut 6 space station. Here's why it mattered.",
-    "source": "Space.com",
-    "published": "2026-12-10T21:46:02+00:00"
   },
   {
     "id": "t8e41a960",
@@ -887,17 +1054,7 @@
     "url": "https://www.livescience.com/planet-earth/climate-change/novembers-2-c-of-global-warming-is-a-stark-preview-of-where-our-climate-is-heading",
     "summary": "November was a historic month for global warming as El Niño continues to inject extra heat into our already baking world.",
     "source": "Live Science",
-    "published": "2026-12-10T19:07:00+00:00",
-    "text_file": "state/sources/tb5d51db8.txt"
-  },
-  {
-    "id": "t26bb8bdc",
-    "origin": "feed",
-    "title": "The Milky Way might not collide with the Andromeda galaxy, after all",
-    "url": "https://www.newscientist.com/article/2603862-the-milky-way-might-not-collide-with-the-andromeda-galaxy-after-all/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "Our galaxy was expected to collide with Andromeda in 10 billion years' time, but that is now less certain",
-    "source": "New Scientist",
-    "published": "2026-12-10T18:00:00+00:00"
+    "published": "2026-12-10T19:07:00+00:00"
   },
   {
     "id": "t288b2fee",
@@ -906,8 +1063,7 @@
     "url": "https://www.livescience.com/planet-earth/rivers-oceans/the-colorado-river-is-vanishing-can-experts-save-the-wests-water",
     "summary": "As the Colorado River's supply shrinks, states will need to make painful tradeoffs to avert catastrophe.",
     "source": "Live Science",
-    "published": "2026-12-10T17:00:00+00:00",
-    "text_file": "state/sources/t288b2fee.txt"
+    "published": "2026-12-10T17:00:00+00:00"
   },
   {
     "id": "tdedfead2",
@@ -916,17 +1072,7 @@
     "url": "https://www.livescience.com/physics-mathematics/physicists-tied-a-laser-beam-into-a-glowing-knot-and-spiral-in-world-first-experiment",
     "summary": "Scientists have made 3D knots out of bright light. The same approach let them guide a yeast cell along a twisting 3D path.",
     "source": "Live Science",
-    "published": "2026-12-10T16:40:56+00:00",
-    "text_file": "state/sources/tdedfead2.txt"
-  },
-  {
-    "id": "tfd0076df",
-    "origin": "feed",
-    "title": "Could open AI models be made illegal due to the risks to cryptography?",
-    "url": "https://www.newscientist.com/article/2603997-could-open-ai-models-be-made-illegal-due-to-the-risks-to-cryptography/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "What should we do about AI finding flaws in encryption? Columnist Jacob Aron says the difficulty in ensuring AI safety lies in the fact that there is no clean line between cryptography and mathematics",
-    "source": "New Scientist",
-    "published": "2026-12-10T16:37:57+00:00"
+    "published": "2026-12-10T16:40:56+00:00"
   },
   {
     "id": "tcb1f269e",
@@ -971,7 +1117,7 @@
   {
     "id": "tf1a1b34d",
     "origin": "feed",
-    "title": "World’s oldest known wild bird, Wisdom the albatross, returns to breeding grounds for 70th year in a row with a new beau in tow",
+    "title": "World's oldest known wild bird, Wisdom the albatross, returns to breeding grounds for 70th year in a row with a new beau in tow",
     "url": "https://www.livescience.com/animals/birds/worlds-oldest-known-wild-bird-wisdom-the-albatross-returns-to-breeding-grounds-for-70th-year-in-a-row-with-a-new-beau-in-tow",
     "summary": "Wisdom the albatross was first tagged at the Midway Atoll National Wildlife Refuge in 1956 and shows no signs of slowing down.",
     "source": "Live Science",
@@ -1014,8 +1160,7 @@
     "url": "https://www.theguardian.com/science/video/2026/dec/10/flu-covid-or-a-mystery-virus-why-is-everyone-ill-video",
     "summary": "Social media is awash with reports of people experiencing flu and covid like symptoms yet testing negative for those viruses. It’s led to claims that there’s a new mystery virus circulating, but is there any evidence? Science editor Ian Sample joins Madeleine Finlay to sort scientific fact from fiction Continue reading...",
     "source": "The Guardian Science",
-    "published": "2026-12-10T12:40:54+00:00",
-    "text_file": "state/sources/t030ba45e.txt"
+    "published": "2026-12-10T12:40:54+00:00"
   },
   {
     "id": "t70104166",
@@ -1093,8 +1238,7 @@
     "url": "https://www.scientificamerican.com/article/this-endangered-california-fish-spotlights-controversial-changes-to-endangered-species-act/",
     "summary": "Advocates say herbicides have driven the southern California steelhead trout to the brink of extinction",
     "source": "Scientific American",
-    "published": "2026-12-10T11:00:00+00:00",
-    "text_file": "state/sources/t129e0d99.txt"
+    "published": "2026-12-10T11:00:00+00:00"
   },
   {
     "id": "tdf657c6d",
@@ -1103,8 +1247,7 @@
     "url": "https://www.scientificamerican.com/article/when-the-nobel-prize-flops-a-brief-history-of-prestigious-failures/",
     "summary": "The Nobel Prize is among most prestigious awards in science. But there have been some notable missteps in its 125-year history",
     "source": "Scientific American",
-    "published": "2026-12-10T11:00:00+00:00",
-    "text_file": "state/sources/tdf657c6d.txt"
+    "published": "2026-12-10T11:00:00+00:00"
   },
   {
     "id": "tadbf2c02",
@@ -1113,8 +1256,7 @@
     "url": "https://www.scientificamerican.com/article/last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres/",
     "summary": "The Poincaré conjecture has been disproved in the fourth dimension with the help of math linked to physics’ monopole particles",
     "source": "Scientific American",
-    "published": "2026-12-10T11:00:00+00:00",
-    "text_file": "state/sources/tadbf2c02.txt"
+    "published": "2026-12-10T11:00:00+00:00"
   },
   {
     "id": "t6853ce73",
@@ -1132,8 +1274,7 @@
     "url": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
     "summary": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
     "source": "BBC Science",
-    "published": "2026-12-10T09:53:36+00:00",
-    "text_file": "state/sources/t660c47b2.txt"
+    "published": "2026-12-10T09:53:36+00:00"
   },
   {
     "id": "tb4ccc725",
@@ -1227,8 +1368,7 @@
     "url": "https://www.nature.com/articles/d41586-026-03991-3",
     "summary": "",
     "source": "Nature",
-    "published": "2026-12-10T00:00:00+00:00",
-    "text_file": "state/sources/t1c03b258.txt"
+    "published": "2026-12-10T00:00:00+00:00"
   },
   {
     "id": "tf64acff3",
@@ -1237,8 +1377,7 @@
     "url": "https://www.nature.com/articles/d41586-026-03758-w",
     "summary": "",
     "source": "Nature",
-    "published": "2026-12-10T00:00:00+00:00",
-    "text_file": "state/sources/tf64acff3.txt"
+    "published": "2026-12-10T00:00:00+00:00"
   },
   {
     "id": "t441e34d4",
@@ -1247,8 +1386,7 @@
     "url": "https://www.nature.com/articles/d41586-026-04034-7",
     "summary": "",
     "source": "Nature",
-    "published": "2026-12-10T00:00:00+00:00",
-    "text_file": "state/sources/t441e34d4.txt"
+    "published": "2026-12-10T00:00:00+00:00"
   },
   {
     "id": "td9f68bdb",
@@ -1257,71 +1395,7 @@
     "url": "https://www.nature.com/articles/d41586-026-04041-8",
     "summary": "",
     "source": "Nature",
-    "published": "2026-12-10T00:00:00+00:00",
-    "text_file": "state/sources/td9f68bdb.txt"
-  },
-  {
-    "id": "tc3343513",
-    "origin": "feed",
-    "title": "What’s a Nobel prize really worth?",
-    "url": "https://www.nature.com/articles/d41586-026-03850-1",
-    "summary": "",
-    "source": "Nature",
     "published": "2026-12-10T00:00:00+00:00"
-  },
-  {
-    "id": "tccd27c9f",
-    "origin": "feed",
-    "title": "Know your Santa Claws from your ski jumps? Take Nature ’s festive science quiz",
-    "url": "https://www.nature.com/articles/d41586-026-03855-w",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-10T00:00:00+00:00"
-  },
-  {
-    "id": "ta5ca2d94",
-    "origin": "feed",
-    "title": "AI researchers’ big fear: being responsible for a technology they do not control",
-    "url": "https://www.nature.com/articles/d41586-026-04063-2",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-10T00:00:00+00:00"
-  },
-  {
-    "id": "t732ea51f",
-    "origin": "feed",
-    "title": "Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers",
-    "url": "https://www.nature.com/articles/s41586-026-11471-x",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-10T00:00:00+00:00"
-  },
-  {
-    "id": "tc9baec36",
-    "origin": "feed",
-    "title": "Brains co-opted by cancer can unleash damage across the body",
-    "url": "https://www.nature.com/articles/d41586-026-04009-8",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-10T00:00:00+00:00"
-  },
-  {
-    "id": "ta2b59908",
-    "origin": "feed",
-    "title": "China's secret space plane spotted by US satellite — revealing first view of its interior",
-    "url": "https://www.livescience.com/space/space-exploration/chinas-secret-space-plane-was-just-spotted-by-a-us-satellite-revealing-the-first-interior-view",
-    "summary": "The inside of China's secretive space plane was imaged by a Vantor satellite, showing the payload doors wide open.",
-    "source": "Live Science",
-    "published": "2026-12-09T21:48:32+00:00"
-  },
-  {
-    "id": "t6692c479",
-    "origin": "feed",
-    "title": "Making mRNA vaccines look 'young' can trick older immune systems into working better",
-    "url": "https://www.livescience.com/health/medicine-drugs/making-mrna-vaccines-look-young-can-trick-older-immune-systems-into-working-better",
-    "summary": "A new proof-of-concept study explores a potential way to make mRNA vaccines work better for older adults.",
-    "source": "Live Science",
-    "published": "2026-12-09T21:45:00+00:00"
   },
   {
     "id": "te6ea1d67",
@@ -1341,15 +1415,6 @@
     "summary": "The NSA is urging developers to adopt quantum-resistant encryption. But the more immediate threat is AI",
     "source": "Scientific American",
     "published": "2026-12-09T21:30:00+00:00"
-  },
-  {
-    "id": "t6af217fd",
-    "origin": "feed",
-    "title": "NASA shuts down Mars Odyssey orbiter after historic 25-year mission",
-    "url": "https://www.livescience.com/space/mars/nasa-shuts-down-mars-odyssey-orbiter-after-historic-25-year-mission",
-    "summary": "NASA's longest-running Mars mission, the Mars Odyssey orbiter, came to an abrupt end this week after 25 years of science.",
-    "source": "Live Science",
-    "published": "2026-12-09T18:59:29+00:00"
   },
   {
     "id": "t82af0a5a",
@@ -1399,15 +1464,6 @@
     "published": "2026-12-09T16:00:00+00:00"
   },
   {
-    "id": "t20d8420e",
-    "origin": "feed",
-    "title": "2.6 million years ago, ancient humans feasted on elephants",
-    "url": "https://www.scientificamerican.com/article/2-6-million-years-ago-ancient-humans-feasted-on-elephants/",
-    "summary": "Stone tools and ancient elephant bones at a site in Ethiopia reveal evidence of butchery",
-    "source": "Scientific American",
-    "published": "2026-12-09T16:00:00+00:00"
-  },
-  {
     "id": "t0b0c2ab5",
     "origin": "feed",
     "title": "Using apps to detect skin cancer? Proceed with caution",
@@ -1416,15 +1472,6 @@
     "source": "Science News",
     "published": "2026-12-09T15:30:00+00:00",
     "text_file": "state/sources/t0b0c2ab5.txt"
-  },
-  {
-    "id": "t533b2c27",
-    "origin": "feed",
-    "title": "Exomoons at last? Astronomers spy three candidates around a single world",
-    "url": "https://www.scientificamerican.com/article/exomoons-at-last-astronomers-spy-three-candidates-around-a-single-world/",
-    "summary": "STORM 58 may be the first known world outside our solar system to host moons. Whether its companions are truly moons, though, is up for debate",
-    "source": "Scientific American",
-    "published": "2026-12-09T15:00:00+00:00"
   },
   {
     "id": "td133b3f7",
@@ -1480,15 +1527,6 @@
     "summary": "Meat-eating dinosaurs may have used their razor-sharp teeth more like steak knives than daggers. Experiments revealed that pulling their curved, serrated teeth backward through flesh required about one-third less force than biting straight down. The findings suggest that these prehistoric predators used their powerful necks to slice through meat with remarkable efficiency.",
     "source": "ScienceDaily",
     "published": "2026-12-09T11:45:25+00:00"
-  },
-  {
-    "id": "t88fe0d55",
-    "origin": "feed",
-    "title": "Physicists squeeze a tiny mirror toward the quantum realm",
-    "url": "https://www.scientificamerican.com/article/physicists-squeeze-a-tiny-mirror-toward-the-quantum-realm/",
-    "summary": "A peculiar effect of measuring tiny motions could help physicists explore the quantum behavior of increasingly massive objects",
-    "source": "Scientific American",
-    "published": "2026-12-09T11:45:00+00:00"
   },
   {
     "id": "ta105397a",
@@ -1609,17 +1647,7 @@
     "url": "https://www.sciencenews.org/article/never-home-alone-critters-indoors-database",
     "summary": "Spiders and insects top the list of most common animals that live indoors, based on submissions to an iNaturalist project called Never Home Alone.",
     "source": "Science News",
-    "published": "2026-12-08T15:30:00+00:00",
-    "text_file": "state/sources/t6dea739f.txt"
-  },
-  {
-    "id": "tbc02bb38",
-    "origin": "feed",
-    "title": "Allow scientists to grow human embryos for 30 days, says Nuffield report",
-    "url": "https://www.theguardian.com/science/2026/dec/08/allow-scientists-grow-human-embryos-30-days-nuffield-report-uk",
-    "summary": "Extension of current 14-day rule would require UK law change – although some groups are opposed Scientists should be able to grow human embryos for up to a month so they can pursue medical advances that could save lives, but only on a case-by-case basis and with extreme caution, experts have said. Currently, the 14-day rule – established in 1990 – allows researchers to study the early stages of hu",
-    "source": "The Guardian Science",
-    "published": "2026-12-08T15:12:09+00:00"
+    "published": "2026-12-08T15:30:00+00:00"
   },
   {
     "id": "te80a92d4",
@@ -1712,35 +1740,6 @@
     "source": "Our World in Data",
     "published": "2026-12-07T00:00:00+00:00",
     "text_file": "state/sources/t467543f2.txt"
-  },
-  {
-    "id": "tb81f698d",
-    "origin": "feed",
-    "title": "Join us for #CoralsWeek 2026",
-    "url": "https://www.noaa.gov/news/join-us-for-coralsweek-2026-ext",
-    "summary": "Join us for #CoralsWeek 2026 Embrace the beauty and importance of coral reef ecosystems A group of parrotfish swim over a healthy coral reef at Wake Atoll in the western Pacific Ocean. (Image credit: NOAA Pacific Islands Fisheries Science Center) Download Image December 4, 2026 Ocean & Coasts Corals Week coral coral reefs 0 Off",
-    "source": "NOAA",
-    "published": "2026-12-04T18:50:53+00:00",
-    "text_file": "state/sources/tb81f698d.txt"
-  },
-  {
-    "id": "ta77a1789",
-    "origin": "feed",
-    "title": "10 unusual sights captured by NOAA’s GOES-R satellites",
-    "url": "https://www.noaa.gov/news/10-unusual-sights-captured-by-noaas-goes-r-series-satellites-ext",
-    "summary": "10 unusual sights captured by NOAA’s GOES-R satellites GOES-17 image of the moon rising over the northeast edge of Earth on March 6, 2020 (Image credit: NOAA/CIRA) Download Image December 4, 2026 Satellites satellite images geostationary satellite (GOES) 0 Off",
-    "source": "NOAA",
-    "published": "2026-12-04T16:21:37+00:00",
-    "text_file": "state/sources/ta77a1789.txt"
-  },
-  {
-    "id": "t7d3798a2",
-    "origin": "feed",
-    "title": "Theoretical physicists brace for AI’s impact",
-    "url": "https://www.sciencenews.org/article/theoretical-physics-ai-calculation",
-    "summary": "As AI begins to pervade theoretical physics, researchers face concerns about who has access to the best AI tools and the answers they spit out.",
-    "source": "Science News",
-    "published": "2026-12-04T16:00:00+00:00"
   },
   {
     "id": "t05f51611",
