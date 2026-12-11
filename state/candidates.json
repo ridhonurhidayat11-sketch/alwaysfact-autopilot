@@ -1,33 +1,298 @@
 [
   {
-    "id": "tc134e879",
+    "id": "td86babc5",
     "origin": "feed",
-    "title": "Closing an airport could generate more than €1 billion in local property values",
-    "url": "https://phys.org/news/2026-12-airport-generate-billion-local-property.html",
-    "summary": "Closing an international airport could deliver more than €1 billion in benefits to local homeowners, according to new research from the University of Manchester and Québec's Université Laval.",
+    "title": "Irrigating green spaces and saving drinking water",
+    "url": "https://phys.org/news/2026-12-irrigating-green-spaces.html",
+    "summary": "Increasing the amount of green space in towns and cities is firmly enshrined in the Austrian Strategy for Adaptation to Climate Change. More trees and shrubs are intended to provide shade and, like flower beds, green roofs and green facades, to cool the air through evaporation while retaining water during heavy rainfall. At the same time, more urban greenery increases the demand for water, which h",
     "source": "Phys.org",
-    "published": "2026-12-10T21:40:05+00:00",
+    "published": "2026-12-11T03:40:01+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "td32c14b7",
+    "id": "t211fae69",
     "origin": "feed",
-    "title": "A common chemical mechanism helps explain why all living things give off heat",
-    "url": "https://phys.org/news/2026-12-common-chemical-mechanism.html",
-    "summary": "All living things—whether humans, other animals, plants or bacteria—use a surprisingly large portion of their food to generate heat. In biophysical terms, that may seem inefficient at first glance: Heat is \"wasted\" energy that one does not get back. And unlike human beings, most organisms do not regulate their body temperature and therefore do not use the heat for a physiological purpose.",
+    "title": "NASA's space station research advances future moon, Mars infrastructure",
+    "url": "https://phys.org/news/2026-12-nasa-space-station-advances-future.html",
+    "summary": "Getting humans to the moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials and repair equipment far from Earth. The International Space Station provides a unique environment to test technology in microgravity and outside Earth's protective atmosphere, helping advance the tools and capabilities future explorers will need to build and ",
     "source": "Phys.org",
-    "published": "2026-12-10T21:40:01+00:00",
+    "published": "2026-12-11T03:20:01+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "t3e2d8ab4",
+    "id": "te7b18d92",
     "origin": "feed",
-    "title": "Simulations test rover teamwork ahead of lunar missions",
-    "url": "https://phys.org/news/2026-12-simulations-rover-teamwork-lunar-missions.html",
-    "summary": "With minutes to spare, a robotic lunar rover pauses as an Earth-based driver and navigator assess the rocky and cratered terrain ahead. Can they guide the vehicle to its destination in time without it sustaining serious damage?",
+    "title": "NASA's IMAP takes its turn in the spotlight, reveals new structures in the heliosphere",
+    "url": "https://phys.org/news/2026-12-nasa-imap-spotlight-reveals-heliosphere.html",
+    "summary": "The release of the first images from the Nancy Grace Roman Telescope, the Milky Way map from Gaia and new images from the ESA's Euclid space telescope has shoved news from other missions aside. One of those missions is NASA's IMAP (Interstellar Mapping and Acceleration Probe).",
     "source": "Phys.org",
-    "published": "2026-12-10T21:30:01+00:00",
+    "published": "2026-12-11T03:00:01+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tf11e8f02",
+    "origin": "feed",
+    "title": "Electron microscopy reveals how spiral grooves emerge on chiral gold nanoparticles",
+    "url": "https://phys.org/news/2026-12-electron-microscopy-reveals-spiral-grooves.html",
+    "summary": "Chirality is a property found throughout nature. Our hands are the best-known example: They are mirror images of each other but cannot be perfectly superimposed. In chemistry and biology, chirality is especially important because two mirror-image versions of the same molecule can behave very differently.",
+    "source": "Phys.org",
+    "published": "2026-12-11T02:40:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tfb49b12e",
+    "origin": "feed",
+    "title": "Scientists identify unfamiliar seaweed species in San Diego waters",
+    "url": "https://phys.org/news/2026-12-scientists-unfamiliar-seaweed-species-san.html",
+    "summary": "Seaweeds growing on the docks of San Diego Bay and Mission Bay may be more than meets the eye. A new study published Dec. 8 in Phycologia led by researchers at UC San Diego's Scripps Institution of Oceanography documents 10 seaweed species that are either nonnative to the region or expanding their geographic ranges into San Diego County. Some of the species were documented for the first time in th",
+    "source": "Phys.org",
+    "published": "2026-12-11T02:20:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t83922e1f",
+    "origin": "feed",
+    "title": "Rokok bikin BPJS Kesehatan boncos terus: Suntikan dana dari negara sia-sia",
+    "url": "https://theconversation.com/rokok-bikin-bpjs-kesehatan-boncos-terus-suntikan-dana-dari-negara-sia-sia-297834",
+    "summary": "Penyakit akibat rokok merupakan beban klaim terbesar bagi BPJS Kesehatan dengan Rp24 triliun pada 2025. Suntikan dana dari kas negara pun tak pernah cukup menambal defisit menahun BPJS Kesehatan.",
+    "source": "The Conversation Indonesia",
+    "published": "2026-12-11T02:02:56+00:00",
+    "text_file": "state/sources/t83922e1f.txt"
+  },
+  {
+    "id": "t88f68bae",
+    "origin": "feed",
+    "title": "Enigmatic planetary nebulae remain key to Milky Way's chemical enrichment",
+    "url": "https://phys.org/news/2026-12-enigmatic-planetary-nebulae-key-milky.html",
+    "summary": "First discovered more than 200 years ago, our cosmos's still enigmatic planetary nebulae have only grudgingly given up their secrets. Even their name is confusing; they have nothing whatsoever to do with planets.",
+    "source": "Phys.org",
+    "published": "2026-12-11T02:00:04+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t00d2bf4e",
+    "origin": "feed",
+    "title": "MPR gelar pemilihan wapres hari ini – Apa peran wapres terpilih?",
+    "url": "https://www.bbc.com/indonesia/articles/c6x2w1378ydro?at_medium=RSS&at_campaign=rss",
+    "summary": "Pemilihan wapres dengan anggaran puluhan miliar akan berlangsung, Jumat (11/12). Apa saja yang perlu diketahui terkait peristiwa itu?",
+    "source": "BBC Indonesia",
+    "published": "2026-12-11T01:55:45+00:00",
+    "text_file": "state/sources/t00d2bf4e.txt"
+  },
+  {
+    "id": "t51f0ac3c",
+    "origin": "feed",
+    "title": "AI-powered shopping could change how businesses win and keep customers",
+    "url": "https://phys.org/news/2026-12-ai-powered-businesses-customers.html",
+    "summary": "Shopping online for a new pair of running shoes might involve clicking through several retailers' websites, combing through pages of customer reviews and opening a dozen browser tabs to compare prices. But with an artificial intelligence agent, the process could be as simple as telling it that you're training for a marathon, need a wide-width shoe in a size 8 and have $120 to spend.",
+    "source": "Phys.org",
+    "published": "2026-12-11T01:40:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t53564eae",
+    "origin": "feed",
+    "title": "Netanyahu lengser, Gadi Eisenkot jadi PM Israel – Bagaimana rekam jejak Eisenkot?",
+    "url": "https://www.bbc.com/indonesia/articles/cr0jx6d4xx97o?at_medium=RSS&at_campaign=rss",
+    "summary": "Gadi Eisenkot, mantan kepala militer, berjanji akan \"mengubah arah\" negara itu setelah menggantikan perdana menteri terlama dalam sejarah Israel, Benjamin Netanyahu.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-11T01:34:57+00:00",
+    "text_file": "state/sources/t53564eae.txt"
+  },
+  {
+    "id": "t38002573",
+    "origin": "feed",
+    "title": "NASA upgrades weather models for weeks, months ahead",
+    "url": "https://phys.org/news/2026-12-nasa-weather-weeks-months.html",
+    "summary": "With a historically strong El Niño this winter, many people may have questions about their local weather outlook: Will it be rainier than normal in three weeks? How much will it cost to heat my home this year? NASA's newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
+    "source": "Phys.org",
+    "published": "2026-12-11T01:30:01+00:00"
+  },
+  {
+    "id": "t5bb60ef2",
+    "origin": "feed",
+    "title": "Indonesia’s burned-out landscapes now face flood risks as wildfires make way for monsoon",
+    "url": "https://news.mongabay.com/2026/12/indonesias-burned-out-landscapes-now-face-flood-risks-as-wildfires-make-way-for-monsoon/",
+    "summary": "JAKARTA — After months of devastating fires fueled by El Niño across much of Indonesia, officials are now bracing for flooding disasters as seasonal rains begin to inundate areas parched by prolonged drought. “Statistics for November over the past five years show that rainfall is the most frequent disaster,” said Berton Panjaitan, a spokesperson for […]",
+    "source": "Mongabay",
+    "published": "2026-12-11T01:00:30+00:00",
+    "text_file": "state/sources/t5bb60ef2.txt"
+  },
+  {
+    "id": "t134cb1e5",
+    "origin": "feed",
+    "title": "Hope is the thing with hooves—Arabian oryx takes another step on the road to recovery",
+    "url": "https://phys.org/news/2026-12-hooves-arabian-oryx-road-recovery.html",
+    "summary": "The Arabian oryx has been reclassified as Near Threatened on the IUCN Red List of Threatened Species. This latest downlisting is another landmark moment in the remarkable resurgence of an animal that was saved from extinction through a last-ditch rescue mission led by Fauna & Flora.",
+    "source": "Phys.org",
+    "published": "2026-12-11T01:00:04+00:00"
+  },
+  {
+    "id": "t862475ca",
+    "origin": "feed",
+    "title": "Indigenous villages turn against solar plant project in the Philippines, report finds",
+    "url": "https://news.mongabay.com/2026/12/indigenous-villages-turn-against-solar-plant-project-in-the-philippines-report-finds/",
+    "summary": "More than three decades after the 1991 eruption of Mount Pinatubo displaced Ayta communities in northern Philippines, resettled families say a solar project is cutting them off from the mountains where they rebuilt their lives, according to a grassroots environment and community assessment. “Our culture is in the trees and the forest,” Ayta leader Trolie […]",
+    "source": "Mongabay",
+    "published": "2026-12-11T00:46:43+00:00",
+    "text_file": "state/sources/t862475ca.txt"
+  },
+  {
+    "id": "t25c66628",
+    "origin": "feed",
+    "title": "Cara mengubah status perkawinan dan pekerjaan di KTP, ini syaratnya",
+    "url": "https://www.antaranews.com/berita/5913911/cara-mengubah-status-perkawinan-dan-pekerjaan-di-ktp-ini-syaratnya",
+    "summary": "Kartu Tanda Penduduk elektronik (KTP-el) merupakan dokumen identitas resmi yang memuat berbagai informasi pribadi, ...",
+    "source": "Antara Tekno",
+    "published": "2026-12-11T00:44:09+00:00",
+    "text_file": "state/sources/t25c66628.txt"
+  },
+  {
+    "id": "te54e8f4e",
+    "origin": "feed",
+    "title": "X-rays reveal how a protein senses light by slowly unfolding",
+    "url": "https://phys.org/news/2026-12-rays-reveal-protein-slowly-unfolding.html",
+    "summary": "In an international collaboration, scientists from National Taiwan University and the European Synchrotron Radiation Facility have followed, in fine time steps, how a cryptochrome, a type of light-sensitive protein, responds to illumination by unfolding. The results, published in the Journal of the American Chemical Society, connect classical theoretical models of proteins with a highly detailed, ",
+    "source": "Phys.org",
+    "published": "2026-12-11T00:40:04+00:00"
+  },
+  {
+    "id": "te6961a24",
+    "origin": "feed",
+    "title": "A busier highway could endanger healthy toad populations in British Columbia, research shows",
+    "url": "https://phys.org/news/2026-12-busier-highway-endanger-healthy-toad.html",
+    "summary": "A western toad population that looks healthy today could slide toward endangerment if traffic on the highway it must cross rises even modestly, according to new research from UBC Okanagan.",
+    "source": "Phys.org",
+    "published": "2026-12-11T00:40:01+00:00"
+  },
+  {
+    "id": "tea5d3cb7",
+    "origin": "feed",
+    "title": "Marak penipuan lewat WhatsApp, begini 6 cara lindungi akun dari hacker",
+    "url": "https://www.antaranews.com/berita/5913879/marak-penipuan-lewat-whatsapp-begini-6-cara-lindungi-akun-dari-hacker",
+    "summary": "Sebagai aplikasi pesan instan paling populer, WhatsApp sering menjadi incaran peretas untuk mencuri data pribadi hingga ...",
+    "source": "Antara Tekno",
+    "published": "2026-12-11T00:21:52+00:00",
+    "text_file": "state/sources/tea5d3cb7.txt"
+  },
+  {
+    "id": "t865cd9cf",
+    "origin": "feed",
+    "title": "Mistakes in DNA repair and copying may explain a widespread mutation pattern",
+    "url": "https://phys.org/news/2026-12-dna-widespread-mutation-pattern.html",
+    "summary": "Mutations in our DNA can have many effects, including leading to hereditary diseases and the formation and acceleration of cancers. When mutations result from damage to DNA, they give rise to distinctive signatures—or patterns—that give researchers clues about their origins.",
+    "source": "Phys.org",
+    "published": "2026-12-11T00:20:07+00:00"
+  },
+  {
+    "id": "t457ce072",
+    "origin": "feed",
+    "title": "Latin American communities bet on growing food without harming the soil",
+    "url": "https://news.mongabay.com/2026/12/latin-american-communities-food-without-harming-soil/",
+    "summary": "Thomás de Lara is a young farmer from the state of Rio Grande do Sul in southern Brazil. He inherited 1,100 hectares (about 2,700 acres) of Pampa grasslands that had been in his family for the last 60 years. There, they grazed livestock and grew rice, soybeans, and corn using mechanized plowing and chemical fertilizers. […]",
+    "source": "Mongabay",
+    "published": "2026-12-11T00:05:58+00:00",
+    "text_file": "state/sources/t457ce072.txt"
+  },
+  {
+    "id": "t8893b477",
+    "origin": "feed",
+    "title": "Ketika produsen tahu-tempe mogok produksi – Mengapa harga kedelai naik dan apa dampaknya bagi konsumen?",
+    "url": "https://www.bbc.com/indonesia/articles/cmde1p032zjzo?at_medium=RSS&at_campaign=rss",
+    "summary": "Sekitar 140 pabrik tahu di Sentra Tahu Cibuntu, Bandung, Selasa (08/12), menghentikan produksi. Para perajin mengatakan harga kedelai yang menjadi bahan baku utama telah naik dari kisaran Rp8.000 per kilogram pada awal tahun menjadi lebih dari Rp12.000 per kilogram, di tengah pelemahan rupiah yang mencapai Rp18.300 per dolar AS, Kamis (10/12).",
+    "source": "BBC Indonesia",
+    "published": "2026-12-10T23:52:25+00:00",
+    "text_file": "state/sources/t8893b477.txt"
+  },
+  {
+    "id": "t91d79fac",
+    "origin": "feed",
+    "title": "Humpback whales use their huge fins as radiators to avoid overheating",
+    "url": "https://www.newscientist.com/article/2603452-humpback-whales-use-their-huge-fins-as-radiators-to-avoid-overheating/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "summary": "Humpbacks weather big swings in temperature as they migrate from Alaska to Hawaii, but their massive flukes and flippers could help shed huge amounts of heat",
+    "source": "New Scientist",
+    "published": "2026-12-10T23:00:00+00:00",
+    "text_file": "state/sources/t91d79fac.txt"
+  },
+  {
+    "id": "td7d5f8dc",
+    "origin": "feed",
+    "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
+    "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
+    "summary": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of these papers have volunteers as first authors! These volunteers made incredible contributions like: And all of them saw their passion and […]",
+    "source": "NASA",
+    "published": "2026-12-10T22:55:00+00:00",
+    "text_file": "state/sources/td7d5f8dc.txt"
+  },
+  {
+    "id": "t6b236e1c",
+    "origin": "feed",
+    "title": "Red List assessment of plants reveals that many are threatened by conservation challenges",
+    "url": "https://news.mongabay.com/short-article/2026/12/red-list-assessment-of-plants-reveals-that-many-are-threatened-by-conservation-challenges/",
+    "summary": "A new assessment of more than 1,500 plants for the IUCN Red List revealed that many species are threatened with conservation challenges including illegal harvesting and habitat destruction from agricultural expansion and mining. IUCN is the global wildlife conservation authority. Nearly 80,000 plants in total have been assessed for the Red List, of them 30,644, […]",
+    "source": "Mongabay",
+    "published": "2026-12-10T22:44:15+00:00",
+    "text_file": "state/sources/t6b236e1c.txt"
+  },
+  {
+    "id": "t7874f74b",
+    "origin": "feed",
+    "title": "Citizen mapping shows failure to enforce gas flaring ban in Ecuador",
+    "url": "https://news.mongabay.com/2026/12/citizen-mapping-shows-failure-to-enforce-gas-flaring-ban-in-ecuador/",
+    "summary": "Leonela Moncayo has lived her entire life in the shadow of gas flares, a byproduct of the oil industry. “Imagine a kitchen burner that is 20 times bigger, with much worse heat, affecting you and the surrounding environment … by burning dangerous toxins,” says the 16-year-old from Sucumbíos, a province in northeastern Ecuador, speaking to […]",
+    "source": "Mongabay",
+    "published": "2026-12-10T22:36:33+00:00",
+    "text_file": "state/sources/t7874f74b.txt"
+  },
+  {
+    "id": "t0069d08e",
+    "origin": "feed",
+    "title": "'Spaceballs: The New One': 20 movie references and callbacks we spotted in the hilarious new trailer",
+    "url": "https://www.space.com/entertainment/space-movies-shows/spaceballs-the-new-one-20-movie-references-and-callbacks-we-spotted-in-the-hilarious-new-trailer",
+    "summary": "The sequel to the 1987 sci-fi spoof has \"Dune\", \"Avatar\", the \"Star Wars\" sequels, and more in its sights.",
+    "source": "Space.com",
+    "published": "2026-12-10T22:34:43+00:00",
+    "text_file": "state/sources/t0069d08e.txt"
+  },
+  {
+    "id": "t1ee03c85",
+    "origin": "feed",
+    "title": "The mystery of a distant 'dead' galaxy deepens as its cause of death is called into question",
+    "url": "https://www.space.com/astronomy/galaxies/the-mystery-of-a-distant-dead-galaxy-deepens-as-its-cause-of-death-is-called-into-question",
+    "summary": "Astronomers have discovered that a distant galaxy \"died\" long before its time, ceasing star birth while abundant building blocks for growth remained.",
+    "source": "Space.com",
+    "published": "2026-12-10T22:00:00+00:00",
+    "text_file": "state/sources/t1ee03c85.txt"
+  },
+  {
+    "id": "t7da39e2c",
+    "origin": "feed",
+    "title": "10,000 Starship launches per year? Audacious cadence won't affect air travel, SpaceX says",
+    "url": "https://www.space.com/space-exploration/launches-spacecraft/10-000-starship-launches-per-year-audacious-cadence-wont-affect-air-travel-spacex-says",
+    "summary": "SpaceX wants to start launching its Starship megarocket more than 10,000 times per year by 2030, a bold cadence that the company says won't interfere with air travel.",
+    "source": "Space.com",
+    "published": "2026-12-10T21:46:26+00:00",
+    "text_file": "state/sources/t7da39e2c.txt"
+  },
+  {
+    "id": "tf754989a",
+    "origin": "feed",
+    "title": "On this day in space! Dec. 10, 1977: The Soviet Union launches the 1st long-duration crewed spaceflight to the Salyut 6 space station",
+    "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-10-2026",
+    "summary": "On Dec. 10, 1977, the Soviet union launched the first crew to complete a long-duration mission to the Salyut 6 space station. Here's why it mattered.",
+    "source": "Space.com",
+    "published": "2026-12-10T21:46:02+00:00",
+    "text_file": "state/sources/tf754989a.txt"
+  },
+  {
+    "id": "t8e41a960",
+    "origin": "feed",
+    "title": "NASA may have just discovered an unknown structure at the edge of the solar system",
+    "url": "https://www.livescience.com/space/astronomy/nasa-may-have-just-discovered-an-unknown-structure-at-the-edge-of-the-solar-system-and-its-protecting-us-from-deep-space",
+    "summary": "Scientists using NASA's IMAP satellite think they've spotted a long-predicted 'filament' at our solar system's edge, but more observations are needed to confirm it.",
+    "source": "Live Science",
+    "published": "2026-12-10T21:42:20+00:00",
+    "text_file": "state/sources/t8e41a960.txt"
   },
   {
     "id": "t777c5f6f",
@@ -38,64 +303,6 @@
     "source": "Scientific American",
     "published": "2026-12-10T21:27:00+00:00",
     "text_file": "state/sources/t777c5f6f.txt"
-  },
-  {
-    "id": "tc754bdc5",
-    "origin": "feed",
-    "title": "Silicon-related semiconductor shows unusual quantum effects",
-    "url": "https://phys.org/news/2026-12-silicon-semiconductor-unusual-quantum-effects.html",
-    "summary": "Silicon is the foundation of modern chip manufacturing. But other Group-IV elements of the periodic table can also be integrated relatively easily into CMOS processes because of their similar chemical properties and crystal structures. Germanium, for example, has a long history in semiconductor technology: The very first transistor, built in 1947, was based on this material.",
-    "source": "Phys.org",
-    "published": "2026-12-10T21:20:03+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "td6b3b551",
-    "origin": "feed",
-    "title": "New robot tech finds platypus DNA in waterways",
-    "url": "https://phys.org/news/2026-12-robot-tech-platypus-dna-waterways.html",
-    "summary": "A rapid, portable test developed by University of the Sunshine Coast researchers has found platypus genes at almost 100 freshwater sites in one council area, in a new process that could speed up environmental decision-making across Australia.",
-    "source": "Phys.org",
-    "published": "2026-12-10T21:20:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t756b24fa",
-    "origin": "feed",
-    "title": "How a mud bacterium uses electron pathways to break down oil pollutants",
-    "url": "https://phys.org/news/2026-12-mud-bacterium-electron-pathways-oil.html",
-    "summary": "Some bacteria are masters of recycling. They can even degrade stubborn pollutants found in crude oil. In the journal Science, a research team including a group at the University of Basel reports on the trick a bacterium uses to attack these challenging compounds. This principle could potentially be harnessed for applications such as cleaning up contaminated soil and water.",
-    "source": "Phys.org",
-    "published": "2026-12-10T21:10:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t0b4882e7",
-    "origin": "feed",
-    "title": "Deep-space first: Hera asteroid mission learns to fly itself",
-    "url": "https://phys.org/news/2026-12-deep-space-hera-asteroid-mission.html",
-    "summary": "In a first for any European deep-space mission, the European Space Agency's Hera asteroid spacecraft fired its thrusters to change its course with no supervision from ground control on Earth, using its own cameras to compute and perform the maneuver.",
-    "source": "Phys.org",
-    "published": "2026-12-10T21:00:13+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "ta9228caf",
-    "origin": "feed",
-    "title": "Geese on grass: Diet clues emerge from GPS-equipped backpacks",
-    "url": "https://phys.org/news/2026-12-geese-grass-diet-clues-emerge.html",
-    "summary": "Atlantic brant spend their winters on the Mid-Atlantic coast. The small sea geese hang out on golf courses, baseball fields and parks, eating turfgrass to complement their marine plant diet.",
-    "source": "Phys.org",
-    "published": "2026-12-10T21:00:11+00:00"
-  },
-  {
-    "id": "t0692f6ba",
-    "origin": "feed",
-    "title": "Spotted hyenas aren't scary. They're intelligent and have complex social bonds",
-    "url": "https://phys.org/news/2026-12-hyenas-scary-theyre-intelligent-complex.html",
-    "summary": "Few African animals have a worse reputation than the spotted hyena, which is usually portrayed as a cowardly scavenger rather than a skilled hunter. Joh Henschel is an ecologist who spent over two years following a single clan (a large group that shares and defends a territory) in South Africa's Kruger National Park for his doctoral research.",
-    "source": "Phys.org",
-    "published": "2026-12-10T21:00:02+00:00"
   },
   {
     "id": "tb920e38e",
@@ -118,41 +325,14 @@
     "text_file": "state/sources/tfca581ab.txt"
   },
   {
-    "id": "t9f48ad60",
+    "id": "tc7705ac1",
     "origin": "feed",
     "title": "BBC Inside Science",
-    "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa?at_medium=RSS&at_campaign=rss",
+    "url": "https://www.bbc.co.uk/sounds/play/w3ct978q?at_medium=RSS&at_campaign=rss",
     "summary": "The latest from the 2026 American Geophysical Union meeting in San Francisco.",
     "source": "BBC Science",
     "published": "2026-12-10T21:00:00+00:00",
-    "text_file": "state/sources/t9f48ad60.txt"
-  },
-  {
-    "id": "t2738d9fe",
-    "origin": "feed",
-    "title": "Deep-sea footage reveals anglerfish in unexpected places, from new waters to greater depths",
-    "url": "https://phys.org/news/2026-12-deep-sea-footage-reveals-anglerfish.html",
-    "summary": "MBARI's deep-sea robots have logged more than 40,000 hours of video footage. This extensive archive is meticulously cataloged, allowing MBARI scientists and our collaborators to glean new insights into the biology and behavior of deep-sea animals.",
-    "source": "Phys.org",
-    "published": "2026-12-10T20:50:01+00:00"
-  },
-  {
-    "id": "tb74500a4",
-    "origin": "feed",
-    "title": "Heat waves cause billions in economic damage—much of it out of sight",
-    "url": "https://phys.org/news/2026-12-billions-economic-sight.html",
-    "summary": "Flooded homes, collapsed bridges and damaged roads provide some of the most dramatic images of extreme weather. But some of the most devastating consequences of climate change are less visible, occurring inside our buildings, across our infrastructure and, increasingly, through the loss of human life.",
-    "source": "Phys.org",
-    "published": "2026-12-10T20:40:08+00:00"
-  },
-  {
-    "id": "t7a07b16c",
-    "origin": "feed",
-    "title": "Entrepreneurs with 'foreign' names are choosing anonymity",
-    "url": "https://phys.org/news/2026-12-entrepreneurs-foreign-anonymity.html",
-    "summary": "Call it a sign of the times. When entrepreneurs hang out a shingle, their own name may not appear on it—especially if that name is likely to be seen as \"foreign.\"",
-    "source": "Phys.org",
-    "published": "2026-12-10T20:40:04+00:00"
+    "text_file": "state/sources/tc7705ac1.txt"
   },
   {
     "id": "t0ad43c07",
@@ -211,8 +391,7 @@
     "url": "https://news.mongabay.com/short-article/2026/12/maldives-president-declares-state-of-disaster-as-cyclone-kaani-approaches/",
     "summary": "MALE, Maldives (AP) — The president of the Maldives declared a state of disaster Thursday as Cyclone Kaani approached the Indian Ocean archipelago and authorities urged people to stock up on food, water and medicines. Residents and holidaymakers have been asked to stay indoors and avoid nonessential sea travel. On some islands, residents were moved […]",
     "source": "Mongabay",
-    "published": "2026-12-10T18:59:06+00:00",
-    "text_file": "state/sources/td085fb7c.txt"
+    "published": "2026-12-10T18:59:06+00:00"
   },
   {
     "id": "t92d6e686",
@@ -221,8 +400,7 @@
     "url": "https://news.mongabay.com/2026/12/kichwa-farmers-agrochemicals-ecuadorian-amazon/",
     "summary": "The sky looks slightly overcast, but there are no signs of rain. Efraín Alvarado walks through his chakra — a traditional agroforestry system — in the Kichwa community of Santa Rita, in Napo province. A breeze carries the scent of fruit trees, while bird songs echo across this part of the Ecuadorian Amazon forest. Here […]",
     "source": "Mongabay",
-    "published": "2026-12-10T18:45:40+00:00",
-    "text_file": "state/sources/t92d6e686.txt"
+    "published": "2026-12-10T18:45:40+00:00"
   },
   {
     "id": "tfa3ca4b9",
@@ -231,8 +409,7 @@
     "url": "https://news.mongabay.com/2026/12/indonesian-company-cleared-to-breed-rare-golden-cats-for-pet-trade-after-lone-objection-dropped/",
     "summary": "An Indonesian company is set to be the world’s first to commercially breed the rare Asian golden cat for the exotic pet market, after objections filed with CITES, the global wildlife trade treaty, were withdrawn. The CITES Secretariat confirmed the withdrawal in an email to Mongabay on Dec. 9. The company, PT Alam Nusantara Jayatama, […]",
     "source": "Mongabay",
-    "published": "2026-12-10T18:36:09+00:00",
-    "text_file": "state/sources/tfa3ca4b9.txt"
+    "published": "2026-12-10T18:36:09+00:00"
   },
   {
     "id": "t26bb8bdc",
@@ -261,8 +438,7 @@
     "url": "https://news.mongabay.com/2026/12/armenias-drive-to-replant-its-forests-faces-hurdles-from-weak-institutions-clashing-land-uses/",
     "summary": "After decades of degradation and destruction, Armenia is trying to rebuild its natural capital, with ambitious national targets to reestablish forests across the country. From the country’s greener northern reaches through its drier, more arid center, efforts are underway to regreen the landscape, with a mixture of expansive new forests, to smaller community woodlands. But […]",
     "source": "Mongabay",
-    "published": "2026-12-10T17:52:21+00:00",
-    "text_file": "state/sources/t096e5ef0.txt"
+    "published": "2026-12-10T17:52:21+00:00"
   },
   {
     "id": "t6ab7bafc",
@@ -271,26 +447,7 @@
     "url": "https://news.mongabay.com/2026/12/in-brazils-burning-amazon-residents-take-a-growing-role-in-fighting-fires/",
     "summary": "When governments fail to stop the flames, Amazon locals take the front lines.",
     "source": "Mongabay",
-    "published": "2026-12-10T17:31:19+00:00",
-    "text_file": "state/sources/t6ab7bafc.txt"
-  },
-  {
-    "id": "tdab54c4f",
-    "origin": "feed",
-    "title": "From Shakespeare to sharks: Mike DiGirolamo’s environmental podcast marathon",
-    "url": "https://news.mongabay.com/2026/12/from-shakespeare-to-sharks-mike-digirolamos-environmental-podcast-marathon/",
-    "summary": "Mike DiGirolamo never intended to become a journalist. But he eventually helped build Mongabay’s audio presence by hosting and producing podcasts that bring critical environmental stories to global audiences. An actor trained in classical Shakespeare, he eventually found his way to commanding the airwaves of Mongabay’s English-language podcasts and webinars as host and associate producer. […]",
-    "source": "Mongabay",
-    "published": "2026-12-10T17:27:34+00:00"
-  },
-  {
-    "id": "tfb6245c6",
-    "origin": "feed",
-    "title": "‘Landmark’ agreement on managing bluefin tuna adopted at Pacific fisheries summit",
-    "url": "https://news.mongabay.com/2026/12/landmark-agreement-on-managing-bluefin-tuna-adopted-at-pacific-fisheries-summit/",
-    "summary": "The international organization responsible for managing tuna fisheries in the Western and Central Pacific has approved a long-term management plan for Pacific bluefin tuna. The decision aims to safeguard the future of a species that, just a decade ago, was on the brink of collapse due to overfishing driven by commercial exploitation. The Western and […]",
-    "source": "Mongabay",
-    "published": "2026-12-10T17:19:47+00:00"
+    "published": "2026-12-10T17:31:19+00:00"
   },
   {
     "id": "t288b2fee",
@@ -311,15 +468,6 @@
     "source": "Space.com",
     "published": "2026-12-10T17:00:00+00:00",
     "text_file": "state/sources/t640fa691.txt"
-  },
-  {
-    "id": "t36cf27e5",
-    "origin": "feed",
-    "title": "DNA from soil and streams reveals how life rebounds in a restored rainforest",
-    "url": "https://news.mongabay.com/2026/12/dna-from-soil-and-streams-reveals-how-life-rebounds-in-a-restored-rainforest/",
-    "summary": "In El Silencio Nature Reserve in Colombia, rangers occasionally stumble upon a paw print freshly pressed into the damp rainforest floor, a rare sign of an elusive animal like a jaguar. On the luckiest days, they spot a big cat in action as it lopes through the trees. These chance sightings bode well for this […]",
-    "source": "Mongabay",
-    "published": "2026-12-10T16:57:27+00:00"
   },
   {
     "id": "tdedfead2",
@@ -378,8 +526,7 @@
     "url": "https://www.space.com/astronomy/sun/monster-solar-storms-may-be-triggered-by-colliding-sunspots-study-suggests",
     "summary": "Have researchers found the key to forecasting solar storms?",
     "source": "Space.com",
-    "published": "2026-12-10T16:00:00+00:00",
-    "text_file": "state/sources/t11e2f6b6.txt"
+    "published": "2026-12-10T16:00:00+00:00"
   },
   {
     "id": "tcb1f269e",
@@ -390,15 +537,6 @@
     "source": "Scientific American",
     "published": "2026-12-10T15:37:00+00:00",
     "text_file": "state/sources/tcb1f269e.txt"
-  },
-  {
-    "id": "t8203d947",
-    "origin": "feed",
-    "title": "Malaysia touts palm oil-derived coolant that could help data centers cut water use",
-    "url": "https://news.mongabay.com/2026/12/malaysia-touts-palm-oil-derived-coolant-that-could-help-data-centers-cut-water-use/",
-    "summary": "KUALA LUMPUR — As concerns grow over the vast amounts of water consumed by Malaysia’s expanding data center industry, an unlikely solution could emerge from one of the country’s most important agricultural commodities: palm oil. Researchers at the Malaysian Palm Oil Board (MPOB), a government agency that promotes and develops the nation’s palm oil industry, […]",
-    "source": "Mongabay",
-    "published": "2026-12-10T15:07:55+00:00"
   },
   {
     "id": "t98be4fe5",
@@ -417,8 +555,7 @@
     "url": "https://www.space.com/stargazing/astrophotography/chinas-space-station-photobombs-jupiter-space-photo-of-the-day-for-dec-10-2026",
     "summary": "An image showing both Tiangong and Jupiter in the night sky \"together,\" captured by astrophotographer Kwan Tam.",
     "source": "Space.com",
-    "published": "2026-12-10T15:00:00+00:00",
-    "text_file": "state/sources/td2e15a74.txt"
+    "published": "2026-12-10T15:00:00+00:00"
   },
   {
     "id": "t6ec42781",
@@ -429,15 +566,6 @@
     "source": "NASA",
     "published": "2026-12-10T14:40:16+00:00",
     "text_file": "state/sources/t6ec42781.txt"
-  },
-  {
-    "id": "t2fa5289d",
-    "origin": "feed",
-    "title": "What ‘transition sovereignty’ means for Africa: Interview with sociologist Oludele Solaja",
-    "url": "https://news.mongabay.com/2026/12/what-transition-sovereignty-means-for-africa-interview-with-sociologist-oludele-solaja/",
-    "summary": "Africa is at the center of the global rush for critical minerals as energy transition is said to require increasing amounts of copper, cobalt, lithium and other mineral resources which are all found on the continent. China, the European Union, the United States and Russia are seeking to gain access to Africa’s mineral resources by […]",
-    "source": "Mongabay",
-    "published": "2026-12-10T14:35:37+00:00"
   },
   {
     "id": "t1181367f",
@@ -466,8 +594,7 @@
     "url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-is-a-cosmic-mystery-and-its-days-may-be-numbered",
     "summary": "Unlike most meteor showers, the Geminids originate from an asteroid rather than a comet. But how did they form, and how much longer will they grace our skies?",
     "source": "Space.com",
-    "published": "2026-12-10T14:00:20+00:00",
-    "text_file": "state/sources/tc3caf126.txt"
+    "published": "2026-12-10T14:00:20+00:00"
   },
   {
     "id": "td863cb87",
@@ -576,8 +703,7 @@
     "url": "https://www.newscientist.com/article/2601796-the-most-amazing-space-photos-of-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "A view of Earth setting behind the moon, a dazzling solar eclipse and a stunning close-up of the sun are some of the year's photographic highlights from astronomy",
     "source": "New Scientist",
-    "published": "2026-12-10T12:00:00+00:00",
-    "text_file": "state/sources/t29ec3c7a.txt"
+    "published": "2026-12-10T12:00:00+00:00"
   },
   {
     "id": "te039efa3",
@@ -634,8 +760,7 @@
     "url": "https://www.space.com/astronomy/dwarf-planets/claude-ai-discovered-a-possible-dwarf-planet-hiding-in-public-data-in-just-5-hours",
     "summary": "Scientists spotted a possible dwarf planet with assistance from Claude AI, making sure to carefully confirm the result by other means before it was made public.",
     "source": "Space.com",
-    "published": "2026-12-10T11:00:00+00:00",
-    "text_file": "state/sources/t4c81ebf9.txt"
+    "published": "2026-12-10T11:00:00+00:00"
   },
   {
     "id": "t129e0d99",
@@ -696,15 +821,6 @@
     "source": "Eos (AGU)",
     "published": "2026-12-10T08:07:09+00:00",
     "text_file": "state/sources/tb4ccc725.txt"
-  },
-  {
-    "id": "t223eee71",
-    "origin": "feed",
-    "title": "How tracking tags are helping uncover threats to endangered hammerhead sharks",
-    "url": "https://www.newscientist.com/article/2600676-tracking-sharks-in-the-galapagos-helps-uncover-threats-to-endangered-species/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "The population of scalloped hammerheads has plummeted in recent decades, and a study shows that even when the sharks are swimming in protected waters, they are still being caught by commercial fishers",
-    "source": "New Scientist",
-    "published": "2026-12-10T05:30:00+00:00"
   },
   {
     "id": "t3e6ada44",
@@ -787,16 +903,6 @@
     "text_file": "state/sources/tcd42c470.txt"
   },
   {
-    "id": "t00d2bf4e",
-    "origin": "feed",
-    "title": "Jika terpilih menjadi wapres Prabowo, apa peran Amran dan Sugiono?",
-    "url": "https://www.bbc.com/indonesia/articles/c6x2w1378ydro?at_medium=RSS&at_campaign=rss",
-    "summary": "Pemilihan wapres dengan anggaran puluhan miliar akan berlangsung, Jumat (11/12). Apa saja yang perlu diketahui terkait peristiwa itu?",
-    "source": "BBC Indonesia",
-    "published": "2026-12-10T00:58:05+00:00",
-    "text_file": "state/sources/t00d2bf4e.txt"
-  },
-  {
     "id": "t541a7115",
     "origin": "feed",
     "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
@@ -823,8 +929,7 @@
     "url": "https://www.livescience.com/animals/dinosaurs/fierce-spinosaurus-dinosaurs-bit-each-others-faces-rare-jawbone-riddled-with-bite-marks-reveals",
     "summary": "A fossilized jawbone riddled with healed bite marks provides the first direct evidence that Spinosaurus fought members of its own species.",
     "source": "Live Science",
-    "published": "2026-12-10T00:05:00+00:00",
-    "text_file": "state/sources/t6506ff4d.txt"
+    "published": "2026-12-10T00:05:00+00:00"
   },
   {
     "id": "t1c03b258",
@@ -967,8 +1072,7 @@
     "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
     "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) award […]",
     "source": "NASA",
-    "published": "2026-12-09T21:58:09+00:00",
-    "text_file": "state/sources/t92b5534e.txt"
+    "published": "2026-12-09T21:58:09+00:00"
   },
   {
     "id": "ta2b59908",
@@ -1009,15 +1113,6 @@
     "text_file": "state/sources/t1c4e3b28.txt"
   },
   {
-    "id": "t5d3fc078",
-    "origin": "feed",
-    "title": "On this day in space! Dec. 9, 2006: Christer Fuglesang, the 1st Swedish astronaut in space, launches to the International Space Station on a NASA shuttle",
-    "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-9-2026",
-    "summary": "On Dec. 9, 2006, the first-ever Swedish astronaut launched to the International Space Station. Here's why it mattered.",
-    "source": "Space.com",
-    "published": "2026-12-09T21:03:22+00:00"
-  },
-  {
     "id": "t6e3051d6",
     "origin": "feed",
     "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
@@ -1027,24 +1122,6 @@
     "published": "2026-12-09T20:41:16+00:00"
   },
   {
-    "id": "ta50e9dca",
-    "origin": "feed",
-    "title": "SpaceGodzilla strikes Earth in bombastic 1st trailer for 'Godzilla x Kong: Supernova' (video)",
-    "url": "https://www.space.com/entertainment/space-movies-shows/spacegodzilla-strikes-earth-in-bombastic-first-trailer-for-godzilla-x-kong-supernova-video",
-    "summary": "\"If this is what I fear it is, nothing will survive\"",
-    "source": "Space.com",
-    "published": "2026-12-09T20:07:34+00:00"
-  },
-  {
-    "id": "t3d6844a7",
-    "origin": "feed",
-    "title": "NASA taps Italian Space Agency to build Moon Base habitat module",
-    "url": "https://www.space.com/space-exploration/artemis/nasa-taps-italian-space-agency-to-build-moon-base-habitat-module",
-    "summary": "Italy has signed on to contribute a habitat module to NASA's Moon Base in exchange for astronaut seats. Meanwhile, ESA is reviewing its past Gateway commitments.",
-    "source": "Space.com",
-    "published": "2026-12-09T20:00:00+00:00"
-  },
-  {
     "id": "t6a96c7cb",
     "origin": "feed",
     "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
@@ -1052,24 +1129,6 @@
     "summary": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. The short stack consists of the core […]",
     "source": "NASA",
     "published": "2026-12-09T19:47:42+00:00"
-  },
-  {
-    "id": "t472a7ef3",
-    "origin": "feed",
-    "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
-    "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
-    "summary": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of any confirmed black hole pair at its distance, when the universe […]",
-    "source": "NASA",
-    "published": "2026-12-09T19:46:11+00:00"
-  },
-  {
-    "id": "t67c29aaf",
-    "origin": "feed",
-    "title": "SpaceX ships Super Heavy booster to Florida ahead of 1st Starship launch from Space Coast (photos)",
-    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-ships-super-heavy-booster-to-florida-ahead-of-1st-starship-launch-from-space-coast-photos",
-    "summary": "SpaceX is sending a Super Heavy booster to Florida ahead of Starship's first launch from the Sunshine State, which is targeted for January 2027.",
-    "source": "Space.com",
-    "published": "2026-12-09T19:00:00+00:00"
   },
   {
     "id": "t6af217fd",
@@ -1156,15 +1215,6 @@
     "summary": "Stone tools and ancient elephant bones at a site in Ethiopia reveal evidence of butchery",
     "source": "Scientific American",
     "published": "2026-12-09T16:00:00+00:00"
-  },
-  {
-    "id": "tff917304",
-    "origin": "feed",
-    "title": "The James Webb telescope may have just discovered the first 3 moons outside of our solar system",
-    "url": "https://www.livescience.com/space/james-webb-telescope-discovers-3-possible-moons-outside-of-our-solar-system-for-the-first-time-ever",
-    "summary": "The James Webb telescope may have discovered three little worlds circling a flaring planet in the Orion Nebula. These could be the best 'exomoon' candidates ever seen.",
-    "source": "Live Science",
-    "published": "2026-12-09T15:40:27+00:00"
   },
   {
     "id": "t0b0c2ab5",
@@ -1352,8 +1402,7 @@
     "url": "https://www.bbc.com/indonesia/articles/cxnv47gp89rqo?at_medium=RSS&at_campaign=rss",
     "summary": "Gelombang penangkapan mahasiswa pascademonstrasi 10 November di Yogyakarta terus berlangsung. Mereka yang ditangkap dituduh melakukan makar oleh aparat kepolisian.",
     "source": "BBC Indonesia",
-    "published": "2026-12-09T03:32:23+00:00",
-    "text_file": "state/sources/t08d8e1df.txt"
+    "published": "2026-12-09T03:32:23+00:00"
   },
   {
     "id": "t1d1968ed",
@@ -1372,8 +1421,7 @@
     "url": "https://www.bbc.com/indonesia/articles/cqdr1pkrg634o?at_medium=RSS&at_campaign=rss",
     "summary": "Sejumlah dokter senior memperingatkan potensi bahaya penggunaan kecerdasan buatan (AI) untuk mendapatkan arahan mengenai kesehatan fisik maupun mental.",
     "source": "BBC Indonesia",
-    "published": "2026-12-09T01:21:34+00:00",
-    "text_file": "state/sources/taf4de10c.txt"
+    "published": "2026-12-09T01:21:34+00:00"
   },
   {
     "id": "t5106840d",
@@ -1537,23 +1585,13 @@
     "text_file": "state/sources/t55de9c50.txt"
   },
   {
-    "id": "t53564eae",
-    "origin": "feed",
-    "title": "Siapa Gadi Eisenkot, sosok yang berpeluang mengakhiri kekuasaan Netanyahu di Israel?",
-    "url": "https://www.bbc.com/indonesia/articles/cr0jx6d4xx97o?at_medium=RSS&at_campaign=rss",
-    "summary": "Gadi Eisenkot menyatakan kesiapannya membentuk pemerintahan, selangkah lagi untuk menggantikan Benjamin Netanyahu sebagai perdana menteri Israel. Mantan Kepala Staf Angkatan Bersenjata Israel yang kini memimpin Partai Yashar berhaluan tengah itu mengatakan dirinya \"tidak punya pilihan lain\" selain membentuk \"pemerintahan darurat\".",
-    "source": "BBC Indonesia",
-    "published": "2026-12-08T03:00:03+00:00"
-  },
-  {
     "id": "tb1e5e212",
     "origin": "feed",
     "title": "Ketika KDRT dianggap privasi keluarga: Mengapa penyintas kekerasan butuh rasa aman untuk bercerita?",
     "url": "https://theconversation.com/ketika-kdrt-dianggap-privasi-keluarga-mengapa-penyintas-kekerasan-butuh-rasa-aman-untuk-bercerita-291449",
     "summary": "Kasus KDRT sering tidak terungkap karena norma masyarakat untuk menjaga privasi keluarga. Layanan psikososial harus memastikan penyintas merasa aman untuk bercerita.",
     "source": "The Conversation Indonesia",
-    "published": "2026-12-08T02:25:45+00:00",
-    "text_file": "state/sources/tb1e5e212.txt"
+    "published": "2026-12-08T02:25:45+00:00"
   },
   {
     "id": "t2d7b9e31",
@@ -1619,15 +1657,6 @@
     "summary": "Water insecurity estimates usually focus on water access. A new global estimate studies human experiences to illustrate why access alone isn't enough.",
     "source": "Science News",
     "published": "2026-12-07T10:00:00+00:00"
-  },
-  {
-    "id": "t2923cbe1",
-    "origin": "feed",
-    "title": "Daftar 'kecurangan' Manchester City dipublikasikan, siapa saja yang disebut dan apa kesalahan mereka?",
-    "url": "https://www.bbc.com/indonesia/articles/c64gnx8jgd51o?at_medium=RSS&at_campaign=rss",
-    "summary": "Sejumlah nama tenar disebut terlibat dalam skema yang memungkinkan Manchester City terbebas dari skema keuangan yang diatur berbagai otoritas sepak bola.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-07T08:14:57+00:00"
   },
   {
     "id": "tbef79529",
@@ -1734,13 +1763,34 @@
     "published": "2026-12-04T14:00:00+00:00"
   },
   {
-    "id": "t66d11f3b",
+    "id": "tee504ad3",
     "origin": "feed",
-    "title": "Landless at home: Indonesia’s unfulfilled promise to Papuans",
-    "url": "https://theconversation.com/landless-at-home-indonesias-unfulfilled-promise-to-papuans-298360",
-    "summary": "Indonesia’s promise of equal citizenship in Papua remains unmet as Indigenous communities struggle to retain control over their ancestral lands.",
-    "source": "The Conversation Indonesia",
-    "published": "2026-12-04T07:00:21+00:00"
+    "title": "Di Balik Efek Halusinasi Kecubung, Ada Potensi Bagi Dunia Farmasi yang Sedang Diteliti",
+    "url": "https://mongabay.co.id/2026/12/11/di-balik-efek-halusinasi-kecubung-ada-potensi-bagi-dunia-farmasi-yang-sedang-diteliti/",
+    "summary": "Kecubung (Datura metel) memiliki reputasi yang kurang baik di Indonesia. Tanaman berbunga indah ini kerap disalahgunakan karena efek halusinasi yang ditimbulkannya. Padahal, jauh sebelum dikenal karena efek tersebut, kecubung telah dimanfaatkan masyarakat sebagai tanaman obat tradisional. Di Madura, daun kecubung secara turun-temurun digunakan untuk mengatasi rematik, bisul, sakit gigi, hingga seb",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/tee504ad3.txt"
+  },
+  {
+    "id": "t8e9d554e",
+    "origin": "feed",
+    "title": "Ketika Menanam Jadi Ibadah, Sylvia Sjam Perjuangkan Pertanian Organik di Sulawesi Selatan",
+    "url": "https://mongabay.co.id/2026/12/11/ketika-menanam-jadi-ibadah-sylvia-sjam-perjuangkan-pertanian-organik-di-sulawesi-selatan/",
+    "summary": "Bagi Sylvia Sjam, tanah bukan sekadar media tempat tanaman tumbuh, melainkan sumber kehidupan yang harus dirawat. Guru Besar Fakultas Pertanian Universitas Hasanuddin (Unhas), Makassar, ini telah mengabdikan sebagian besar hidupnya untuk mengembangkan pertanian organik di Sulawesi Selatan. Perjuangannya tidak hanya berlangsung di ruang akademik dan laboratorium, tetapi juga di kebun-kebun petani h",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t8e9d554e.txt"
+  },
+  {
+    "id": "t9a494719",
+    "origin": "feed",
+    "title": "Melestarikan Pohon Ka, Merawat Warisan Budaya Masyarakat Adat Kabola",
+    "url": "https://mongabay.co.id/2026/12/11/melestarikan-pohon-ka-merawat-warisan-budaya-masyarakat-adat-kabola/",
+    "summary": "Yuk, segera ikuti WhatsApp Channel Mongabay Indonesia dan dapatkan artikel terbaru setiap harinya. Tak hanya pesona bawah lautnya yang indah, di Kabupaten Alor, Nusa Tenggara Timur juga menyimpan kekayaan hutan yang melimpah. Pohon Ka, menjadi salah satu pohon yang memiliki arti khusus, khususnya bagi masyarakat Desa Kopidil, Kecamatan Kabola. Hingga kini, pohon ka belum teridentifikasi […] The po",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t9a494719.txt"
   },
   {
     "id": "t6d1956a2",
@@ -1789,8 +1839,7 @@
     "url": "https://mongabay.co.id/short-article/2026/12/penanganan-dan-tantangan-saat-paus-biru-terdampar-di-ntt/",
     "summary": "Seekor paus biru (Balaenoptera musculus) terdampar di pesisir Pulau Kolong, Kabupaten Ngada, Nusa Tenggara Timur (NTT), November lalu. Panjangnya mencapai 20,5 meter, lebar kepala 3,25 meter dan lebar badan atau lingkar perut 4,3 meter. Adhi Nurul Hadi, Kepala Balai Konservasi Sumber Daya Alam (BKSDA) NTT mengatakan, insiden tersebut pertama kali dilaporkan anggota Masyarakat Mitra Polisi […] The ",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/tdc2b8903.txt"
+    "published": ""
   },
   {
     "id": "t3d9328c9",
@@ -1799,8 +1848,7 @@
     "url": "https://mongabay.co.id/2026/12/10/gigi-tajam-berlapis-besi-senjata-alami-komodo-merobek-daging-mangsa/",
     "summary": "Komodo (Varanus komodoensis) dikenal sebagai kadal terbesar yang masih hidup. Reptil endemik Indonesia ini dapat tumbuh hingga sepanjang 3 meter dengan berat mencapai 150 kilogram. Sebagai predator puncak, komodo memiliki peran penting dalam menjaga keseimbangan ekosistem melalui pengendalian populasi mangsanya. Kemampuan berburu komodo tidak lepas dari bentuk giginya yang melengkung dan bergerigi",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t3d9328c9.txt"
+    "published": ""
   },
   {
     "id": "t0fcdd4a7",
@@ -1809,8 +1857,7 @@
     "url": "https://mongabay.co.id/2026/12/10/bagaimana-nyamuk-bisa-menemukan-kita-dalam-gelap/",
     "summary": "Dalam kondisi minim cahaya, bahkan gelap gulita, nyamuk tetap mampu menemukan dan menggigit kulit manusia. Kemampuan ini bukan semata karena indra penciumannya yang tajam. Penelitian terbaru mengungkap bahwa nyamuk Aedes aegypti juga memanfaatkan panas inframerah untuk mendeteksi keberadaan manusia. Selama ini, ilmuwan telah mengetahui bahwa nyamuk mengenali manusia melalui beberapa isyarat, seper",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t0fcdd4a7.txt"
+    "published": ""
   },
   {
     "id": "t0bdde705",
@@ -1827,33 +1874,6 @@
     "title": "TPL Kena Kasus Dugaan Pemalsuan Laporan Bubur Kertas",
     "url": "https://mongabay.co.id/2026/12/10/tpl-kena-kasus-dugaan-pemalsuan-laporan-bubur-kertas/",
     "summary": "PT Toba Pulp Lestari (TPL) kembali berurusan dengan hukum. Kejaksaan Agung menetapkan perusahaan taipan Sukanto Tanoto itu sebagai tersangka manipulasi kode Harmonized System (HS) code sepanjang 2008-2025, September lalu. Aksi yang berpotensi merugikan negara sekitar Rp2 triliun itu menurut pakar hukum juga perlu menjerat tersangka individunya. Penyidik menduga TPL memanipulasi kode HS produk pulp",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "tc6b11558",
-    "origin": "feed",
-    "title": "688 Hektar Kebun Sawit Ilegal di TN Gunung Leuser Ditertibkan, Bagaimana Pengawasan Kawasan?",
-    "url": "https://mongabay.co.id/2026/12/09/688-hektar-kebun-sawit-ilegal-di-tn-gunung-leuser-ditertibkan-bagaimana-pengawasan-kawasan/",
-    "summary": "Kementerian Kehutanan dan Satuan Tugas Penertiban Kawasan Hutan (Satgas PKH) menertibkan kebun sawit ilegal seluas 688 hektar di Taman Nasional Gunung Leuser (TNGL), Aceh. Operasi menyasar empat resor, yaitu Resor Lawe Malum, Lawe Mamas, Lawe Alas, dan Muara Situlen, Seksi Pengelolaan Taman Nasional Wilayah IV Badar, Bidang Pengelolaan Taman Nasional Wilayah II Kutacane. Dalam operasi […] The post",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t18e188e6",
-    "origin": "feed",
-    "title": "Dari Jagung hingga Kakao, Kebun Campur Menopang Kehidupan Masyarakat Kulawi",
-    "url": "https://mongabay.co.id/2026/12/09/dari-jagung-hingga-kakao-kebun-campur-menopang-kehidupan-masyarakat-kulawi/",
-    "summary": "Di Desa Lonca, Kecamatan Kulawi, Kabupaten Sigi, Sulawesi Tengah, para perempuan memiliki cara tersendiri menjaga kebutuhan pangan keluarga. Mereka mengelola kebun campur yang dikenal sebagai pampa, tempat berbagai tanaman pangan dan komoditas perkebunan tumbuh berdampingan. Mulai jagung, padi, sayuran, hingga pohon durian, kopi, dan kakao, semua menjadi bagian sistem pertanian yang telah lama dik",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "tac1350c3",
-    "origin": "feed",
-    "title": "Pembangkit Listrik Panas Bumi Dieng, dari Risiko Krisis Air sampai Kesehatan Warga",
-    "url": "https://mongabay.co.id/2026/12/09/pembangkit-listrik-panas-bumi-dieng-dari-risiko-krisis-air-sampai-kesehatan-warga/",
-    "summary": "Setelah sekian tahun mata airnya tercemar, warga Desa Sikunang, Kecamatan Kejajar, Kabupaten Wonosobo, Jawa Tengah, baru bisa tenang kembali setahun terakhir karena kondisi air sudah membaik . Sebelumnya, air tercemar itu berwarna kuning, berbau karat, dan rasanya sedikit asam. Tak aman untuk menyiram tanaman pertanian, apalagi konsumsi. Meski begitu, warga tetap waswas, air kembali tercemar […] T",
     "source": "Mongabay Indonesia",
     "published": ""
   }
