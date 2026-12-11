@@ -1,5 +1,135 @@
 [
   {
+    "id": "t9ccc0bfd",
+    "origin": "feed",
+    "title": "Hungry and burned, Indonesian orangutans start over at rehab center",
+    "url": "https://phys.org/news/2026-12-hungry-indonesian-orangutans-rehab-center.html",
+    "summary": "In a cage at a rehabilitation facility on Indonesian Borneo, an orangutan rescued from wildfires holds a sweet potato in one hand and reaches for a cucumber with the other. Bulking up is an important part of the recovery process for animals like this, rescued from wildfires that have destroyed large swaths of their forest home in West Kalimantan province.",
+    "source": "Phys.org",
+    "published": "2026-12-11T11:00:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tfc671d93",
+    "origin": "feed",
+    "title": "Could Dune’s thousand-year religious propaganda programme ever really work?",
+    "url": "https://www.newscientist.com/article/2604050-the-real-world-precedents-of-dunes-bene-gesserit-religious-propaganda-programme/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "summary": "In advance of the third film in Denis Villeneuve’s Dune adaptation, columnist Annalee Newitz wonders if the Bene Gesserit’s project to manipulate people with myths over thousands of years could ever be applied in the real world",
+    "source": "New Scientist",
+    "published": "2026-12-11T11:00:00+00:00",
+    "text_file": "state/sources/tfc671d93.txt"
+  },
+  {
+    "id": "t6004bc76",
+    "origin": "feed",
+    "title": "Processing a 10-billion-pixel picture: How the Roman Space Telescope's gorgeous images are made",
+    "url": "https://www.space.com/astronomy/processing-a-10-billion-pixel-picture-how-the-roman-space-telescopes-gorgeous-images-are-made",
+    "summary": "\"As a team, we are trying to make sure that the image we put out to the public is the truest representation of the sky possible.\"",
+    "source": "Space.com",
+    "published": "2026-12-11T11:00:00+00:00",
+    "text_file": "state/sources/t6004bc76.txt"
+  },
+  {
+    "id": "t86a72a1d",
+    "origin": "feed",
+    "title": "Zachary Mason’s Fabrications uses short stories to explore the inner lives of advanced artificial intelligence",
+    "url": "https://www.scientificamerican.com/podcast/episode/zachary-masons-fabrications-uses-short-stories-to-explore-the-inner-lives-of-advanced-artificial-intelligence/",
+    "summary": "In his new short story collection, Fabrications , Zachary Mason invents advanced AIs with rich inner lives",
+    "source": "Scientific American",
+    "published": "2026-12-11T11:00:00+00:00",
+    "text_file": "state/sources/t86a72a1d.txt"
+  },
+  {
+    "id": "t452dd403",
+    "origin": "feed",
+    "title": "Mini-mRNA made without enzymes could simplify manufacturing for personalized cancer vaccines",
+    "url": "https://phys.org/news/2026-12-mini-mrna-enzymes-personalized-cancer.html",
+    "summary": "Researchers at McGill University have developed a new type of synthetic mini-mRNA that could help simplify the production of personalized cancer vaccines and other RNA-based therapies.",
+    "source": "Phys.org",
+    "published": "2026-12-11T10:40:07+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tb4fbc2a2",
+    "origin": "feed",
+    "title": "Negligence or cover up? Solving the mystery of Europe’s missing supernova",
+    "url": "https://www.newscientist.com/article/2590719-negligence-or-cover-up-solving-the-mystery-of-europes-missing-supernova/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "summary": "In the year 1054, half the world's astronomers told of a star exploding in the sky. Nearly a millennium later, researchers think they may know why the other half kept quiet",
+    "source": "New Scientist",
+    "published": "2026-12-11T10:30:00+00:00",
+    "text_file": "state/sources/tb4fbc2a2.txt"
+  },
+  {
+    "id": "tbab6f7be",
+    "origin": "feed",
+    "title": "Rare twin-cyclone phenomenon batters Maldives",
+    "url": "https://phys.org/news/2026-12-rare-twin-cyclone-phenomenon-batters.html",
+    "summary": "A powerful cyclone driven by unusual tropical weather systems struck the Maldives on Friday, the first storm of its kind to hit the archipelago in nearly 150 years.",
+    "source": "Phys.org",
+    "published": "2026-12-11T10:20:06+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "teae16ddb",
+    "origin": "feed",
+    "title": "Mexico's fight against organized crime: Optimal budget balance, but too little funding, study finds",
+    "url": "https://phys.org/news/2026-12-mexico-crime-optimal-funding.html",
+    "summary": "For decades, organized crime has been a heavy burden on Mexico's society and economy. Existing countermeasures have largely failed to curb the continued growth of cartel violence. To succeed, they will require a significantly larger budget; reallocating funds won't help, finds a study led by researchers from the Complexity Science Hub (CSH) and TU Wien.",
+    "source": "Phys.org",
+    "published": "2026-12-11T10:00:10+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t84e3c4f8",
+    "origin": "feed",
+    "title": "A chemical strategy for controlling magnetic orientation in solid-state materials",
+    "url": "https://phys.org/news/2026-12-chemical-strategy-magnetic-solid-state.html",
+    "summary": "Controlling the orientation of magnetism in materials is essential for developing versatile magnetic technologies, including memory devices and sensors. A key property governing this behavior is magnetic anisotropy, which determines the preferred orientation of atomic magnetic moments, or spins, within a material. Finding reliable ways to alter this preferred direction on demand is therefore a cen",
+    "source": "Phys.org",
+    "published": "2026-12-11T10:00:04+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tc034b65f",
+    "origin": "feed",
+    "title": "In rare cosmic pairing, a white dwarf's companion was likely a brown dwarf from the start",
+    "url": "https://phys.org/news/2026-12-rare-cosmic-pairing-white-dwarf.html",
+    "summary": "University of Warwick astronomers have found the first strong evidence of a white dwarf and a brown dwarf that formed as a pair, confirming a decades-old prediction.",
+    "source": "Phys.org",
+    "published": "2026-12-11T10:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t8ce67034",
+    "origin": "feed",
+    "title": "Royal Society winner Kit Chapman on what the alchemists did for science",
+    "url": "https://www.newscientist.com/article/2604043-royal-society-winner-kit-chapman-on-what-the-alchemists-did-for-science/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "summary": "The New Scientist Book Club is reading Kit Chapman's The Age of Alchemy in December. He spoke to Alison Flood about how he wrote this history of chemistry",
+    "source": "New Scientist",
+    "published": "2026-12-11T10:00:00+00:00",
+    "text_file": "state/sources/t8ce67034.txt"
+  },
+  {
+    "id": "t0d3e6a4e",
+    "origin": "feed",
+    "title": "'For the ancient Egyptians, their name was so important': How the Penn Museum's new remodel humanizes ancient Egyptians",
+    "url": "https://www.livescience.com/archaeology/ancient-egyptians/for-the-ancient-egyptians-their-name-was-so-important-how-the-penn-museums-new-remodel-humanizes-ancient-egyptians",
+    "summary": "Egyptologists talk about a 4,300-year-old death chapel with a 5-ton false door that visitors can see at the newly remodeled Penn Museum galleries.",
+    "source": "Live Science",
+    "published": "2026-12-11T10:00:00+00:00",
+    "text_file": "state/sources/t0d3e6a4e.txt"
+  },
+  {
+    "id": "tb3bc0383",
+    "origin": "feed",
+    "title": "Tropical cyclone in Indian Ocean makes meteorological history",
+    "url": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
+    "summary": "Bertrand sets record after intensifying in close proximity to equator despite Coriolis effect. Plus, abnormal heat in Asia Tropical Cyclone Bertrand has emerged as something of a meteorological oddity in the Indian Ocean, becoming the northernmost major tropical cyclone ever recorded in the southern hemisphere. On Monday, it was just over 500km (310 miles) south of the equator. This is unusual as ",
+    "source": "The Guardian Science",
+    "published": "2026-12-11T09:37:53+00:00",
+    "text_file": "state/sources/tb3bc0383.txt"
+  },
+  {
     "id": "t00d2bf4e",
     "origin": "feed",
     "title": "Amran Sulaiman dilantik menjadi wakil presiden yang baru",
@@ -206,8 +336,7 @@
     "url": "https://phys.org/news/2026-12-irrigating-green-spaces.html",
     "summary": "Increasing the amount of green space in towns and cities is firmly enshrined in the Austrian Strategy for Adaptation to Climate Change. More trees and shrubs are intended to provide shade and, like flower beds, green roofs and green facades, to cool the air through evaporation while retaining water during heavy rainfall. At the same time, more urban greenery increases the demand for water, which h",
     "source": "Phys.org",
-    "published": "2026-12-11T03:40:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-11T03:40:01+00:00"
   },
   {
     "id": "t211fae69",
@@ -216,8 +345,7 @@
     "url": "https://phys.org/news/2026-12-nasa-space-station-advances-future.html",
     "summary": "Getting humans to the moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials and repair equipment far from Earth. The International Space Station provides a unique environment to test technology in microgravity and outside Earth's protective atmosphere, helping advance the tools and capabilities future explorers will need to build and ",
     "source": "Phys.org",
-    "published": "2026-12-11T03:20:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-11T03:20:01+00:00"
   },
   {
     "id": "te7b18d92",
@@ -226,8 +354,7 @@
     "url": "https://phys.org/news/2026-12-nasa-imap-spotlight-reveals-heliosphere.html",
     "summary": "The release of the first images from the Nancy Grace Roman Telescope, the Milky Way map from Gaia and new images from the ESA's Euclid space telescope has shoved news from other missions aside. One of those missions is NASA's IMAP (Interstellar Mapping and Acceleration Probe).",
     "source": "Phys.org",
-    "published": "2026-12-11T03:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-11T03:00:01+00:00"
   },
   {
     "id": "tf11e8f02",
@@ -236,8 +363,7 @@
     "url": "https://phys.org/news/2026-12-electron-microscopy-reveals-spiral-grooves.html",
     "summary": "Chirality is a property found throughout nature. Our hands are the best-known example: They are mirror images of each other but cannot be perfectly superimposed. In chemistry and biology, chirality is especially important because two mirror-image versions of the same molecule can behave very differently.",
     "source": "Phys.org",
-    "published": "2026-12-11T02:40:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-11T02:40:01+00:00"
   },
   {
     "id": "tfb49b12e",
@@ -246,8 +372,7 @@
     "url": "https://phys.org/news/2026-12-scientists-unfamiliar-seaweed-species-san.html",
     "summary": "Seaweeds growing on the docks of San Diego Bay and Mission Bay may be more than meets the eye. A new study published Dec. 8 in Phycologia led by researchers at UC San Diego's Scripps Institution of Oceanography documents 10 seaweed species that are either nonnative to the region or expanding their geographic ranges into San Diego County. Some of the species were documented for the first time in th",
     "source": "Phys.org",
-    "published": "2026-12-11T02:20:02+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-11T02:20:02+00:00"
   },
   {
     "id": "t83922e1f",
@@ -260,25 +385,6 @@
     "text_file": "state/sources/t83922e1f.txt"
   },
   {
-    "id": "t88f68bae",
-    "origin": "feed",
-    "title": "Enigmatic planetary nebulae remain key to Milky Way's chemical enrichment",
-    "url": "https://phys.org/news/2026-12-enigmatic-planetary-nebulae-key-milky.html",
-    "summary": "First discovered more than 200 years ago, our cosmos's still enigmatic planetary nebulae have only grudgingly given up their secrets. Even their name is confusing; they have nothing whatsoever to do with planets.",
-    "source": "Phys.org",
-    "published": "2026-12-11T02:00:04+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t51f0ac3c",
-    "origin": "feed",
-    "title": "AI-powered shopping could change how businesses win and keep customers",
-    "url": "https://phys.org/news/2026-12-ai-powered-businesses-customers.html",
-    "summary": "Shopping online for a new pair of running shoes might involve clicking through several retailers' websites, combing through pages of customer reviews and opening a dozen browser tabs to compare prices. But with an artificial intelligence agent, the process could be as simple as telling it that you're training for a marathon, need a wide-width shoe in a size 8 and have $120 to spend.",
-    "source": "Phys.org",
-    "published": "2026-12-11T01:40:01+00:00"
-  },
-  {
     "id": "t53564eae",
     "origin": "feed",
     "title": "Netanyahu lengser, Gadi Eisenkot jadi PM Israel – Bagaimana rekam jejak Eisenkot?",
@@ -289,15 +395,6 @@
     "text_file": "state/sources/t53564eae.txt"
   },
   {
-    "id": "t38002573",
-    "origin": "feed",
-    "title": "NASA upgrades weather models for weeks, months ahead",
-    "url": "https://phys.org/news/2026-12-nasa-weather-weeks-months.html",
-    "summary": "With a historically strong El Niño this winter, many people may have questions about their local weather outlook: Will it be rainier than normal in three weeks? How much will it cost to heat my home this year? NASA's newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
-    "source": "Phys.org",
-    "published": "2026-12-11T01:30:01+00:00"
-  },
-  {
     "id": "t5bb60ef2",
     "origin": "feed",
     "title": "Indonesia’s burned-out landscapes now face flood risks as wildfires make way for monsoon",
@@ -306,15 +403,6 @@
     "source": "Mongabay",
     "published": "2026-12-11T01:00:30+00:00",
     "text_file": "state/sources/t5bb60ef2.txt"
-  },
-  {
-    "id": "t134cb1e5",
-    "origin": "feed",
-    "title": "Hope is the thing with hooves—Arabian oryx takes another step on the road to recovery",
-    "url": "https://phys.org/news/2026-12-hooves-arabian-oryx-road-recovery.html",
-    "summary": "The Arabian oryx has been reclassified as Near Threatened on the IUCN Red List of Threatened Species. This latest downlisting is another landmark moment in the remarkable resurgence of an animal that was saved from extinction through a last-ditch rescue mission led by Fauna & Flora.",
-    "source": "Phys.org",
-    "published": "2026-12-11T01:00:04+00:00"
   },
   {
     "id": "t862475ca",
@@ -335,24 +423,6 @@
     "source": "Antara Tekno",
     "published": "2026-12-11T00:44:09+00:00",
     "text_file": "state/sources/t25c66628.txt"
-  },
-  {
-    "id": "te54e8f4e",
-    "origin": "feed",
-    "title": "X-rays reveal how a protein senses light by slowly unfolding",
-    "url": "https://phys.org/news/2026-12-rays-reveal-protein-slowly-unfolding.html",
-    "summary": "In an international collaboration, scientists from National Taiwan University and the European Synchrotron Radiation Facility have followed, in fine time steps, how a cryptochrome, a type of light-sensitive protein, responds to illumination by unfolding. The results, published in the Journal of the American Chemical Society, connect classical theoretical models of proteins with a highly detailed, ",
-    "source": "Phys.org",
-    "published": "2026-12-11T00:40:04+00:00"
-  },
-  {
-    "id": "te6961a24",
-    "origin": "feed",
-    "title": "A busier highway could endanger healthy toad populations in British Columbia, research shows",
-    "url": "https://phys.org/news/2026-12-busier-highway-endanger-healthy-toad.html",
-    "summary": "A western toad population that looks healthy today could slide toward endangerment if traffic on the highway it must cross rises even modestly, according to new research from UBC Okanagan.",
-    "source": "Phys.org",
-    "published": "2026-12-11T00:40:01+00:00"
   },
   {
     "id": "tea5d3cb7",
@@ -502,14 +572,14 @@
     "text_file": "state/sources/tfca581ab.txt"
   },
   {
-    "id": "t71212526",
+    "id": "tc7705ac1",
     "origin": "feed",
     "title": "BBC Inside Science",
-    "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service?at_medium=RSS&at_campaign=rss",
+    "url": "https://www.bbc.co.uk/sounds/play/w3ct978q?at_medium=RSS&at_campaign=rss",
     "summary": "The latest from the 2026 American Geophysical Union meeting in San Francisco.",
     "source": "BBC Science",
     "published": "2026-12-10T21:00:00+00:00",
-    "text_file": "state/sources/t71212526.txt"
+    "text_file": "state/sources/tc7705ac1.txt"
   },
   {
     "id": "t0ad43c07",
@@ -566,8 +636,7 @@
     "url": "https://www.newscientist.com/article/2603862-the-milky-way-might-not-collide-with-the-andromeda-galaxy-after-all/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "Our galaxy was expected to collide with Andromeda in 10 billion years' time, but that is now less certain",
     "source": "New Scientist",
-    "published": "2026-12-10T18:00:00+00:00",
-    "text_file": "state/sources/t26bb8bdc.txt"
+    "published": "2026-12-10T18:00:00+00:00"
   },
   {
     "id": "tbc86523a",
@@ -596,8 +665,7 @@
     "url": "https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-discovers-some-planets-might-flare-like-stars-were-seeing-a-lot-of-things-that-weve-never-seen-before",
     "summary": "Using the James Webb Space Telescope, astronomers have made the surprise discovery of young planets flaring like stars.",
     "source": "Space.com",
-    "published": "2026-12-10T17:00:00+00:00",
-    "text_file": "state/sources/t640fa691.txt"
+    "published": "2026-12-10T17:00:00+00:00"
   },
   {
     "id": "tdedfead2",
@@ -616,8 +684,7 @@
     "url": "https://www.newscientist.com/article/2603997-could-open-ai-models-be-made-illegal-due-to-the-risks-to-cryptography/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "What should we do about AI finding flaws in encryption? Columnist Jacob Aron says the difficulty in ensuring AI safety lies in the fact that there is no clean line between cryptography and mathematics",
     "source": "New Scientist",
-    "published": "2026-12-10T16:37:57+00:00",
-    "text_file": "state/sources/tfd0076df.txt"
+    "published": "2026-12-10T16:37:57+00:00"
   },
   {
     "id": "t6009f4d4",
@@ -646,8 +713,7 @@
     "url": "https://www.newscientist.com/article/2590417-the-great-xenon-paradox-that-has-puzzled-scientists-for-decades/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "Our best grasp of planetary science suggests Earth should have an abundance of the heavy, colourless gas xenon. The fact that we have almost none may mean we need to rethink how planets form",
     "source": "New Scientist",
-    "published": "2026-12-10T16:00:00+00:00",
-    "text_file": "state/sources/td5cbeb04.txt"
+    "published": "2026-12-10T16:00:00+00:00"
   },
   {
     "id": "t11e2f6b6",
@@ -727,23 +793,13 @@
     "published": "2026-12-10T14:00:20+00:00"
   },
   {
-    "id": "td863cb87",
-    "origin": "feed",
-    "title": "BMI and waist size changing in opposite directions may be a red flag",
-    "url": "https://www.newscientist.com/article/2603401-bmi-and-waist-size-changing-in-opposite-directions-may-be-a-red-flag/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "Decreases in BMI accompanied by increases in waist circumference, and vice versa, were associated with higher death rates in a long-term study of older people than either measurement changing on its own – for mysterious reasons",
-    "source": "New Scientist",
-    "published": "2026-12-10T14:00:00+00:00"
-  },
-  {
     "id": "tf1a1b34d",
     "origin": "feed",
     "title": "World’s oldest known wild bird, Wisdom the albatross, returns to breeding grounds for 70th year in a row with a new beau in tow",
     "url": "https://www.livescience.com/animals/birds/worlds-oldest-known-wild-bird-wisdom-the-albatross-returns-to-breeding-grounds-for-70th-year-in-a-row-with-a-new-beau-in-tow",
     "summary": "Wisdom the albatross was first tagged at the Midway Atoll National Wildlife Refuge in 1956 and shows no signs of slowing down.",
     "source": "Live Science",
-    "published": "2026-12-10T13:56:40+00:00",
-    "text_file": "state/sources/tf1a1b34d.txt"
+    "published": "2026-12-10T13:56:40+00:00"
   },
   {
     "id": "ta09f35e4",
@@ -766,15 +822,6 @@
     "text_file": "state/sources/t69da7ac0.txt"
   },
   {
-    "id": "taf83223b",
-    "origin": "feed",
-    "title": "Astronomers have found something weird at the edge of our solar system",
-    "url": "https://www.newscientist.com/article/2603644-astronomers-have-found-something-weird-at-the-edge-of-our-solar-system/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "NASA’s IMAP satellite has been mapping the edge of our solar system for only six months, and it’s already found odd, wispy structures there that we’ve never spotted before",
-    "source": "New Scientist",
-    "published": "2026-12-10T13:00:00+00:00"
-  },
-  {
     "id": "t5e309e35",
     "origin": "feed",
     "title": "Astronomers discover the first known “disappearing planet”",
@@ -793,15 +840,6 @@
     "source": "The Guardian Science",
     "published": "2026-12-10T12:40:54+00:00",
     "text_file": "state/sources/t030ba45e.txt"
-  },
-  {
-    "id": "t252ddf18",
-    "origin": "feed",
-    "title": "2027 will be the hottest year on record by a wide margin",
-    "url": "https://www.newscientist.com/article/2601595-2027-will-be-the-hottest-year-on-record-by-a-wide-margin/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "An acceleration in the rate of global warming, coupled with a super-sized El Niño, means 2027 is expected to smash temperature records",
-    "source": "New Scientist",
-    "published": "2026-12-10T12:31:15+00:00"
   },
   {
     "id": "t70104166",
@@ -960,16 +998,6 @@
     "summary": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
     "source": "NASA",
     "published": "2026-12-10T05:01:00+00:00"
-  },
-  {
-    "id": "t60a62017",
-    "origin": "feed",
-    "title": "A ‘mystery’ winter virus? Ultra-processed foods, Milky Way discoveries – podcast",
-    "url": "https://www.theguardian.com/science/audio/2026/dec/10/a-mystery-winter-virus-ultra-processed-foods-milky-way-discoveries-podcast",
-    "summary": "Ian Sample joins Madeleine Finlay for a roundup of three science stories you need to know about this week, including why social media is awash with claims of a ‘mystery’ virus that’s not flu or Covid-19. Also on the agenda is a new definition of ultra-processed foods recently announced by the US health secretary, Robert F Kennedy Jr, and the incredible images produced by the Gaia and Nancy Grace R",
-    "source": "The Guardian Science",
-    "published": "2026-12-10T05:00:20+00:00",
-    "text_file": "state/sources/t60a62017.txt"
   },
   {
     "id": "t74326515",
@@ -1173,15 +1201,6 @@
     "published": "2026-12-09T23:16:19+00:00"
   },
   {
-    "id": "t37c53b3c",
-    "origin": "feed",
-    "title": "'Somehow, Dark Helmet has returned!' as 'Spaceballs: The New One' drops 1st tantalizing trailer and poster (video)",
-    "url": "https://www.space.com/entertainment/space-movies-shows/somehow-dark-helmet-has-returned-as-spaceballs-the-new-one-drops-1st-tantalizing-trailer-and-poster-video",
-    "summary": "\"It does feel like we could really win an award with this one\"",
-    "source": "Space.com",
-    "published": "2026-12-09T22:37:30+00:00"
-  },
-  {
     "id": "t92b5534e",
     "origin": "feed",
     "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
@@ -1276,23 +1295,13 @@
     "published": "2026-12-09T16:00:02+00:00"
   },
   {
-    "id": "t61f40b67",
-    "origin": "feed",
-    "title": "Ireland and the UK are the most likely countries in Europe to freeze if key Atlantic currents collapse, study finds",
-    "url": "https://www.livescience.com/planet-earth/climate-change/ireland-and-the-uk-are-the-most-likely-countries-in-europe-to-freeze-if-key-atlantic-currents-collapse-study-finds",
-    "summary": "A new analysis suggests weakening Atlantic Ocean currents won't cause severe, widespread cooling in Europe by 2100 after all, but a handful of countries is still in the firing line.",
-    "source": "Live Science",
-    "published": "2026-12-09T16:00:00+00:00"
-  },
-  {
     "id": "t126065ca",
     "origin": "feed",
     "title": "Sausage dogs and other breeds have a far more ancient lineage than we thought",
     "url": "https://www.scientificamerican.com/article/sausage-dogs-and-other-breeds-have-a-far-more-ancient-lineage-than-we-thought/",
     "summary": "An ancient DNA study traces the roots of several modern dog lineages far beyond their pedigrees",
     "source": "Scientific American",
-    "published": "2026-12-09T16:00:00+00:00",
-    "text_file": "state/sources/t126065ca.txt"
+    "published": "2026-12-09T16:00:00+00:00"
   },
   {
     "id": "t20d8420e",
@@ -1415,15 +1424,6 @@
     "summary": "James Webb observations reveal that seven giant exoplanets likely acquired most of their heavier elements by devouring asteroid-like objects. Their atmospheres preserve chemical clues to their formation and dramatic journeys across distant planetary systems billions of years ago.",
     "source": "ScienceDaily",
     "published": "2026-12-09T11:01:58+00:00"
-  },
-  {
-    "id": "t786c86f8",
-    "origin": "feed",
-    "title": "Eating roadkill—why wildlife salvage is growing across the U.S.",
-    "url": "https://www.scientificamerican.com/podcast/episode/eating-roadkill-why-wildlife-salvage-is-growing-across-the-u-s/",
-    "summary": "With up to two million large animal collisions every year, there are a lot of potential calories lying around highways in the U.S.",
-    "source": "Scientific American",
-    "published": "2026-12-09T11:00:00+00:00"
   },
   {
     "id": "ta105397a",
@@ -1557,6 +1557,15 @@
     "published": "2026-12-08T19:00:00+00:00"
   },
   {
+    "id": "t00486250",
+    "origin": "feed",
+    "title": "Genetic quirk allows horses to harness fart chemical for stamina, study finds",
+    "url": "https://www.theguardian.com/lifeandstyle/2026/dec/08/horses-energy-from-sulphur-study",
+    "summary": "Horsepower partly rests on ability to use substance better associated with noxious flatulence to make energy From the lean athletes of the racecourse to the majestic steed of Mr Darcy, the strength, speed and endurance of horses has long been prized. Now scientists say their legendary horsepower is partly fuelled by a decidedly unglamorous secret – a genetic quirk that allows them to harness a sub",
+    "source": "The Guardian Science",
+    "published": "2026-12-08T16:00:43+00:00"
+  },
+  {
     "id": "t6dea739f",
     "origin": "feed",
     "title": "You’re never home alone thanks to these common critters",
@@ -1592,15 +1601,6 @@
     "summary": "Why would anyone want to hark back to the days of yore and risk their health with raw milk? Read more in the Antiviral series In the ongoing war between pseudoscience and basic common sense, there are many fronts. Most of them sort of make sense if you squint – anti-vaccine sentiment is unfortunate, but people have always had some concerns about vaccination. The promotion of meat-heavy diets is a ",
     "source": "The Guardian Science",
     "published": "2026-12-08T14:00:42+00:00"
-  },
-  {
-    "id": "t71991db8",
-    "origin": "feed",
-    "title": "World experts wargamed climate breakdown. Are we prepared? – podcast",
-    "url": "https://www.theguardian.com/science/audio/2026/dec/08/world-leaders-wargamed-climate-breakdown-are-we-prepared-podcast",
-    "summary": "European officials, defence experts and aid workers recently wargamed a near-term weakening or collapse of Amoc, a vital Atlantic current that brings warm tropical water to Europe. The current has already weakened because of climate breakdown and is expected to cross a tipping point within a few decades that makes its shutdown inevitable. At the meeting in October, participants were assigned to a ",
-    "source": "The Guardian Science",
-    "published": "2026-12-08T10:57:16+00:00"
   },
   {
     "id": "te80a92d4",
@@ -1763,6 +1763,16 @@
     "published": "2026-12-04T14:00:00+00:00"
   },
   {
+    "id": "t05f51611",
+    "origin": "feed",
+    "title": "Apa Bedanya Gelombang Laut dan Ombak?",
+    "url": "https://mongabay.co.id/2026/12/11/apa-bedanya-gelombang-laut-dan-ombak/",
+    "summary": "Apa bedanya gelombang laut dan ombak? Gelombang dan ombak merupakan penghubung antara laut lepas dan pesisir dalam satu kesatuan ekosistem. Widodo Setiyo Pranowo, Profesor Riset Badan Riset dan Inovasi Nasional (BRIN) di bidang Oseanografi Terapan dan Manajemen Pesisir, menjelaskan bahwa gelombang merupakan gerakan yang merambat di laut. Ombak adalah gelombang yang pecah ketika memasuki perairan [",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t05f51611.txt"
+  },
+  {
     "id": "tfbca7a01",
     "origin": "feed",
     "title": "Tersisa 229 Individu, Bilou di Sipora Terancam Punah dalam 38 Tahun",
@@ -1829,8 +1839,7 @@
     "url": "https://mongabay.co.id/2026/12/11/melestarikan-pohon-ka-merawat-warisan-budaya-masyarakat-adat-kabola/",
     "summary": "Yuk, segera ikuti WhatsApp Channel Mongabay Indonesia dan dapatkan artikel terbaru setiap harinya. Tak hanya pesona bawah lautnya yang indah, di Kabupaten Alor, Nusa Tenggara Timur juga menyimpan kekayaan hutan yang melimpah. Pohon Ka, menjadi salah satu pohon yang memiliki arti khusus, khususnya bagi masyarakat Desa Kopidil, Kecamatan Kabola. Hingga kini, pohon ka belum teridentifikasi […] The po",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t9a494719.txt"
+    "published": ""
   },
   {
     "id": "t6d1956a2",
@@ -1865,15 +1874,6 @@
     "title": "Panel ADB Soroti Proyek PLTGU Jawa 1",
     "url": "https://mongabay.co.id/2026/12/10/panel-adb-soroti-proyek-pltgu-jawa-1/",
     "summary": "Proyek Pembangkit Listrik Tenaga Gas dan Uap (PLTGU) Jawa 1 di pesisir Cilamaya, Karawang, Jawa Barat, menyisakan sejumlah persoalan sosial dan lingkungan. Asian Development Bank (ADB), selaku salah satu penyokong dana tengah melakukan pemeriksaan kepatuhan atas proyek itu. Salinan elektronik laporan Panel Tinjauan Kepatuhan Mekanisme Akuntabilitas ADB oleh Compliance Review Panel (CRP) yang Monga",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "tdc2b8903",
-    "origin": "feed",
-    "title": "Penanganan dan Tantangan Saat Paus Biru Terdampar di NTT",
-    "url": "https://mongabay.co.id/short-article/2026/12/penanganan-dan-tantangan-saat-paus-biru-terdampar-di-ntt/",
-    "summary": "Seekor paus biru (Balaenoptera musculus) terdampar di pesisir Pulau Kolong, Kabupaten Ngada, Nusa Tenggara Timur (NTT), November lalu. Panjangnya mencapai 20,5 meter, lebar kepala 3,25 meter dan lebar badan atau lingkar perut 4,3 meter. Adhi Nurul Hadi, Kepala Balai Konservasi Sumber Daya Alam (BKSDA) NTT mengatakan, insiden tersebut pertama kali dilaporkan anggota Masyarakat Mitra Polisi […] The ",
     "source": "Mongabay Indonesia",
     "published": ""
   }
