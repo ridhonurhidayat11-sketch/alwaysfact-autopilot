@@ -1,0 +1,180 @@
+{
+  "topic": "Paus bungkuk punya \"radiator\" di sirip dan ekornya",
+  "image_query": "Humpback whale",
+  "pillar": "Hewan dan alam",
+  "hook_options": [
+    "Paus sebesar bus punya \"radiator\" di sirip dan ekornya",
+    "Ternyata paus kepanasan di laut hangat, ini caranya"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "title": "Paus sebesar bus punya \"radiator\" di sirip dan ekornya",
+      "body": "Paus bungkuk adalah mamalia laut raksasa yang berenang dari laut dingin Alaska ke laut hangat Hawaii setiap tahun.",
+      "image_query": "Humpback whale"
+    },
+    {
+      "type": "fact",
+      "title": "Perjalanan dari es ke laut hangat",
+      "body": "Setiap musim dingin, paus bungkuk berenang ribuan kilometer ke Hawaii. Di sana air lautnya 25°C, hangat seperti air bak mandi sore hari.",
+      "takeaway": "Paus bungkuk melewati dua dunia suhu yang berbeda.",
+      "icon": "globe",
+      "image_query": "Humpback whale Hawaii"
+    },
+    {
+      "type": "fact",
+      "title": "Masalahnya: terlalu panas",
+      "body": "Paus punya lapisan lemak tebal supaya tidak kedinginan. Di laut hangat, lemak itu bisa bikin tubuh kepanasan.",
+      "takeaway": "Lemak tebal itu selimut yang bikin gerah.",
+      "icon": "flame"
+    },
+    {
+      "type": "chart",
+      "title": "Sirip kecil, tugas besar",
+      "body": "Sirip dan ekor hanya sebagian kecil dari berat tubuh paus. Tapi lewat bagian itu, sekitar **80 persen** panas yang bisa dilepas tubuh paus keluar.",
+      "takeaway": "Sirip dan ekor melepas sekitar 80 persen panas.",
+      "icon": "bolt",
+      "viz": {
+        "kind": "stat",
+        "value": "80%",
+        "label": "panas dilepas lewat sirip dan ekor",
+        "note": "padahal bagian kecil dari berat tubuh"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Cara pantaunya",
+      "body": "Peneliti memakai foto dari drone untuk hampir **6000** paus bungkuk di Alaska dan Hawaii, lalu menghitung ukuran sirip dan tebal lemaknya.",
+      "takeaway": "Hitungan dari ribuan paus, bukan satu dua ekor.",
+      "icon": "magnifier",
+      "viz": {
+        "kind": "stat",
+        "value": "6000",
+        "label": "paus bungkuk",
+        "note": "difoto dari drone"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Kaitannya denganmu",
+      "body": "Mirip kamu yang kipasan pakai tangan saat kepanasan: paus diduga mengalirkan lebih banyak darah ke sirip dan ekor supaya panas terbuang.",
+      "takeaway": "Tubuh paus punya cara sendiri untuk mendinginkan diri.",
+      "icon": "heart"
+    },
+    {
+      "type": "fact",
+      "title": "Tapi batasnya tipis",
+      "body": "Kata peneliti, kalau hitungan mereka benar, paus bungkuk sudah dekat batas panas yang sanggup ditoleransi. Laut yang makin hangat bisa jadi masalah.",
+      "takeaway": "Sedikit saja laut makin hangat, paus bisa kewalahan.",
+      "icon": "droplet"
+    },
+    {
+      "type": "cta",
+      "title": "Kirim ke temanmu pencinta laut",
+      "body": "Kirim post ini ke temanmu yang suka hewan laut, dan ikuti @alwaysfact_ untuk fakta sains yang sering terlewat.",
+      "icon": "bulb"
+    }
+  ],
+  "caption": "Fakta sains: paus bungkuk punya cara unik mendinginkan badan. Sirip dan ekornya hanya bagian kecil tubuh, tapi melepas sekitar 80 persen panas yang bisa dibuang. Peneliti menduga paus menambah aliran darah ke sana saat berada di laut hangat. Kirim ke temanmu pencinta laut!\n\nSumber: New Scientist (10 Desember 2026)",
+  "hashtags": [
+    "faktasains",
+    "pausbungkuk",
+    "hewanlaut",
+    "alwaysfact",
+    "sains",
+    "laut",
+    "faktaunik"
+  ],
+  "claims": [
+    {
+      "text": "Paus bungkuk berpindah setiap tahun dari laut dingin Alaska ke perairan Hawaii yang suhunya 25°C.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2603452-humpback-whales-use-their-huge-fins-as-radiators-to-avoid-overheating/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+    },
+    {
+      "text": "Sirip dan ekor paus bungkuk hanya bagian kecil dari berat tubuhnya, tetapi menyumbang sekitar 80 persen panas yang bisa dilepas tubuh.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2603452-humpback-whales-use-their-huge-fins-as-radiators-to-avoid-overheating/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+    },
+    {
+      "text": "Peneliti memakai foto drone dari hampir 6000 paus bungkuk di Alaska dan Hawaii untuk menghitungnya.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2603452-humpback-whales-use-their-huge-fins-as-radiators-to-avoid-overheating/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+    },
+    {
+      "text": "Peneliti menduga paus menambah aliran darah ke sirip dan ekor agar panas terbuang di air hangat, dan menguranginya di Alaska agar hemat tenaga.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2603452-humpback-whales-use-their-huge-fins-as-radiators-to-avoid-overheating/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+    },
+    {
+      "text": "Menurut peneliti, kalau perhitungan benar, paus bungkuk sudah dekat dengan batas panas yang bisa ditoleransi.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2603452-humpback-whales-use-their-huge-fins-as-radiators-to-avoid-overheating/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+    }
+  ],
+  "music_suggestions": [
+    "tenang dan penasaran, tempo sedang",
+    "ambient laut, tempo lambat",
+    "ceria ringan, tempo sedang"
+  ],
+  "id": "087",
+  "status": "queued",
+  "verification": [
+    {
+      "claim": 1,
+      "verdict": "supported",
+      "evidence_url": "https://www.newscientist.com/article/2603452-humpback-whales-use-their-huge-fins-as-radiators-to-avoid-overheating/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "quote": "Humpbacks, like many other whale species, make long oceanic migrations. Some that live in the North Pacific Ocean spend summers feeding off the coast of Alaska and winters thousands of kilometres away in Hawaii, where the water is 25°C.",
+      "note": "kutipan persis dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 2,
+      "verdict": "supported",
+      "evidence_url": "https://www.newscientist.com/article/2603452-humpback-whales-use-their-huge-fins-as-radiators-to-avoid-overheating/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "quote": "They found that the flippers and flukes – just a small fraction of the animals’ mass – accounted for about 80 per cent of the heat the whales could lose.",
+      "note": "kutipan persis dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 3,
+      "verdict": "supported",
+      "evidence_url": "https://www.newscientist.com/article/2603452-humpback-whales-use-their-huge-fins-as-radiators-to-avoid-overheating/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "quote": "The team analysed a dataset of aerial drone photos of nearly 6000 humpback whales in Alaska and Hawaii to calculate the whales’ flipper and blubber thickness.",
+      "note": "kutipan persis dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 4,
+      "verdict": "supported",
+      "evidence_url": "https://www.newscientist.com/article/2603452-humpback-whales-use-their-huge-fins-as-radiators-to-avoid-overheating/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "quote": "Gough and his colleagues think humpbacks can encourage loss of body heat in warm waters by increasing blood flow to those appendages.",
+      "note": "kutipan persis dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 5,
+      "verdict": "supported",
+      "evidence_url": "https://www.newscientist.com/article/2603452-humpback-whales-use-their-huge-fins-as-radiators-to-avoid-overheating/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "quote": "“If our modelling is correct, they’re cutting it pretty close to their thermal limit.”",
+      "note": "kutipan persis dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 0,
+      "verdict": "supported",
+      "note": "slides and caption say nothing stronger than the claims"
+    }
+  ],
+  "origin": "routine",
+  "source_url": "https://www.newscientist.com/article/2603452-humpback-whales-use-their-huge-fins-as-radiators-to-avoid-overheating/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+  "topic_id": "t91d79fac",
+  "image_credits": [
+    "Charles J. Sharp / CC BY-SA 4.0 (Wikimedia Commons)",
+    "Giles Laurent / CC BY-SA 4.0 (Wikimedia Commons)",
+    "Charles J. Sharp / CC BY-SA 4.0 (Wikimedia Commons)",
+    "Giles Laurent / CC BY-SA 4.0 (Wikimedia Commons)",
+    "Charles J. Sharp / CC BY-SA 4.0 (Wikimedia Commons)",
+    "National Marine Sanctuaries / Public domain (Wikimedia Commons)"
+  ]
+}
