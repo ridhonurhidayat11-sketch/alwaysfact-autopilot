@@ -1,5 +1,65 @@
 [
   {
+    "id": "t54b6d8fc",
+    "origin": "feed",
+    "title": "How cells use protein levels to control genes",
+    "url": "https://phys.org/news/2026-12-cells-protein-genes.html",
+    "summary": "Gene regulation is essential to life. It determines when and where genes are activated, guiding cells as they develop and take on specialized functions.",
+    "source": "Phys.org",
+    "published": "2026-12-12T21:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t763a340d",
+    "origin": "feed",
+    "title": "Pikas could disappear from Rocky Mountain National Park this century",
+    "url": "https://phys.org/news/2026-12-pikas-rocky-mountain-national-century.html",
+    "summary": "High in the Colorado Rockies, a population of American pikas appears to be aging even faster than America's human population. The ratio of juvenile to adult pikas dropped from almost 3 to 1 to less than 1 to 2 in just 40 years—from 1981 to 2020—in a long-studied population on Niwot Ridge in Boulder County, Colorado.",
+    "source": "Phys.org",
+    "published": "2026-12-12T20:30:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "ta71ad9ac",
+    "origin": "feed",
+    "title": "Very few hourly workers in Philly or Pa. earn the $7.25 minimum wage, but 1 in 5 would benefit from raising it",
+    "url": "https://phys.org/news/2026-12-hourly-workers-philly-pa-minimum.html",
+    "summary": "Gov. Josh Shapiro says he expects to see a bill to raise Pennsylvania's minimum wage to $15 per hour cross his desk as soon as the new Democratic-controlled state legislature convenes in January 2027.",
+    "source": "Phys.org",
+    "published": "2026-12-12T19:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t1fd17610",
+    "origin": "feed",
+    "title": "Light can be tied into bright, complex knots",
+    "url": "https://phys.org/news/2026-12-bright-complex.html",
+    "summary": "When light passes through a rippling pool of water, it can form bright patterns called \"caustics,\" where many light rays converge. Caustics can also be arranged into tied loops—but until now, these \"optical knots\" have traced dark or dim lines, making them difficult to visualize directly.",
+    "source": "Phys.org",
+    "published": "2026-12-12T18:20:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tcd5898e0",
+    "origin": "feed",
+    "title": "Ancient human relatives butchered a giant elephant 2.6 million years ago, providing snapshot of hominin behavior",
+    "url": "https://phys.org/news/2026-12-ancient-human-butchered-giant-elephant.html",
+    "summary": "The air must have been laden with flies and the odor of rotting flesh. Here along the drying lakeshore, there was food, but also danger.",
+    "source": "Phys.org",
+    "published": "2026-12-12T17:30:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t709ee0db",
+    "origin": "feed",
+    "title": "Scientists build a river in a campus building to study how waterways evolve",
+    "url": "https://phys.org/news/2026-12-scientists-river-campus-waterways-evolve.html",
+    "summary": "Inside a lab in Blessey Hall at Tulane University, water churns and spills over the banks of an indoor river. A computer-controlled system simulates floods, and precision mapping instruments measure how the water moves as the river winds through a basin of sand.",
+    "source": "Phys.org",
+    "published": "2026-12-12T16:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
     "id": "t93305107",
     "origin": "feed",
     "title": "Major freshwater fish lineages emerged near the extinction of nonavian dinosaurs, study suggests",
@@ -46,8 +106,7 @@
     "url": "https://phys.org/news/2026-12-autonomous-robot-explore-lunar-lava.html",
     "summary": "Lava tubes could be the key to exploring the moon, and maybe Mars, too. They're natural, ready-made subsurface shelters that could be turned into habitable places, even laboratories, with some work. But they need more thorough exploration before we can know that for sure.",
     "source": "Phys.org",
-    "published": "2026-12-12T14:30:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-12T14:30:01+00:00"
   },
   {
     "id": "tae16d0bc",
@@ -106,8 +165,7 @@
     "url": "https://phys.org/news/2026-12-remarkable-comeback-michigan-ancient-lake.html",
     "summary": "On a September morning at Hubbard Lake in northern Michigan, about 600 young lake sturgeon were about to enter a world no sturgeon had occupied before.",
     "source": "Phys.org",
-    "published": "2026-12-12T13:00:25+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-12T13:00:25+00:00"
   },
   {
     "id": "t11a2e0df",
@@ -206,8 +264,7 @@
     "url": "https://phys.org/news/2026-12-cities-term-solution-colorado-river.html",
     "summary": "Water managers who depend on the Colorado River to keep taps flowing in some of the West's biggest cities and also irrigate the nation's winter vegetables are taking big steps to reduce their reliance on the dwindling resource even as they fight over a long-term plan to share it.",
     "source": "Phys.org",
-    "published": "2026-12-12T09:20:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-12T09:20:01+00:00"
   },
   {
     "id": "t5ebb8545",
@@ -216,8 +273,7 @@
     "url": "https://phys.org/news/2026-12-wisdom-believed-world-oldest-wild.html",
     "summary": "Wisdom, a Laysan albatross believed to be the world's oldest wild bird, was spotted this week at the far northern end of the Hawaiian archipelago, where scientists hope she will lay an egg.",
     "source": "Phys.org",
-    "published": "2026-12-12T09:17:37+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-12T09:17:37+00:00"
   },
   {
     "id": "tf8556d22",
@@ -286,63 +342,7 @@
     "url": "https://phys.org/news/2026-12-biodiversity-europe-strategic-asset-priorities.html",
     "summary": "Europe's food, water, health, security and economy all depend on nature. As the EU works to strengthen its resilience, competitiveness and strategic autonomy while simultaneously delivering on the EU Strategy for Biodiversity 2030 and the Kunming-Montreal Global Biodiversity Framework targets, a new scientific expert report sets out the research needed to keep nature the foundation for Europe's fu",
     "source": "Phys.org",
-    "published": "2026-12-12T04:20:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "tefe237d7",
-    "origin": "feed",
-    "title": "Roman's detailed view of a changing galaxy",
-    "url": "https://phys.org/news/2026-12-roman-view-galaxy.html",
-    "summary": "The Nancy Grace Roman Space Telescope's (NGRST) first images earned all the enthusiasm they generated when they were released earlier this week. The colorful and stunning images of the Orion Nebula and the Carina Nebula Complex ignited our brains' wonder centers. However, one of the less colorful images tells a story that's equally fascinating, even if it's not as gaudy as some of the Roman's othe",
-    "source": "Phys.org",
-    "published": "2026-12-12T03:20:03+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t80186ffb",
-    "origin": "feed",
-    "title": "A lunar voyage, a dog's survival tale and other stories that made us smile in 2026",
-    "url": "https://phys.org/news/2026-12-lunar-voyage-dog-survival-tale.html",
-    "summary": "Between the wars, economic upheaval and political intrigue, 2026 also delivered moments of joy and wonder, both big and small.",
-    "source": "Phys.org",
-    "published": "2026-12-12T03:00:01+00:00"
-  },
-  {
-    "id": "tf52bfb3f",
-    "origin": "feed",
-    "title": "Early soil tests suggest pH alone may miss some metal contamination risks",
-    "url": "https://phys.org/news/2026-12-early-soil-ph-metal-contamination.html",
-    "summary": "Farmers and regulators generally treat acidic soil as the risky kind. A pair of experiments presented this week at AGU's 2026 Annual Meeting points the other way: in the presence of salicylic acid, a natural compound released by plant roots, near-neutral soil released more copper and nickel than acidic soil. Nickel moved most—in preliminary data, roughly 10 times more than copper.",
-    "source": "Phys.org",
-    "published": "2026-12-12T02:40:02+00:00"
-  },
-  {
-    "id": "te5601e13",
-    "origin": "feed",
-    "title": "How drones could help monitor livestock",
-    "url": "https://phys.org/news/2026-12-drones-livestock.html",
-    "summary": "Keeping track of every animal in a large flock of sheep can be challenging, particularly when the animals graze across extensive or difficult-to-access areas. Drones could make this task easier by providing an aerial overview of the flock, helping farmers count their animals and identify sheep that are injured or have become separated from the group. As part of the EU research project SPADE, drone",
-    "source": "Phys.org",
-    "published": "2026-12-12T02:20:04+00:00"
-  },
-  {
-    "id": "ta5933003",
-    "origin": "feed",
-    "title": "Comedy can help break down misconceptions about disabled young people who are Neet",
-    "url": "https://phys.org/news/2026-12-comedy-misconceptions-disabled-young-people.html",
-    "summary": "A significant number of young people in the U.K. are currently not in education, employment or training (Neet). The problem is even more severe for young disabled people.",
-    "source": "Phys.org",
-    "published": "2026-12-12T02:00:01+00:00"
-  },
-  {
-    "id": "t9e669a88",
-    "origin": "feed",
-    "title": "Be Ready's slow uptake: Why do only 30% of Britons have an emergency stockpile?",
-    "url": "https://phys.org/news/2026-12-ready-uptake-britons-emergency-stockpile.html",
-    "summary": "Earlier this year, a U.K. government survey of more than 10,000 people found that half believed a severe storm causing major disruption was likely to affect their area within the next two years.",
-    "source": "Phys.org",
-    "published": "2026-12-12T01:40:03+00:00"
+    "published": "2026-12-12T04:20:01+00:00"
   },
   {
     "id": "tb2015ae8",
@@ -1492,6 +1492,15 @@
     "published": "2026-12-09T17:31:40+00:00"
   },
   {
+    "id": "tf5afb628",
+    "origin": "feed",
+    "title": "Italy strikes deal with Nasa to build first home for humans on the moon",
+    "url": "https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal",
+    "summary": "Giorgia Meloni calls agreement to develop pressurised habitat for astronauts ‘significant achievement’ Italy has struck a deal with the US to build the first home for humans on the moon – a move the Italian prime minister, Giorgia Meloni, hailed as a “significant achievement”. The deal between the Italian space agency and Nasa to develop a pressurised habitat on the lunar surface is the first big ",
+    "source": "The Guardian Science",
+    "published": "2026-12-09T17:07:20+00:00"
+  },
+  {
     "id": "t9e3e05c5",
     "origin": "feed",
     "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
@@ -1500,15 +1509,6 @@
     "source": "Quanta Magazine",
     "published": "2026-12-09T17:05:25+00:00",
     "text_file": "state/sources/t9e3e05c5.txt"
-  },
-  {
-    "id": "t3e2bf8e1",
-    "origin": "feed",
-    "title": "Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia",
-    "url": "https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar",
-    "summary": "Carved-up remains found with tooth marks from wild carnivores, suggesting humans competed for the carcass A 10-tonne elephant that died 2.6m years ago was carved up by early humans, researchers have discovered, in what they believe to be the oldest known case of elephant butchery. The remains of the elephant, discovered at a site in Ethiopia , showed both cut marks from stone tools as well as toot",
-    "source": "The Guardian Science",
-    "published": "2026-12-09T16:00:02+00:00"
   },
   {
     "id": "t0b0c2ab5",
