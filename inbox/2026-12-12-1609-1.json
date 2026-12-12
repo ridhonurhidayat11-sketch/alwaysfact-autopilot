@@ -1,0 +1,174 @@
+{
+ "topic_id": "tf290615c",
+ "source_url": "https://www.scientificamerican.com/article/shower-epiphanies-are-real-neuroscience-explains-why-they-happen/",
+ "risk": "low",
+ "post": {
+  "topic": "Kenapa ide bagus sering muncul saat kamu mandi",
+  "image_query": "",
+  "pillar": "Tubuh manusia",
+  "hook_options": [
+   "Kenapa ide bagus sering muncul saat kamu mandi?",
+   "Ide terbaikmu datang saat mandi, ini sebabnya"
+  ],
+  "slides": [
+   {
+    "type": "hook",
+    "title": "Kenapa ide bagus sering muncul saat kamu mandi?",
+    "body": "Banyak orang mendapat ide mendadak di kamar mandi, dan ilmuwan otak punya penjelasannya.",
+    "icon": "bulb"
+   },
+   {
+    "type": "fact",
+    "title": "Ide mendadak itu ada namanya",
+    "body": "Ilmuwan menyebutnya momen **aha** atau eureka, yaitu saat jawaban tiba-tiba muncul di kepala.",
+    "takeaway": "Ide mendadak punya nama resmi dalam sains.",
+    "icon": "bulb"
+   },
+   {
+    "type": "fact",
+    "title": "Sepertiga orang mengalaminya di kamar mandi",
+    "body": "Studi tahun 2015 di Australia menemukan sekitar **sepertiga** orang yang pernah dapat ide mendadak mengaku itu terjadi saat mandi.",
+    "takeaway": "Kamu tidak sendirian.",
+    "icon": "droplet",
+    "viz": {
+     "kind": "steps",
+     "items": [
+      "Masuk kamar mandi",
+      "Pikiran melayang",
+      "Ide muncul"
+     ],
+     "caption": "Begini kira-kira alurnya"
+    }
+   },
+   {
+    "type": "fact",
+    "title": "Kamar mandi itu tenang",
+    "body": "Suara air yang mengalir menyamarkan bunyi lain, jadi pikiranmu bebas mengalir tanpa terganggu.",
+    "takeaway": "Suara air membuat pikiran lebih lega.",
+    "icon": "droplet"
+   },
+   {
+    "type": "fact",
+    "title": "Istirahat melonggarkan pikiran buntu",
+    "body": "Saat kamu rehat, cengkeraman satu ide mulai melemah, lalu cara pandang lain bisa muncul.",
+    "takeaway": "Jeda justru membantu menyelesaikan masalah.",
+    "icon": "clock"
+   },
+   {
+    "type": "fact",
+    "title": "Otak langsung memberi hadiah",
+    "body": "Sekitar **sepersepuluh detik** setelah ide muncul, bagian otak penghargaan menyala, seperti saat kamu makan enak.",
+    "takeaway": "Ide bagus terasa menyenangkan karena otak memberi hadiah.",
+    "icon": "heart"
+   },
+   {
+    "type": "fact",
+    "title": "Untukmu: jangan dipaksa",
+    "body": "Kalau buntu, ide tidak bisa dipaksa muncul. Jalan-jalan atau mandi sering lebih ampuh daripada mikir keras.",
+    "takeaway": "Buntu? Istirahat dulu.",
+    "icon": "magnifier"
+   },
+   {
+    "type": "cta",
+    "title": "Ikuti @alwaysfact_ dan kirim ke temanmu",
+    "body": "Follow @alwaysfact_ untuk fakta sains yang sering terlewat. Kirim post ini ke temanmu yang suka melamun di kamar mandi.",
+    "icon": "heart"
+   }
+  ],
+  "caption": "Kenapa ide terbaikmu sering muncul saat mandi, bukan saat duduk di meja?\n\nIlmuwan otak menjelaskan: kamar mandi itu tenang, kegiatannya ringan, dan istirahat melonggarkan pikiran yang buntu. Tapi ide tidak bisa dipaksa.\n\nKirim ke temanmu yang ide terbaiknya selalu muncul di kamar mandi.\n\nSumber: Scientific American (wawancara dengan ahli saraf John Kounios dari Drexel University).",
+  "hashtags": [
+   "alwaysfact",
+   "faktasains",
+   "otak",
+   "kreativitas",
+   "sainsindonesia",
+   "tahukahkamu"
+  ],
+  "claims": [
+   {
+    "text": "Ilmuwan menyebut terobosan pikiran mendadak sebagai insight, momen a-ha atau eureka.",
+    "source_name": "Scientific American",
+    "source_url": "https://www.scientificamerican.com/article/shower-epiphanies-are-real-neuroscience-explains-why-they-happen/"
+   },
+   {
+    "text": "Studi 2015 di Australia menemukan sekitar sepertiga orang yang pernah dapat ide mendadak mengaku itu terjadi saat mandi.",
+    "source_name": "Scientific American",
+    "source_url": "https://www.scientificamerican.com/article/shower-epiphanies-are-real-neuroscience-explains-why-they-happen/"
+   },
+   {
+    "text": "Suara air yang mengalir menyamarkan bunyi lain sehingga pikiran bebas mengalir.",
+    "source_name": "Scientific American",
+    "source_url": "https://www.scientificamerican.com/article/shower-epiphanies-are-real-neuroscience-explains-why-they-happen/"
+   },
+   {
+    "text": "Saat istirahat, cengkeraman satu ide mulai memudar dan cara pandang lain bisa muncul.",
+    "source_name": "Scientific American",
+    "source_url": "https://www.scientificamerican.com/article/shower-epiphanies-are-real-neuroscience-explains-why-they-happen/"
+   },
+   {
+    "text": "Sekitar sepersepuluh detik setelah terobosan kreatif, sistem penghargaan otak menyala pada sebagian orang.",
+    "source_name": "Scientific American",
+    "source_url": "https://www.scientificamerican.com/article/shower-epiphanies-are-real-neuroscience-explains-why-they-happen/"
+   },
+   {
+    "text": "Ide tidak bisa dipaksa muncul karena berpikir dengan cara tertentu justru menghalangi proses otak yang menghasilkan ide.",
+    "source_name": "Scientific American",
+    "source_url": "https://www.scientificamerican.com/article/shower-epiphanies-are-real-neuroscience-explains-why-they-happen/"
+   }
+  ],
+  "music_suggestions": [
+   "tenang dan santai, tempo pelan",
+   "ceria ringan, tempo sedang",
+   "lembut penuh rasa ingin tahu"
+  ]
+ },
+ "verdicts": [
+  {
+   "claim": 1,
+   "verdict": "supported",
+   "evidence_url": "https://www.scientificamerican.com/article/shower-epiphanies-are-real-neuroscience-explains-why-they-happen/",
+   "quote": "Scientists call this kind of sudden cognitive breakthrough an",
+   "note": "quote from stored article"
+  },
+  {
+   "claim": 2,
+   "verdict": "supported",
+   "evidence_url": "https://www.scientificamerican.com/article/shower-epiphanies-are-real-neuroscience-explains-why-they-happen/",
+   "quote": "One 2015 study conducted by researchers in Australia, for instance, found that around a third of surveyed people",
+   "note": "quote from stored article"
+  },
+  {
+   "claim": 3,
+   "verdict": "supported",
+   "evidence_url": "https://www.scientificamerican.com/article/shower-epiphanies-are-real-neuroscience-explains-why-they-happen/",
+   "quote": "the white noise of the water helps to soften extraneous sounds, allowing thoughts to flow unimpeded",
+   "note": "quote from stored article"
+  },
+  {
+   "claim": 4,
+   "verdict": "supported",
+   "evidence_url": "https://www.scientificamerican.com/article/shower-epiphanies-are-real-neuroscience-explains-why-they-happen/",
+   "quote": "the grip of that idea on your consciousness starts fading, and then other ways of looking at the problem can start to emerge",
+   "note": "quote from stored article"
+  },
+  {
+   "claim": 5,
+   "verdict": "supported",
+   "evidence_url": "https://www.scientificamerican.com/article/shower-epiphanies-are-real-neuroscience-explains-why-they-happen/",
+   "quote": "In some people, about a tenth of a second after a creative breakthrough occurs, the reward system of the brain lights up",
+   "note": "quote from stored article"
+  },
+  {
+   "claim": 6,
+   "verdict": "supported",
+   "evidence_url": "https://www.scientificamerican.com/article/shower-epiphanies-are-real-neuroscience-explains-why-they-happen/",
+   "quote": "The minute that you try to force yourself to think in a particular way, that crowds out the brain processes that produce an insight",
+   "note": "quote from stored article"
+  },
+  {
+   "claim": 0,
+   "verdict": "supported",
+   "note": "slides and caption say nothing stronger than the claims"
+  }
+ ]
+}
