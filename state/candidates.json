@@ -1,23 +1,148 @@
 [
   {
-    "id": "t42c39bde",
+    "id": "tefe237d7",
     "origin": "feed",
-    "title": "Newly identified Zanzibar tree hyrax already at risk of extinction",
-    "url": "https://phys.org/news/2026-12-newly-zanzibar-tree-hyrax-extinction.html",
-    "summary": "A new study published in Annales Zoologici Fennici suggests that the Zanzibar tree hyrax is a distinct species rather than a subspecies of the eastern tree hyrax. This small relative of elephants is threatened with extinction, and researchers say immediate action is needed to protect it.",
+    "title": "Roman's detailed view of a changing galaxy",
+    "url": "https://phys.org/news/2026-12-roman-view-galaxy.html",
+    "summary": "The Nancy Grace Roman Space Telescope's (NGRST) first images earned all the enthusiasm they generated when they were released earlier this week. The colorful and stunning images of the Orion Nebula and the Carina Nebula Complex ignited our brains' wonder centers. However, one of the less colorful images tells a story that's equally fascinating, even if it's not as gaudy as some of the Roman's othe",
     "source": "Phys.org",
-    "published": "2026-12-11T21:40:06+00:00",
+    "published": "2026-12-12T03:20:03+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "tb83688ee",
+    "id": "t80186ffb",
     "origin": "feed",
-    "title": "Hello, Earth, goodbye, Earth. The Europa Clipper's parting shots of our planet",
-    "url": "https://phys.org/news/2026-12-earth-goodbye-europa-clipper-shots.html",
-    "summary": "Earth is a spacecraft instrument technician's dream. We understand our planet's properties so well that there's no better place to test and calibrate spacecraft instruments. Many spacecraft take advantage of this fact, and NASA's Europa Clipper is the most recent mission to do so on its recent flyby of our planet.",
+    "title": "A lunar voyage, a dog's survival tale and other stories that made us smile in 2026",
+    "url": "https://phys.org/news/2026-12-lunar-voyage-dog-survival-tale.html",
+    "summary": "Between the wars, economic upheaval and political intrigue, 2026 also delivered moments of joy and wonder, both big and small.",
     "source": "Phys.org",
-    "published": "2026-12-11T21:40:02+00:00",
+    "published": "2026-12-12T03:00:01+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tf52bfb3f",
+    "origin": "feed",
+    "title": "Early soil tests suggest pH alone may miss some metal contamination risks",
+    "url": "https://phys.org/news/2026-12-early-soil-ph-metal-contamination.html",
+    "summary": "Farmers and regulators generally treat acidic soil as the risky kind. A pair of experiments presented this week at AGU's 2026 Annual Meeting points the other way: in the presence of salicylic acid, a natural compound released by plant roots, near-neutral soil released more copper and nickel than acidic soil. Nickel moved most—in preliminary data, roughly 10 times more than copper.",
+    "source": "Phys.org",
+    "published": "2026-12-12T02:40:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "te5601e13",
+    "origin": "feed",
+    "title": "How drones could help monitor livestock",
+    "url": "https://phys.org/news/2026-12-drones-livestock.html",
+    "summary": "Keeping track of every animal in a large flock of sheep can be challenging, particularly when the animals graze across extensive or difficult-to-access areas. Drones could make this task easier by providing an aerial overview of the flock, helping farmers count their animals and identify sheep that are injured or have become separated from the group. As part of the EU research project SPADE, drone",
+    "source": "Phys.org",
+    "published": "2026-12-12T02:20:04+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "ta5933003",
+    "origin": "feed",
+    "title": "Comedy can help break down misconceptions about disabled young people who are Neet",
+    "url": "https://phys.org/news/2026-12-comedy-misconceptions-disabled-young-people.html",
+    "summary": "A significant number of young people in the U.K. are currently not in education, employment or training (Neet). The problem is even more severe for young disabled people.",
+    "source": "Phys.org",
+    "published": "2026-12-12T02:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t9e669a88",
+    "origin": "feed",
+    "title": "Be Ready's slow uptake: Why do only 30% of Britons have an emergency stockpile?",
+    "url": "https://phys.org/news/2026-12-ready-uptake-britons-emergency-stockpile.html",
+    "summary": "Earlier this year, a U.K. government survey of more than 10,000 people found that half believed a severe storm causing major disruption was likely to affect their area within the next two years.",
+    "source": "Phys.org",
+    "published": "2026-12-12T01:40:03+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t5e687756",
+    "origin": "feed",
+    "title": "AI method separates main melodies from complex music recordings",
+    "url": "https://phys.org/news/2026-12-ai-method-main-melodies-complex.html",
+    "summary": "Researchers have developed a new AI method that could improve the identification of the main melody in a complex musical recording and so improve automated music transcription, music analysis and copyright identification. Details are discussed in the International Journal of Reasoning-based Intelligent Systems.",
+    "source": "Phys.org",
+    "published": "2026-12-12T01:20:04+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tb2015ae8",
+    "origin": "feed",
+    "title": "Gadi Eisenkot singkirkan Netanyahu – Apa pengaruhnya bagi Palestina dan Israel?",
+    "url": "https://www.bbc.com/indonesia/articles/c9vg2jd0vlgno?at_medium=RSS&at_campaign=rss",
+    "summary": "Mantan kepala militer itu telah memimpin koalisi paling beragam dalam sejarah Israel untuk menggulingkan Benjamin Netanyahu dari kekuasaan.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-12T01:01:48+00:00",
+    "text_file": "state/sources/tb2015ae8.txt"
+  },
+  {
+    "id": "t35371ca1",
+    "origin": "feed",
+    "title": "Universal free school meals unlikely to affect academic achievement but could improve attendance",
+    "url": "https://phys.org/news/2026-12-universal-free-school-meals-affect.html",
+    "summary": "Providing free school meals to all elementary school pupils could improve attendance and bring wider benefits for pupils, families and schools, but is unlikely to raise academic achievement, UCL research finds.",
+    "source": "Phys.org",
+    "published": "2026-12-12T01:00:04+00:00"
+  },
+  {
+    "id": "t464c3a64",
+    "origin": "feed",
+    "title": "Little learners. Many voices. Study explores how different speakers affect word learning in preschoolers",
+    "url": "https://phys.org/news/2026-12-learners-voices-explores-speakers-affect.html",
+    "summary": "Words sound different each time they're spoken. We hear speech from multiple people of different ages and from a wide range of backgrounds. Even the same words said by the same person can sound different from one instance to the next: The speaker's pitch might subtly shift, or the word's vowel sound might shorten, for instance.",
+    "source": "Phys.org",
+    "published": "2026-12-12T00:40:01+00:00"
+  },
+  {
+    "id": "t90271ff0",
+    "origin": "feed",
+    "title": "Open floor plans are on the outs—new research explains why that's a good thing",
+    "url": "https://phys.org/news/2026-12-floor-outs-good.html",
+    "summary": "In the 1940s, pioneering kidney disease researcher Edith Farnsworth commissioned renowned modernist architect Ludwig Mies van der Rohe to design her Plano, Illinois, home. Mies ended up building one large, undivided living space with floor-to-ceiling windows, rather than a conventional house with separate rooms. Farnsworth was so distraught with the final product—she called it \"almost totally unwo",
+    "source": "Phys.org",
+    "published": "2026-12-12T00:20:01+00:00"
+  },
+  {
+    "id": "t825e14ec",
+    "origin": "feed",
+    "title": "Gen Z has its own age divide—here's why it matters for employers",
+    "url": "https://phys.org/news/2026-12-gen-age-employers.html",
+    "summary": "Employers have been trying to figure out what Gen Z wants for years, and the answers given are often the same: flexibility, purpose, better communication from managers and space to grow.",
+    "source": "Phys.org",
+    "published": "2026-12-12T00:00:02+00:00"
+  },
+  {
+    "id": "t6944c7ea",
+    "origin": "feed",
+    "title": "Trophy hunting is legal in at least 129 countries and territories—here's what we know about its impact on wildlife",
+    "url": "https://phys.org/news/2026-12-trophy-legal-countries-territories-impact.html",
+    "summary": "Mention trophy hunting, and most people probably picture a wealthy overseas hunter standing beside a dead lion or elephant in Africa. Yet trophy hunting happens across a far wider range of landscapes and involves a much greater range of animals than many people realize. From deer in Europe to mountain sheep in North America and wild goats in Central Asia, trophy hunting takes place across much of ",
+    "source": "Phys.org",
+    "published": "2026-12-11T23:40:04+00:00"
+  },
+  {
+    "id": "t4652ccbe",
+    "origin": "feed",
+    "title": "Rare bats get £260k home renovation to protect species",
+    "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
+    "summary": "A stone building and an old cottage are being renovated to make them better homes for rare bats.",
+    "source": "BBC Science",
+    "published": "2026-12-11T23:01:13+00:00",
+    "text_file": "state/sources/t4652ccbe.txt"
+  },
+  {
+    "id": "t41dd856e",
+    "origin": "feed",
+    "title": "Inflammation linked to mitochondria may explain lupus and Crohn's disease, early study hints",
+    "url": "https://www.livescience.com/health/immune-system/inflammation-linked-to-mitochondria-may-explain-lupus-and-crohns-disease-early-study-hints",
+    "summary": "A protein in mitochondria, the powerhouses of cells, has a second job that may explain inflammation in autoimmune diseases.",
+    "source": "Live Science",
+    "published": "2026-12-11T22:10:00+00:00",
+    "text_file": "state/sources/t41dd856e.txt"
   },
   {
     "id": "te2076666",
@@ -30,26 +155,6 @@
     "text_file": "state/sources/te2076666.txt"
   },
   {
-    "id": "t5b1f67bb",
-    "origin": "feed",
-    "title": "Swiss lake mud helps uncover signs of microbial life from 2.7 billion years ago",
-    "url": "https://phys.org/news/2026-12-swiss-lake-mud-uncover-microbial.html",
-    "summary": "Several billion years ago, the oceans contained very little oxygen. How, then, did the microbes living in them respire? Clues may lie in the mud at the bottom of lakes today. In oxygen-depleted environments, some microorganisms use a substance dissolved in the water—sulfate—to respire. In doing so, they release reduced sulfur, which can react with iron to form tiny grains of a mineral known as pyr",
-    "source": "Phys.org",
-    "published": "2026-12-11T21:20:06+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t29cf64ab",
-    "origin": "feed",
-    "title": "Hera's asteroids glimpsed in alignment",
-    "url": "https://phys.org/news/2026-12-hera-asteroids-glimpsed-alignment.html",
-    "summary": "Two asteroids seem to become one in these latest images from the European Space Agency's Hera mission for planetary defense. The 151-m-diameter (495-foot-diameter) Dimorphos moonlet appears like a mound on the surface of the 730-m-diameter (2,400-foot-diameter) Didymos asteroid it orbits—but in fact the pair are a kilometer (0.6 miles) apart from each other in space.",
-    "source": "Phys.org",
-    "published": "2026-12-11T21:20:04+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
     "id": "tb77462a5",
     "origin": "feed",
     "title": "On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century",
@@ -58,26 +163,6 @@
     "source": "Space.com",
     "published": "2026-12-11T21:01:24+00:00",
     "text_file": "state/sources/tb77462a5.txt"
-  },
-  {
-    "id": "tb2c4205a",
-    "origin": "feed",
-    "title": "Asteroid sleuths identify 6,200 new prospects in Rubin Observatory data",
-    "url": "https://phys.org/news/2026-12-asteroid-sleuths-prospects-rubin-observatory.html",
-    "summary": "Astronomers have added 6,200 objects to their list of potentially new asteroids and comets, thanks to an automated search program that sifted through millions of observations made by the Vera C. Rubin Observatory in just one month.",
-    "source": "Phys.org",
-    "published": "2026-12-11T21:00:06+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t07db7ae4",
-    "origin": "feed",
-    "title": "Microbial DNA damage tracks layer age in a Laos stalagmite that grew over 38,000 years",
-    "url": "https://phys.org/news/2026-12-microbial-dna-tracks-layer-age.html",
-    "summary": "Speleothems are more than mineral deposits. They can harbor a molecular archive of past microbial communities. This is demonstrated by a new study led by Friedrich Schiller University Jena and now published in Nature Communications. The researchers showed that microbial DNA preserved in the different growth layers of a stalagmite changes systematically with age, providing clues to the samples' chr",
-    "source": "Phys.org",
-    "published": "2026-12-11T21:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
     "id": "t8beffb7e",
@@ -108,71 +193,6 @@
     "source": "Scientific American",
     "published": "2026-12-11T20:43:00+00:00",
     "text_file": "state/sources/t4bec6c26.txt"
-  },
-  {
-    "id": "tb01935b2",
-    "origin": "feed",
-    "title": "Antiferromagnetic orders show distinct ultrafast spin dynamics under laser excitation",
-    "url": "https://phys.org/news/2026-12-antiferromagnetic-distinct-ultrafast-dynamics-laser.html",
-    "summary": "Researchers have found that two distinct types of antiferromagnetic order in YVO3 thin films exhibit markedly different spin dynamics under the same ultrafast laser excitation conditions.",
-    "source": "Phys.org",
-    "published": "2026-12-11T20:40:08+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "td64b7740",
-    "origin": "feed",
-    "title": "Electrons gain a speed limit as simulated graphene cools below 10 kelvin",
-    "url": "https://phys.org/news/2026-12-electrons-gain-limit-simulated-graphene.html",
-    "summary": "Solid-state physicist Lukas Janssen and his postdoctoral researcher Zi Hong Liu explore how electrons behave in solids. They simulated bilayer graphene: two stacked layers of carbon, each just one atom thick. When the simulated material is cooled below 10 kelvin, its electrons begin to behave as though they are governed by Einstein's theory of relativity.",
-    "source": "Phys.org",
-    "published": "2026-12-11T20:40:06+00:00"
-  },
-  {
-    "id": "t884800c7",
-    "origin": "feed",
-    "title": "Chaotic quantum systems could make the most precise stopwatches",
-    "url": "https://phys.org/news/2026-12-chaotic-quantum-precise-stopwatches.html",
-    "summary": "When many particles in a quantum system are interacting with one another, information that starts out in one area can spread through the rest of the system. Before long, it becomes extremely difficult to recover the information from any one part—a hallmark of quantum chaos. Even so, a small part of the system can act as a \"stopwatch\" if its state changes often enough to tell one moment apart from ",
-    "source": "Phys.org",
-    "published": "2026-12-11T20:20:06+00:00"
-  },
-  {
-    "id": "ta0cd723d",
-    "origin": "feed",
-    "title": "In Ghana, canoes double as ocean observatories",
-    "url": "https://phys.org/news/2026-12-ghana-canoes-ocean-observatories.html",
-    "summary": "Jefferson Ocansey has spent his life fishing Ghana's coastal waters by canoe, chasing anchovies, sardines and mackerel on trips that can stretch five days and 200 miles (about 322 km) from shore. He is one of 12,000 canoe fishers in Ghana, part of an industry that provides an essential, affordable protein source for millions across coastal West Africa, but one that comes with the risk of long days",
-    "source": "Phys.org",
-    "published": "2026-12-11T20:20:02+00:00"
-  },
-  {
-    "id": "t52e2a043",
-    "origin": "feed",
-    "title": "Ancient toothed whale fossil reveals new clues to how dolphins evolved",
-    "url": "https://phys.org/news/2026-12-ancient-toothed-whale-fossil-reveals.html",
-    "summary": "The discovery of a previously unknown species of ancient toothed whale in New Zealand is helping scientists better understand the origins of modern whales and dolphins and the evolution of one of nature's most sophisticated biological sonar systems—echolocation.",
-    "source": "Phys.org",
-    "published": "2026-12-11T20:00:06+00:00"
-  },
-  {
-    "id": "t9b4e580e",
-    "origin": "feed",
-    "title": "Children grow up in an unequal world—and that leaves its mark",
-    "url": "https://phys.org/news/2026-12-children-unequal-world.html",
-    "summary": "Some people live in a large house, go on vacation every year and wear expensive clothing—and some people don't. Why do such disparities exist in the first place? You don't have to be an adult to notice the differences between the rich and the poor. New research by developmental and educational scientist Eddie Brummelman of the University of Amsterdam (UvA) shows that children become aware of econo",
-    "source": "Phys.org",
-    "published": "2026-12-11T20:00:04+00:00"
-  },
-  {
-    "id": "t5da5767a",
-    "origin": "feed",
-    "title": "Historical Wind Tunnel Gallery",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of […]",
-    "source": "NASA",
-    "published": "2026-12-11T19:22:28+00:00",
-    "text_file": "state/sources/t5da5767a.txt"
   },
   {
     "id": "t782e5681",
@@ -255,93 +275,6 @@
     "text_file": "state/sources/taed6a4f2.txt"
   },
   {
-    "id": "ta33f0d86",
-    "origin": "feed",
-    "title": "Basic Object Motion",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its attitude. In general, the motion of any object involves […]",
-    "source": "NASA",
-    "published": "2026-12-11T17:05:34+00:00",
-    "text_file": "state/sources/ta33f0d86.txt"
-  },
-  {
-    "id": "teff0be95",
-    "origin": "feed",
-    "title": "Motion of Free Falling Object",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of […]",
-    "source": "NASA",
-    "published": "2026-12-11T17:04:57+00:00",
-    "text_file": "state/sources/teff0be95.txt"
-  },
-  {
-    "id": "te38876fa",
-    "origin": "feed",
-    "title": "Free Fall without Air Resistance",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g: \\[\\LARGE W=m\\cdot g\\ \\] Free Falling the value of g is ",
-    "source": "NASA",
-    "published": "2026-12-11T17:04:40+00:00",
-    "text_file": "state/sources/te38876fa.txt"
-  },
-  {
-    "id": "te2073fb2",
-    "origin": "feed",
-    "title": "Falling Object with Air Resistance",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the gravita",
-    "source": "NASA",
-    "published": "2026-12-11T17:04:24+00:00",
-    "text_file": "state/sources/te2073fb2.txt"
-  },
-  {
-    "id": "td6cdd79b",
-    "origin": "feed",
-    "title": "Aircraft Motion – Newton’s first law",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the […]",
-    "source": "NASA",
-    "published": "2026-12-11T17:03:30+00:00",
-    "text_file": "state/sources/td6cdd79b.txt"
-  },
-  {
-    "id": "tc2535ec0",
-    "origin": "feed",
-    "title": "Aircraft Translations",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another. And an object can rotate, or change its attitude. In general, the motion of an object […]",
-    "source": "NASA",
-    "published": "2026-12-11T17:03:11+00:00",
-    "text_file": "state/sources/tc2535ec0.txt"
-  },
-  {
-    "id": "t7fa4b034",
-    "origin": "feed",
-    "title": "Airplane Parts and Function",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a […]",
-    "source": "NASA",
-    "published": "2026-12-11T17:02:03+00:00"
-  },
-  {
-    "id": "t0105148a",
-    "origin": "feed",
-    "title": "Fuselage",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which has been chosen as a representative aircraft. Fuselage The fuselage, or body […]",
-    "source": "NASA",
-    "published": "2026-12-11T17:01:46+00:00"
-  },
-  {
-    "id": "t4921b025",
-    "origin": "feed",
-    "title": "Winglets",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Winglets Factors of Aerodynamic Drag There are many factors which influence the amount of aerodynamic drag which a body generates. Drag depends on the shape, size, and inclination, of the object, and on flow conditions of the air passing the object. For a three dimensional wing, there is an additional component of drag, called induced drag, or drag due to lift. Indu",
-    "source": "NASA",
-    "published": "2026-12-11T17:01:11+00:00"
-  },
-  {
     "id": "t0e0b8559",
     "origin": "feed",
     "title": "Not guilty! Black holes may not kill their galaxies after all",
@@ -389,7 +322,7 @@
     "summary": "Multiple breeds of roller pigeons do spontaneous backflips, even in the air. The cause may be a broken gene.",
     "source": "Science News",
     "published": "2026-12-11T16:00:00+00:00",
-    "text_file": "state/sources/tbbe1c7a0.txt"
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
     "id": "t09fbc960",
@@ -506,7 +439,7 @@
     "summary": "When asked for the smell of a participant's beach honeymoon or sister's hug, an AI model crafted custom scents that wafted out of a companion device.",
     "source": "Science News",
     "published": "2026-12-11T14:00:00+00:00",
-    "text_file": "state/sources/t45498801.txt"
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
     "id": "tc5dd3f11",
@@ -1044,8 +977,7 @@
     "url": "https://www.livescience.com/archaeology/rare-traces-of-charlemagnes-ninth-century-invasions-of-bohemia-discovered-in-czech-republic",
     "summary": "Archaeologists have unearthed traces of two military camps that may date to Charlemagne's early-ninth-century invasions to bring the pagan Bohemians under his Christian rule.",
     "source": "Live Science",
-    "published": "2026-12-10T19:08:21+00:00",
-    "text_file": "state/sources/tc1a1f367.txt"
+    "published": "2026-12-10T19:08:21+00:00"
   },
   {
     "id": "tb5d51db8",
@@ -1092,7 +1024,7 @@
     "summary": "In February, the Trump administration rescinded a rule to regulate greenhouse gas emissions if they pose a health threat. This is researchers’ response.",
     "source": "Science News",
     "published": "2026-12-10T15:00:00+00:00",
-    "text_file": "state/sources/t98be4fe5.txt"
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
     "id": "t1181367f",
@@ -1141,7 +1073,7 @@
     "summary": "Scientists don’t yet know just how deadly alpha-gal syndrome is, but the ticks that cause the red meat allergy have expanded their range.",
     "source": "Science News",
     "published": "2026-12-10T13:00:00+00:00",
-    "text_file": "state/sources/t69da7ac0.txt"
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
     "id": "t5e309e35",
@@ -1228,8 +1160,7 @@
     "url": "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo?at_medium=RSS&at_campaign=rss",
     "summary": "Landowners and farmers have criticised the government for failing to offer the rebate to other victims of waste crime.",
     "source": "BBC Science",
-    "published": "2026-12-10T11:10:54+00:00",
-    "text_file": "state/sources/tba6ad849.txt"
+    "published": "2026-12-10T11:10:54+00:00"
   },
   {
     "id": "t129e0d99",
@@ -1335,33 +1266,6 @@
     "published": "2026-12-10T01:15:44+00:00"
   },
   {
-    "id": "t541a7115",
-    "origin": "feed",
-    "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
-    "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
-    "summary": "The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.",
-    "source": "BBC Science",
-    "published": "2026-12-10T00:31:09+00:00"
-  },
-  {
-    "id": "tae1f2a80",
-    "origin": "feed",
-    "title": "Why this super El Niño is raising new questions about our changing climate",
-    "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
-    "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
-    "source": "BBC Science",
-    "published": "2026-12-10T00:27:23+00:00"
-  },
-  {
-    "id": "t6506ff4d",
-    "origin": "feed",
-    "title": "Fierce Spinosaurus dinosaurs bit each other's faces, rare jawbone riddled with bite marks reveals",
-    "url": "https://www.livescience.com/animals/dinosaurs/fierce-spinosaurus-dinosaurs-bit-each-others-faces-rare-jawbone-riddled-with-bite-marks-reveals",
-    "summary": "A fossilized jawbone riddled with healed bite marks provides the first direct evidence that Spinosaurus fought members of its own species.",
-    "source": "Live Science",
-    "published": "2026-12-10T00:05:00+00:00"
-  },
-  {
     "id": "t1c03b258",
     "origin": "feed",
     "title": "The maggot makes the Malbec",
@@ -1424,7 +1328,7 @@
     "summary": "AI companies found a weakness in encryption. Few details are public, but suspicion is aimed at elliptic curve cryptography.",
     "source": "Science News",
     "published": "2026-12-09T18:13:48+00:00",
-    "text_file": "state/sources/t82af0a5a.txt"
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
     "id": "t60ea5fc2",
@@ -1471,7 +1375,7 @@
     "summary": "A study of 10 AI-based skin-scanning apps reveal they cannot reliably tell whether a suspicious-looking mole is cancerous or benign.",
     "source": "Science News",
     "published": "2026-12-09T15:30:00+00:00",
-    "text_file": "state/sources/t0b0c2ab5.txt"
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
     "id": "td133b3f7",
@@ -1544,8 +1448,7 @@
     "url": "https://www.bbc.com/indonesia/articles/cmn90p3xnrljo?at_medium=RSS&at_campaign=rss",
     "summary": "Foto-foto pertama yang dihasilkan teleskop generasi terbaru NASA yang sangat canggih telah dirilis, dan hasilnya benar-benar menakjubkan.",
     "source": "BBC Indonesia",
-    "published": "2026-12-09T05:43:48+00:00",
-    "text_file": "state/sources/td21b6ca8.txt"
+    "published": "2026-12-09T05:43:48+00:00"
   },
   {
     "id": "t56d2c82d",
@@ -1620,7 +1523,7 @@
     "summary": "Captured carrier snails and samples of their surroundings reveal the critters have preferences for the objects to affix permanently to their shells.",
     "source": "Science News",
     "published": "2026-12-09T00:01:00+00:00",
-    "text_file": "state/sources/tc7f191f5.txt"
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
     "id": "tbb62a346",
@@ -1686,15 +1589,6 @@
     "published": "2026-12-08T02:25:45+00:00"
   },
   {
-    "id": "t2d7b9e31",
-    "origin": "feed",
-    "title": "Menguji klaim-klaim pemerintah yang menyatakan Aceh telah pulih dari bencana",
-    "url": "https://www.bbc.com/indonesia/articles/cvp86186g58ro?at_medium=RSS&at_campaign=rss",
-    "summary": "Penanganan bencana di tiga provinsi di Sumatra ditandai dengan klaim serta retorika bahwa pemerintah mampu menuntaskan segala persoalan di lapangan. Apa yang dilontarkan negara, ternyata, tidak selalu menggambarkan situasi sebenarnya.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-08T00:58:50+00:00"
-  },
-  {
     "id": "t7772f62a",
     "origin": "feed",
     "title": "See the first images from NASA’s Roman space telescope",
@@ -1740,6 +1634,26 @@
     "source": "Our World in Data",
     "published": "2026-12-07T00:00:00+00:00",
     "text_file": "state/sources/t467543f2.txt"
+  },
+  {
+    "id": "t26163ca9",
+    "origin": "feed",
+    "title": "Ada Nama Sungai Iblis di Gorontalo, Apakah Rasa Takut Kita Efektif Melindungi Alam?",
+    "url": "https://mongabay.co.id/2026/12/12/ada-nama-sungai-iblis-di-gorontalo-apakah-rasa-takut-kita-efektif-melindungi-alam/",
+    "summary": "Namanya terdengar menyeramkan, Sungai Ibilisi atau sungai iblis. Namun, di balik nama tersebut, tersimpan kisah bagaimana kepercayaan masyarakat turut menjaga kelestarian sungai dan hutan di Desa Ilomata, Kecamatan Bulango Ulu, Kabupaten Bone Bolango, Gorontalo. Desa yang berada di kawasan penyangga Taman Nasional Bogani Nani Wartabone ini memiliki sejumlah sungai yang menjadi sumber kehidupan mas",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t26163ca9.txt"
+  },
+  {
+    "id": "t187ed34a",
+    "origin": "feed",
+    "title": "Bukan Hanya Ukuran Tubuh, Ini Perbedaan Utama Kera Besar dan Kera Kecil",
+    "url": "https://mongabay.co.id/2026/12/12/bukan-hanya-ukuran-tubuh-ini-perbedaan-utama-kera-besar-dan-kera-kecil/",
+    "summary": "Seekor orangutan terlihat duduk menunggu giliran berfoto bersama pengunjung di sebuah taman safari di Bangkok, Thailand. Foto karya Aaron Gekoski yang menggambarkan eksploitasi satwa tersebut memenangkan penghargaan Fotografi Lingkungan 2024 dari Yayasan Pangeran Albert II Monaco. Di balik ekspresinya yang tenang, orangutan merupakan primata cerdas dengan kehidupan sosial dan hubungan keluarga yan",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t187ed34a.txt"
   },
   {
     "id": "t05f51611",
@@ -1798,8 +1712,7 @@
     "url": "https://mongabay.co.id/2026/12/11/di-balik-efek-halusinasi-kecubung-ada-potensi-bagi-dunia-farmasi-yang-sedang-diteliti/",
     "summary": "Kecubung (Datura metel) memiliki reputasi yang kurang baik di Indonesia. Tanaman berbunga indah ini kerap disalahgunakan karena efek halusinasi yang ditimbulkannya. Padahal, jauh sebelum dikenal karena efek tersebut, kecubung telah dimanfaatkan masyarakat sebagai tanaman obat tradisional. Di Madura, daun kecubung secara turun-temurun digunakan untuk mengatasi rematik, bisul, sakit gigi, hingga seb",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/tee504ad3.txt"
+    "published": ""
   },
   {
     "id": "t8e9d554e",
@@ -1808,8 +1721,7 @@
     "url": "https://mongabay.co.id/2026/12/11/ketika-menanam-jadi-ibadah-sylvia-sjam-perjuangkan-pertanian-organik-di-sulawesi-selatan/",
     "summary": "Bagi Sylvia Sjam, tanah bukan sekadar media tempat tanaman tumbuh, melainkan sumber kehidupan yang harus dirawat. Guru Besar Fakultas Pertanian Universitas Hasanuddin (Unhas), Makassar, ini telah mengabdikan sebagian besar hidupnya untuk mengembangkan pertanian organik di Sulawesi Selatan. Perjuangannya tidak hanya berlangsung di ruang akademik dan laboratorium, tetapi juga di kebun-kebun petani h",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t8e9d554e.txt"
+    "published": ""
   },
   {
     "id": "t9a494719",
@@ -1835,24 +1747,6 @@
     "title": "Puluhan Tahun Tersangkut Pukat Udang, Hiu Berkulit Duri Ini Ternyata Spesies Baru",
     "url": "https://mongabay.co.id/2026/12/10/puluhan-tahun-tersangkut-pukat-udang-hiu-berkulit-duri-ini-ternyata-spesies-baru/",
     "summary": "Laut dalam masih menyimpan banyak hal yang belum dipahami ilmuwan. Sebagian besar wilayahnya sulit dijangkau tanpa kapal khusus, kendaraan bawah air yang dikendalikan dari jauh, atau alat pengambil sampel yang rumit. Karena itu, banyak penelitian tentang hewan laut dalam bergantung pada spesimen yang terbawa ke darat oleh kapal nelayan. Hewan yang tersangkut jaring tanpa sengaja, […] The post Pulu",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t328eeefa",
-    "origin": "feed",
-    "title": "Cerita Evakuasi Kukang Jawa yang Bergelantung pada Kabel Listrik di Madura",
-    "url": "https://mongabay.co.id/short-article/2026/12/cerita-evakuasi-kukang-jawa-yang-bergelantung-pada-kabel-listrik-di-madura/",
-    "summary": "Kukang Jawa menjadi satwa endemik pulau Jawa dan satu-satunya primata beracun. September lalu, kukang ditemukan bergelantung pada kabel di Pamekasan, Madura, Jawa Timur. Primata beracun ini akhirnya dievakuasi ke Unit Penyelamatan Satwa (UPS) Balai Konservasi Sumber Daya Alam (BKSDA) Jawa Timur di Sidoarjo. Nur Patria Kurniawan, Kepala BBKSDA Jawa Timur, menyebut, kukang tersebut sudah dievakusi, ",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t91e61597",
-    "origin": "feed",
-    "title": "Panel ADB Soroti Proyek PLTGU Jawa 1",
-    "url": "https://mongabay.co.id/2026/12/10/panel-adb-soroti-proyek-pltgu-jawa-1/",
-    "summary": "Proyek Pembangkit Listrik Tenaga Gas dan Uap (PLTGU) Jawa 1 di pesisir Cilamaya, Karawang, Jawa Barat, menyisakan sejumlah persoalan sosial dan lingkungan. Asian Development Bank (ADB), selaku salah satu penyokong dana tengah melakukan pemeriksaan kepatuhan atas proyek itu. Salinan elektronik laporan Panel Tinjauan Kepatuhan Mekanisme Akuntabilitas ADB oleh Compliance Review Panel (CRP) yang Monga",
     "source": "Mongabay Indonesia",
     "published": ""
   }
