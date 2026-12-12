@@ -1,5 +1,35 @@
 [
   {
+    "id": "tcbd41e83",
+    "origin": "feed",
+    "title": "Cities are stepping up as a long-term solution to the Colorado River crisis remains murky",
+    "url": "https://phys.org/news/2026-12-cities-term-solution-colorado-river.html",
+    "summary": "Water managers who depend on the Colorado River to keep taps flowing in some of the West's biggest cities and also irrigate the nation's winter vegetables are taking big steps to reduce their reliance on the dwindling resource even as they fight over a long-term plan to share it.",
+    "source": "Phys.org",
+    "published": "2026-12-12T09:20:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t5ebb8545",
+    "origin": "feed",
+    "title": "Wisdom, believed to be the world's oldest wild bird, spotted by biologist on Hawaiian island",
+    "url": "https://phys.org/news/2026-12-wisdom-believed-world-oldest-wild.html",
+    "summary": "Wisdom, a Laysan albatross believed to be the world's oldest wild bird, was spotted this week at the far northern end of the Hawaiian archipelago, where scientists hope she will lay an egg.",
+    "source": "Phys.org",
+    "published": "2026-12-12T09:17:37+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tf8556d22",
+    "origin": "feed",
+    "title": "Menerima kesendirian dapat meningkatkan kesehatan mental",
+    "url": "https://www.bbc.com/indonesia/articles/cm5y10zd45yxo?at_medium=RSS&at_campaign=rss",
+    "summary": "Para influencer yang mengampanyekan gaya hidup menikmati waktu sendiri mendorong orang agar merasa nyaman berada dalam kesunyian bersama pikiran mereka. Sejumlah temuan ilmiah menunjukkan mereka mungkin ada benarnya, asalkan seseorang memiliki pola pikir yang tepat.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-12T08:06:11+00:00",
+    "text_file": "state/sources/tf8556d22.txt"
+  },
+  {
     "id": "t4652ccbe",
     "origin": "feed",
     "title": "Rare bats get £260,000 home renovation to protect species",
@@ -106,8 +136,7 @@
     "url": "https://phys.org/news/2026-12-comedy-misconceptions-disabled-young-people.html",
     "summary": "A significant number of young people in the U.K. are currently not in education, employment or training (Neet). The problem is even more severe for young disabled people.",
     "source": "Phys.org",
-    "published": "2026-12-12T02:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-12T02:00:01+00:00"
   },
   {
     "id": "t9e669a88",
@@ -116,8 +145,7 @@
     "url": "https://phys.org/news/2026-12-ready-uptake-britons-emergency-stockpile.html",
     "summary": "Earlier this year, a U.K. government survey of more than 10,000 people found that half believed a severe storm causing major disruption was likely to affect their area within the next two years.",
     "source": "Phys.org",
-    "published": "2026-12-12T01:40:03+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-12T01:40:03+00:00"
   },
   {
     "id": "t5e687756",
@@ -155,24 +183,6 @@
     "summary": "Words sound different each time they're spoken. We hear speech from multiple people of different ages and from a wide range of backgrounds. Even the same words said by the same person can sound different from one instance to the next: The speaker's pitch might subtly shift, or the word's vowel sound might shorten, for instance.",
     "source": "Phys.org",
     "published": "2026-12-12T00:40:01+00:00"
-  },
-  {
-    "id": "t90271ff0",
-    "origin": "feed",
-    "title": "Open floor plans are on the outs—new research explains why that's a good thing",
-    "url": "https://phys.org/news/2026-12-floor-outs-good.html",
-    "summary": "In the 1940s, pioneering kidney disease researcher Edith Farnsworth commissioned renowned modernist architect Ludwig Mies van der Rohe to design her Plano, Illinois, home. Mies ended up building one large, undivided living space with floor-to-ceiling windows, rather than a conventional house with separate rooms. Farnsworth was so distraught with the final product—she called it \"almost totally unwo",
-    "source": "Phys.org",
-    "published": "2026-12-12T00:20:01+00:00"
-  },
-  {
-    "id": "t825e14ec",
-    "origin": "feed",
-    "title": "Gen Z has its own age divide—here's why it matters for employers",
-    "url": "https://phys.org/news/2026-12-gen-age-employers.html",
-    "summary": "Employers have been trying to figure out what Gen Z wants for years, and the answers given are often the same: flexibility, purpose, better communication from managers and space to grow.",
-    "source": "Phys.org",
-    "published": "2026-12-12T00:00:02+00:00"
   },
   {
     "id": "tb68d43db",
@@ -1359,8 +1369,7 @@
     "url": "https://www.bbc.com/indonesia/articles/c6174x9vyx1wo?at_medium=RSS&at_campaign=rss",
     "summary": "Mahasiswa Papua yang menjadi penyintas serangan massa ke asrama di Nduga protes karena menganggap \"korban dijadikan pelaku\".",
     "source": "BBC Indonesia",
-    "published": "2026-12-10T03:10:55+00:00",
-    "text_file": "state/sources/t2da74712.txt"
+    "published": "2026-12-10T03:10:55+00:00"
   },
   {
     "id": "t96f60b59",
@@ -1613,15 +1622,6 @@
     "text_file": "state/sources/t1c26273d.txt"
   },
   {
-    "id": "t01e42466",
-    "origin": "feed",
-    "title": "'Aceh akan terus berisik, bendera putih tetap kami kibarkan' – Kaum muda Aceh merespons setahun bencana Sumatra",
-    "url": "https://www.bbc.com/indonesia/articles/c6792eqd2xxyo?at_medium=RSS&at_campaign=rss",
-    "summary": "Banjir Aceh setahun silam tak hanya melahirkan solidaritas kemanusiaan yang melampaui perbedaan dan batas wilayah, tetapi juga semacam kemarahan publik yang menyebar luas atas respons negara yang dinilai lambat.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-09T00:04:17+00:00"
-  },
-  {
     "id": "tc7f191f5",
     "origin": "feed",
     "title": "Carrier snails are picky decorators",
@@ -1733,6 +1733,16 @@
     "text_file": "state/sources/t467543f2.txt"
   },
   {
+    "id": "t295fcc1a",
+    "origin": "feed",
+    "title": "Kodok Raksasa Beracun dari Amerika Selatan, Turunkan Populasi Buaya Air Tawar Australia 77 Persen",
+    "url": "https://mongabay.co.id/2026/12/12/kodok-raksasa-beracun-dari-amerika-selatan-turunkan-populasi-buaya-air-tawar-australia-77-persen/",
+    "summary": "Spesies asing invasif tidak hanya merebut ruang dan makanan dari satwa asli. Dalam sebagian kasus, kehadirannya menjadi jebakan bagi predator lokal yang belum pernah mengenal mangsa baru itu. Predator yang memakan hewan berracun tanpa punya daya tahan akan membayarnya dengan nyawa, dan populasinya bisa merosot jauh sebelum seleksi alam sempat bekerja. Australia menyediakan contoh yang […] The post",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t295fcc1a.txt"
+  },
+  {
     "id": "t2ee52827",
     "origin": "feed",
     "title": "Tanpa Riset Menyeluruh, Konflik Manusia dengan Monyet Ekor Panjang Terus Berulang",
@@ -1799,8 +1809,7 @@
     "url": "https://mongabay.co.id/2026/12/11/masuk-daftar-teratas-di-pencarian-google-2026-benarkah-kucing-oren-nakal/",
     "summary": "Setiap akhir tahun, Google merilis Year in Search, daftar kata kunci yang pencariannya paling melonjak sepanjang tahun. Di Indonesia, daftar 2026 dipuncaki Piala Dunia, disusul kurs dolar terhadap rupiah dan kecerdasan buatan Gemini. Google juga menyusun daftar terpisah untuk pertanyaan yang diawali kata “apa”, “gimana”, dan “kenapa”. “Apa itu manifestasi” berada di puncak kategori pertama, […] Th",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t2dd8de1b.txt"
+    "published": ""
   },
   {
     "id": "tac43da75",
@@ -1835,15 +1844,6 @@
     "title": "Ketika Menanam Jadi Ibadah, Sylvia Sjam Perjuangkan Pertanian Organik di Sulawesi Selatan",
     "url": "https://mongabay.co.id/2026/12/11/ketika-menanam-jadi-ibadah-sylvia-sjam-perjuangkan-pertanian-organik-di-sulawesi-selatan/",
     "summary": "Bagi Sylvia Sjam, tanah bukan sekadar media tempat tanaman tumbuh, melainkan sumber kehidupan yang harus dirawat. Guru Besar Fakultas Pertanian Universitas Hasanuddin (Unhas), Makassar, ini telah mengabdikan sebagian besar hidupnya untuk mengembangkan pertanian organik di Sulawesi Selatan. Perjuangannya tidak hanya berlangsung di ruang akademik dan laboratorium, tetapi juga di kebun-kebun petani h",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t9a494719",
-    "origin": "feed",
-    "title": "Melestarikan Pohon Ka, Merawat Warisan Budaya Masyarakat Adat Kabola",
-    "url": "https://mongabay.co.id/2026/12/11/melestarikan-pohon-ka-merawat-warisan-budaya-masyarakat-adat-kabola/",
-    "summary": "Yuk, segera ikuti WhatsApp Channel Mongabay Indonesia dan dapatkan artikel terbaru setiap harinya. Tak hanya pesona bawah lautnya yang indah, di Kabupaten Alor, Nusa Tenggara Timur juga menyimpan kekayaan hutan yang melimpah. Pohon Ka, menjadi salah satu pohon yang memiliki arti khusus, khususnya bagi masyarakat Desa Kopidil, Kecamatan Kabola. Hingga kini, pohon ka belum teridentifikasi […] The po",
     "source": "Mongabay Indonesia",
     "published": ""
   }
