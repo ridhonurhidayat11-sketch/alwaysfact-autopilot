@@ -1,5 +1,65 @@
 [
   {
+    "id": "t4652ccbe",
+    "origin": "feed",
+    "title": "Rare bats get £260,000 home renovation to protect species",
+    "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
+    "summary": "A stone building and an old cottage are being renovated to make them better homes for rare bats.",
+    "source": "BBC Science",
+    "published": "2026-12-12T07:12:44+00:00",
+    "text_file": "state/sources/t4652ccbe.txt"
+  },
+  {
+    "id": "t522064bd",
+    "origin": "feed",
+    "title": "Ulrich Siegmund: Dari pengusaha parfum hingga menjadi pemimpin negara bagian berhaluan ekstrem kanan pertama di Jerman sejak 1945",
+    "url": "https://www.bbc.com/indonesia/articles/cm04w24kryxyo?at_medium=RSS&at_campaign=rss",
+    "summary": "Sebelum menawarkan visi politik yang mengantarkannya ke tampuk kekuasaan, Siegmund pernah berusaha menjual produk wewangian guna membantu mengurangi agresivitas dan vandalisme.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-12T05:22:23+00:00",
+    "text_file": "state/sources/t522064bd.txt"
+  },
+  {
+    "id": "t0d37df0c",
+    "origin": "feed",
+    "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+    "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon’s Brood Explanation: […]",
+    "source": "NASA",
+    "published": "2026-12-12T05:05:00+00:00",
+    "text_file": "state/sources/t0d37df0c.txt"
+  },
+  {
+    "id": "t6d6141a2",
+    "origin": "feed",
+    "title": "This snowflake hides a mathematical mystery. Can you solve it?",
+    "url": "https://www.scientificamerican.com/article/math-puzzle-cut-snowflakes/",
+    "summary": "Explore computational origami with this math puzzle",
+    "source": "Scientific American",
+    "published": "2026-12-12T05:00:00+00:00",
+    "text_file": "state/sources/t6d6141a2.txt"
+  },
+  {
+    "id": "t9af4f2cf",
+    "origin": "feed",
+    "title": "Benin outperforms nearly all industrialized nations on new Nature Index",
+    "url": "https://news.mongabay.com/2026/12/benin-outperforms-nearly-all-industrialized-nations-on-new-nature-index/",
+    "summary": "The West African nation of Benin ranks second only to Finland on the Nature Relationship Index (NRI), a newly developed measure that seeks to capture the conditions under which both people and the natural world can thrive. “Most measures that bring nature into a development framework look at one side of the relationship: the harm […]",
+    "source": "Mongabay",
+    "published": "2026-12-12T04:32:46+00:00",
+    "text_file": "state/sources/t9af4f2cf.txt"
+  },
+  {
+    "id": "t828934b9",
+    "origin": "feed",
+    "title": "Biodiversity as Europe's strategic asset toward 2050: 127 research priorities for a resilient future",
+    "url": "https://phys.org/news/2026-12-biodiversity-europe-strategic-asset-priorities.html",
+    "summary": "Europe's food, water, health, security and economy all depend on nature. As the EU works to strengthen its resilience, competitiveness and strategic autonomy while simultaneously delivering on the EU Strategy for Biodiversity 2030 and the Kunming-Montreal Global Biodiversity Framework targets, a new scientific expert report sets out the research needed to keep nature the foundation for Europe's fu",
+    "source": "Phys.org",
+    "published": "2026-12-12T04:20:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
     "id": "tefe237d7",
     "origin": "feed",
     "title": "Roman's detailed view of a changing galaxy",
@@ -66,8 +126,7 @@
     "url": "https://phys.org/news/2026-12-ai-method-main-melodies-complex.html",
     "summary": "Researchers have developed a new AI method that could improve the identification of the main melody in a complex musical recording and so improve automated music transcription, music analysis and copyright identification. Details are discussed in the International Journal of Reasoning-based Intelligent Systems.",
     "source": "Phys.org",
-    "published": "2026-12-12T01:20:04+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-12T01:20:04+00:00"
   },
   {
     "id": "tb2015ae8",
@@ -116,23 +175,14 @@
     "published": "2026-12-12T00:00:02+00:00"
   },
   {
-    "id": "t6944c7ea",
+    "id": "tb68d43db",
     "origin": "feed",
-    "title": "Trophy hunting is legal in at least 129 countries and territories—here's what we know about its impact on wildlife",
-    "url": "https://phys.org/news/2026-12-trophy-legal-countries-territories-impact.html",
-    "summary": "Mention trophy hunting, and most people probably picture a wealthy overseas hunter standing beside a dead lion or elephant in Africa. Yet trophy hunting happens across a far wider range of landscapes and involves a much greater range of animals than many people realize. From deer in Europe to mountain sheep in North America and wild goats in Central Asia, trophy hunting takes place across much of ",
-    "source": "Phys.org",
-    "published": "2026-12-11T23:40:04+00:00"
-  },
-  {
-    "id": "t4652ccbe",
-    "origin": "feed",
-    "title": "Rare bats get £260k home renovation to protect species",
-    "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
-    "summary": "A stone building and an old cottage are being renovated to make them better homes for rare bats.",
-    "source": "BBC Science",
-    "published": "2026-12-11T23:01:13+00:00",
-    "text_file": "state/sources/t4652ccbe.txt"
+    "title": "US lawmakers block controversial White House science overhaul",
+    "url": "https://www.nature.com/articles/d41586-026-04068-x",
+    "summary": "",
+    "source": "Nature",
+    "published": "2026-12-12T00:00:00+00:00",
+    "text_file": "state/sources/tb68d43db.txt"
   },
   {
     "id": "t41dd856e",
@@ -193,6 +243,16 @@
     "source": "Scientific American",
     "published": "2026-12-11T20:43:00+00:00",
     "text_file": "state/sources/t4bec6c26.txt"
+  },
+  {
+    "id": "t5da5767a",
+    "origin": "feed",
+    "title": "Historical Wind Tunnel Gallery",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of […]",
+    "source": "NASA",
+    "published": "2026-12-11T19:22:28+00:00",
+    "text_file": "state/sources/t5da5767a.txt"
   },
   {
     "id": "t782e5681",
@@ -273,6 +333,83 @@
     "source": "BBC Science",
     "published": "2026-12-11T17:06:23+00:00",
     "text_file": "state/sources/taed6a4f2.txt"
+  },
+  {
+    "id": "ta33f0d86",
+    "origin": "feed",
+    "title": "Basic Object Motion",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its attitude. In general, the motion of any object involves […]",
+    "source": "NASA",
+    "published": "2026-12-11T17:05:34+00:00",
+    "text_file": "state/sources/ta33f0d86.txt"
+  },
+  {
+    "id": "teff0be95",
+    "origin": "feed",
+    "title": "Motion of Free Falling Object",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of […]",
+    "source": "NASA",
+    "published": "2026-12-11T17:04:57+00:00",
+    "text_file": "state/sources/teff0be95.txt"
+  },
+  {
+    "id": "te38876fa",
+    "origin": "feed",
+    "title": "Free Fall without Air Resistance",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g: \\[\\LARGE W=m\\cdot g\\ \\] Free Falling the value of g is ",
+    "source": "NASA",
+    "published": "2026-12-11T17:04:40+00:00",
+    "text_file": "state/sources/te38876fa.txt"
+  },
+  {
+    "id": "te2073fb2",
+    "origin": "feed",
+    "title": "Falling Object with Air Resistance",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the gravita",
+    "source": "NASA",
+    "published": "2026-12-11T17:04:24+00:00",
+    "text_file": "state/sources/te2073fb2.txt"
+  },
+  {
+    "id": "td6cdd79b",
+    "origin": "feed",
+    "title": "Aircraft Motion – Newton’s first law",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the […]",
+    "source": "NASA",
+    "published": "2026-12-11T17:03:30+00:00",
+    "text_file": "state/sources/td6cdd79b.txt"
+  },
+  {
+    "id": "tc2535ec0",
+    "origin": "feed",
+    "title": "Aircraft Translations",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another. And an object can rotate, or change its attitude. In general, the motion of an object […]",
+    "source": "NASA",
+    "published": "2026-12-11T17:03:11+00:00"
+  },
+  {
+    "id": "t7fa4b034",
+    "origin": "feed",
+    "title": "Airplane Parts and Function",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a […]",
+    "source": "NASA",
+    "published": "2026-12-11T17:02:03+00:00"
+  },
+  {
+    "id": "t0105148a",
+    "origin": "feed",
+    "title": "Fuselage",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which has been chosen as a representative aircraft. Fuselage The fuselage, or body […]",
+    "source": "NASA",
+    "published": "2026-12-11T17:01:46+00:00"
   },
   {
     "id": "t0e0b8559",
@@ -546,8 +683,7 @@
     "url": "https://news.mongabay.com/2026/12/heat-from-cities-is-spilling-into-protected-forests-worldwide/",
     "summary": "Cities are made up of materials that absorb and radiate heat, like concrete and asphalt, which can raise the average air temperature by several degrees relative to the surrounding area. Known as the urban heat island effect, this phenomenon can be deadly for residents, especially in tropical areas that face warmer, more humid climates. But […]",
     "source": "Mongabay",
-    "published": "2026-12-11T11:15:20+00:00",
-    "text_file": "state/sources/t81fcc977.txt"
+    "published": "2026-12-11T11:15:20+00:00"
   },
   {
     "id": "t532991c7",
@@ -774,15 +910,6 @@
     "text_file": "state/sources/t8f96cb70.txt"
   },
   {
-    "id": "tbe4df488",
-    "origin": "feed",
-    "title": "Indonesia rescue center to open new Bangka slow loris facility, urges review of ‘possibly extinct’ status",
-    "url": "https://news.mongabay.com/2026/12/indonesia-rescue-center-to-open-new-bangka-slow-loris-facility-urges-review-of-possibly-extinct-status/",
-    "summary": "A wildlife rescue center on Indonesia’s Bangka Island is opening a dedicated rehabilitation facility for a rare venomous primate, following research showing that the species still survives in the wild despite being listed as possibly extinct. The Alobi Wildlife Rescue Center, which has rescued dozens of what it says are likely Bangka slow lorises (Nycticebus […]",
-    "source": "Mongabay",
-    "published": "2026-12-11T03:44:57+00:00"
-  },
-  {
     "id": "t83922e1f",
     "origin": "feed",
     "title": "Rokok bikin BPJS Kesehatan boncos terus: Suntikan dana dari negara sia-sia",
@@ -889,8 +1016,7 @@
     "url": "https://www.nature.com/articles/d41586-026-04061-4",
     "summary": "",
     "source": "Nature",
-    "published": "2026-12-11T00:00:00+00:00",
-    "text_file": "state/sources/tbcb54bbb.txt"
+    "published": "2026-12-11T00:00:00+00:00"
   },
   {
     "id": "td47fd2ee",
@@ -1013,8 +1139,7 @@
     "url": "https://www.scientificamerican.com/article/thc-drinks-are-everywhere-and-about-to-become-illegal-heres-what-to-know/",
     "summary": "Experts say we need more research and regulation of these beverages, but the drinks are here to stay",
     "source": "Scientific American",
-    "published": "2026-12-10T15:37:00+00:00",
-    "text_file": "state/sources/tcb1f269e.txt"
+    "published": "2026-12-10T15:37:00+00:00"
   },
   {
     "id": "t98be4fe5",
@@ -1293,15 +1418,6 @@
     "published": "2026-12-10T00:00:00+00:00"
   },
   {
-    "id": "td9f68bdb",
-    "origin": "feed",
-    "title": "This ‘immortal’ jellyfish can escape death — now biologists know how",
-    "url": "https://www.nature.com/articles/d41586-026-04041-8",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-10T00:00:00+00:00"
-  },
-  {
     "id": "te6ea1d67",
     "origin": "feed",
     "title": "Scientists Measuring Earth’s Radiation Budget Face a Data Discontinuity",
@@ -1359,15 +1475,6 @@
     "published": "2026-12-09T16:00:02+00:00"
   },
   {
-    "id": "t126065ca",
-    "origin": "feed",
-    "title": "Sausage dogs and other breeds have a far more ancient lineage than we thought",
-    "url": "https://www.scientificamerican.com/article/sausage-dogs-and-other-breeds-have-a-far-more-ancient-lineage-than-we-thought/",
-    "summary": "An ancient DNA study traces the roots of several modern dog lineages far beyond their pedigrees",
-    "source": "Scientific American",
-    "published": "2026-12-09T16:00:00+00:00"
-  },
-  {
     "id": "t0b0c2ab5",
     "origin": "feed",
     "title": "Using apps to detect skin cancer? Proceed with caution",
@@ -1420,8 +1527,7 @@
     "url": "https://www.bbc.com/indonesia/articles/cr1exx4lx9pzo?at_medium=RSS&at_campaign=rss",
     "summary": "Mahkamah Konstitusi (MK) menolak gugatan seorang warga bernama Bernita Matondang yang meminta agat pembalut masuk sebagai kebutuhan pokok bebas pajak. Apa alasan MK?",
     "source": "BBC Indonesia",
-    "published": "2026-12-09T12:10:03+00:00",
-    "text_file": "state/sources/t7fed2db0.txt"
+    "published": "2026-12-09T12:10:03+00:00"
   },
   {
     "id": "t259d7f7a",
@@ -1562,15 +1668,6 @@
     "published": "2026-12-08T09:37:13+00:00"
   },
   {
-    "id": "t6a8ab8a7",
-    "origin": "feed",
-    "title": "Kisah ibu terima email dari anaknya yang 42 tahun sebelumnya dikabarkan meninggal",
-    "url": "https://www.bbc.com/indonesia/articles/cmglrdx186x1o?at_medium=RSS&at_campaign=rss",
-    "summary": "Diane Sheehan melahirkan anak pertamanya pada 1976. Dia diberi tahu bahwa bayinya meninggal saat persalinan. Empat dekade kemudian, ia menemukan bahwa anaknya ternyata masih hidup. Kisahnya merupakan salah satu dari puluhan ribu kasus adopsi paksa di Australia.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-08T06:57:34+00:00"
-  },
-  {
     "id": "t55de9c50",
     "origin": "feed",
     "title": "Pelajaran kasus Parhan: Siapa yang berhak menentukan nasib kucing yang dirawat bersama?",
@@ -1636,6 +1733,26 @@
     "text_file": "state/sources/t467543f2.txt"
   },
   {
+    "id": "t2ee52827",
+    "origin": "feed",
+    "title": "Tanpa Riset Menyeluruh, Konflik Manusia dengan Monyet Ekor Panjang Terus Berulang",
+    "url": "https://mongabay.co.id/2026/12/12/tanpa-riset-menyeluruh-konflik-manusia-dengan-monyet-ekor-panjang-terus-berulang/",
+    "summary": "Konflik manusia dan monyet ekor panjang (Macaca fascicularis) masih terjadi. Di Gunung Kidul, Daerah Istimewa Yogyakarta, misalnya, pemerintah daerah berencana menghentikan program pemberian pakan bagi primata ini mulai 2027. Program yang telah berjalan sejak 2023 itu dinilai belum efektif meredam konflik antara warga dengan satwa. “Saat pakan belum datang, kawanan lebih cepat marah sehingga melak",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t2ee52827.txt"
+  },
+  {
+    "id": "t493fc068",
+    "origin": "feed",
+    "title": "Organisasi Masyarakat Sipil Desak Kaji Ulang Proyek PLTG Bali",
+    "url": "https://mongabay.co.id/2026/12/12/organisasi-masyarakat-sipil-desak-kaji-ulang-proyek-pltg-bali/",
+    "summary": "Rencana pemerintah untuk melanjutkan proyek pembangunan Pembangkit Listrik Tenaga Gas (PLTG) di Celukan Bawang, Buleleng, Bali terus menuai protes. Sejumlah organisasi sipil di Bali yang tergabung dalam koalisi energi bersih mendesak pemerintah mengkaji ulang dan membatalkan rencana itu. Dalam surat pernyataan bersama yang Mongabay peroleh, Koalisi Energi Bersih Bali mendesak Jepang dan lembaga pe",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t493fc068.txt"
+  },
+  {
     "id": "t26163ca9",
     "origin": "feed",
     "title": "Ada Nama Sungai Iblis di Gorontalo, Apakah Rasa Takut Kita Efektif Melindungi Alam?",
@@ -1692,8 +1809,7 @@
     "url": "https://mongabay.co.id/2026/12/11/seserahan-hutan-cara-warga-desa-paau-syukuri-alam/",
     "summary": "Desa Pa’au, Kecamatan Aranio, Kabupaten Banjar, Kalimantan Selatan (Kalsel), riuh awal bulan lalu. Masyarakat berkumpul hingga larut malam, bergotong royong dalam perayaan Aruh Malamang Pa’au Event 2026. Kegiatan ini merupakan tradisi turun-temurun warga sebagai wujud syukur atas hasil hutan. Halidi, Ketua Lembaga Adat Desa Pa’au, bilang, kegiatan itu bagian dari rangkaian “Seserahan Hutan” yang t",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/tac43da75.txt"
+    "published": ""
   },
   {
     "id": "t6905c4f6",
@@ -1702,8 +1818,7 @@
     "url": "https://mongabay.co.id/2026/12/11/cerita-warga-pesisir-pekalongan-beradaptasi-dengan-krisis-iklim/",
     "summary": "Mohamad Najwan Prayogo, mengamati hamparan bibit mangrove di kebun bibit Kelompok Tani Hutan (KTH) Rimba, Degayu, Kecamatan Pekalongan Utara, Pekalongan, Jawa Tengah (Jateng). Bibit-bibit itu memang dia siapkan untuk mendukung upaya konservasi mangrove di pesisir Pekalongan. Prayogo merupakan Ketua Kolaborasi Aksi Generasi Muda (Kobar) Pekalongan. Berdiri sejak 2022, organisasi ini banyak melakuka",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t6905c4f6.txt"
+    "published": ""
   },
   {
     "id": "tee504ad3",
@@ -1729,24 +1844,6 @@
     "title": "Melestarikan Pohon Ka, Merawat Warisan Budaya Masyarakat Adat Kabola",
     "url": "https://mongabay.co.id/2026/12/11/melestarikan-pohon-ka-merawat-warisan-budaya-masyarakat-adat-kabola/",
     "summary": "Yuk, segera ikuti WhatsApp Channel Mongabay Indonesia dan dapatkan artikel terbaru setiap harinya. Tak hanya pesona bawah lautnya yang indah, di Kabupaten Alor, Nusa Tenggara Timur juga menyimpan kekayaan hutan yang melimpah. Pohon Ka, menjadi salah satu pohon yang memiliki arti khusus, khususnya bagi masyarakat Desa Kopidil, Kecamatan Kabola. Hingga kini, pohon ka belum teridentifikasi […] The po",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t6d1956a2",
-    "origin": "feed",
-    "title": "Ular Beludak Kalimantan, Spesies Baru yang Harus Dijaga dari Eksploitasi Perburuan",
-    "url": "https://mongabay.co.id/2026/12/10/ular-beludak-kalimantan-spesies-baru-yang-harus-dijaga-dari-eksploitasi-perburuan/",
-    "summary": "Temuan spesies baru ular beludak, Trimeresurus anantambanii, dari Kalimantan yang diterbitkan di jurnal ZooKeys edisi 25 November 2026, menunjukkan Indonesia sebagai surganya keanekaragaman hayati. Namun, pengungkapan spesies baru ini juga menghadirkan tantangan, yaitu memastikan pengetahuan ilmiah tidak membuka peluang eksploitasi. Temuan ini menambah jumlah spesies ular beludak kelompok Trimeres",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t1ec02109",
-    "origin": "feed",
-    "title": "Puluhan Tahun Tersangkut Pukat Udang, Hiu Berkulit Duri Ini Ternyata Spesies Baru",
-    "url": "https://mongabay.co.id/2026/12/10/puluhan-tahun-tersangkut-pukat-udang-hiu-berkulit-duri-ini-ternyata-spesies-baru/",
-    "summary": "Laut dalam masih menyimpan banyak hal yang belum dipahami ilmuwan. Sebagian besar wilayahnya sulit dijangkau tanpa kapal khusus, kendaraan bawah air yang dikendalikan dari jauh, atau alat pengambil sampel yang rumit. Karena itu, banyak penelitian tentang hewan laut dalam bergantung pada spesimen yang terbawa ke darat oleh kapal nelayan. Hewan yang tersangkut jaring tanpa sengaja, […] The post Pulu",
     "source": "Mongabay Indonesia",
     "published": ""
   }
