@@ -1,5 +1,65 @@
 [
   {
+    "id": "ta384c266",
+    "origin": "feed",
+    "title": "Why climate impact research systematically underestimates the role of chance",
+    "url": "https://phys.org/news/2026-12-climate-impact-systematically-underestimates-role.html",
+    "summary": "How reliably can future floods, droughts and other climate impacts be assessed? Researchers at Hamburg University of Technology (TU Hamburg) show that a major source of uncertainty has so far received too little attention in climate impact research: natural fluctuations within the climate system.",
+    "source": "Phys.org",
+    "published": "2026-12-13T17:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t4965e00c",
+    "origin": "feed",
+    "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+    "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+    "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year. Kazakhstan […]",
+    "source": "NASA",
+    "published": "2026-12-13T16:59:26+00:00",
+    "text_file": "state/sources/t4965e00c.txt"
+  },
+  {
+    "id": "tc8503948",
+    "origin": "feed",
+    "title": "Huawei Watch D3 sudah hadir di Indonesia, ini spesifikasi dan fiturnya",
+    "url": "https://www.antaranews.com/berita/5918783/huawei-watch-d3-sudah-hadir-di-indonesia-ini-spesifikasi-dan-fiturnya",
+    "summary": "Huawei Watch D3 menjadi salah satu smartwatch terbaru Huawei yang menarik perhatian karena membawa kemampuan pemantauan ...",
+    "source": "Antara Tekno",
+    "published": "2026-12-13T16:06:30+00:00",
+    "text_file": "state/sources/tc8503948.txt"
+  },
+  {
+    "id": "t892a9c7c",
+    "origin": "feed",
+    "title": "Plan for 1m datacenters in space would come at ‘significant cost’ to humans and environment",
+    "url": "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say",
+    "summary": "FCC approved SpaceX Starmind network with no environmental review because space is not US territory Advocates say the decision by the Trump administration ’s Federal Communications Commission (FCC) to approve the permit request for SpaceX ’s Starmind network of a million orbital datacenters is “stunning” because, they allege, the agency is required by federal law to order an environmental review u",
+    "source": "The Guardian Science",
+    "published": "2026-12-13T15:54:09+00:00",
+    "text_file": "state/sources/t892a9c7c.txt"
+  },
+  {
+    "id": "teac112a4",
+    "origin": "feed",
+    "title": "Huawei Watch D3 punya 7 fitur unggulan, bisa pantau tensi 24 Jam",
+    "url": "https://www.antaranews.com/berita/5918767/huawei-watch-d3-punya-7-fitur-unggulan-bisa-pantau-tensi-24-jam",
+    "summary": "Huawei Watch D3 menjadi salah satu smartwatch yang menarik perhatian karena mengusung teknologi pemantauan tekanan ...",
+    "source": "Antara Tekno",
+    "published": "2026-12-13T15:53:24+00:00",
+    "text_file": "state/sources/teac112a4.txt"
+  },
+  {
+    "id": "t1b719eee",
+    "origin": "feed",
+    "title": "10 perbedaan GTA VI dan GTA V, dari grafis hingga gameplay",
+    "url": "https://www.antaranews.com/berita/5918743/10-perbedaan-gta-vi-dan-gta-v-dari-grafis-hingga-gameplay",
+    "summary": "Setelah penantian selama lebih dari 13 tahun, Grand Theft Auto VI (GTA VI) akhirnya resmi dirilis pada 19 November ...",
+    "source": "Antara Tekno",
+    "published": "2026-12-13T15:43:56+00:00",
+    "text_file": "state/sources/t1b719eee.txt"
+  },
+  {
     "id": "te8ac5da8",
     "origin": "feed",
     "title": "9 lokasi GTA VI yang terinspirasi dari tempat nyata di Florida",
@@ -100,16 +160,6 @@
     "text_file": "state/sources/t32cac11c.txt"
   },
   {
-    "id": "t892a9c7c",
-    "origin": "feed",
-    "title": "Trump’s approval of 1m datacenters in space without environmental review is ‘reckless’, experts say",
-    "url": "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say",
-    "summary": "FCC approved SpaceX Starmind network with no environmental review because space is not US territory Advocates say the decision by the Trump administration ’s Federal Communications Commission (FCC) to approve the permit request for SpaceX ’s Starmind network of a million orbital datacenters is “stunning” because, they allege, the agency is required by federal law to order an environmental review u",
-    "source": "The Guardian Science",
-    "published": "2026-12-13T13:00:06+00:00",
-    "text_file": "state/sources/t892a9c7c.txt"
-  },
-  {
     "id": "taeaa3b2a",
     "origin": "feed",
     "title": "How Albert Einstein lost the biggest fight of his career to Neils Bohr — over the nature of reality",
@@ -134,7 +184,7 @@
     "origin": "feed",
     "title": "Rare species of spider found in Wales for the first time",
     "url": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
-    "summary": "A Rosser's sac spider has been found for the first time in Wales at Crymlyn Bog wetlands.",
+    "summary": "A Rosser's Sac spider has been found for the first time in Wales at Crymlyn Bog wetlands.",
     "source": "BBC Science",
     "published": "2026-12-13T12:50:20+00:00",
     "text_file": "state/sources/tb099076c.txt"
@@ -168,6 +218,16 @@
     "source": "Live Science",
     "published": "2026-12-13T12:00:00+00:00",
     "text_file": "state/sources/t9aec41cf.txt"
+  },
+  {
+    "id": "tab10fbc7",
+    "origin": "feed",
+    "title": "NASA reveals shocking new details about the force field that protects our solar system",
+    "url": "https://www.scientificamerican.com/article/nasa-reveals-shocking-new-details-about-the-force-field-that-protects-our-solar-system/",
+    "summary": "The heliosphere is all around us—but scientists still don’t know very much about it",
+    "source": "Scientific American",
+    "published": "2026-12-13T12:00:00+00:00",
+    "text_file": "state/sources/tab10fbc7.txt"
   },
   {
     "id": "t95a37b6d",
@@ -375,8 +435,7 @@
     "url": "https://phys.org/news/2026-12-dark-fandom-criminals-bodies.html",
     "summary": "Warning: This article contains an image of human remains.",
     "source": "Phys.org",
-    "published": "2026-12-12T22:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-12T22:00:01+00:00"
   },
   {
     "id": "t54b6d8fc",
@@ -413,15 +472,6 @@
     "summary": "When light passes through a rippling pool of water, it can form bright patterns called \"caustics,\" where many light rays converge. Caustics can also be arranged into tied loops—but until now, these \"optical knots\" have traced dark or dim lines, making them difficult to visualize directly.",
     "source": "Phys.org",
     "published": "2026-12-12T18:20:01+00:00"
-  },
-  {
-    "id": "tcd5898e0",
-    "origin": "feed",
-    "title": "Ancient human relatives butchered a giant elephant 2.6 million years ago, providing snapshot of hominin behavior",
-    "url": "https://phys.org/news/2026-12-ancient-human-butchered-giant-elephant.html",
-    "summary": "The air must have been laden with flies and the odor of rotting flesh. Here along the drying lakeshore, there was food, but also danger.",
-    "source": "Phys.org",
-    "published": "2026-12-12T17:30:01+00:00"
   },
   {
     "id": "t9f0add50",
@@ -837,8 +887,7 @@
     "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the gravita",
     "source": "NASA",
-    "published": "2026-12-11T17:04:24+00:00",
-    "text_file": "state/sources/te2073fb2.txt"
+    "published": "2026-12-11T17:04:24+00:00"
   },
   {
     "id": "td6cdd79b",
@@ -859,23 +908,13 @@
     "published": "2026-12-11T17:03:11+00:00"
   },
   {
-    "id": "t7fa4b034",
-    "origin": "feed",
-    "title": "Airplane Parts and Function",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a […]",
-    "source": "NASA",
-    "published": "2026-12-11T17:02:03+00:00"
-  },
-  {
     "id": "t9c8c6bf9",
     "origin": "feed",
     "title": "The race to talk to animals now has a $10-million XPRIZE",
     "url": "https://www.scientificamerican.com/article/the-race-to-talk-to-animals-now-has-a-10-million-xprize/",
     "summary": "A new XPRIZE aims to achieve two-way communication with wild animals in three years. But is the competition putting speed ahead of good science?",
     "source": "Scientific American",
-    "published": "2026-12-11T17:00:00+00:00",
-    "text_file": "state/sources/t9c8c6bf9.txt"
+    "published": "2026-12-11T17:00:00+00:00"
   },
   {
     "id": "t625141f7",
@@ -1260,8 +1299,7 @@
     "url": "https://www.antaranews.com/berita/5913879/marak-penipuan-lewat-whatsapp-begini-6-cara-lindungi-akun-dari-hacker",
     "summary": "Sebagai aplikasi pesan instan paling populer, WhatsApp sering menjadi incaran peretas untuk mencuri data pribadi hingga ...",
     "source": "Antara Tekno",
-    "published": "2026-12-11T00:21:52+00:00",
-    "text_file": "state/sources/tea5d3cb7.txt"
+    "published": "2026-12-11T00:21:52+00:00"
   },
   {
     "id": "t2a03f390",
@@ -1463,15 +1501,6 @@
     "published": "2026-12-10T12:09:06+00:00"
   },
   {
-    "id": "t129e0d99",
-    "origin": "feed",
-    "title": "This endangered California fish spotlights controversial changes to Endangered Species Act",
-    "url": "https://www.scientificamerican.com/article/this-endangered-california-fish-spotlights-controversial-changes-to-endangered-species-act/",
-    "summary": "Advocates say herbicides have driven the southern California steelhead trout to the brink of extinction",
-    "source": "Scientific American",
-    "published": "2026-12-10T11:00:00+00:00"
-  },
-  {
     "id": "t6853ce73",
     "origin": "feed",
     "title": "‘Remarkable’ map of human skin raises hope of new treatments for eczema and psoriasis",
@@ -1647,8 +1676,7 @@
     "url": "https://www.antaranews.com/berita/5908583/huawei-matepad-pro-12-inci-hadir-di-indonesia-ini-spek-dan-harganya",
     "summary": "Huawei resmi memperkenalkan tablet flagship terbarunya, Huawei MatePad Pro 12 inci, untuk pasar Indonesia. Perangkat ...",
     "source": "Antara Tekno",
-    "published": "2026-12-09T01:16:28+00:00",
-    "text_file": "state/sources/t5106840d.txt"
+    "published": "2026-12-09T01:16:28+00:00"
   },
   {
     "id": "t1c26273d",
@@ -1657,8 +1685,7 @@
     "url": "https://www.antaranews.com/berita/5908563/huawei-watch-6-rilis-di-indonesia-ini-spesifikasi-dan-harganya",
     "summary": "Huawei kembali memperluas lini perangkat wearable di Indonesia dengan menghadirkan Huawei Watch 6 Series. Seri ...",
     "source": "Antara Tekno",
-    "published": "2026-12-09T01:06:52+00:00",
-    "text_file": "state/sources/t1c26273d.txt"
+    "published": "2026-12-09T01:06:52+00:00"
   },
   {
     "id": "tc7f191f5",
