@@ -1,5 +1,25 @@
 [
   {
+    "id": "t9d4eff2a",
+    "origin": "feed",
+    "title": "Letusan pabrik bahan peledak di Serbia tewaskan 11 orang dan lukai lebih 1.700 orang",
+    "url": "https://www.bbc.com/indonesia/articles/c54gndd4018eo?at_medium=RSS&at_campaign=rss",
+    "summary": "Sedikitnya 11 orang tewas dan 1.772 lainnya terluka akibat letusan dahsyat yang terjadi pada Sabtu dini hari (12/12) di sebuah pabrik bahan peledak di Serbia, dekat ibu kota Beograd, menurut pejabat setempat.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-13T03:28:10+00:00",
+    "text_file": "state/sources/t9d4eff2a.txt"
+  },
+  {
+    "id": "tc811af18",
+    "origin": "feed",
+    "title": "Escaped tiger recaptured alive in India after a week on loose",
+    "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+    "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
+    "source": "BBC Science",
+    "published": "2026-12-13T02:25:54+00:00",
+    "text_file": "state/sources/tc811af18.txt"
+  },
+  {
     "id": "tafbcaa12",
     "origin": "feed",
     "title": "Disinformation is delaying climate action. How can universities help fight back?",
@@ -14,7 +34,7 @@
     "origin": "feed",
     "title": "Suara putus asa dari para perempuan yang menanti hukuman mati setelah gelombang demonstrasi di Iran",
     "url": "https://www.bbc.com/indonesia/articles/cxj05yd7n7z3o?at_medium=RSS&at_campaign=rss",
-    "summary": "Jumlah demonstran perempuan yang divonis mati tahun ini di Iran belum pernah terjadi dalam beberapa dekade terakhir, menurut kelompok HAM. Angka ini sebagai bagian dari \"kenaikan yang mengerikan\" dalam eksekusi yang bermotif politik.",
+    "summary": "Jumlah demonstran perempuan yang divonis mati tahun ini di Iran menjadi yang tertinggi dalam beberapa dekade terakhir, menurut kelompok HAM. Angka ini disebut bagian dari \"kenaikan yang mengerikan\" dalam eksekusi yang bermotif politik.",
     "source": "BBC Indonesia",
     "published": "2026-12-13T01:14:49+00:00",
     "text_file": "state/sources/t1f1b6aa7.txt"
@@ -335,6 +355,16 @@
     "text_file": "state/sources/t522064bd.txt"
   },
   {
+    "id": "t0d37df0c",
+    "origin": "feed",
+    "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+    "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon’s Brood Explanation: […]",
+    "source": "NASA",
+    "published": "2026-12-12T05:05:00+00:00",
+    "text_file": "state/sources/t0d37df0c.txt"
+  },
+  {
     "id": "t6d6141a2",
     "origin": "feed",
     "title": "This snowflake hides a mathematical mystery. Can you solve it?",
@@ -445,6 +475,16 @@
     "text_file": "state/sources/t4bec6c26.txt"
   },
   {
+    "id": "t5da5767a",
+    "origin": "feed",
+    "title": "Historical Wind Tunnel Gallery",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of […]",
+    "source": "NASA",
+    "published": "2026-12-11T19:22:28+00:00",
+    "text_file": "state/sources/t5da5767a.txt"
+  },
+  {
     "id": "t782e5681",
     "origin": "feed",
     "title": "Hannukah in space! NASA astronaut spins a dreidel aboard the International Space Station (video)",
@@ -522,6 +562,83 @@
     "source": "BBC Science",
     "published": "2026-12-11T17:06:23+00:00",
     "text_file": "state/sources/taed6a4f2.txt"
+  },
+  {
+    "id": "ta33f0d86",
+    "origin": "feed",
+    "title": "Basic Object Motion",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its attitude. In general, the motion of any object involves […]",
+    "source": "NASA",
+    "published": "2026-12-11T17:05:34+00:00",
+    "text_file": "state/sources/ta33f0d86.txt"
+  },
+  {
+    "id": "teff0be95",
+    "origin": "feed",
+    "title": "Motion of Free Falling Object",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of […]",
+    "source": "NASA",
+    "published": "2026-12-11T17:04:57+00:00",
+    "text_file": "state/sources/teff0be95.txt"
+  },
+  {
+    "id": "te38876fa",
+    "origin": "feed",
+    "title": "Free Fall without Air Resistance",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g: \\[\\LARGE W=m\\cdot g\\ \\] Free Falling the value of g is ",
+    "source": "NASA",
+    "published": "2026-12-11T17:04:40+00:00",
+    "text_file": "state/sources/te38876fa.txt"
+  },
+  {
+    "id": "te2073fb2",
+    "origin": "feed",
+    "title": "Falling Object with Air Resistance",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the gravita",
+    "source": "NASA",
+    "published": "2026-12-11T17:04:24+00:00",
+    "text_file": "state/sources/te2073fb2.txt"
+  },
+  {
+    "id": "td6cdd79b",
+    "origin": "feed",
+    "title": "Aircraft Motion – Newton’s first law",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the […]",
+    "source": "NASA",
+    "published": "2026-12-11T17:03:30+00:00",
+    "text_file": "state/sources/td6cdd79b.txt"
+  },
+  {
+    "id": "tc2535ec0",
+    "origin": "feed",
+    "title": "Aircraft Translations",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another. And an object can rotate, or change its attitude. In general, the motion of an object […]",
+    "source": "NASA",
+    "published": "2026-12-11T17:03:11+00:00"
+  },
+  {
+    "id": "t7fa4b034",
+    "origin": "feed",
+    "title": "Airplane Parts and Function",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a […]",
+    "source": "NASA",
+    "published": "2026-12-11T17:02:03+00:00"
+  },
+  {
+    "id": "t0105148a",
+    "origin": "feed",
+    "title": "Fuselage",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which has been chosen as a representative aircraft. Fuselage The fuselage, or body […]",
+    "source": "NASA",
+    "published": "2026-12-11T17:01:46+00:00"
   },
   {
     "id": "t0e0b8559",
@@ -1100,8 +1217,7 @@
     "url": "https://www.bbc.com/indonesia/articles/cmde1p032zjzo?at_medium=RSS&at_campaign=rss",
     "summary": "Sekitar 140 pabrik tahu di Sentra Tahu Cibuntu, Bandung, Selasa (08/12), menghentikan produksi. Para perajin mengatakan harga kedelai yang menjadi bahan baku utama telah naik dari kisaran Rp8.000 per kilogram pada awal tahun menjadi lebih dari Rp12.000 per kilogram, di tengah pelemahan rupiah yang mencapai Rp18.300 per dolar AS, Kamis (10/12).",
     "source": "BBC Indonesia",
-    "published": "2026-12-10T23:52:25+00:00",
-    "text_file": "state/sources/t8893b477.txt"
+    "published": "2026-12-10T23:52:25+00:00"
   },
   {
     "id": "t8e41a960",
@@ -1260,8 +1376,7 @@
     "url": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss",
     "summary": "The UK's second largest port has faced disruption for more than two years, partly due to weather damage.",
     "source": "BBC Science",
-    "published": "2026-12-10T12:09:06+00:00",
-    "text_file": "state/sources/t123be7eb.txt"
+    "published": "2026-12-10T12:09:06+00:00"
   },
   {
     "id": "t280200ea",
@@ -1280,15 +1395,6 @@
     "summary": "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.",
     "source": "BBC Science",
     "published": "2026-12-10T11:22:42+00:00"
-  },
-  {
-    "id": "tba6ad849",
-    "origin": "feed",
-    "title": "Tax rebates to help councils clear up illegal waste sites",
-    "url": "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo?at_medium=RSS&at_campaign=rss",
-    "summary": "Landowners and farmers have criticised the government for failing to offer the rebate to other victims of waste crime.",
-    "source": "BBC Science",
-    "published": "2026-12-10T11:10:54+00:00"
   },
   {
     "id": "t129e0d99",
@@ -1496,15 +1602,6 @@
     "published": "2026-12-09T05:06:57+00:00"
   },
   {
-    "id": "t08d8e1df",
-    "origin": "feed",
-    "title": "Narasi makar di tengah penangkapan mahasiswa Yogyakarta pascademo 10 November – 'Kamu makar, kamu kayak komunis'",
-    "url": "https://www.bbc.com/indonesia/articles/cxnv47gp89rqo?at_medium=RSS&at_campaign=rss",
-    "summary": "Gelombang penangkapan mahasiswa pascademonstrasi 10 November di Yogyakarta terus berlangsung. Mereka yang ditangkap dituduh melakukan makar oleh aparat kepolisian.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-09T03:32:23+00:00"
-  },
-  {
     "id": "t1d1968ed",
     "origin": "feed",
     "title": "Riset Indonesia-Australia: Korban kekerasan seksual berani melapor jika percaya pada kampus",
@@ -1636,6 +1733,16 @@
     "text_file": "state/sources/t467543f2.txt"
   },
   {
+    "id": "t24cdc028",
+    "origin": "feed",
+    "title": "Pulau Kelapan, Rumah Bagi 19 Genus Karang di Bangka Belitung",
+    "url": "https://mongabay.co.id/2026/12/13/pulau-kelapan-rumah-bagi-19-genus-karang-di-bangka-belitung/",
+    "summary": "Di tengah Selat Gaspar, Kepulauan Bangka Belitung, terdapat sebuah pulau kecil yang dikelilingi terumbu karang dan menjadi rumah bagi beragam biota laut. Pulau tersebut bernama Kelapan, terletak di Kecamatan Lepar Pongok, Kabupaten Bangka Selatan. Pulau yang mayoritas dihuni masyarakat Suku Bugis ini dikenal sebagai penghasil ikan teri atau bilis (Stolephorus tri) dan cumi-cumi. Kehidupan masyarak",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t24cdc028.txt"
+  },
+  {
     "id": "tcca4fcbc",
     "origin": "feed",
     "title": "Mengenal Maleo, Burung Endemik Sulawesi yang Terancam Punah",
@@ -1702,8 +1809,7 @@
     "url": "https://mongabay.co.id/2026/12/12/ada-nama-sungai-iblis-di-gorontalo-apakah-rasa-takut-kita-efektif-melindungi-alam/",
     "summary": "Namanya terdengar menyeramkan, Sungai Ibilisi atau sungai iblis. Namun, di balik nama tersebut, tersimpan kisah bagaimana kepercayaan masyarakat turut menjaga kelestarian sungai dan hutan di Desa Ilomata, Kecamatan Bulango Ulu, Kabupaten Bone Bolango, Gorontalo. Desa yang berada di kawasan penyangga Taman Nasional Bogani Nani Wartabone ini memiliki sejumlah sungai yang menjadi sumber kehidupan mas",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t26163ca9.txt"
+    "published": ""
   },
   {
     "id": "t187ed34a",
@@ -1738,15 +1844,6 @@
     "title": "Masuk Daftar Teratas di Pencarian Google 2026: Benarkah Kucing Oren Nakal?",
     "url": "https://mongabay.co.id/2026/12/11/masuk-daftar-teratas-di-pencarian-google-2026-benarkah-kucing-oren-nakal/",
     "summary": "Setiap akhir tahun, Google merilis Year in Search, daftar kata kunci yang pencariannya paling melonjak sepanjang tahun. Di Indonesia, daftar 2026 dipuncaki Piala Dunia, disusul kurs dolar terhadap rupiah dan kecerdasan buatan Gemini. Google juga menyusun daftar terpisah untuk pertanyaan yang diawali kata “apa”, “gimana”, dan “kenapa”. “Apa itu manifestasi” berada di puncak kategori pertama, […] Th",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "tac43da75",
-    "origin": "feed",
-    "title": "Seserahan Hutan, Cara Warga Desa Pa’au Syukuri Alam",
-    "url": "https://mongabay.co.id/2026/12/11/seserahan-hutan-cara-warga-desa-paau-syukuri-alam/",
-    "summary": "Desa Pa’au, Kecamatan Aranio, Kabupaten Banjar, Kalimantan Selatan (Kalsel), riuh awal bulan lalu. Masyarakat berkumpul hingga larut malam, bergotong royong dalam perayaan Aruh Malamang Pa’au Event 2026. Kegiatan ini merupakan tradisi turun-temurun warga sebagai wujud syukur atas hasil hutan. Halidi, Ketua Lembaga Adat Desa Pa’au, bilang, kegiatan itu bagian dari rangkaian “Seserahan Hutan” yang t",
     "source": "Mongabay Indonesia",
     "published": ""
   }
