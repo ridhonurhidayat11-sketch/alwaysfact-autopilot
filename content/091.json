@@ -1,0 +1,192 @@
+{
+  "topic": "Muntahan reptil laut raksasa zaman dinosaurus ternyata jadi fosil",
+  "image_query": "plesiosaur",
+  "pillar": "Hewan dan alam",
+  "hook_options": [
+    "Muntahan reptil laut raksasa ternyata bisa jadi fosil",
+    "Muntahan hewan purba ternyata menyimpan rahasia hidupnya"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "title": "Muntahan reptil laut raksasa ternyata bisa jadi fosil",
+      "body": "Plesiosaurus adalah reptil laut raksasa berleher panjang dari zaman dinosaurus, dan muntahannya kini membongkar rahasia hidupnya.",
+      "image_query": "plesiosaur reconstruction"
+    },
+    {
+      "type": "fact",
+      "title": "Raksasa laut yang bertahan 140 juta tahun",
+      "body": "Plesiosaurus panjangnya **dua sampai 13 meter**. Yang terbesar hampir selebar satu bus besar. Mereka bertahan lebih dari 140 juta tahun.",
+      "takeaway": "Plesiosaurus hidup sangat lama, lebih dari 140 juta tahun.",
+      "icon": "clock",
+      "viz": {
+        "kind": "stat",
+        "value": "140 juta",
+        "label": "tahun mereka bertahan",
+        "note": "panjang tubuh 2 sampai 13 meter"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Muntahan sebesar kenari sampai mangga",
+      "body": "Peneliti memeriksa **lebih dari 20** fosil muntahan. Ukurannya dari sebesar buah kenari sampai buah mangga.",
+      "takeaway": "Ada lebih dari 20 gumpalan muntahan purba yang diperiksa.",
+      "icon": "magnifier",
+      "viz": {
+        "kind": "stat",
+        "value": "20+",
+        "label": "fosil muntahan diperiksa",
+        "note": "sebesar kenari sampai mangga"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Mereka memuntahkan sisa yang tak bisa dicerna",
+      "body": "Perut plesiosaurus diduga memadatkan sisa cangkang jadi gumpalan, lalu **dimuntahkan**. Burung hantu masa kini melakukan hal serupa.",
+      "takeaway": "Burung hantu masih memuntahkan sisa mangsa sampai sekarang.",
+      "icon": "bulb",
+      "image_query": "owl pellet"
+    },
+    {
+      "type": "fact",
+      "title": "Muntah setelah berburu, dekat pantai",
+      "body": "Fosilnya ditemukan sekitar **50 km** dari pantai Norwegia. Diduga plesiosaurus mendekati pantai untuk istirahat setelah berburu, lalu muntah.",
+      "takeaway": "Setelah berburu di laut dalam, mereka diduga istirahat dekat pantai.",
+      "icon": "globe",
+      "viz": {
+        "kind": "stat",
+        "value": "50 km",
+        "label": "dari pantai Norwegia",
+        "note": "lokasi fosil muntahan ditemukan"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Kaitannya denganmu",
+      "body": "Cara hewan membuang sisa makanan bisa jadi petunjuk hidupnya. Anjing laut bulu dan buaya laut zaman sekarang juga berperilaku serupa.",
+      "takeaway": "Sisa makanan hewan bisa membuka cara hidupnya jutaan tahun lalu.",
+      "icon": "fish",
+      "image_query": "fur seal"
+    },
+    {
+      "type": "cta",
+      "title": "Ikuti @alwaysfact_ untuk fakta sains lain",
+      "body": "Kirim ke temanmu yang suka dinosaurus atau hewan purba. Ikuti @alwaysfact_ biar tidak ketinggalan fakta aneh lainnya."
+    }
+  ],
+  "caption": "Fakta sains: muntahan reptil laut raksasa ternyata bisa jadi fosil!\n\nPlesiosaurus adalah reptil laut berleher panjang dari zaman dinosaurus. Dari lebih dari 20 fosil muntahannya, peneliti menduga mereka berburu di laut dalam, lalu mendekati pantai untuk istirahat dan memuntahkan sisa cangkang, mirip burung hantu masa kini.\n\nKirim ke temanmu yang suka hewan purba, dan ikuti @alwaysfact_.\n\nSumber: ScienceDaily / Cambridge University Press (Geological Magazine)",
+  "hashtags": [
+    "faktasains",
+    "alwaysfact",
+    "hewanpurba",
+    "dinosaurus",
+    "sainsindonesia",
+    "faktaunik"
+  ],
+  "claims": [
+    {
+      "text": "Peneliti memeriksa lebih dari 20 fosil muntahan plesiosaurus, ukurannya dari sebesar kenari sampai mangga.",
+      "source_name": "ScienceDaily (Cambridge University Press)",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm"
+    },
+    {
+      "text": "Perut plesiosaurus diduga memadatkan sisa cangkang jadi gumpalan lalu dimuntahkan, mirip burung hantu masa kini.",
+      "source_name": "ScienceDaily (Cambridge University Press)",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm"
+    },
+    {
+      "text": "Plesiosaurus panjangnya dua sampai 13 meter dan bertahan lebih dari 140 juta tahun.",
+      "source_name": "ScienceDaily (Cambridge University Press)",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm"
+    },
+    {
+      "text": "Fosil muntahan itu ditemukan sekitar 50 kilometer dari pantai Norwegia.",
+      "source_name": "ScienceDaily (Cambridge University Press)",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm"
+    },
+    {
+      "text": "Plesiosaurus diduga mendekati pantai untuk beristirahat atau tidur setelah berburu, dan saat itulah mereka muntah.",
+      "source_name": "ScienceDaily (Cambridge University Press)",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm"
+    },
+    {
+      "text": "Anjing laut bulu dan buaya laut zaman sekarang menunjukkan perilaku serupa.",
+      "source_name": "ScienceDaily (Cambridge University Press)",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm"
+    }
+  ],
+  "music_suggestions": [
+    "santai penasaran, tempo sedang",
+    "misterius ringan, tempo pelan",
+    "ceria ingin tahu, tempo sedang"
+  ],
+  "id": "091",
+  "status": "queued",
+  "verification": [
+    {
+      "claim": 1,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+      "quote": "After examining more than 20 regurgitalites, the scientific term for fossilized vomit, ranging in size from a walnut to a mango",
+      "note": "kutipan langsung dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 2,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+      "quote": "Instead, their stomachs may have compressed these materials into pellets that could be regurgitated, much like owls dispose of indigestible parts of their prey today.",
+      "note": "kutipan langsung dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 3,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+      "quote": "Ranging from two to 13 meters in length, they persisted for more than 140 million years and endured multiple extinction events.",
+      "note": "kutipan langsung dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 4,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+      "quote": "The specimens were recovered approximately 50 kilometers off the coast of Norway from deposits that once formed in the shallow waters of ancient river deltas.",
+      "note": "kutipan langsung dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 5,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+      "quote": "Plesiosaurs may have come close to shore to relax or sleep after hunting",
+      "note": "kutipan langsung dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 6,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+      "quote": "Similar behavior can be observed in modern fur seals and marine crocodiles.",
+      "note": "kutipan langsung dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 0,
+      "verdict": "supported",
+      "note": "slides and caption say nothing stronger than the claims"
+    }
+  ],
+  "origin": "routine",
+  "source_url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+  "topic_id": "t8221e6c9",
+  "image_credits": [
+    "A Cynical Idealist / CC BY 4.0 (Wikimedia Commons)",
+    "A Cynical Idealist / CC BY 4.0 (Wikimedia Commons)",
+    "A Cynical Idealist / CC BY 4.0 (Wikimedia Commons)",
+    "Horace57 / CC BY 4.0 (Wikimedia Commons)",
+    "Kim Alaniz / CC BY 2.0 (Wikimedia Commons)",
+    "Aliceinthealice / CC0 (Wikimedia Commons)",
+    "Hans Hillewaert / CC BY-SA 3.0 (Wikimedia Commons)"
+  ]
+}
