@@ -1,5 +1,65 @@
 [
   {
+    "id": "tafbcaa12",
+    "origin": "feed",
+    "title": "Disinformation is delaying climate action. How can universities help fight back?",
+    "url": "https://phys.org/news/2026-12-disinformation-delaying-climate-action-universities.html",
+    "summary": "Last month's COP31 conference will be remembered for its dismaying 13th-hour breakdown, leaving nations with no new overarching political pact to combat climate change.",
+    "source": "Phys.org",
+    "published": "2026-12-13T01:30:03+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t1f1b6aa7",
+    "origin": "feed",
+    "title": "Suara putus asa dari para perempuan yang menanti hukuman mati setelah gelombang demonstrasi di Iran",
+    "url": "https://www.bbc.com/indonesia/articles/cxj05yd7n7z3o?at_medium=RSS&at_campaign=rss",
+    "summary": "Jumlah demonstran perempuan yang divonis mati tahun ini di Iran belum pernah terjadi dalam beberapa dekade terakhir, menurut kelompok HAM. Angka ini sebagai bagian dari \"kenaikan yang mengerikan\" dalam eksekusi yang bermotif politik.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-13T01:14:49+00:00",
+    "text_file": "state/sources/t1f1b6aa7.txt"
+  },
+  {
+    "id": "tdf7fcfe0",
+    "origin": "feed",
+    "title": "Doppelgänger frogs reveal separate evolutionary origins",
+    "url": "https://phys.org/news/2026-12-doppelgnger-frogs-reveal-evolutionary.html",
+    "summary": "Researchers at the University of Hawaiʻi at Mānoa School of Life Sciences have discovered a new genus (a taxonomic group of closely related species) of tree-dwelling frogs. The finding reveals a previously unrecognized branch of evolutionary history and shows how much biodiversity can be overlooked when different animal groups look nearly identical. The study was published in the Biological Journa",
+    "source": "Phys.org",
+    "published": "2026-12-13T00:30:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "te33e580f",
+    "origin": "feed",
+    "title": "Math war erupts as OpenAI undercuts Anthropic proof claims",
+    "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/",
+    "summary": "Collectively, the two companies’ AI-generated proofs could rewrite our theory of numbers and how they work",
+    "source": "Scientific American",
+    "published": "2026-12-13T00:20:00+00:00",
+    "text_file": "state/sources/te33e580f.txt"
+  },
+  {
+    "id": "t1a4df1b3",
+    "origin": "feed",
+    "title": "New biosensor could save millions of birds and halt the animal-to-human spread of avian influenza",
+    "url": "https://phys.org/news/2026-12-biosensor-millions-birds-halt-animal.html",
+    "summary": "Zoonotic pathogens, which can spread from animals to humans, are a constant threat to public health. This spring, the ongoing risk of such pathogens filled headlines worldwide as a deadly hantavirus hopped from rodent droppings in South America to cruise ship passengers in transit.",
+    "source": "Phys.org",
+    "published": "2026-12-12T23:30:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t0b6d0d11",
+    "origin": "feed",
+    "title": "Inside the dark fandom collecting parts of criminals' bodies",
+    "url": "https://phys.org/news/2026-12-dark-fandom-criminals-bodies.html",
+    "summary": "Warning: This article contains an image of human remains.",
+    "source": "Phys.org",
+    "published": "2026-12-12T22:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
     "id": "t54b6d8fc",
     "origin": "feed",
     "title": "How cells use protein levels to control genes",
@@ -36,8 +96,7 @@
     "url": "https://phys.org/news/2026-12-bright-complex.html",
     "summary": "When light passes through a rippling pool of water, it can form bright patterns called \"caustics,\" where many light rays converge. Caustics can also be arranged into tied loops—but until now, these \"optical knots\" have traced dark or dim lines, making them difficult to visualize directly.",
     "source": "Phys.org",
-    "published": "2026-12-12T18:20:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-12T18:20:01+00:00"
   },
   {
     "id": "tcd5898e0",
@@ -46,8 +105,7 @@
     "url": "https://phys.org/news/2026-12-ancient-human-butchered-giant-elephant.html",
     "summary": "The air must have been laden with flies and the odor of rotting flesh. Here along the drying lakeshore, there was food, but also danger.",
     "source": "Phys.org",
-    "published": "2026-12-12T17:30:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-12T17:30:01+00:00"
   },
   {
     "id": "t709ee0db",
@@ -56,8 +114,7 @@
     "url": "https://phys.org/news/2026-12-scientists-river-campus-waterways-evolve.html",
     "summary": "Inside a lab in Blessey Hall at Tulane University, water churns and spills over the banks of an indoor river. A computer-controlled system simulates floods, and precision mapping instruments measure how the water moves as the river winds through a basin of sand.",
     "source": "Phys.org",
-    "published": "2026-12-12T16:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-12T16:00:01+00:00"
   },
   {
     "id": "t93305107",
@@ -66,8 +123,7 @@
     "url": "https://phys.org/news/2026-12-major-freshwater-fish-lineages-emerged.html",
     "summary": "Although rivers and lakes make up only a small proportion of Earth's aquatic ecosystems, they host a remarkable variety of fish species. Retracing the evolution of freshwater fish could help to shed light on the factors contributing to the richness of species found in rivers and lakes today.",
     "source": "Phys.org",
-    "published": "2026-12-12T15:40:02+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-12T15:40:02+00:00"
   },
   {
     "id": "t9f0add50",
@@ -157,15 +213,6 @@
     "source": "ScienceDaily",
     "published": "2026-12-12T13:10:49+00:00",
     "text_file": "state/sources/t2fc80589.txt"
-  },
-  {
-    "id": "ta7df302a",
-    "origin": "feed",
-    "title": "A remarkable comeback for Michigan's ancient lake sturgeon",
-    "url": "https://phys.org/news/2026-12-remarkable-comeback-michigan-ancient-lake.html",
-    "summary": "On a September morning at Hubbard Lake in northern Michigan, about 600 young lake sturgeon were about to enter a world no sturgeon had occupied before.",
-    "source": "Phys.org",
-    "published": "2026-12-12T13:00:25+00:00"
   },
   {
     "id": "t11a2e0df",
@@ -258,24 +305,6 @@
     "text_file": "state/sources/t0042541b.txt"
   },
   {
-    "id": "tcbd41e83",
-    "origin": "feed",
-    "title": "Cities are stepping up as a long-term solution to the Colorado River crisis remains murky",
-    "url": "https://phys.org/news/2026-12-cities-term-solution-colorado-river.html",
-    "summary": "Water managers who depend on the Colorado River to keep taps flowing in some of the West's biggest cities and also irrigate the nation's winter vegetables are taking big steps to reduce their reliance on the dwindling resource even as they fight over a long-term plan to share it.",
-    "source": "Phys.org",
-    "published": "2026-12-12T09:20:01+00:00"
-  },
-  {
-    "id": "t5ebb8545",
-    "origin": "feed",
-    "title": "Wisdom, believed to be the world's oldest wild bird, spotted by biologist on Hawaiian island",
-    "url": "https://phys.org/news/2026-12-wisdom-believed-world-oldest-wild.html",
-    "summary": "Wisdom, a Laysan albatross believed to be the world's oldest wild bird, was spotted this week at the far northern end of the Hawaiian archipelago, where scientists hope she will lay an egg.",
-    "source": "Phys.org",
-    "published": "2026-12-12T09:17:37+00:00"
-  },
-  {
     "id": "tf8556d22",
     "origin": "feed",
     "title": "Menerima kesendirian dapat meningkatkan kesehatan mental",
@@ -306,16 +335,6 @@
     "text_file": "state/sources/t522064bd.txt"
   },
   {
-    "id": "t0d37df0c",
-    "origin": "feed",
-    "title": "APOD: 2026 December 12 – Phaethon’s Brood",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
-    "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon’s Brood Explanation: […]",
-    "source": "NASA",
-    "published": "2026-12-12T05:05:00+00:00",
-    "text_file": "state/sources/t0d37df0c.txt"
-  },
-  {
     "id": "t6d6141a2",
     "origin": "feed",
     "title": "This snowflake hides a mathematical mystery. Can you solve it?",
@@ -334,15 +353,6 @@
     "source": "Mongabay",
     "published": "2026-12-12T04:32:46+00:00",
     "text_file": "state/sources/t9af4f2cf.txt"
-  },
-  {
-    "id": "t828934b9",
-    "origin": "feed",
-    "title": "Biodiversity as Europe's strategic asset toward 2050: 127 research priorities for a resilient future",
-    "url": "https://phys.org/news/2026-12-biodiversity-europe-strategic-asset-priorities.html",
-    "summary": "Europe's food, water, health, security and economy all depend on nature. As the EU works to strengthen its resilience, competitiveness and strategic autonomy while simultaneously delivering on the EU Strategy for Biodiversity 2030 and the Kunming-Montreal Global Biodiversity Framework targets, a new scientific expert report sets out the research needed to keep nature the foundation for Europe's fu",
-    "source": "Phys.org",
-    "published": "2026-12-12T04:20:01+00:00"
   },
   {
     "id": "tb2015ae8",
@@ -435,16 +445,6 @@
     "text_file": "state/sources/t4bec6c26.txt"
   },
   {
-    "id": "t5da5767a",
-    "origin": "feed",
-    "title": "Historical Wind Tunnel Gallery",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of […]",
-    "source": "NASA",
-    "published": "2026-12-11T19:22:28+00:00",
-    "text_file": "state/sources/t5da5767a.txt"
-  },
-  {
     "id": "t782e5681",
     "origin": "feed",
     "title": "Hannukah in space! NASA astronaut spins a dreidel aboard the International Space Station (video)",
@@ -522,83 +522,6 @@
     "source": "BBC Science",
     "published": "2026-12-11T17:06:23+00:00",
     "text_file": "state/sources/taed6a4f2.txt"
-  },
-  {
-    "id": "ta33f0d86",
-    "origin": "feed",
-    "title": "Basic Object Motion",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its attitude. In general, the motion of any object involves […]",
-    "source": "NASA",
-    "published": "2026-12-11T17:05:34+00:00",
-    "text_file": "state/sources/ta33f0d86.txt"
-  },
-  {
-    "id": "teff0be95",
-    "origin": "feed",
-    "title": "Motion of Free Falling Object",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of […]",
-    "source": "NASA",
-    "published": "2026-12-11T17:04:57+00:00",
-    "text_file": "state/sources/teff0be95.txt"
-  },
-  {
-    "id": "te38876fa",
-    "origin": "feed",
-    "title": "Free Fall without Air Resistance",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g: \\[\\LARGE W=m\\cdot g\\ \\] Free Falling the value of g is ",
-    "source": "NASA",
-    "published": "2026-12-11T17:04:40+00:00",
-    "text_file": "state/sources/te38876fa.txt"
-  },
-  {
-    "id": "te2073fb2",
-    "origin": "feed",
-    "title": "Falling Object with Air Resistance",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the gravita",
-    "source": "NASA",
-    "published": "2026-12-11T17:04:24+00:00",
-    "text_file": "state/sources/te2073fb2.txt"
-  },
-  {
-    "id": "td6cdd79b",
-    "origin": "feed",
-    "title": "Aircraft Motion – Newton’s first law",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the […]",
-    "source": "NASA",
-    "published": "2026-12-11T17:03:30+00:00",
-    "text_file": "state/sources/td6cdd79b.txt"
-  },
-  {
-    "id": "tc2535ec0",
-    "origin": "feed",
-    "title": "Aircraft Translations",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another. And an object can rotate, or change its attitude. In general, the motion of an object […]",
-    "source": "NASA",
-    "published": "2026-12-11T17:03:11+00:00"
-  },
-  {
-    "id": "t7fa4b034",
-    "origin": "feed",
-    "title": "Airplane Parts and Function",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a […]",
-    "source": "NASA",
-    "published": "2026-12-11T17:02:03+00:00"
-  },
-  {
-    "id": "t0105148a",
-    "origin": "feed",
-    "title": "Fuselage",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which has been chosen as a representative aircraft. Fuselage The fuselage, or body […]",
-    "source": "NASA",
-    "published": "2026-12-11T17:01:46+00:00"
   },
   {
     "id": "t0e0b8559",
@@ -812,8 +735,7 @@
     "url": "https://www.scientificamerican.com/article/what-sound-does-a-meteor-make/",
     "summary": "Big meteors can make sonic booms as they plunge through Earth’s atmosphere. But those sound waves travel far slower than light across dozens of miles—so why do some eyewitnesses report simultaneous sounds just as meteors flash through the sky?",
     "source": "Scientific American",
-    "published": "2026-12-11T11:45:00+00:00",
-    "text_file": "state/sources/t90f75dae.txt"
+    "published": "2026-12-11T11:45:00+00:00"
   },
   {
     "id": "tea196ac3",
@@ -1320,8 +1242,7 @@
     "url": "https://www.bbc.com/indonesia/articles/c6m2lj4n1wxzo?at_medium=RSS&at_campaign=rss",
     "summary": "Unjuk rasa menuntut kebijakan pemerintah yang pro-warga berlangsung di berbagai kota pada peringatan Hari HAM Internasional, Kamis (10/12).",
     "source": "BBC Indonesia",
-    "published": "2026-12-10T12:27:36+00:00",
-    "text_file": "state/sources/t70104166.txt"
+    "published": "2026-12-10T12:27:36+00:00"
   },
   {
     "id": "t5988b148",
@@ -1375,15 +1296,6 @@
     "title": "This endangered California fish spotlights controversial changes to Endangered Species Act",
     "url": "https://www.scientificamerican.com/article/this-endangered-california-fish-spotlights-controversial-changes-to-endangered-species-act/",
     "summary": "Advocates say herbicides have driven the southern California steelhead trout to the brink of extinction",
-    "source": "Scientific American",
-    "published": "2026-12-10T11:00:00+00:00"
-  },
-  {
-    "id": "tdf657c6d",
-    "origin": "feed",
-    "title": "When the Nobel Prize flops—a brief history of prestigious failures",
-    "url": "https://www.scientificamerican.com/article/when-the-nobel-prize-flops-a-brief-history-of-prestigious-failures/",
-    "summary": "The Nobel Prize is among most prestigious awards in science. But there have been some notable missteps in its 125-year history",
     "source": "Scientific American",
     "published": "2026-12-10T11:00:00+00:00"
   },
@@ -1602,15 +1514,6 @@
     "published": "2026-12-09T01:58:42+00:00"
   },
   {
-    "id": "taf4de10c",
-    "origin": "feed",
-    "title": "ChatGPT dituding terlibat kematian manusia, para dokter peringatkan bahaya penggunaan AI",
-    "url": "https://www.bbc.com/indonesia/articles/cqdr1pkrg634o?at_medium=RSS&at_campaign=rss",
-    "summary": "Sejumlah dokter senior memperingatkan potensi bahaya penggunaan kecerdasan buatan (AI) untuk mendapatkan arahan mengenai kesehatan fisik maupun mental.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-09T01:21:34+00:00"
-  },
-  {
     "id": "t5106840d",
     "origin": "feed",
     "title": "Huawei MatePad Pro 12 inci hadir di Indonesia, ini spek dan harganya",
@@ -1733,6 +1636,26 @@
     "text_file": "state/sources/t467543f2.txt"
   },
   {
+    "id": "tcca4fcbc",
+    "origin": "feed",
+    "title": "Mengenal Maleo, Burung Endemik Sulawesi yang Terancam Punah",
+    "url": "https://mongabay.co.id/2026/12/13/mengenal-maleo-burung-endemik-sulawesi-yang-terancam-punah/",
+    "summary": "Yuk, segera ikuti WhatsApp Channel Mongabay Indonesia dan dapatkan artikel terbaru setiap harinya. Burung maleo senkawor (Macrocephalon maleo), merupakan burung endemik Sulawesi dan pulau-pulau di sekitarnya. Satwa ini memiliki bulu hitam mengilap hampir seluruh tubuhnya dengan warna merah muda dan putih pada bagian dadanya. Ia memiliki keunikan mulai dari cara bertelur dan sifat romantis dengan [",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/tcca4fcbc.txt"
+  },
+  {
+    "id": "tb5338d19",
+    "origin": "feed",
+    "title": "Dari RAPP ke Danantara, Siapa Jamin Pemulihan Hutan?",
+    "url": "https://mongabay.co.id/2026/12/12/dari-rapp-ke-danantara-siapa-jamin-pemulihan-hutan/",
+    "summary": "Belum lama ini pemerintah cabut izin perusahaan perkebunan kayu, PT Riau Andalan Pulp and Paper (RAPP), lalu menyerahkan sementara pengelolaan kegiatan pada PT Garuda Adidaya Nusantara (GAN). Berbagai kalangan mempertanyakan, akankah pencabutan izin perusahaan di kawasan hutan ini jadi kabar baik untuk pemulihan alam, lingkungan dan masyarakat sekitar? Rohmat Marzuki, Wakil Menteri Kehutanan sampa",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/tb5338d19.txt"
+  },
+  {
     "id": "teace3a70",
     "origin": "feed",
     "title": "Pertanian Kalimantan Selatan Terdampak Kekeringan",
@@ -1789,8 +1712,7 @@
     "url": "https://mongabay.co.id/2026/12/12/bukan-hanya-ukuran-tubuh-ini-perbedaan-utama-kera-besar-dan-kera-kecil/",
     "summary": "Seekor orangutan terlihat duduk menunggu giliran berfoto bersama pengunjung di sebuah taman safari di Bangkok, Thailand. Foto karya Aaron Gekoski yang menggambarkan eksploitasi satwa tersebut memenangkan penghargaan Fotografi Lingkungan 2024 dari Yayasan Pangeran Albert II Monaco. Di balik ekspresinya yang tenang, orangutan merupakan primata cerdas dengan kehidupan sosial dan hubungan keluarga yan",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t187ed34a.txt"
+    "published": ""
   },
   {
     "id": "t05f51611",
@@ -1799,8 +1721,7 @@
     "url": "https://mongabay.co.id/2026/12/11/apa-bedanya-gelombang-laut-dan-ombak/",
     "summary": "Apa bedanya gelombang laut dan ombak? Gelombang dan ombak merupakan penghubung antara laut lepas dan pesisir dalam satu kesatuan ekosistem. Widodo Setiyo Pranowo, Profesor Riset Badan Riset dan Inovasi Nasional (BRIN) di bidang Oseanografi Terapan dan Manajemen Pesisir, menjelaskan bahwa gelombang merupakan gerakan yang merambat di laut. Ombak adalah gelombang yang pecah ketika memasuki perairan [",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t05f51611.txt"
+    "published": ""
   },
   {
     "id": "tfbca7a01",
@@ -1826,24 +1747,6 @@
     "title": "Seserahan Hutan, Cara Warga Desa Pa’au Syukuri Alam",
     "url": "https://mongabay.co.id/2026/12/11/seserahan-hutan-cara-warga-desa-paau-syukuri-alam/",
     "summary": "Desa Pa’au, Kecamatan Aranio, Kabupaten Banjar, Kalimantan Selatan (Kalsel), riuh awal bulan lalu. Masyarakat berkumpul hingga larut malam, bergotong royong dalam perayaan Aruh Malamang Pa’au Event 2026. Kegiatan ini merupakan tradisi turun-temurun warga sebagai wujud syukur atas hasil hutan. Halidi, Ketua Lembaga Adat Desa Pa’au, bilang, kegiatan itu bagian dari rangkaian “Seserahan Hutan” yang t",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t6905c4f6",
-    "origin": "feed",
-    "title": "Cerita Warga Pesisir Pekalongan Beradaptasi dengan Krisis Iklim",
-    "url": "https://mongabay.co.id/2026/12/11/cerita-warga-pesisir-pekalongan-beradaptasi-dengan-krisis-iklim/",
-    "summary": "Mohamad Najwan Prayogo, mengamati hamparan bibit mangrove di kebun bibit Kelompok Tani Hutan (KTH) Rimba, Degayu, Kecamatan Pekalongan Utara, Pekalongan, Jawa Tengah (Jateng). Bibit-bibit itu memang dia siapkan untuk mendukung upaya konservasi mangrove di pesisir Pekalongan. Prayogo merupakan Ketua Kolaborasi Aksi Generasi Muda (Kobar) Pekalongan. Berdiri sejak 2022, organisasi ini banyak melakuka",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "tee504ad3",
-    "origin": "feed",
-    "title": "Di Balik Efek Halusinasi Kecubung, Ada Potensi Bagi Dunia Farmasi yang Sedang Diteliti",
-    "url": "https://mongabay.co.id/2026/12/11/di-balik-efek-halusinasi-kecubung-ada-potensi-bagi-dunia-farmasi-yang-sedang-diteliti/",
-    "summary": "Kecubung (Datura metel) memiliki reputasi yang kurang baik di Indonesia. Tanaman berbunga indah ini kerap disalahgunakan karena efek halusinasi yang ditimbulkannya. Padahal, jauh sebelum dikenal karena efek tersebut, kecubung telah dimanfaatkan masyarakat sebagai tanaman obat tradisional. Di Madura, daun kecubung secara turun-temurun digunakan untuk mengatasi rematik, bisul, sakit gigi, hingga seb",
     "source": "Mongabay Indonesia",
     "published": ""
   }
