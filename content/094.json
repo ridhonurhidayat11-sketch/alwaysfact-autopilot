@@ -1,0 +1,175 @@
+{
+  "topic": "SpaceX akan menurunkan sekitar 1.000 satelit Starlink dari langit",
+  "image_query": "Starlink satellites",
+  "pillar": "Alam semesta dan fisika",
+  "hook_options": [
+    "SpaceX sengaja menjatuhkan 1.000 satelit internet dari langit",
+    "Ribuan satelit internet Starlink akan diturunkan dari langit"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "title": "SpaceX sengaja menjatuhkan 1.000 satelit internet dari langit",
+      "body": "Starlink adalah jaringan ribuan satelit milik perusahaan roket SpaceX yang mengirim internet dari luar angkasa.",
+      "image_query": "Starlink satellites",
+      "takeaway": "Satelit internet pun bisa dipensiunkan.",
+      "icon": "rocket"
+    },
+    {
+      "type": "fact",
+      "title": "Satelitnya bukan cuma satu dua",
+      "body": "SpaceX sudah meluncurkan **lebih dari 13.000 satelit Starlink**. Sekitar 11.000 di antaranya masih aktif bekerja.",
+      "takeaway": "Jumlahnya sudah sangat banyak.",
+      "icon": "globe",
+      "viz": {
+        "kind": "compare",
+        "items": [
+          {
+            "label": "Sudah diluncurkan",
+            "value": 13000
+          },
+          {
+            "label": "Masih aktif",
+            "value": 11000
+          }
+        ],
+        "unit": "satelit",
+        "caption": "Jumlah satelit Starlink"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Sekitar 1.000 akan diturunkan",
+      "body": "SpaceX mengumumkan akan menurunkan **sekitar 1.000 satelit** dari orbit, yaitu jalur mengitari Bumi, supaya langit tetap aman.",
+      "takeaway": "Tujuannya menjaga langit tetap aman.",
+      "icon": "bulb",
+      "viz": {
+        "kind": "stat",
+        "value": "1.000",
+        "label": "satelit akan diturunkan",
+        "note": "dari sekitar 13.000 yang diluncurkan"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Satelit dirancang untuk hancur",
+      "body": "Semua satelit Starlink dirancang **hancur sepenuhnya** saat masuk kembali ke atmosfer, jadi tidak jatuh utuh ke tanah.",
+      "takeaway": "Satelitnya habis terbakar di atmosfer.",
+      "icon": "flame"
+    },
+    {
+      "type": "fact",
+      "title": "Kaitannya denganmu",
+      "body": "Langit di atas kita makin ramai benda buatan manusia. Menurunkan satelit tua adalah cara menjaganya tetap aman.",
+      "takeaway": "Langit juga perlu dirawat, seperti jalan raya.",
+      "icon": "magnifier"
+    },
+    {
+      "type": "fact",
+      "title": "Tapi jumlahnya akan terus naik",
+      "body": "SpaceX ingin Starlink generasi berikutnya berisi **sekitar 100.000 satelit**, jauh lebih banyak dari sekarang.",
+      "takeaway": "Targetnya sekitar 100.000 satelit.",
+      "icon": "rocket",
+      "viz": {
+        "kind": "stat",
+        "value": "100.000",
+        "label": "satelit target generasi berikutnya",
+        "note": "dibandingkan sekitar 11.000 yang aktif sekarang"
+      }
+    },
+    {
+      "type": "cta",
+      "title": "Follow @alwaysfact_",
+      "body": "Ikuti @alwaysfact_ untuk fakta sains yang sering terlewat, dan Kirim ke temanmu yang suka melihat langit malam.",
+      "icon": "heart"
+    }
+  ],
+  "caption": "SpaceX sengaja menurunkan sekitar 1.000 satelit Starlink dari langit. Starlink sudah meluncurkan lebih dari 13.000 satelit, sekitar 11.000 masih aktif. Semua satelitnya dirancang hancur saat masuk kembali ke atmosfer. Ke depan, SpaceX ingin sekitar 100.000 satelit. Kirim ke temanmu dan follow @alwaysfact_!\n\nSumber: Space.com",
+  "hashtags": [
+    "sains",
+    "luarangkasa",
+    "starlink",
+    "spacex",
+    "satelit",
+    "faktasains",
+    "alwaysfact"
+  ],
+  "claims": [
+    {
+      "text": "SpaceX berencana menurunkan sekitar 1.000 satelit Starlink dari orbit.",
+      "source_name": "Space.com",
+      "source_url": "https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth"
+    },
+    {
+      "text": "SpaceX sudah meluncurkan lebih dari 13.000 satelit Starlink, sekitar 11.000 di antaranya aktif.",
+      "source_name": "Space.com",
+      "source_url": "https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth"
+    },
+    {
+      "text": "Semua satelit Starlink dirancang hancur sepenuhnya saat masuk kembali ke atmosfer.",
+      "source_name": "Space.com",
+      "source_url": "https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth"
+    },
+    {
+      "text": "SpaceX ingin Starlink generasi berikutnya berisi sekitar 100.000 satelit.",
+      "source_name": "Space.com",
+      "source_url": "https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth"
+    }
+  ],
+  "music_suggestions": [
+    "Tenang dan penasaran, tempo sedang",
+    "Elektronik ringan, tempo sedang",
+    "Ambient luar angkasa, tempo lambat"
+  ],
+  "id": "094",
+  "status": "queued",
+  "verification": [
+    {
+      "claim": 1,
+      "verdict": "supported",
+      "evidence_url": "https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth",
+      "quote": "it plans to de-orbit about 1,000 Starlink satellites, to help keep the orbital environment as safe and sustainable as possible",
+      "note": "Direct statement in article",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 2,
+      "verdict": "supported",
+      "evidence_url": "https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth",
+      "quote": "The company has launched more than 13,000 Starlink satellites to date, about 11,000 of which are active members of the network.",
+      "note": "Direct statement",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 3,
+      "verdict": "supported",
+      "evidence_url": "https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth",
+      "quote": "All Starlink satellites are designed to fully demise on reentry,",
+      "note": "Starlink statement quoted in article",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 4,
+      "verdict": "supported",
+      "evidence_url": "https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth",
+      "quote": "SpaceX wants the next-gen version of Starlink to feature about 100,000 spacecraft",
+      "note": "Direct statement",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 0,
+      "verdict": "supported",
+      "note": "slides and caption say nothing stronger than the claims"
+    }
+  ],
+  "origin": "routine",
+  "source_url": "https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth",
+  "topic_id": "t86391445",
+  "image_credits": [
+    "NASA/Kim Shiflett / NASA media (public domain unless noted) (NASA)",
+    "NASA/Kim Shiflett / NASA media (public domain unless noted) (NASA)",
+    "Dktue / CC0 (Wikimedia Commons)",
+    "M. Lewinsky/Creative Commons Attribution 2.0 / CC BY 4.0 (Wikimedia Commons)",
+    "Mike Lewinski / CC BY 2.0 (Wikimedia Commons)"
+  ]
+}
