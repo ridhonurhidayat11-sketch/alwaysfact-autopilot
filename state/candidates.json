@@ -1,5 +1,115 @@
 [
   {
+    "id": "t0df25f6e",
+    "origin": "feed",
+    "title": "Baram, minuman ritual dalam tradisi Kaharingan Dayak Ngaju",
+    "url": "https://www.bbc.com/indonesia/articles/cdrpz8d2py0o?at_medium=RSS&at_campaign=rss",
+    "summary": "Baram, minuman fermentasi dari Kalimantan Tengah selalu menjadi bagian dari ritual agama Kaharingan. Tapi zaman telah menggeser nilainya.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-14T03:24:38+00:00",
+    "text_file": "state/sources/t0df25f6e.txt"
+  },
+  {
+    "id": "t0ca8d3a5",
+    "origin": "feed",
+    "title": "Catatan kolonial memperkirakan badak jawa tak cocok tinggal di Alas Purwo",
+    "url": "https://theconversation.com/catatan-kolonial-memperkirakan-badak-jawa-tak-cocok-tinggal-di-alas-purwo-298246",
+    "summary": "Ilmuwan alam kolonial sepakat bahwa bagian barat Pulau Jawa adalah wilayah tinggal yang ideal untuk badak jawa.",
+    "source": "The Conversation Indonesia",
+    "published": "2026-12-14T02:01:55+00:00",
+    "text_file": "state/sources/t0ca8d3a5.txt"
+  },
+  {
+    "id": "t9d4eff2a",
+    "origin": "feed",
+    "title": "Sebanyak 40 WNI menjadi korban ledakan pabrik bahan peledak di Serbia – Apa yang diketahui sejauh ini?",
+    "url": "https://www.bbc.com/indonesia/articles/c54gndd4018eo?at_medium=RSS&at_campaign=rss",
+    "summary": "Setidaknya 40 warga negara Indonesia (WNI) menjadi korban ledakan dahsyat di sebuah pabrik bahan peledakan di dekat ibu kota Serbia, Beograd, pada Sabtu (12/12) dini hari, ujar Kementerian Luar Negeri Indonesia.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-14T01:58:36+00:00",
+    "text_file": "state/sources/t9d4eff2a.txt"
+  },
+  {
+    "id": "tf921b75d",
+    "origin": "feed",
+    "title": "Study connects dog and human longevity patterns",
+    "url": "https://phys.org/news/2026-12-dog-human-longevity-patterns.html",
+    "summary": "Barking at delivery drivers, chasing squirrels and snacking on grass may test a dog owner's patience. But a new study from the Texas A&M College of Veterinary Medicine and Biomedical Sciences (VMBS) found that dogs whose owners reported these behaviors tended to live longer.",
+    "source": "Phys.org",
+    "published": "2026-12-14T01:30:04+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t3b495716",
+    "origin": "feed",
+    "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+    "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
+    "summary": "Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.",
+    "source": "BBC Science",
+    "published": "2026-12-14T01:09:17+00:00",
+    "text_file": "state/sources/t3b495716.txt"
+  },
+  {
+    "id": "t2ac4a82e",
+    "origin": "feed",
+    "title": "What COP31 did (and didn’t) deliver for young Bangladesh climate advocates",
+    "url": "https://news.mongabay.com/2026/12/what-cop31-did-and-didnt-deliver-for-young-bangladesh-climate-advocates/",
+    "summary": "For Bangladesh, the stakes of global climate negotiations are unusually direct. Home to roughly 170 million people on a low-lying delta, the country sits at the frontlines of climate change. And it’s the youth of Bangladesh who are in the center of this rising tide. With nearly a fourth of the country’s population aged 15-29 […]",
+    "source": "Mongabay",
+    "published": "2026-12-14T00:45:24+00:00",
+    "text_file": "state/sources/t2ac4a82e.txt"
+  },
+  {
+    "id": "t73c3e1a0",
+    "origin": "feed",
+    "title": "Kisah pembalak liar di Sumbar trauma banjir bandang dan beralih jadi petani kopi – 'Saya kapok'",
+    "url": "https://www.bbc.com/indonesia/articles/cmvg2lpn0012o?at_medium=RSS&at_campaign=rss",
+    "summary": "Dasrul, mantan kuli angkut kayu, kehilangan sebagian rumahnya akibat banjir tersebut. Pengalaman itu mendorongnya meninggalkan pekerjaan lamanya dan mengembangkan usaha budidaya ikan serta kebun kopi.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-14T00:07:30+00:00",
+    "text_file": "state/sources/t73c3e1a0.txt"
+  },
+  {
+    "id": "t78592f4e",
+    "origin": "feed",
+    "title": "Arctic saw record greening, worsening ocean acidification in 2026, with first extensively corrosive ocean basin",
+    "url": "https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html",
+    "summary": "The pace of Earth's warming has increased in recent years, and there's no mystery about the cause. People burning vast amounts of fossil fuels have increased the amount of heat-trapping greenhouse gas pollution in the atmosphere to levels not seen in more than a million years.",
+    "source": "Phys.org",
+    "published": "2026-12-13T23:30:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tacfae675",
+    "origin": "feed",
+    "title": "Scientists capture the first moments of electron motion in liquids",
+    "url": "https://phys.org/news/2026-12-scientists-capture-moments-electron-motion.html",
+    "summary": "Water is central to chemistry and life, yet how electrons move through it in the first moments after being released by light remains a fundamental scientific challenge. Now, an international research team has found a way to track electrons moving through water and other liquids on a timescale of just a few billionths of a billionth of a second. The breakthrough offers a new way to investigate the ",
+    "source": "Phys.org",
+    "published": "2026-12-13T22:40:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tcc3ea2ff",
+    "origin": "feed",
+    "title": "NASA's Roman captures oddball stars blinking in Large Magellanic Cloud",
+    "url": "https://phys.org/news/2026-12-nasa-roman-captures-oddball-stars.html",
+    "summary": "More than 10 million tangerine stars light up the night like so many fireflies in a new image from NASA's Nancy Grace Roman Space Telescope. It centers on the \"bar\" of stars offset from the middle of the Large Magellanic Cloud, or LMC—a dwarf galaxy caught in orbit around our Milky Way galaxy. Roman's LMC observation, seen for the first time Monday in a new image, showcases how the mission will un",
+    "source": "Phys.org",
+    "published": "2026-12-13T22:00:04+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t9dc71d4a",
+    "origin": "feed",
+    "title": "First images from NASA's Roman telescope show the distant cosmos as we've never seen it before",
+    "url": "https://phys.org/news/2026-12-images-nasa-roman-telescope-distant.html",
+    "summary": "Newly released images from NASA's Nancy Grace Roman Space Telescope give us the best-ever wide-angle photography of the distant universe.",
+    "source": "Phys.org",
+    "published": "2026-12-13T22:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
     "id": "t8d89aeb7",
     "origin": "feed",
     "title": "How the slave trade turned human skin into paperwork—and how Africans defied it",
@@ -26,8 +136,7 @@
     "url": "https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html",
     "summary": "A study published in Nature Communications by an international team of scientists from Pusan National University and the IBS Center for Climate Physics (ICCP) in South Korea shows that marine heat waves threatening coral reefs can be predicted months to years in advance.",
     "source": "Phys.org",
-    "published": "2026-12-13T18:40:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-13T18:40:01+00:00"
   },
   {
     "id": "ta384c266",
@@ -36,8 +145,7 @@
     "url": "https://phys.org/news/2026-12-climate-impact-systematically-underestimates-role.html",
     "summary": "How reliably can future floods, droughts and other climate impacts be assessed? Researchers at Hamburg University of Technology (TU Hamburg) show that a major source of uncertainty has so far received too little attention in climate impact research: natural fluctuations within the climate system.",
     "source": "Phys.org",
-    "published": "2026-12-13T17:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-13T17:00:01+00:00"
   },
   {
     "id": "t4965e00c",
@@ -126,8 +234,7 @@
     "url": "https://phys.org/news/2026-12-center-burdens-disproportionately-fall-communities.html",
     "summary": "Data centers have received lots of attention for their impact on the environment. That includes how much water and energy they consume, the amount of pollution or greenhouse gases they generate, and the kinds of land they are using.",
     "source": "Phys.org",
-    "published": "2026-12-13T15:30:02+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-13T15:30:02+00:00"
   },
   {
     "id": "tb656fdb6",
@@ -146,8 +253,7 @@
     "url": "https://phys.org/news/2026-12-unusual-gamma-ray-distinction-short.html",
     "summary": "Astronomers have discovered unusual properties in the gamma-ray burst GRB 261010A. Its long duration would normally suggest a collapsing massive star, but the uncovered properties hint that it may instead have come from a merger between compact objects. The paper was published in Progress in High Energy Astrophysics on Nov. 16.",
     "source": "Phys.org",
-    "published": "2026-12-13T14:40:02+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-13T14:40:02+00:00"
   },
   {
     "id": "td21dc7da",
@@ -156,8 +262,7 @@
     "url": "https://phys.org/news/2026-12-el-nio-heavy-trigger-dangerous.html",
     "summary": "This snow season, El Niño's warmer weather and powerful storms are bringing lots of fresh snow for skiers, snowmobilers and snowboarders across the western U.S., but they're also amplifying the risk of avalanches.",
     "source": "Phys.org",
-    "published": "2026-12-13T14:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-13T14:00:01+00:00"
   },
   {
     "id": "taed6a4f2",
@@ -370,16 +475,6 @@
     "text_file": "state/sources/tde419662.txt"
   },
   {
-    "id": "t9d4eff2a",
-    "origin": "feed",
-    "title": "Letusan pabrik bahan peledak di Serbia tewaskan 11 orang dan lukai lebih 1.700 orang",
-    "url": "https://www.bbc.com/indonesia/articles/c54gndd4018eo?at_medium=RSS&at_campaign=rss",
-    "summary": "Sedikitnya 11 orang tewas dan 1.772 lainnya terluka akibat letusan dahsyat yang terjadi pada Sabtu dini hari (12/12) di sebuah pabrik bahan peledak di Serbia, dekat ibu kota Beograd, menurut pejabat setempat.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-13T03:28:10+00:00",
-    "text_file": "state/sources/t9d4eff2a.txt"
-  },
-  {
     "id": "tc811af18",
     "origin": "feed",
     "title": "Escaped tiger recaptured alive in India after a week on loose",
@@ -398,15 +493,6 @@
     "source": "ScienceDaily",
     "published": "2026-12-13T02:00:44+00:00",
     "text_file": "state/sources/t41b52483.txt"
-  },
-  {
-    "id": "tafbcaa12",
-    "origin": "feed",
-    "title": "Disinformation is delaying climate action. How can universities help fight back?",
-    "url": "https://phys.org/news/2026-12-disinformation-delaying-climate-action-universities.html",
-    "summary": "Last month's COP31 conference will be remembered for its dismaying 13th-hour breakdown, leaving nations with no new overarching political pact to combat climate change.",
-    "source": "Phys.org",
-    "published": "2026-12-13T01:30:03+00:00"
   },
   {
     "id": "t1f1b6aa7",
@@ -428,15 +514,6 @@
     "published": "2026-12-13T00:55:40+00:00"
   },
   {
-    "id": "tdf7fcfe0",
-    "origin": "feed",
-    "title": "Doppelgänger frogs reveal separate evolutionary origins",
-    "url": "https://phys.org/news/2026-12-doppelgnger-frogs-reveal-evolutionary.html",
-    "summary": "Researchers at the University of Hawaiʻi at Mānoa School of Life Sciences have discovered a new genus (a taxonomic group of closely related species) of tree-dwelling frogs. The finding reveals a previously unrecognized branch of evolutionary history and shows how much biodiversity can be overlooked when different animal groups look nearly identical. The study was published in the Biological Journa",
-    "source": "Phys.org",
-    "published": "2026-12-13T00:30:01+00:00"
-  },
-  {
     "id": "te33e580f",
     "origin": "feed",
     "title": "Math war erupts as OpenAI undercuts Anthropic proof claims",
@@ -445,33 +522,6 @@
     "source": "Scientific American",
     "published": "2026-12-13T00:20:00+00:00",
     "text_file": "state/sources/te33e580f.txt"
-  },
-  {
-    "id": "t1a4df1b3",
-    "origin": "feed",
-    "title": "New biosensor could save millions of birds and halt the animal-to-human spread of avian influenza",
-    "url": "https://phys.org/news/2026-12-biosensor-millions-birds-halt-animal.html",
-    "summary": "Zoonotic pathogens, which can spread from animals to humans, are a constant threat to public health. This spring, the ongoing risk of such pathogens filled headlines worldwide as a deadly hantavirus hopped from rodent droppings in South America to cruise ship passengers in transit.",
-    "source": "Phys.org",
-    "published": "2026-12-12T23:30:01+00:00"
-  },
-  {
-    "id": "t0b6d0d11",
-    "origin": "feed",
-    "title": "Inside the dark fandom collecting parts of criminals' bodies",
-    "url": "https://phys.org/news/2026-12-dark-fandom-criminals-bodies.html",
-    "summary": "Warning: This article contains an image of human remains.",
-    "source": "Phys.org",
-    "published": "2026-12-12T22:00:01+00:00"
-  },
-  {
-    "id": "t54b6d8fc",
-    "origin": "feed",
-    "title": "How cells use protein levels to control genes",
-    "url": "https://phys.org/news/2026-12-cells-protein-genes.html",
-    "summary": "Gene regulation is essential to life. It determines when and where genes are activated, guiding cells as they develop and take on specialized functions.",
-    "source": "Phys.org",
-    "published": "2026-12-12T21:00:01+00:00"
   },
   {
     "id": "t9f0add50",
@@ -664,8 +714,7 @@
     "url": "https://www.bbc.com/indonesia/articles/cm04w24kryxyo?at_medium=RSS&at_campaign=rss",
     "summary": "Sebelum menawarkan visi politik yang mengantarkannya ke tampuk kekuasaan, Siegmund pernah berusaha menjual produk wewangian guna membantu mengurangi agresivitas dan vandalisme.",
     "source": "BBC Indonesia",
-    "published": "2026-12-12T05:22:23+00:00",
-    "text_file": "state/sources/t522064bd.txt"
+    "published": "2026-12-12T05:22:23+00:00"
   },
   {
     "id": "t0d37df0c",
@@ -704,8 +753,7 @@
     "url": "https://www.bbc.com/indonesia/articles/c9vg2jd0vlgno?at_medium=RSS&at_campaign=rss",
     "summary": "Mantan kepala militer itu telah memimpin koalisi paling beragam dalam sejarah Israel untuk menggulingkan Benjamin Netanyahu dari kekuasaan.",
     "source": "BBC Indonesia",
-    "published": "2026-12-12T01:01:48+00:00",
-    "text_file": "state/sources/tb2015ae8.txt"
+    "published": "2026-12-12T01:01:48+00:00"
   },
   {
     "id": "tb68d43db",
@@ -1051,8 +1099,7 @@
     "url": "https://news.mongabay.com/short-article/2026/12/former-egg-collectors-lead-night-patrols-to-save-malaysias-endangered-river-turtles/",
     "summary": "Along the banks of the Kemaman River on the east coast of Peninsular Malaysia, former turtle egg harvesters now spend their nights guarding rare riverine turtles, reports contributor Ashley Yeong for Mongabay. The men in this 13-member team, who once collected turtle eggs for consumption, are today known as the “Terrapin Guardians”. The guardians patrol riverbanks […]",
     "source": "Mongabay",
-    "published": "2026-12-11T12:11:27+00:00",
-    "text_file": "state/sources/t4071367f.txt"
+    "published": "2026-12-11T12:11:27+00:00"
   },
   {
     "id": "t90f75dae",
@@ -1204,8 +1251,7 @@
     "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
     "summary": "The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.",
     "source": "BBC Science",
-    "published": "2026-12-11T06:02:24+00:00",
-    "text_file": "state/sources/tdca8e39f.txt"
+    "published": "2026-12-11T06:02:24+00:00"
   },
   {
     "id": "tef4e9967",
@@ -1243,15 +1289,6 @@
     "summary": "The rapid expansion of unregulated rare earth mining in Myanmar’s northern Kachin state is destroying the fragile habitats of endangered red pandas, report contributors Esther J. Jauman Naw and Emily Fishbein for Mongabay. In Myanmar, red pandas (Ailurus fulgens) are only found in remote, high-elevations areas of Kachin. Mongabay’s investigation suggests that environmental degradation and […]",
     "source": "Mongabay",
     "published": "2026-12-11T05:09:24+00:00"
-  },
-  {
-    "id": "tceec826f",
-    "origin": "feed",
-    "title": "Feared nearly extinct, rare patas monkeys spotted again in western Serengeti",
-    "url": "https://news.mongabay.com/short-article/2026/12/feared-nearly-extinct-rare-patas-monkeys-spotted-again-in-western-serengeti/",
-    "summary": "Scientists in Tanzania have confirmed that southern patas monkeys are alive in the western Serengeti, following fears the critically endangered species was close to extinction in the region. No individual monkey had been spotted in the western Serengeti, the species’ last stronghold, for nearly two years. The southern patas (Erythrocebus baumstarki) is listed as one […]",
-    "source": "Mongabay",
-    "published": "2026-12-11T04:58:15+00:00"
   },
   {
     "id": "t8f96cb70",
@@ -1398,15 +1435,6 @@
     "published": "2026-12-10T21:27:00+00:00"
   },
   {
-    "id": "tc7705ac1",
-    "origin": "feed",
-    "title": "BBC Inside Science",
-    "url": "https://www.bbc.co.uk/sounds/play/w3ct978q?at_medium=RSS&at_campaign=rss",
-    "summary": "The latest from the 2026 American Geophysical Union meeting in San Francisco.",
-    "source": "BBC Science",
-    "published": "2026-12-10T21:00:00+00:00"
-  },
-  {
     "id": "t686bd1a6",
     "origin": "feed",
     "title": "Mosquitoes more attracted to ‘less responsible’ people at festivals, study says",
@@ -1483,24 +1511,6 @@
     "published": "2026-12-10T12:40:54+00:00"
   },
   {
-    "id": "t70104166",
-    "origin": "feed",
-    "title": "Demo Hari HAM di Jakarta hingga Papua – 'Kami bukan piknik, kami mau didengar'",
-    "url": "https://www.bbc.com/indonesia/articles/c6m2lj4n1wxzo?at_medium=RSS&at_campaign=rss",
-    "summary": "Unjuk rasa menuntut kebijakan pemerintah yang pro-warga berlangsung di berbagai kota pada peringatan Hari HAM Internasional, Kamis (10/12).",
-    "source": "BBC Indonesia",
-    "published": "2026-12-10T12:27:36+00:00"
-  },
-  {
-    "id": "t123be7eb",
-    "origin": "feed",
-    "title": "Second terminal to reopen at Holyhead Port in the new year",
-    "url": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss",
-    "summary": "The UK's second largest port has faced disruption for more than two years, partly due to weather damage.",
-    "source": "BBC Science",
-    "published": "2026-12-10T12:09:06+00:00"
-  },
-  {
     "id": "t6853ce73",
     "origin": "feed",
     "title": "‘Remarkable’ map of human skin raises hope of new treatments for eczema and psoriasis",
@@ -1530,23 +1540,13 @@
     "text_file": "state/sources/t74326515.txt"
   },
   {
-    "id": "t2da74712",
-    "origin": "feed",
-    "title": "Delapan mahasiswa Papua di Kendari jadi tersangka – Bagaimana posisi korban dan pelaku dalam penyerangan asrama yang picu kerusuhan di Papua?",
-    "url": "https://www.bbc.com/indonesia/articles/c6174x9vyx1wo?at_medium=RSS&at_campaign=rss",
-    "summary": "Mahasiswa Papua yang menjadi penyintas serangan massa ke asrama di Nduga protes karena menganggap \"korban dijadikan pelaku\".",
-    "source": "BBC Indonesia",
-    "published": "2026-12-10T03:10:55+00:00"
-  },
-  {
     "id": "t5d903b84",
     "origin": "feed",
     "title": "‘Bullying’ bukan persoalan anak nakal, tapi ekosistem yang bermasalah",
     "url": "https://theconversation.com/bullying-bukan-persoalan-anak-nakal-tapi-ekosistem-yang-bermasalah-298730",
     "summary": "'Bullying' lahir dari gagalnya sistem di lingkungan untuk membentuk ekosistem yang sehat. Alih-alih menyelesaikan masalah, solusi individual dapat berpotensi menimbulkan trauma kolektif.",
     "source": "The Conversation Indonesia",
-    "published": "2026-12-10T02:01:31+00:00",
-    "text_file": "state/sources/t5d903b84.txt"
+    "published": "2026-12-10T02:01:31+00:00"
   },
   {
     "id": "t1c03b258",
@@ -1734,15 +1734,6 @@
     "published": "2026-12-08T06:25:18+00:00"
   },
   {
-    "id": "tb1e5e212",
-    "origin": "feed",
-    "title": "Ketika KDRT dianggap privasi keluarga: Mengapa penyintas kekerasan butuh rasa aman untuk bercerita?",
-    "url": "https://theconversation.com/ketika-kdrt-dianggap-privasi-keluarga-mengapa-penyintas-kekerasan-butuh-rasa-aman-untuk-bercerita-291449",
-    "summary": "Kasus KDRT sering tidak terungkap karena norma masyarakat untuk menjaga privasi keluarga. Layanan psikososial harus memastikan penyintas merasa aman untuk bercerita.",
-    "source": "The Conversation Indonesia",
-    "published": "2026-12-08T02:25:45+00:00"
-  },
-  {
     "id": "t7772f62a",
     "origin": "feed",
     "title": "See the first images from NASA’s Roman space telescope",
@@ -1780,14 +1771,34 @@
     "published": "2026-12-07T10:00:00+00:00"
   },
   {
-    "id": "t467543f2",
+    "id": "tb62068cf",
     "origin": "feed",
-    "title": "AI leaders say they want transparency — here’s one metric they could start with",
-    "url": "https://ourworldindata.org/ai-leaders-say-they-want-transparency-heres-one-metric-they-could-start-with",
-    "summary": "Understanding what drives AI progress requires data on the computing power going into new models. AI companies already track these numbers — they should have to publish them.",
-    "source": "Our World in Data",
-    "published": "2026-12-07T00:00:00+00:00",
-    "text_file": "state/sources/t467543f2.txt"
+    "title": "Semburan Gas di Bangkalan, Evaluasi Geologi Madura, Utamakan Keselamatan Warga",
+    "url": "https://mongabay.co.id/2026/12/14/semburan-gas-di-bangkalan-evaluasi-geologi-madura-utamakan-keselamatan-warga/",
+    "summary": "Niat Muhammad Sa’er mencari air bersih berujung petaka. Alih-alih mendapatkannya, lubang sumur bor di belakang rumahnya di Dusun Timur Leke, Desa Sendang Dajah, Kecamatan Labang, Kabupaten Bangkalan itu justru berubah menjadi bencana yang memaksanya mengungsi. Peristiwa itu bermula pada Sabtu (7/11/26). Setelah dua pekan bekerja hingga Sabtu (21/11/26), mata bor akhirnya mencapai titik yang semula",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/tb62068cf.txt"
+  },
+  {
+    "id": "t6c812dfe",
+    "origin": "feed",
+    "title": "Pasang Surut Komitmen Indonesia dalam Memulihkan Gambut dan Mangrove",
+    "url": "https://mongabay.co.id/2026/12/14/pasang-surut-komitmen-indonesia-dalam-memulihkan-gambut/",
+    "summary": "Restorasi gambut menjadi salah satu upaya penting pemerintah untuk mengatasi kerusakan ekosistem dan mencegah kebakaran hutan dan lahan (karhutla). Perhatian terhadap pemulihan gambut semakin besar setelah kebakaran hebat melanda sejumlah wilayah Indonesia pada 2015. Pada 2016, pemerintah membentuk Badan Restorasi Gambut (BRG) guna mempercepat pemulihan ekosistem gambut. Namun, perjalanan lembaga ",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t6c812dfe.txt"
+  },
+  {
+    "id": "ted82e6ae",
+    "origin": "feed",
+    "title": "Komnas HAM Angkat Bicara Kasus Penembakan Petani di Aceh, Bupati Desak Evaluasi Perusahaan",
+    "url": "https://mongabay.co.id/2026/12/13/komnas-ham-angkat-bicara-kasus-penembakan-petani-di-aceh-bupati-desak-evaluasi-perusahaan/",
+    "summary": "Aksi kekerasan bersenjata polisi berujung kematian petani dan melukai sejumlah warga Jambo Reuhat, Kabupaten Aceh Timur, 5 Desember lalu menuai kecaman keras dari berbagai pihak. Komnas HAM pun akan menyelidiki kasus ini. Tragedi ini buntut dari konflik agraria dengan perusahaan sawit, PT Bumi Flora (BF), perusahaan perkebunan sawit ini merupakan rentetan kasus serupa yang […] The post Komnas HAM ",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/ted82e6ae.txt"
   },
   {
     "id": "t57f220f0",
@@ -1836,8 +1847,7 @@
     "url": "https://mongabay.co.id/2026/12/13/pulau-kelapan-rumah-bagi-19-genus-karang-di-bangka-belitung/",
     "summary": "Di tengah Selat Gaspar, Kepulauan Bangka Belitung, terdapat sebuah pulau kecil yang dikelilingi terumbu karang dan menjadi rumah bagi beragam biota laut. Pulau tersebut bernama Kelapan, terletak di Kecamatan Lepar Pongok, Kabupaten Bangka Selatan. Pulau yang mayoritas dihuni masyarakat Suku Bugis ini dikenal sebagai penghasil ikan teri atau bilis (Stolephorus tri) dan cumi-cumi. Kehidupan masyarak",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t24cdc028.txt"
+    "published": ""
   },
   {
     "id": "tcca4fcbc",
@@ -1846,8 +1856,7 @@
     "url": "https://mongabay.co.id/2026/12/13/mengenal-maleo-burung-endemik-sulawesi-yang-terancam-punah/",
     "summary": "Yuk, segera ikuti WhatsApp Channel Mongabay Indonesia dan dapatkan artikel terbaru setiap harinya. Burung maleo senkawor (Macrocephalon maleo), merupakan burung endemik Sulawesi dan pulau-pulau di sekitarnya. Satwa ini memiliki bulu hitam mengilap hampir seluruh tubuhnya dengan warna merah muda dan putih pada bagian dadanya. Ia memiliki keunikan mulai dari cara bertelur dan sifat romantis dengan [",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/tcca4fcbc.txt"
+    "published": ""
   },
   {
     "id": "tb5338d19",
@@ -1856,8 +1865,7 @@
     "url": "https://mongabay.co.id/2026/12/12/dari-rapp-ke-danantara-siapa-jamin-pemulihan-hutan/",
     "summary": "Belum lama ini pemerintah cabut izin perusahaan perkebunan kayu, PT Riau Andalan Pulp and Paper (RAPP), lalu menyerahkan sementara pengelolaan kegiatan pada PT Garuda Adidaya Nusantara (GAN). Berbagai kalangan mempertanyakan, akankah pencabutan izin perusahaan di kawasan hutan ini jadi kabar baik untuk pemulihan alam, lingkungan dan masyarakat sekitar? Rohmat Marzuki, Wakil Menteri Kehutanan sampa",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/tb5338d19.txt"
+    "published": ""
   },
   {
     "id": "teace3a70",
@@ -1874,33 +1882,6 @@
     "title": "Kodok Raksasa Beracun dari Amerika Selatan, Turunkan Populasi Buaya Air Tawar Australia 77 Persen",
     "url": "https://mongabay.co.id/2026/12/12/kodok-raksasa-beracun-dari-amerika-selatan-turunkan-populasi-buaya-air-tawar-australia-77-persen/",
     "summary": "Spesies asing invasif tidak hanya merebut ruang dan makanan dari satwa asli. Dalam sebagian kasus, kehadirannya menjadi jebakan bagi predator lokal yang belum pernah mengenal mangsa baru itu. Predator yang memakan hewan berracun tanpa punya daya tahan akan membayarnya dengan nyawa, dan populasinya bisa merosot jauh sebelum seleksi alam sempat bekerja. Australia menyediakan contoh yang […] The post",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t2ee52827",
-    "origin": "feed",
-    "title": "Tanpa Riset Menyeluruh, Konflik Manusia dengan Monyet Ekor Panjang Terus Berulang",
-    "url": "https://mongabay.co.id/2026/12/12/tanpa-riset-menyeluruh-konflik-manusia-dengan-monyet-ekor-panjang-terus-berulang/",
-    "summary": "Konflik manusia dan monyet ekor panjang (Macaca fascicularis) masih terjadi. Di Gunung Kidul, Daerah Istimewa Yogyakarta, misalnya, pemerintah daerah berencana menghentikan program pemberian pakan bagi primata ini mulai 2027. Program yang telah berjalan sejak 2023 itu dinilai belum efektif meredam konflik antara warga dengan satwa. “Saat pakan belum datang, kawanan lebih cepat marah sehingga melak",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t493fc068",
-    "origin": "feed",
-    "title": "Organisasi Masyarakat Sipil Desak Kaji Ulang Proyek PLTG Bali",
-    "url": "https://mongabay.co.id/2026/12/12/organisasi-masyarakat-sipil-desak-kaji-ulang-proyek-pltg-bali/",
-    "summary": "Rencana pemerintah untuk melanjutkan proyek pembangunan Pembangkit Listrik Tenaga Gas (PLTG) di Celukan Bawang, Buleleng, Bali terus menuai protes. Sejumlah organisasi sipil di Bali yang tergabung dalam koalisi energi bersih mendesak pemerintah mengkaji ulang dan membatalkan rencana itu. Dalam surat pernyataan bersama yang Mongabay peroleh, Koalisi Energi Bersih Bali mendesak Jepang dan lembaga pe",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t26163ca9",
-    "origin": "feed",
-    "title": "Ada Nama Sungai Iblis di Gorontalo, Apakah Rasa Takut Kita Efektif Melindungi Alam?",
-    "url": "https://mongabay.co.id/2026/12/12/ada-nama-sungai-iblis-di-gorontalo-apakah-rasa-takut-kita-efektif-melindungi-alam/",
-    "summary": "Namanya terdengar menyeramkan, Sungai Ibilisi atau sungai iblis. Namun, di balik nama tersebut, tersimpan kisah bagaimana kepercayaan masyarakat turut menjaga kelestarian sungai dan hutan di Desa Ilomata, Kecamatan Bulango Ulu, Kabupaten Bone Bolango, Gorontalo. Desa yang berada di kawasan penyangga Taman Nasional Bogani Nani Wartabone ini memiliki sejumlah sungai yang menjadi sumber kehidupan mas",
     "source": "Mongabay Indonesia",
     "published": ""
   }
