@@ -1,5 +1,15 @@
 [
   {
+    "id": "tf44cc095",
+    "origin": "feed",
+    "title": "Dozens of sea turtles wash up dead on Philippine shores",
+    "url": "https://phys.org/news/2026-12-dozens-sea-turtles-dead-philippine.html",
+    "summary": "Droves of sea turtles, some critically endangered, are washing up dead on the beaches of a central Philippine province, officials said Monday, raising concern about the health of the environmentally important marine creatures.",
+    "source": "Phys.org",
+    "published": "2026-12-14T09:40:52+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
     "id": "t5421fdde",
     "origin": "feed",
     "title": "Will Titan be the first place humans dive in the ocean of another world?",
@@ -316,8 +326,7 @@
     "url": "https://phys.org/news/2026-12-climate-financial-reward.html",
     "summary": "Ever since the climate emergency became a reality—and even more so since the signing of the Paris Agreement in 2015—businesses have been stepping up their climate commitments: targets for reducing greenhouse gas (GHG) emissions, environmental certifications, internal carbon pricing… These initiatives aim to contribute to the global goal of mitigating global warming, but they require resources and ",
     "source": "Phys.org",
-    "published": "2026-12-13T19:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-13T19:00:01+00:00"
   },
   {
     "id": "t43e45db7",
@@ -434,15 +443,6 @@
     "summary": "Astronomers have discovered unusual properties in the gamma-ray burst GRB 261010A. Its long duration would normally suggest a collapsing massive star, but the uncovered properties hint that it may instead have come from a merger between compact objects. The paper was published in Progress in High Energy Astrophysics on Nov. 16.",
     "source": "Phys.org",
     "published": "2026-12-13T14:40:02+00:00"
-  },
-  {
-    "id": "td21dc7da",
-    "origin": "feed",
-    "title": "El Niño's heavy, wet snow can trigger dangerous avalanches—a snow scientist explains why, with safety tips for skiers",
-    "url": "https://phys.org/news/2026-12-el-nio-heavy-trigger-dangerous.html",
-    "summary": "This snow season, El Niño's warmer weather and powerful storms are bringing lots of fresh snow for skiers, snowmobilers and snowboarders across the western U.S., but they're also amplifying the risk of avalanches.",
-    "source": "Phys.org",
-    "published": "2026-12-13T14:00:01+00:00"
   },
   {
     "id": "td9435b16",
