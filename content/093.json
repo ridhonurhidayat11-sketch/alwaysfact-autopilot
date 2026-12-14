@@ -1,0 +1,194 @@
+{
+  "topic": "Hujan meteor Geminid: 120 bintang jatuh per jam, warna-warni seperti kembang api",
+  "image_query": "Geminids meteor shower",
+  "pillar": "Alam semesta dan fisika",
+  "hook_options": [
+    "Malam ini, langit bisa menjatuhkan 120 bintang per jam",
+    "Bintang jatuh ternyata berwarna seperti kembang api"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "title": "Malam ini, langit bisa menjatuhkan 120 bintang per jam",
+      "body": "Hujan meteor Geminid adalah kumpulan bintang jatuh yang muncul tiap Desember dan memuncak pada 14 Desember.",
+      "image_query": "Geminids meteor shower",
+      "takeaway": "Ada tontonan gratis di langit malam ini.",
+      "icon": "burst"
+    },
+    {
+      "type": "fact",
+      "title": "Bintang jatuh itu sebenarnya bukan bintang",
+      "body": "Yang kamu lihat adalah butiran debu angkasa yang terbakar saat menabrak udara Bumi. Geminid termasuk yang paling ramai tahun ini.",
+      "image_query": "meteor shower night sky",
+      "takeaway": "Bintang jatuh itu debu yang terbakar.",
+      "icon": "burst"
+    },
+    {
+      "type": "fact",
+      "title": "Sampai 120 garis cahaya dalam satu jam",
+      "body": "Geminid terkenal sangat terang. Kalau langit cerah, kamu bisa melihat **hingga 120 bintang jatuh per jam**.",
+      "viz": {
+        "kind": "stat",
+        "value": "120",
+        "label": "bintang jatuh per jam",
+        "note": "paling banyak, saat puncak"
+      },
+      "takeaway": "Hampir dua bintang jatuh tiap menit.",
+      "icon": "burst"
+    },
+    {
+      "type": "fact",
+      "title": "Kecepatannya sampai 241.000 km per jam",
+      "body": "Butiran debu itu menabrak udara dengan kecepatan **hingga 241.000 km per jam**. Saking cepatnya, butiran itu menguap dan jadi garis cahaya.",
+      "viz": {
+        "kind": "stat",
+        "value": "241.000",
+        "label": "km per jam",
+        "note": "kecepatan tertinggi butiran"
+      },
+      "takeaway": "Garis cahaya itu butiran yang menguap.",
+      "icon": "bolt"
+    },
+    {
+      "type": "fact",
+      "title": "Warnanya bisa kuning, hijau, merah, biru",
+      "body": "Kebanyakan berwarna putih. Tapi ada yang berwarna-warni karena butirannya mengandung logam, yang juga dipakai untuk mewarnai **kembang api**.",
+      "icon": "flame",
+      "takeaway": "Warnanya sama seperti kembang api."
+    },
+    {
+      "type": "fact",
+      "title": "Asalnya bukan dari komet, tapi dari batu",
+      "body": "Kebanyakan hujan meteor berasal dari komet, yaitu benda angkasa yang membeku. Geminid berasal dari batu angkasa bernama 3200 Phaethon.",
+      "image_query": "3200 Phaethon asteroid",
+      "takeaway": "Asal Geminid tidak biasa.",
+      "icon": "planet"
+    },
+    {
+      "type": "fact",
+      "title": "Kalau malam ini mendung, jangan kecewa",
+      "body": "Geminid tetap aktif sampai 20 Desember. Kamu masih punya beberapa malam untuk mendongak. Cari tempat gelap, jauh dari lampu jalan.",
+      "takeaway": "Masih ada beberapa malam lagi.",
+      "icon": "clock"
+    },
+    {
+      "type": "cta",
+      "title": "Ikuti @alwaysfact_ untuk fakta sains tiap hari",
+      "body": "Kirim ke temanmu yang suka melihat langit malam, biar kalian nonton bareng. Simpan post ini supaya tidak lupa.",
+      "icon": "bulb"
+    }
+  ],
+  "caption": "Fakta sains: hujan meteor Geminid memuncak 14 Desember dan bisa menampilkan hingga 120 bintang jatuh per jam. Butirannya melesat sampai 241.000 km per jam dan warnanya mirip kembang api. Masih aktif sampai 20 Desember. Kirim ke temanmu yang suka langit malam!\n\nSumber: BBC Weather",
+  "hashtags": [
+    "faktasains",
+    "hujanmeteor",
+    "geminid",
+    "astronomi",
+    "alwaysfact",
+    "langitmalam"
+  ],
+  "claims": [
+    {
+      "text": "Geminid bisa menampilkan hingga 120 bintang jatuh per jam dan sangat terang.",
+      "source_name": "BBC Weather",
+      "source_url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "text": "Butiran penyebabnya masuk atmosfer dengan kecepatan hingga 241.000 km/jam lalu menguap menjadi garis cahaya.",
+      "source_name": "BBC Weather",
+      "source_url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "text": "Garis cahayanya bisa berwarna kuning, hijau, merah atau biru karena butirannya mengandung logam, termasuk yang dipakai untuk mewarnai kembang api.",
+      "source_name": "BBC Weather",
+      "source_url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "text": "Geminid berasal dari serpihan benda angkasa bernama 3200 Phaethon, bukan dari komet seperti kebanyakan hujan meteor.",
+      "source_name": "BBC Weather",
+      "source_url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "text": "Geminid tetap aktif sampai 20 Desember, jadi masih ada malam-malam lain untuk melihatnya.",
+      "source_name": "BBC Weather",
+      "source_url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "text": "Hujan meteor Geminid memuncak pada 14 Desember.",
+      "source_name": "BBC Weather",
+      "source_url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "music_suggestions": [
+    "tenang misterius tempo lambat",
+    "synth lembut penuh takjub",
+    "ambient santai"
+  ],
+  "id": "093",
+  "status": "queued",
+  "verification": [
+    {
+      "claim": 1,
+      "verdict": "supported",
+      "evidence_url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+      "quote": "The Geminids are generally very bright, with up to 120 shooting stars per hour, making them easy to spot if the weather conditions allow.",
+      "note": "kutipan dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 2,
+      "verdict": "supported",
+      "evidence_url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+      "quote": "As the particles enter our atmosphere at speeds to up to 150,000mph (241,000km/h), they vaporise creating the brief trails of light that we see in the night sky.",
+      "note": "kutipan dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 3,
+      "verdict": "supported",
+      "evidence_url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+      "quote": "This is because they contain traces of metals including sodium and calcium, which are also used to make fireworks colourful.",
+      "note": "kutipan dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 4,
+      "verdict": "supported",
+      "evidence_url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+      "quote": "Instead they are created by material from an asteroid known as 3200 Phaethon.",
+      "note": "kutipan dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 5,
+      "verdict": "supported",
+      "evidence_url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+      "quote": "The Royal Observatory says the Geminids remain active until 20 December, so there are still opportunities over the coming nights.",
+      "note": "kutipan dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 6,
+      "verdict": "supported",
+      "evidence_url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+      "quote": "The Geminid meteor shower, one of the most active showers of the year, peaks tonight - 14 December - according to the Royal Museums Greenwich.",
+      "note": "kutipan dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 0,
+      "verdict": "supported",
+      "note": "slides and caption say nothing stronger than the claims"
+    }
+  ],
+  "origin": "routine",
+  "source_url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+  "topic_id": "taed6a4f2",
+  "image_credits": [
+    "Dai Jianfeng/IAU OAE / CC BY 4.0 (Wikimedia Commons)",
+    "International Gemini Observatory/NOIRLab/NSF/AURA / CC BY 4.0 (Wikimedia Commons)",
+    "Jianfeng Dai/IAU OAE ( CC BY 4.0 ) / CC BY 4.0 (Wikimedia Commons)",
+    "Photograph by Mike Peel ( www.mikepeel.net ). / CC BY-SA 4.0 (Wikimedia Commons)",
+    "Makia Minich / CC BY-SA 3.0 (Wikimedia Commons)"
+  ]
+}
