@@ -1,23 +1,188 @@
 [
   {
-    "id": "ta72d976d",
+    "id": "tdd14c51f",
     "origin": "feed",
-    "title": "From forests to grasslands, mostly undisturbed ecosystems keep absorbing carbon despite climate extremes",
-    "url": "https://phys.org/news/2026-12-forests-grasslands-undisturbed-ecosystems-absorbing.html",
-    "summary": "As carbon dioxide levels in Earth's atmosphere continue to rise, researchers are looking to land-based ecosystems for potent solutions. A new study by researchers from the University of Oklahoma and NASA's Ames Research Center shows that these areas can absorb carbon dioxide over decades when left mostly unharmed, providing critical insights that could influence ecosystem preservation efforts.",
+    "title": "This galaxy has lots of gas but refuses to form stars",
+    "url": "https://phys.org/news/2026-12-galaxy-lots-gas-stars.html",
+    "summary": "Galaxies are like machines that take cold, dense molecular hydrogen and transform it into stars. Some galaxies are starburst galaxies, and they form stars at an extremely high rate, up to several hundred solar masses of stars every year. The Milky Way forms about 1 to 3 solar masses of stars per year, and that's considered to be a relatively normal star formation rate for a spiral galaxy.",
     "source": "Phys.org",
-    "published": "2026-12-14T21:40:06+00:00",
+    "published": "2026-12-15T03:40:04+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "t410b7a23",
+    "id": "tf0d27239",
     "origin": "feed",
-    "title": "Reordered reactions help explain how a light-driven protein pumps protons in reverse",
-    "url": "https://phys.org/news/2026-12-reordered-reactions-driven-protein-protons.html",
-    "summary": "How can just three amino acid substitutions make a protein work in the opposite direction? Researchers from the University of Osaka, the University of Tokyo and RIKEN have uncovered a change in the sequence of molecular reactions that helps explain how a light-driven protein reverses the direction of proton transport. The study was published in the Journal of the American Chemical Society on Nov. ",
+    "title": "Thai companies help funnel Myanmar’s conflict tin to China despite mounting environmental costs",
+    "url": "https://news.mongabay.com/2026/12/thai-companies-help-funnel-myanmars-conflict-tin-to-china-despite-mounting-environmental-costs/",
+    "summary": "KANCHANABURI & RANONG, Thailand/TANINTHARYI, Myanmar — On a rained-out Monday morning in October, reporters drove through the nearly abandoned Phu Nam Ron border checkpoint in Kanchanaburi province, Thailand, 2 kilometers, or just over a mile, east of the border with southern Myanmar’s Tanintharyi region. People are banned from crossing, leaving only sparse deliveries of goods entering […]",
+    "source": "Mongabay",
+    "published": "2026-12-15T03:00:01+00:00",
+    "text_file": "state/sources/tf0d27239.txt"
+  },
+  {
+    "id": "t2511b3e9",
+    "origin": "feed",
+    "title": "'Saya ketakutan setiap Desember, banjir pasti datang' – Belum pulih dari bencana tahun silam, banjir kembali hantam Bener Meriah Aceh",
+    "url": "https://www.bbc.com/indonesia/articles/c9dr144ep1kvo?at_medium=RSS&at_campaign=rss",
+    "summary": "Belum pulih dari dampak banjir bandang setahun silam, masyarakat Bener Meriah, Aceh, kembali dihantam bah. Warga minta sungai yang menenggelamkan desanya segera dinormalisasi. Namun pemerintah diingatkan tidak menutup mata atas masalah kerusakan hutan di hulu.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-15T02:43:15+00:00",
+    "text_file": "state/sources/t2511b3e9.txt"
+  },
+  {
+    "id": "t989aa9c0",
+    "origin": "feed",
+    "title": "Chinese probe collects sample from rocky asteroid—so what's next?",
+    "url": "https://phys.org/news/2026-12-chinese-probe-sample-rocky-asteroid.html",
+    "summary": "China has become the third nation to collect samples from an asteroid, thanks to the Tianwen-2 spacecraft's rendezvous with a space rock called Kamoʻoalewa—but there's much, much more to come.",
     "source": "Phys.org",
-    "published": "2026-12-14T21:40:01+00:00",
+    "published": "2026-12-15T01:40:03+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t620bad84",
+    "origin": "feed",
+    "title": "Newly discovered trick for controlling light in fish could inspire smart materials",
+    "url": "https://phys.org/news/2026-12-newly-fish-smart-materials.html",
+    "summary": "From the shifting colors of a chameleon's camouflage to the blue stripes of zebrafish turning yellow under stress, color changes in nature have long been known to rely on the movement of light-absorbing or light-reflecting substances within cells. Now, a new study from the laboratory of Dr. Dvir Gur at the Weizmann Institute of Science reveals a different, previously unknown mechanism of color cha",
+    "source": "Phys.org",
+    "published": "2026-12-15T00:40:04+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tb4be408b",
+    "origin": "feed",
+    "title": "A first-order polarization process as an alternative to antiferroelectricity",
+    "url": "https://phys.org/news/2026-12-polarization-alternative-antiferroelectricity.html",
+    "summary": "A research team led by scientists from the Theoretical Materials Physics Group at the University of Liège has demonstrated that double hysteresis loops—characteristic of antiferroelectric materials—can also be achieved in a ferroelectric material, thanks to a mechanism inspired by magnetism, paving the way for new materials for energy storage, solid-state cooling and neuromorphic computing. The fi",
+    "source": "Phys.org",
+    "published": "2026-12-15T00:20:03+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tf2a57d0f",
+    "origin": "feed",
+    "title": "Shadow economy linked to rising house prices, global study finds",
+    "url": "https://phys.org/news/2026-12-shadow-economy-linked-house-prices.html",
+    "summary": "House prices tend to rise faster when the shadow economy grows—with the effect stronger in emerging economies than in advanced economies—according to a new study.",
+    "source": "Phys.org",
+    "published": "2026-12-15T00:10:03+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t85ab0702",
+    "origin": "feed",
+    "title": "Sweater science: Teaching an old fiber new tricks",
+    "url": "https://phys.org/news/2026-12-sweater-science-fiber.html",
+    "summary": "It's ugly sweater season, and Northwestern University engineers have wool on their minds. While wool is popular for its warmth, durability and natural ability to biodegrade, making it compatible with modern life often requires decidedly unnatural additions. To make wool machine-washable, for example, textile manufacturers typically treat its fibers with chlorine and then apply a thin layer of plas",
+    "source": "Phys.org",
+    "published": "2026-12-14T23:40:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t2e0a61a5",
+    "origin": "feed",
+    "title": "Protecting wildlife in DRC amid conflict",
+    "url": "https://news.mongabay.com/2026/12/protecting-wildlife-in-drc-amid-conflict/",
+    "summary": "Aline is a 22-year-old ranger at Kahuzi-Biega National Park in Democratic Republic of Congo. While walking through the dense forest where she used to work for three years before rebels attacked, she notices that none of the things she knows should be in her way are here. No gorillas, no monkeys. She is an Indigenous […]",
+    "source": "Mongabay",
+    "published": "2026-12-14T23:35:01+00:00",
+    "text_file": "state/sources/t2e0a61a5.txt"
+  },
+  {
+    "id": "tf57a57be",
+    "origin": "feed",
+    "title": "Trump Administration Reverses RIF Efforts in Historic Settlement",
+    "url": "https://eos.org/research-and-developments/trump-administration-reverses-rif-efforts-in-historic-settlement",
+    "summary": "The Trump Administration has agreed to rescind a series of executive orders, pending RIF notices, and memoranda associated with sweeping reorganizations.",
+    "source": "Eos (AGU)",
+    "published": "2026-12-14T23:30:11+00:00",
+    "text_file": "state/sources/tf57a57be.txt"
+  },
+  {
+    "id": "t88b301e0",
+    "origin": "feed",
+    "title": "Konflik lahan 35 tahun di Aceh Timur kembali merenggut nyawa – 'Ayah ke mana?'",
+    "url": "https://www.bbc.com/indonesia/articles/c64gnr2px32vo?at_medium=RSS&at_campaign=rss",
+    "summary": "Konflik lahan selama 35 tahun antara warga dan PT Bumi Flora di Aceh Timur kembali menelan korban jiwa. Bakhtiar, seorang petani, meninggal setelah bentrokan dengan Brimob. Polisi dan warga menyampaikan kronologi berbeda. Peristiwa ini memunculkan kembali tuntutan pengusutan kekerasan aparat dan penyelesaian sengketa tanah yang telah berlangsung sejak 1990-an.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-14T23:26:52+00:00",
+    "text_file": "state/sources/t88b301e0.txt"
+  },
+  {
+    "id": "t83512f62",
+    "origin": "feed",
+    "title": "Molecular cages control the pace of enzyme reactions without shutting enzymes down",
+    "url": "https://phys.org/news/2026-12-molecular-cages-pace-enzyme-reactions.html",
+    "summary": "Life is characterized by extraordinary molecular complexity. A study recently published in the Journal of the American Chemical Society demonstrates how molecular \"cages\" can serve as useful tools for understanding how certain consecutive enzymatic reactions evolve. The research is led by scientists from the Institute for Advanced Chemistry of Catalonia (IQAC), part of the Spanish National Researc",
+    "source": "Phys.org",
+    "published": "2026-12-14T23:20:04+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tc6cb2044",
+    "origin": "feed",
+    "title": "World's water crisis shaped by unequal drought recovery",
+    "url": "https://phys.org/news/2026-12-world-crisis-unequal-drought-recovery.html",
+    "summary": "Imagine two river basins after a severe drought. One replenishes its water storage before the next dry spell arrives. The other is still running a water deficit when drought strikes again. Repeat those patterns over years, and the consequences for water security diverge sharply.",
+    "source": "Phys.org",
+    "published": "2026-12-14T23:00:04+00:00"
+  },
+  {
+    "id": "tccc6bdbf",
+    "origin": "feed",
+    "title": "Hiding in plain sight: The most effective octopus camouflage tactics, revealed",
+    "url": "https://phys.org/news/2026-12-plain-sight-effective-octopus-camouflage.html",
+    "summary": "The sun was just cracking the horizon as Roger Hanlon, a senior scientist at the Marine Biological Laboratory, waited patiently in the shallows of the Caribbean Sea for an octopus to emerge from its den. With a career studying octopuses that spans 50 years, Hanlon has spent thousands of hours underwater, waiting for them to emerge and go about their days so he can record and decipher their adaptiv",
+    "source": "Phys.org",
+    "published": "2026-12-14T22:40:06+00:00"
+  },
+  {
+    "id": "t1f62e9d8",
+    "origin": "feed",
+    "title": "Researchers find evidence of explosive volcanic eruptions deep in the Pacific",
+    "url": "https://phys.org/news/2026-12-evidence-explosive-volcanic-eruptions-deep.html",
+    "summary": "The Pacific Ocean is known for the numerous volcanoes that make up its Ring of Fire. While volcanoes on land often feature explosive eruptions, high pressure makes these eruptions unlikely underwater.",
+    "source": "Phys.org",
+    "published": "2026-12-14T22:40:04+00:00"
+  },
+  {
+    "id": "tadd2ca5e",
+    "origin": "feed",
+    "title": "Blind mole rats banging their heads against tunnel walls can send surprisingly personalized messages",
+    "url": "https://phys.org/news/2026-12-mole-rats-tunnel-walls-personalized.html",
+    "summary": "Just below ground lives a hardy, aggressive and happy-enough animal that positively thrives on extreme social isolation. The blind mole rat—which, as its name suggests, is sightless—digs its own tunnel system, where it then lives entirely alone, fiercely guarding its turf and drumming its head against the tunnel walls to produce vibrations in the ground.",
+    "source": "Phys.org",
+    "published": "2026-12-14T22:30:01+00:00"
+  },
+  {
+    "id": "t9495a39f",
+    "origin": "feed",
+    "title": "How employment agents can help people with disabilities find meaningful work",
+    "url": "https://phys.org/news/2026-12-employment-agents-people-disabilities-meaningful.html",
+    "summary": "Hudson Williams, Anna Lambe and Connor McDavid have something in common aside from their successful careers: They are represented by talent and sports agents who help them navigate their industries and negotiate employment contracts.",
+    "source": "Phys.org",
+    "published": "2026-12-14T22:20:08+00:00"
+  },
+  {
+    "id": "t390fd8b0",
+    "origin": "feed",
+    "title": "NASA Invites Media to Boeing’s Starliner Launch",
+    "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+    "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical performance and inform planned spacecraft redesigns needed […]",
+    "source": "NASA",
+    "published": "2026-12-14T21:57:22+00:00",
+    "text_file": "state/sources/t390fd8b0.txt"
+  },
+  {
+    "id": "t0e86bf0d",
+    "origin": "feed",
+    "title": "Monkey Day: New species discoveries and hopeful signs for rare monkeys",
+    "url": "https://news.mongabay.com/short-article/2026/12/monkey-day-new-species-discoveries-and-hopeful-signs-for-rare-monkeys/",
+    "summary": "Dec. 14 is World Monkey Day. It was first started in 2000 by two friends as a joke and is now celebrated yearly to raise awareness about our non-human primate cousins. More than 40% of the world’s primate species, including apes, monkeys, lemurs and others, are classified as endangered or worse. Conservationists and researchers are […]",
+    "source": "Mongabay",
+    "published": "2026-12-14T21:46:48+00:00",
+    "text_file": "state/sources/t0e86bf0d.txt"
   },
   {
     "id": "t021cba62",
@@ -30,26 +195,6 @@
     "text_file": "state/sources/t021cba62.txt"
   },
   {
-    "id": "t7ae560bb",
-    "origin": "feed",
-    "title": "Chemical diversity may matter more than biodiversity for healthy ecosystems—new study",
-    "url": "https://phys.org/news/2026-12-chemical-diversity-biodiversity-healthy-ecosystems.html",
-    "summary": "Overwhelming scientific evidence shows that a richer variety of life, termed biodiversity, benefits nature and society. But our new study published in Science Advances suggests that another, less visible form of diversity may be as important and could even determine how much benefit biodiversity provides.",
-    "source": "Phys.org",
-    "published": "2026-12-14T21:20:08+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "tbf0d9bd2",
-    "origin": "feed",
-    "title": "Reconfigurable photonic device uses light to reprogram its own optical state",
-    "url": "https://phys.org/news/2026-12-reconfigurable-photonic-device-reprogram-optical.html",
-    "summary": "Modern photonic chips manipulate light in much the same way that electronic circuits manipulate electricity. But once manufactured, many of their properties are fixed, and tuning them often requires a constant electrical or heat input. As integrated photonic circuit technology advances, there is a growing need for reconfigurable and reprogrammable devices.",
-    "source": "Phys.org",
-    "published": "2026-12-14T21:20:02+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
     "id": "ta5bb10fb",
     "origin": "feed",
     "title": "'Like the dinosaur had died the day before': Newfound predator with short arms had extremely well-preserved 'killing claw'",
@@ -60,26 +205,6 @@
     "text_file": "state/sources/ta5bb10fb.txt"
   },
   {
-    "id": "te00c70e4",
-    "origin": "feed",
-    "title": "Rapidly growing African cities face mounting challenge from unmanaged waste",
-    "url": "https://phys.org/news/2026-12-rapidly-african-cities-mounting-unmanaged.html",
-    "summary": "Rapidly growing cities across Africa are facing a mounting challenge from unmanaged waste, with new research from The University of Manchester revealing how the expansion of urban areas and gaps in infrastructure are shaping where waste builds up.",
-    "source": "Phys.org",
-    "published": "2026-12-14T21:00:08+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t7fe74550",
-    "origin": "feed",
-    "title": "Sheep learn to follow drones to food",
-    "url": "https://phys.org/news/2026-12-sheep-drones-food.html",
-    "summary": "Sheep can rapidly learn to follow drones toward food, according to new research led by Swansea University, suggesting a potential new way to guide animal movement in farming and conservation.",
-    "source": "Phys.org",
-    "published": "2026-12-14T21:00:06+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
     "id": "tbf040ef5",
     "origin": "feed",
     "title": "On this day in space! Dec. 14, 1962: NASA's Mariner 2 spacecraft flies by Venus to make the 1st successful interplanetary flyby",
@@ -88,25 +213,6 @@
     "source": "Space.com",
     "published": "2026-12-14T20:44:58+00:00",
     "text_file": "state/sources/tbf040ef5.txt"
-  },
-  {
-    "id": "t3d23967f",
-    "origin": "feed",
-    "title": "Slime mold rhythms offer clues to how it tackles complex problems without a nervous system",
-    "url": "https://phys.org/news/2026-12-slime-mold-rhythms-clues-tackles.html",
-    "summary": "More than eight decades ago, Japanese biologist Noburo Kamiya investigated the rhythmic movement of protoplasm within the slime mold Physarum polycephalum. What followed was a beautiful chain of discoveries by a squad of \"slime mold senseis\" and their coworkers about this curious, ancient organism.",
-    "source": "Phys.org",
-    "published": "2026-12-14T20:40:08+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t8754238f",
-    "origin": "feed",
-    "title": "How do jellyfish, mosquitoes and hummingbirds taste food?",
-    "url": "https://phys.org/news/2026-12-jellyfish-mosquitoes-hummingbirds-food.html",
-    "summary": "Brainless jellyfish can pretty much spot their dinner in an instant; mosquitoes can taste your skin even before they bite you, ready to turn around in a fraction of a second; and last but not least, hummingbirds detect sweetness using a repurposed taste receptor that was originally programmed for meat … Ultimately, taste is not confined to the human tongue.",
-    "source": "Phys.org",
-    "published": "2026-12-14T20:40:01+00:00"
   },
   {
     "id": "t4d01e995",
@@ -129,24 +235,6 @@
     "text_file": "state/sources/t42f05afa.txt"
   },
   {
-    "id": "t5076d76a",
-    "origin": "feed",
-    "title": "The UK land use paradox: Demanding more could mean achieving less for climate, nature and food",
-    "url": "https://phys.org/news/2026-12-uk-paradox-demanding-climate-nature.html",
-    "summary": "The United Kingdom risks missing climate, nature and food goals unless rival visions for the countryside find common ground, researchers warn.",
-    "source": "Phys.org",
-    "published": "2026-12-14T20:20:06+00:00"
-  },
-  {
-    "id": "t4d357768",
-    "origin": "feed",
-    "title": "Topological vortices in bulk piezoelectric crystals created for the first time",
-    "url": "https://phys.org/news/2026-12-topological-vortices-bulk-piezoelectric-crystals.html",
-    "summary": "A research team at The Hong Kong Polytechnic University (PolyU) has revealed for the first time the existence of topological vortices inside bulk piezoelectric crystals and successfully engineered these microstructures to substantially boost the materials' electromechanical performance.",
-    "source": "Phys.org",
-    "published": "2026-12-14T20:20:02+00:00"
-  },
-  {
     "id": "tb2769bf2",
     "origin": "feed",
     "title": "Electrifying new NASA video captures solar wind in 3D for the first time",
@@ -155,24 +243,6 @@
     "source": "Live Science",
     "published": "2026-12-14T20:06:41+00:00",
     "text_file": "state/sources/tb2769bf2.txt"
-  },
-  {
-    "id": "t4fd891d0",
-    "origin": "feed",
-    "title": "More than a modern trend, seasonal eating might be part of our evolution",
-    "url": "https://phys.org/news/2026-12-modern-trend-seasonal-evolution.html",
-    "summary": "Eating seasonally isn't just a trend. Ancient human ancestors did it too, and their dietary flexibility may have helped them survive, new research from the University of Oregon suggests.",
-    "source": "Phys.org",
-    "published": "2026-12-14T20:00:08+00:00"
-  },
-  {
-    "id": "t626252a5",
-    "origin": "feed",
-    "title": "TAI-seq reveals factors shaping peripheral T-cell clonal selection during infection",
-    "url": "https://phys.org/news/2026-12-tai-seq-reveals-factors-peripheral.html",
-    "summary": "Researchers led by Professors Yang Pengyuan and Lou Jizhong from the Institute of Biophysics of the Chinese Academy of Sciences have developed a new method for simultaneous detection of T cell immune recognition and epigenetic regulatory features. Named Transcriptome, Accessible chromatin, and full-length Immune repertoire-seq (TAI-seq), this method enables the simultaneous profiling of the transc",
-    "source": "Phys.org",
-    "published": "2026-12-14T20:00:06+00:00"
   },
   {
     "id": "t89e715d9",
@@ -197,7 +267,7 @@
   {
     "id": "t18918c58",
     "origin": "feed",
-    "title": "New environment minister appointed to tackle climate change",
+    "title": "New environment minister appointed to tackle climate change challenge",
     "url": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
     "summary": "Sera Evans, MS for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
     "source": "BBC Science",
@@ -219,7 +289,7 @@
     "origin": "feed",
     "title": "Chief Raoni Metuktire spent his life defending the Amazon",
     "url": "https://news.mongabay.com/short-article/2026/12/chief-raoni-metuktire-spent-his-life-defending-the-amazon/",
-    "summary": "Raoni Metuktire, one of the world’s most recognizable Indigenous leaders, has died. Raoni spent a lifetime defending the Kayapó’s territories and became a global symbol of efforts to save the Amazon. Raoni was born in the 1930s in Kayapó territory in what is now Mato Grosso. The Kayapó, who also call themselves Mẽbêngôkre, were hard […]",
+    "summary": "Raoni Metuktire, one of the world’s most recognizable Indigenous leaders, has died. Raoni spent a lifetime defending the Kayapó’s territories and became a global symbol of efforts to save the Amazon. Raoni was born in the 1930s in Kayapó territory in what is now Mato Grosso. The Kayapó, who also call themselves Mẽbêngôkre, were […]",
     "source": "Mongabay",
     "published": "2026-12-14T19:12:14+00:00",
     "text_file": "state/sources/t3d4a34e6.txt"
@@ -361,8 +431,7 @@
     "url": "https://news.mongabay.com/2026/12/endangered-sloths-are-being-electrocuted-in-a-brazilian-beach-town/",
     "summary": "MATA DE SÃO JOÃO, Bahia — The future of the northern maned sloth hangs by a thread along the northern coast of Bahia, the Brazilian state home to most of the species. Classified as endangered on the IUCN’s Red List and vulnerable by the Chico Mendes Institute for Biodiversity Conservation (ICMBio), the species faces a […]",
     "source": "Mongabay",
-    "published": "2026-12-14T16:20:52+00:00",
-    "text_file": "state/sources/ta941e6b3.txt"
+    "published": "2026-12-14T16:20:52+00:00"
   },
   {
     "id": "t7602b36c",
@@ -391,8 +460,7 @@
     "url": "https://news.mongabay.com/2026/12/survey-of-worlds-least-known-penguin-finds-boom-and-bust-in-the-sub-antarctic-pacific/",
     "summary": "It took the scientists three days, sailing 700 kilometers (more than 400 miles) southeast from New Zealand, to reach the remote, uninhabited, but bird-crowded Bounty Islands in November 2022. They landed their vessel, the yacht Evohe, at several sites on these bare granite islands, which have no beaches, to count one of the world’s only […]",
     "source": "Mongabay",
-    "published": "2026-12-14T16:03:11+00:00",
-    "text_file": "state/sources/ta602843f.txt"
+    "published": "2026-12-14T16:03:11+00:00"
   },
   {
     "id": "ta0f064d8",
@@ -481,8 +549,7 @@
     "url": "https://news.mongabay.com/2026/12/wolves-in-the-netherlands-comeback-contempt-and-coexistence/",
     "summary": "In March 2015, a lone gray wolf was photographed on the side of a rural highway in the Netherlands, marking its first appearance in the country since 1881, when the last known wild wolf here was shot. It had wandered across the border from Germany. Residents assumed it was an isolated event. But by 2019, […]",
     "source": "Mongabay",
-    "published": "2026-12-14T14:43:02+00:00",
-    "text_file": "state/sources/t1d7a9fe2.txt"
+    "published": "2026-12-14T14:43:02+00:00"
   },
   {
     "id": "td7bfb4bc",
@@ -501,8 +568,7 @@
     "url": "https://eos.org/research-spotlights/rare-uv-images-reveal-a-new-lightning-behavior",
     "summary": "Fragmented channels during the return stroke hint at new physics insights.",
     "source": "Eos (AGU)",
-    "published": "2026-12-14T14:18:54+00:00",
-    "text_file": "state/sources/t5bd785e9.txt"
+    "published": "2026-12-14T14:18:54+00:00"
   },
   {
     "id": "t9d4eff2a",
@@ -525,21 +591,21 @@
     "text_file": "state/sources/t952cac37.txt"
   },
   {
-    "id": "t86391445",
-    "origin": "feed",
-    "title": "SpaceX is bringing 1,000 of its Starlink satellites back down to Earth",
-    "url": "https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth",
-    "summary": "SpaceX didn't launch a single Starlink mission with its Falcon 9 rocket in November, the first time such a drought had occurred since November 2022.",
-    "source": "Space.com",
-    "published": "2026-12-14T14:00:00+00:00",
-    "text_file": "state/sources/t86391445.txt"
-  },
-  {
     "id": "tb7ad5da6",
     "origin": "feed",
     "title": "Canon EOS R1 review: Is the Canon EOS R1 everything astrophotographers dream of?",
     "url": "https://www.space.com/stargazing/skywatching-kit/canon-eos-r1-review-is-the-canon-eos-r1-everything-astrophotographers-dream-of",
     "summary": "The Canon EOS R1 is an impressive flagship camera built for sports and wildlife photography, but it’s no slouch for astrophotography.",
+    "source": "Space.com",
+    "published": "2026-12-14T14:00:00+00:00",
+    "text_file": "state/sources/tb7ad5da6.txt"
+  },
+  {
+    "id": "t86391445",
+    "origin": "feed",
+    "title": "SpaceX is bringing 1,000 of its Starlink satellites back down to Earth",
+    "url": "https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth",
+    "summary": "SpaceX didn't launch a single Starlink mission with its Falcon 9 rocket in November, the first time such a drought had occurred since November 2022.",
     "source": "Space.com",
     "published": "2026-12-14T14:00:00+00:00"
   },
@@ -855,15 +921,6 @@
     "text_file": "state/sources/t90c1123e.txt"
   },
   {
-    "id": "t6a7c0b88",
-    "origin": "feed",
-    "title": "America’s RV industry linked to deforestation in Indonesian Borneo, investigation finds",
-    "url": "https://news.mongabay.com/2026/12/americas-rv-industry-linked-to-deforestation-in-indonesian-borneo-investigation-finds/",
-    "summary": "JAKARTA — American recreational vehicle (RV) makers sell the promise of getting closer to nature. But a new investigation by two environmental groups suggests that the plywood used in their vehicles may be contributing to the destruction of some of the world’s most biodiverse forests. The investigation links three Indonesian plywood mills supplying the North […]",
-    "source": "Mongabay",
-    "published": "2026-12-14T04:18:31+00:00"
-  },
-  {
     "id": "tb3c539a9",
     "origin": "feed",
     "title": "Diamonds aren’t forever at eight times the speed of sound",
@@ -880,8 +937,7 @@
     "url": "https://www.bbc.com/indonesia/articles/cdrpz8d2py0o?at_medium=RSS&at_campaign=rss",
     "summary": "Baram, minuman fermentasi dari Kalimantan Tengah selalu menjadi bagian dari ritual agama Kaharingan. Tapi zaman telah menggeser nilainya.",
     "source": "BBC Indonesia",
-    "published": "2026-12-14T03:24:38+00:00",
-    "text_file": "state/sources/t0df25f6e.txt"
+    "published": "2026-12-14T03:24:38+00:00"
   },
   {
     "id": "t5a971145",
@@ -924,23 +980,13 @@
     "text_file": "state/sources/tbc276dba.txt"
   },
   {
-    "id": "t2ac4a82e",
-    "origin": "feed",
-    "title": "What COP31 did (and didn’t) deliver for young Bangladesh climate advocates",
-    "url": "https://news.mongabay.com/2026/12/what-cop31-did-and-didnt-deliver-for-young-bangladesh-climate-advocates/",
-    "summary": "For Bangladesh, the stakes of global climate negotiations are unusually direct. Home to roughly 170 million people on a low-lying delta, the country sits at the frontlines of climate change. And it’s the youth of Bangladesh who are in the center of this rising tide. With nearly a fourth of the country’s population aged 15-29 […]",
-    "source": "Mongabay",
-    "published": "2026-12-14T00:45:24+00:00"
-  },
-  {
     "id": "t73c3e1a0",
     "origin": "feed",
-    "title": "Kisah pembalak liar di Sumbar trauma banjir bandang dan beralih jadi petani kopi – 'Saya kapok'",
+    "title": "Kisah pembalak liar di Sumbar trauma banjir bandang dan beralih jadi penjaga hutan – 'Saya kapok'",
     "url": "https://www.bbc.com/indonesia/articles/cmvg2lpn0012o?at_medium=RSS&at_campaign=rss",
     "summary": "Dasrul, mantan kuli angkut kayu, kehilangan sebagian rumahnya akibat banjir tersebut. Pengalaman itu mendorongnya meninggalkan pekerjaan lamanya dan mengembangkan usaha budidaya ikan serta kebun kopi.",
     "source": "BBC Indonesia",
-    "published": "2026-12-14T00:07:30+00:00",
-    "text_file": "state/sources/t73c3e1a0.txt"
+    "published": "2026-12-14T00:07:30+00:00"
   },
   {
     "id": "t05af86cb",
@@ -1345,32 +1391,13 @@
     "published": "2026-12-12T11:00:00+00:00"
   },
   {
-    "id": "tf8556d22",
-    "origin": "feed",
-    "title": "Menerima kesendirian dapat meningkatkan kesehatan mental",
-    "url": "https://www.bbc.com/indonesia/articles/cm5y10zd45yxo?at_medium=RSS&at_campaign=rss",
-    "summary": "Para influencer yang mengampanyekan gaya hidup menikmati waktu sendiri mendorong orang agar merasa nyaman berada dalam kesunyian bersama pikiran mereka. Sejumlah temuan ilmiah menunjukkan mereka mungkin ada benarnya, asalkan seseorang memiliki pola pikir yang tepat.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-12T08:06:11+00:00"
-  },
-  {
-    "id": "t522064bd",
-    "origin": "feed",
-    "title": "Ulrich Siegmund: Dari pengusaha parfum hingga menjadi pemimpin negara bagian berhaluan ekstrem kanan pertama di Jerman sejak 1945",
-    "url": "https://www.bbc.com/indonesia/articles/cm04w24kryxyo?at_medium=RSS&at_campaign=rss",
-    "summary": "Sebelum menawarkan visi politik yang mengantarkannya ke tampuk kekuasaan, Siegmund pernah berusaha menjual produk wewangian guna membantu mengurangi agresivitas dan vandalisme.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-12T05:22:23+00:00"
-  },
-  {
     "id": "t0d37df0c",
     "origin": "feed",
     "title": "APOD: 2026 December 12 – Phaethon’s Brood",
     "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
     "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon’s Brood Explanation: […]",
     "source": "NASA",
-    "published": "2026-12-12T05:05:00+00:00",
-    "text_file": "state/sources/t0d37df0c.txt"
+    "published": "2026-12-12T05:05:00+00:00"
   },
   {
     "id": "t6d6141a2",
@@ -1380,15 +1407,6 @@
     "summary": "Explore computational origami with this math puzzle",
     "source": "Scientific American",
     "published": "2026-12-12T05:00:00+00:00"
-  },
-  {
-    "id": "t9af4f2cf",
-    "origin": "feed",
-    "title": "Benin outperforms nearly all industrialized nations on new Nature Index",
-    "url": "https://news.mongabay.com/2026/12/benin-outperforms-nearly-all-industrialized-nations-on-new-nature-index/",
-    "summary": "The West African nation of Benin ranks second only to Finland on the Nature Relationship Index (NRI), a newly developed measure that seeks to capture the conditions under which both people and the natural world can thrive. “Most measures that bring nature into a development framework look at one side of the relationship: the harm […]",
-    "source": "Mongabay",
-    "published": "2026-12-12T04:32:46+00:00"
   },
   {
     "id": "tb68d43db",
@@ -1444,15 +1462,6 @@
     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its attitude. In general, the motion of any object involves […]",
     "source": "NASA",
     "published": "2026-12-11T17:05:34+00:00"
-  },
-  {
-    "id": "teff0be95",
-    "origin": "feed",
-    "title": "Motion of Free Falling Object",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of […]",
-    "source": "NASA",
-    "published": "2026-12-11T17:04:57+00:00"
   },
   {
     "id": "t6372549b",
@@ -1652,15 +1661,6 @@
     "published": "2026-12-10T14:24:40+00:00"
   },
   {
-    "id": "t78c1f95e",
-    "origin": "feed",
-    "title": "BRAID Renews the Promise of Access to Earth Sciences",
-    "url": "https://eos.org/features/braid-renews-the-promise-of-access-to-earth-sciences",
-    "summary": "The BRAID collective offers pathways featuring broad-access opportunities, intentional collaboration, grassroots leadership, and data-informed initiatives.",
-    "source": "Eos (AGU)",
-    "published": "2026-12-10T14:14:48+00:00"
-  },
-  {
     "id": "t69da7ac0",
     "origin": "feed",
     "title": "A second person has died from alpha-gal syndrome",
@@ -1763,6 +1763,46 @@
     "published": "2026-12-08T15:30:00+00:00"
   },
   {
+    "id": "t9b14ba85",
+    "origin": "feed",
+    "title": "Labu Siam Bisa Diolah Jadi Dodol hingga Bahan Penelitian Obat, Siapa Sangka?",
+    "url": "https://mongabay.co.id/2026/12/15/labu-siam-bisa-diolah-jadi-dodol-hingga-bahan-penelitian-obat-siapa-sangka/",
+    "summary": "Labu siam merupakan sayuran yang mudah ditemukan di pasar. Selain diolah menjadi tumisan atau sayur berkuah, tanaman merambat ini ternyata dapat dimanfaatkan sebagai bahan pembuatan dodol hingga menarik perhatian peneliti karena kandungan senyawa bioaktifnya. Tanaman bernama ilmiah Sechium edule ini berasal dari Meksiko dan dikenal pula dengan sebutan labu jipang. Di Indonesia, satu daerah penghas",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t9b14ba85.txt"
+  },
+  {
+    "id": "tce03cbcb",
+    "origin": "feed",
+    "title": "Nelayan Lombok Sulit Melaut Imbas BBM Langka",
+    "url": "https://mongabay.co.id/2026/12/15/nelayan-lombok-sulit-melaut-imbas-bbm-langka/",
+    "summary": "Antrean kendaraan mengular di Stasiun Pengisian Bahan Bakar Umum (SPBU) di Kabupaten Lombok Utara, Nusa Tenggara Barat (NTB), Senin, (9/11/26). Di mereka, tampak Martodi, seorang nelayan asal Tanjung yang ikut mengantre. Bagi Martodi dan nelayan lainnya, bahan bakar menentukan apakah mereka bisa melaut atau tidak. BBM dia perlukan untuk mengoperasikan perahu. “Kalau tidak dapat, ya […] The post Ne",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/tce03cbcb.txt"
+  },
+  {
+    "id": "te1c1d6bd",
+    "origin": "feed",
+    "title": "Kulit Pohon Beringin Jadi Pakaian, Inilah Warisan Leluhur Masyarakat Lembah Bada",
+    "url": "https://mongabay.co.id/2026/12/15/kulit-pohon-beringin-jadi-pakaian-inilah-warisan-leluhur-masyarakat-lembah-bada/",
+    "summary": "Di Lembah Bada, Sulawesi Tengah, masyarakat memiliki tradisi unik dalam membuat pakaian. Bukan menggunakan kapas atau benang tenun, pakaian tersebut dibuat dari kulit kayu yang diolah hingga menjadi lembaran menyerupai kain. Pakaian tradisional ini dikenal dengan nama ranta, salah satu warisan budaya masyarakat Lembah Bada yang berada dalam lanskap Taman Nasional Lore Lindu, Kabupaten Poso, […] Th",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/te1c1d6bd.txt"
+  },
+  {
+    "id": "t8c3b52b1",
+    "origin": "feed",
+    "title": "Memotret Kehidupan Masyarakat Pesisir Pangandaran",
+    "url": "https://mongabay.co.id/2026/12/14/memotret-kehidupan-masyarakat-pesisir-pangandaran/",
+    "summary": "Ombak bergulung menuju pantai saat sejumlah perempuan menarik tali alat tangkap dari laut. Ada yang mengenakan caping, sebagian lain menutupi kepala dengan kain dan topi. Kaki mereka terendam air, sementara tali panjang terus ditarik menuju daratan. Di antara para pekerja itu, sejumlah mahasiswa ikut membantu. Mereka berusaha merasakan pekerjaan yang selama ini lebih banyak mereka […] The post Mem",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t8c3b52b1.txt"
+  },
+  {
     "id": "t882249b8",
     "origin": "feed",
     "title": "Bagaimana Ular Piton Berukuran Besar Bisa Hidup di Perkotaan?",
@@ -1799,8 +1839,7 @@
     "url": "https://mongabay.co.id/2026/12/14/burung-nasar-dan-tradisi-pemakaman-langit-di-himalaya-apa-hubungannya/",
     "summary": "Burung nasar dikenal sebagai pemakan bangkai yang berperan penting membersihkan sisa-sisa hewan mati di alam. Namun, bagi sebagian masyarakat di dataran tinggi Himalaya, burung ini memiliki makna lebih dalam. Kehadirannya menjadi bagian dari tradisi pemakaman yang telah berlangsung selama berabad. Tradisi tersebut dikenal sebagai sky burial atau pemakaman langit. Di Tibet, ritual ini disebut jhato",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t1f5213ea.txt"
+    "published": ""
   },
   {
     "id": "tb62068cf",
@@ -1809,8 +1848,7 @@
     "url": "https://mongabay.co.id/2026/12/14/semburan-gas-di-bangkalan-evaluasi-geologi-madura-utamakan-keselamatan-warga/",
     "summary": "Niat Muhammad Sa’er mencari air bersih berujung petaka. Alih-alih mendapatkannya, lubang sumur bor di belakang rumahnya di Dusun Timur Leke, Desa Sendang Dajah, Kecamatan Labang, Kabupaten Bangkalan itu justru berubah menjadi bencana yang memaksanya mengungsi. Peristiwa itu bermula pada Sabtu (7/11/26). Setelah dua pekan bekerja hingga Sabtu (21/11/26), mata bor akhirnya mencapai titik yang semula",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/tb62068cf.txt"
+    "published": ""
   },
   {
     "id": "t6c812dfe",
@@ -1819,8 +1857,7 @@
     "url": "https://mongabay.co.id/2026/12/14/pasang-surut-komitmen-indonesia-dalam-memulihkan-gambut/",
     "summary": "Restorasi gambut menjadi salah satu upaya penting pemerintah untuk mengatasi kerusakan ekosistem dan mencegah kebakaran hutan dan lahan (karhutla). Perhatian terhadap pemulihan gambut semakin besar setelah kebakaran hebat melanda sejumlah wilayah Indonesia pada 2015. Pada 2016, pemerintah membentuk Badan Restorasi Gambut (BRG) guna mempercepat pemulihan ekosistem gambut. Namun, perjalanan lembaga ",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t6c812dfe.txt"
+    "published": ""
   },
   {
     "id": "ted82e6ae",
@@ -1829,8 +1866,7 @@
     "url": "https://mongabay.co.id/2026/12/13/komnas-ham-angkat-bicara-kasus-penembakan-petani-di-aceh-bupati-desak-evaluasi-perusahaan/",
     "summary": "Aksi kekerasan bersenjata polisi berujung kematian petani dan melukai sejumlah warga Jambo Reuhat, Kabupaten Aceh Timur, 5 Desember lalu menuai kecaman keras dari berbagai pihak. Komnas HAM pun akan menyelidiki kasus ini. Tragedi ini buntut dari konflik agraria dengan perusahaan sawit, PT Bumi Flora (BF), perusahaan perkebunan sawit ini merupakan rentetan kasus serupa yang […] The post Komnas HAM ",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/ted82e6ae.txt"
+    "published": ""
   },
   {
     "id": "t57f220f0",
@@ -1838,42 +1874,6 @@
     "title": "Bodhan dan Levi, Unit K-9 Pemburu Jerat Satwa di Taman Nasional Gunung Leuser",
     "url": "https://mongabay.co.id/2026/12/13/bodhan-dan-levi-unit-k-9-pemburu-jerat-satwa-di-taman-nasional-gunung-leuser/",
     "summary": "Seekor babi hutan ditemukan mati terjerat dekat air terjun di Taman Nasional Gunung Leuser (TNGL), Kabupaten Aceh Tenggara, Provinsi Aceh. Petugas menduga, masih ada jerat lain yang dipasang pemburu. Forum Konservasi Leuser (FKL) bersama petugas pengamanan hutan dan pengelola Resort Pulo Gadung, Balai Besar Taman Nasional Gunung Leuser (BBTNGL), melakukan penyisiran. Seekor anjing pelacak bernama ",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t33770942",
-    "origin": "feed",
-    "title": "Mengapa Ular Pemakan Siput Punya Gigi Lebih Banyak di Rahang Kanan",
-    "url": "https://mongabay.co.id/2026/12/13/mengapa-ular-pemakan-siput-punya-gigi-lebih-banyak-di-rahang-kanan/",
-    "summary": "Jika cangkang siput darat dipegang dengan puncaknya menghadap ke atas, sebagian besar akan melingkar ke kanan, seperti ulir sekrup biasa. Siput yang melingkar ke arah sebaliknya ada, tetapi jumlahnya jauh lebih sedikit. Perbedaan yang tampak sepele ini ternyata memengaruhi cara pemangsanya makan.Salah satu pemangsa itu adalah ular pemakan siput dari famili Pareidae, yang sebagian besar […] The pos",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t6a8468f0",
-    "origin": "feed",
-    "title": "Teluk Saleh Bakal Jadi Kawasan Konservasi Penting bagi Hiu Paus",
-    "url": "https://mongabay.co.id/2026/12/13/teluk-saleh-bakal-jadi-kawasan-konservasi-penting-bagi-hiu-paus/",
-    "summary": "Rencana pembentukan kawasan konservasi perairan bagi hiu paus di Teluk Saleh, Indonesia, akan memberikan perlindungan penting bagi ikan terbesar di dunia ini pada berbagai tahap siklus hidupnya, menurut para pegiat konservasi. Selain menjadi jalur migrasi dan tempat mencari makan bagi hiu paus dewasa, semakin banyak bukti menunjukkan bahwa teluk yang terlindung ini juga menjadi tempat […] The post",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "ta61944d9",
-    "origin": "feed",
-    "title": "Teripang, Makhluk Apakah Ini?",
-    "url": "https://mongabay.co.id/2026/12/13/teripang-makhluk-apakah-ini/",
-    "summary": "Bentuk tubuhnya sederhana dan gerakannya lambat di dasar laut. Namun, teripang memiliki peran penting dalam menjaga keseimbangan ekosistem perairan. Hewan laut ini juga menjadi komoditas bernilai ekonomi tinggi yang banyak diperdagangkan hingga pasar internasional. Teripang merupakan hewan tidak bertulang belakang dari kelas Holothuroidea. Di dunia, terdapat sekitar 1.700 spesies teripang, dengan ",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t24cdc028",
-    "origin": "feed",
-    "title": "Pulau Kelapan, Rumah Bagi 19 Genus Karang di Bangka Belitung",
-    "url": "https://mongabay.co.id/2026/12/13/pulau-kelapan-rumah-bagi-19-genus-karang-di-bangka-belitung/",
-    "summary": "Di tengah Selat Gaspar, Kepulauan Bangka Belitung, terdapat sebuah pulau kecil yang dikelilingi terumbu karang dan menjadi rumah bagi beragam biota laut. Pulau tersebut bernama Kelapan, terletak di Kecamatan Lepar Pongok, Kabupaten Bangka Selatan. Pulau yang mayoritas dihuni masyarakat Suku Bugis ini dikenal sebagai penghasil ikan teri atau bilis (Stolephorus tri) dan cumi-cumi. Kehidupan masyarak",
     "source": "Mongabay Indonesia",
     "published": ""
   }
