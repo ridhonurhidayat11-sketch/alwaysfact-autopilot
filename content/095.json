@@ -1,0 +1,220 @@
+{
+  "topic": "Amuba api: makhluk mikro yang beranak di air 63°C",
+  "image_query": "Bumpass Hell Lassen Volcanic National Park",
+  "pillar": "Hewan dan alam",
+  "hook_options": [
+    "Amuba api ternyata beranak di air 63°C",
+    "Makhluk mikro yang tahan air panas gunung api"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "title": "Amuba api ternyata beranak di air 63°C",
+      "body": "Amuba api adalah makhluk bersel satu yang hidup di mata air panas dekat gunung api di California.",
+      "image_query": "Bumpass Hell Lassen Volcanic National Park",
+      "takeaway": "Makhluk sekecil itu tahan air yang sangat panas.",
+      "icon": "flame"
+    },
+    {
+      "type": "fact",
+      "title": "Ditemukan di mata air panas",
+      "body": "Peneliti mengambil contoh makhluk mikro dari aliran air panas di Taman Nasional Gunung Api Lassen, California.",
+      "image_query": "Lassen Volcanic National Park hot spring",
+      "takeaway": "Tempatnya: mata air panas dekat gunung api.",
+      "icon": "globe"
+    },
+    {
+      "type": "compare",
+      "title": "Batas lama: 60°C",
+      "body": "Selama puluhan tahun, ilmuwan mengira makhluk bersel rumit **tidak bisa tumbuh** di atas 60°C. Hewan, tumbuhan, dan jamur termasuk golongan ini.",
+      "takeaway": "Dulu 60°C dianggap batas atas.",
+      "icon": "clock",
+      "viz": {
+        "kind": "compare",
+        "items": [
+          {
+            "label": "Batas lama",
+            "value": 60
+          },
+          {
+            "label": "Amuba api",
+            "value": 63
+          }
+        ],
+        "unit": "°C",
+        "caption": "Batas panas untuk tumbuh"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Amuba api melewati batas itu",
+      "body": "Di air 63°C, amuba api tidak cuma bertahan. Ia **membelah diri** dan beranak.",
+      "takeaway": "Ia beranak di air 63°C.",
+      "icon": "flame",
+      "viz": {
+        "kind": "stat",
+        "value": "63°C",
+        "label": "suhu air saat ia beranak",
+        "note": "melewati batas lama 60°C"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Di 70°C ia pura-pura 'tidur'",
+      "body": "Saat terlalu panas, ia mengubah bentuk dan membuat lapisan pelindung. Setelah air mendingin, ia pulih lagi.",
+      "takeaway": "Bertahan sampai 70°C, lalu pulih.",
+      "icon": "droplet",
+      "viz": {
+        "kind": "steps",
+        "items": [
+          "Air makin panas",
+          "Bentuk berubah, lapisan pelindung muncul",
+          "Air mendingin, ia pulih"
+        ],
+        "caption": "Cara bertahan di 70°C"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Rahasianya ada di gen",
+      "body": "Ia punya tambahan gen, yaitu kode pembentuk tubuh, untuk merawat protein dan memperbaiki DNA.",
+      "takeaway": "Gen tambahan melindungi sel dari panas.",
+      "icon": "dna"
+    },
+    {
+      "type": "fact",
+      "title": "Kaitannya denganmu",
+      "body": "Batas yang kita kira mutlak ternyata bisa bergeser. Peneliti menduga masih ada makhluk lain yang tahan lebih panas.",
+      "takeaway": "Alam masih menyimpan banyak kejutan.",
+      "icon": "bulb"
+    },
+    {
+      "type": "cta",
+      "title": "Mau tahu kejutan sains lain?",
+      "body": "Ikuti @alwaysfact_ untuk fakta sains tiap hari. Kirim ke temanmu yang suka hal aneh di alam."
+    }
+  ],
+  "caption": "Fakta sains: ada amuba api yang beranak di air 63°C. Amuba adalah makhluk bersel satu. Jenis baru ini ditemukan di mata air panas di California, dan melewati batas 60°C yang dulu dikira mentok. Di 70°C ia bertahan dengan lapisan pelindung. Kirim ke temanmu yang suka fakta aneh!\n\nSumber: ScienceDaily (Cell Press), 14 Desember 2026.",
+  "hashtags": [
+    "faktasains",
+    "sains",
+    "amuba",
+    "alam",
+    "alwaysfact",
+    "tahukahkamu",
+    "biologi"
+  ],
+  "claims": [
+    {
+      "text": "Peneliti menemukan amuba jenis baru yang bisa makan dan berkembang biak di air 63°C.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm"
+    },
+    {
+      "text": "Amuba api ditemukan di Taman Nasional Gunung Api Lassen, California.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm"
+    },
+    {
+      "text": "Amuba api bisa bertahan terpapar suhu sampai 70°C dengan mengubah bentuk dan membuat lapisan pelindung.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm"
+    },
+    {
+      "text": "Selama puluhan tahun, ilmuwan menganggap 60°C sebagai batas atas pertumbuhan makhluk bersel rumit, yang mencakup hewan, tumbuhan, dan jamur.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm"
+    },
+    {
+      "text": "Amuba yang terpapar 70°C bisa pulih setelah dikembalikan ke suhu lebih dingin.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm"
+    },
+    {
+      "text": "Dibanding amuba lain, jenis baru ini punya gen tambahan untuk menjaga protein dan memperbaiki DNA.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm"
+    },
+    {
+      "text": "Menurut peneliti, mungkin ada makhluk bersel rumit lain yang bertahan di suhu lebih tinggi dari yang diketahui.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm"
+    }
+  ],
+  "music_suggestions": [
+    "Tenang dan penasaran, tempo sedang",
+    "Elektronik ringan, tempo cepat",
+    "Ambient misterius, tempo lambat"
+  ],
+  "id": "095",
+  "status": "queued",
+  "verification": [
+    {
+      "claim": 1,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
+      "quote": "capable of feeding and reproducing in water heated to 63°C (145°F)",
+      "note": "Cell journal study",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 2,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
+      "quote": "The organism, found in Lassen Volcanic National Park, can even withstand",
+      "note": "location",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 3,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
+      "quote": "temperatures as high as 70°C (158°F) by changing its shape and developing a protective outer layer",
+      "note": "survival",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 4,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
+      "quote": "For decades, scientists have regarded 60°C (140°F) as their upper temperature limit for growth",
+      "note": "old limit; group includes animals, plants, fungi per text",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 5,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
+      "quote": "Individuals exposed to 70°C (158°F) were able to recover once they were returned to cooler conditions.",
+      "note": "recovery",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 6,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
+      "quote": "carries additional genes involved in maintaining proteins and repairing DNA",
+      "note": "genes",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 7,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
+      "quote": "There could be more eukaryotes that can survive at even higher temperatures than we know of.",
+      "note": "researcher quote",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 0,
+      "verdict": "supported",
+      "note": "slides and caption say nothing stronger than the claims"
+    }
+  ],
+  "origin": "routine",
+  "source_url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
+  "topic_id": "t9fba0a34",
+  "image_credits": [
+    "Brocken Inaglory / CC BY-SA 3.0 (Wikimedia Commons)"
+  ]
+}
