@@ -1,0 +1,174 @@
+{
+  "topic": "Batu di Grand Canyon bocorkan: dulu sehari di Bumi cuma 19 jam",
+  "image_query": "Grand Canyon",
+  "pillar": "Alam semesta dan fisika",
+  "hook_options": [
+    "Dulu sehari cuma 19 jam, kata batu berumur miliaran tahun",
+    "Batu purba membocorkan panjang hari di Bumi zaman dulu"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "title": "Dulu sehari cuma 19 jam, kata batu berumur miliaran tahun",
+      "body": "Grand Canyon adalah lembah raksasa di Amerika yang dindingnya menyimpan batu berumur miliaran tahun.",
+      "image_query": "Grand Canyon",
+      "icon": "globe",
+      "takeaway": "Batu tua bisa mencatat panjang hari."
+    },
+    {
+      "type": "fact",
+      "title": "Batunya berlapis-lapis seperti buku",
+      "body": "Air sungai mengikis lembah itu dalam-dalam. Jadi lapisan batu tuanya **terbuka** dan bisa dibaca peneliti.",
+      "image_query": "Hakatai Shale Grand Canyon",
+      "icon": "magnifier",
+      "takeaway": "Lembah ini seperti buku sejarah Bumi."
+    },
+    {
+      "type": "fact",
+      "title": "Peneliti turun ke dasar lembah",
+      "body": "Seorang ahli batuan menghabiskan sekitar **2 minggu** di sana bersama rekannya untuk memeriksa lapisan batu.",
+      "image_query": "Colorado River Grand Canyon",
+      "icon": "bulb",
+      "takeaway": "Butuh kerja lapangan berminggu-minggu."
+    },
+    {
+      "type": "fact",
+      "title": "Batunya berumur 1.25 miliar tahun",
+      "body": "Itu lebih tua dari dinosaurus. Di batu itu ada lapisan putih yang berkelompok dengan pola teratur.",
+      "icon": "clock",
+      "takeaway": "Batunya jauh lebih tua dari dinosaurus.",
+      "viz": {
+        "kind": "stat",
+        "value": "1.25 miliar",
+        "label": "tahun umur batu",
+        "note": "di Grand Canyon"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Pola lapisan itu menunjukkan sehari cuma 19 jam",
+      "body": "Pola itu mengikuti perubahan orbit Bumi. Hitungannya: **satu hari cuma sekitar 19 jam**, lebih pendek dari hari kita.",
+      "icon": "clock",
+      "takeaway": "Bumi dulu berputar lebih cepat.",
+      "viz": {
+        "kind": "stat",
+        "value": "19 jam",
+        "label": "panjang satu hari",
+        "note": "di Bumi purba"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Bulan juga lebih dekat ke Bumi",
+      "body": "Menurut penelitian yang sama, Bulan dulu **10%** lebih dekat daripada sekarang. Jaraknya pelan-pelan menjauh.",
+      "image_query": "Moon",
+      "icon": "planet",
+      "takeaway": "Bulan dulu lebih dekat dari sekarang."
+    },
+    {
+      "type": "fact",
+      "title": "Kaitannya denganmu",
+      "body": "Hari 24 jam yang kamu rasakan bukan harga mati. Panjang hari Bumi berubah pelan selama miliaran tahun.",
+      "icon": "bulb",
+      "takeaway": "Panjang hari ternyata bisa berubah."
+    },
+    {
+      "type": "cta",
+      "title": "Follow @alwaysfact_ biar tidak ketinggalan",
+      "body": "Kirim ke temanmu yang selalu merasa sehari kurang panjang.",
+      "icon": "heart",
+      "takeaway": "Follow dan kirim ke temanmu."
+    }
+  ],
+  "caption": "Dulu sehari di Bumi cuma 19 jam, kata batu di Grand Canyon.\n\nLapisan batu berumur sekitar 1.25 miliar tahun ternyata mencatat perubahan orbit Bumi. Dari pola itu, peneliti menghitung bahwa satu hari waktu itu hanya sekitar 19 jam dan Bulan sekitar 10% lebih dekat. Kirim ke temanmu yang merasa sehari kurang panjang!\n\nSumber: Eos (AGU), 15 Desember 2026.",
+  "hashtags": [
+    "fakta",
+    "sains",
+    "grandcanyon",
+    "bumi",
+    "bulan",
+    "faktaunik",
+    "alwaysfact",
+    "geologi"
+  ],
+  "claims": [
+    {
+      "text": "Pola lapisan batu di Grand Canyon menunjukkan bahwa satu hari di Bumi purba hanya sekitar 19 jam.",
+      "source_name": "Eos (AGU)",
+      "source_url": "https://eos.org/articles/grand-canyon-rocks-trace-the-length-of-an-ancient-day"
+    },
+    {
+      "text": "Batu yang diteliti berumur sekitar 1.25 miliar tahun.",
+      "source_name": "Eos (AGU)",
+      "source_url": "https://eos.org/articles/grand-canyon-rocks-trace-the-length-of-an-ancient-day"
+    },
+    {
+      "text": "Pada masa itu Bulan 10% lebih dekat ke Bumi dibanding sekarang.",
+      "source_name": "Eos (AGU)",
+      "source_url": "https://eos.org/articles/grand-canyon-rocks-trace-the-length-of-an-ancient-day"
+    },
+    {
+      "text": "Peneliti menghabiskan sekitar 2 minggu di Taman Nasional Grand Canyon untuk memeriksa batu itu.",
+      "source_name": "Eos (AGU)",
+      "source_url": "https://eos.org/articles/grand-canyon-rocks-trace-the-length-of-an-ancient-day"
+    }
+  ],
+  "music_suggestions": [
+    "lembut penasaran, tempo sedang",
+    "ambient misterius, tempo pelan",
+    "ceria ringan, tempo sedang"
+  ],
+  "id": "096",
+  "status": "queued",
+  "verification": [
+    {
+      "claim": 1,
+      "verdict": "supported",
+      "evidence_url": "https://eos.org/articles/grand-canyon-rocks-trace-the-length-of-an-ancient-day",
+      "quote": "Rhythmic patterns observed in layers of shale suggest that a day during the Proterozoic was only about 19 hours long.",
+      "note": "19 jam tertulis di subjudul",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 2,
+      "verdict": "supported",
+      "evidence_url": "https://eos.org/articles/grand-canyon-rocks-trace-the-length-of-an-ancient-day",
+      "quote": "The rocks were roughly 1.25 billion years old and consisted of reddish-orange mudstones",
+      "note": "umur batu",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 3,
+      "verdict": "supported",
+      "evidence_url": "https://eos.org/articles/grand-canyon-rocks-trace-the-length-of-an-ancient-day",
+      "quote": "a day was just 19 hours long during the Proterozoic and that the Moon was 10% closer than it is today",
+      "note": "Bulan 10% lebih dekat",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 4,
+      "verdict": "supported",
+      "evidence_url": "https://eos.org/articles/grand-canyon-rocks-trace-the-length-of-an-ancient-day",
+      "quote": "spent roughly 2 weeks with several of her collaborators in Grand Canyon National Park",
+      "note": "kerja lapangan 2023",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 0,
+      "verdict": "supported",
+      "note": "slides and caption say nothing stronger than the claims"
+    }
+  ],
+  "origin": "routine",
+  "source_url": "https://eos.org/articles/grand-canyon-rocks-trace-the-length-of-an-ancient-day",
+  "topic_id": "tc0f11c3f",
+  "image_credits": [
+    "NASA/GSFC/METI/ERSDAC/JAROS, and U.S./Japan ASTER Science Te / NASA media (public domain unless noted) (NASA)",
+    "NASA/GSFC/LaRC/JPL, MISR Team / NASA media (public domain unless noted) (NASA)",
+    "NASA/GSFC/METI/ERSDAC/JAROS, and U.S./Japan ASTER Science Te / NASA media (public domain unless noted) (NASA)",
+    "NASA/JPL-Caltech / NASA media (public domain unless noted) (NASA)",
+    "NASA/GSFC/METI/ERSDAC/JAROS, and U.S./Japan ASTER Science Te / NASA media (public domain unless noted) (NASA)",
+    "Mgimelfarb / CC0 (Wikimedia Commons)",
+    "Tuxyso / CC BY-SA 3.0 (Wikimedia Commons)"
+  ]
+}
