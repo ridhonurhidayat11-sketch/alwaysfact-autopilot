@@ -1,5 +1,75 @@
 [
   {
+    "id": "t21cccf90",
+    "origin": "feed",
+    "title": "Stepping stone to amino acids discovered on Titan",
+    "url": "https://phys.org/news/2026-12-stone-amino-acids-titan.html",
+    "summary": "For the first time, astronomers have detected the prebiotic molecule methanimine in the atmosphere of Titan using the Atacama Large Millimeter/submillimeter Array (ALMA). The results have been published in The Astrophysical Journal Letters. Molecules like this were predicted to exist on Titan but not identified—until now. This reinforces the idea of a chemical environment on Titan where abiotic sy",
+    "source": "Phys.org",
+    "published": "2026-12-15T09:33:58+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tea7f64a4",
+    "origin": "feed",
+    "title": "Christopher Perrins obituary",
+    "url": "https://www.theguardian.com/environment/2026/dec/15/christopher-perrins-obituary",
+    "summary": "Leading ornithologist whose pioneering research on Britain’s largest bird led him to be appointed Warden of the Swans Christopher Perrins was the leading ornithologist of his generation, his career as a scientist, teacher and author spanning both the academic and popular branches of the discipline. To the general public, though, he was better known as the Warden of the Swans, a role in the royal h",
+    "source": "The Guardian Science",
+    "published": "2026-12-15T09:00:17+00:00",
+    "text_file": "state/sources/tea7f64a4.txt"
+  },
+  {
+    "id": "t3ec50165",
+    "origin": "feed",
+    "title": "The smallest thing in the universe could be a black hole",
+    "url": "https://www.newscientist.com/article/2604035-the-smallest-thing-in-the-universe-could-be-a-black-hole/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "summary": "The question of the smallest object in the universe is complicated by the definition of “object”, but columnist Leah Crane says it turns out to be a black hole – probably",
+    "source": "New Scientist",
+    "published": "2026-12-15T09:00:00+00:00",
+    "text_file": "state/sources/t3ec50165.txt"
+  },
+  {
+    "id": "td12437f3",
+    "origin": "feed",
+    "title": "An interesting secondary landslide from the 30 October 2026 GLOF at Sintaphu Lake in Bhutan",
+    "url": "https://eos.org/thelandslideblog/sintaphu-glof-landslide-1",
+    "summary": "Satellite images by Planet Labs reveal a secondary landslide from the 30 October 2026 GLOF at Sintaphu Lake in Bhutan, which occurred almost a week after the flood. On 30 October 2026, a major glacial lake outburst flood (GLOF) started at Sintaphu Lake in Bhutan. The flood caused significant damage downstream. Reliefweb has a good […]",
+    "source": "Eos (AGU)",
+    "published": "2026-12-15T08:15:49+00:00",
+    "text_file": "state/sources/td12437f3.txt"
+  },
+  {
+    "id": "t09c66279",
+    "origin": "feed",
+    "title": "Sel-sel manusia lain ternyata hidup di dalam tubuh Anda dan turut menentukan kesehatan Anda",
+    "url": "https://www.bbc.com/indonesia/articles/c9e85ld0j7zmo?at_medium=RSS&at_campaign=rss",
+    "summary": "Banyak dari kita memiliki sel-sel yang berasal dari ibu, nenek, saudara kandung yang masih hidup, bahkan \"saudara kembar yang menghilang\". Keberadaan sel-sel ini dapat berdampak besar terhadap kesehatan kita.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-15T08:02:38+00:00",
+    "text_file": "state/sources/t09c66279.txt"
+  },
+  {
+    "id": "t15072dde",
+    "origin": "feed",
+    "title": "Blood-red 'heartbeat' pulses at the center of surging Svalbard glacier",
+    "url": "https://www.livescience.com/planet-earth/arctic/blood-red-heartbeat-pulses-at-the-center-of-surging-svalbard-glacier-earth-from-space",
+    "summary": "A time-lapse visualization, made with nearly a decade's worth of satellite data, shows how the movement of a rare surging glacier \"pulses like a heart\" at the center of a giant ice sheet on Svalbard's Edgeøya island.",
+    "source": "Live Science",
+    "published": "2026-12-15T08:00:00+00:00",
+    "text_file": "state/sources/t15072dde.txt"
+  },
+  {
+    "id": "t963fc604",
+    "origin": "feed",
+    "title": "The women tracking jaguars in Mexico’s last rainforests",
+    "url": "https://news.mongabay.com/short-article/2026/12/the-women-tracking-jaguars-in-mexicos-last-rainforests/",
+    "summary": "In Mexico’s biodiverse La Chinantla region, Indigenous Chinantec women are monitoring wildlife in the forests where they’ve lived for generations. Using camera traps and their knowledge of the landscape, they’ve documented at least 24 mammal species, including jaguars, pumas and ocelots. The work is helping them learn more about the animals around their communities and […]",
+    "source": "Mongabay",
+    "published": "2026-12-15T07:44:14+00:00",
+    "text_file": "state/sources/t963fc604.txt"
+  },
+  {
     "id": "t966d0184",
     "origin": "feed",
     "title": "Quantum computers are now closer than ever to being useful – and dangerous",
@@ -216,8 +286,7 @@
     "url": "https://phys.org/news/2026-12-shadow-economy-linked-house-prices.html",
     "summary": "House prices tend to rise faster when the shadow economy grows—with the effect stronger in emerging economies than in advanced economies—according to a new study.",
     "source": "Phys.org",
-    "published": "2026-12-15T00:10:03+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-15T00:10:03+00:00"
   },
   {
     "id": "t85ab0702",
@@ -284,15 +353,6 @@
     "summary": "The sun was just cracking the horizon as Roger Hanlon, a senior scientist at the Marine Biological Laboratory, waited patiently in the shallows of the Caribbean Sea for an octopus to emerge from its den. With a career studying octopuses that spans 50 years, Hanlon has spent thousands of hours underwater, waiting for them to emerge and go about their days so he can record and decipher their adaptiv",
     "source": "Phys.org",
     "published": "2026-12-14T22:40:06+00:00"
-  },
-  {
-    "id": "t1f62e9d8",
-    "origin": "feed",
-    "title": "Researchers find evidence of explosive volcanic eruptions deep in the Pacific",
-    "url": "https://phys.org/news/2026-12-evidence-explosive-volcanic-eruptions-deep.html",
-    "summary": "The Pacific Ocean is known for the numerous volcanoes that make up its Ring of Fire. While volcanoes on land often feature explosive eruptions, high pressure makes these eruptions unlikely underwater.",
-    "source": "Phys.org",
-    "published": "2026-12-14T22:40:04+00:00"
   },
   {
     "id": "t390fd8b0",
@@ -471,8 +531,7 @@
     "url": "https://news.mongabay.com/2026/12/indonesia-must-provide-more-information-before-moving-javan-rhinos-commentary/",
     "summary": "Indonesia’s proposal to create a second habitat for the critically endangered Javan rhinoceros deserves serious consideration. It should also invite serious scrutiny. At COP31 in Antalya, presidential special envoy Hashim Djojohadikusumo raised the prospect of moving some Javan rhinos (Rhinoceros sondaicus) from Ujung Kulon National Park in Banten province to Alas Purwo National Park in […]",
     "source": "Mongabay",
-    "published": "2026-12-14T18:45:06+00:00",
-    "text_file": "state/sources/t887623ca.txt"
+    "published": "2026-12-14T18:45:06+00:00"
   },
   {
     "id": "td2bbe756",
@@ -632,16 +691,6 @@
     "text_file": "state/sources/t15178259.txt"
   },
   {
-    "id": "t805e5fd3",
-    "origin": "feed",
-    "title": "Experts warn against pausing weight-loss jabs over Christmas",
-    "url": "https://www.theguardian.com/science/2026/dec/14/experts-warn-against-pausing-weight-loss-jabs-over-christmas",
-    "summary": "Interrupting treatment could increase appetite, trigger weight regain and complicate restarting medication Christmas is often seen as a time for indulging in turkey, wine and puddings, but experts have warned people using weight-loss jabs not to pause their medication over the festive break. Medicines such as Wegovy and Mounjaro, broadly known as GLP-1 drugs, have become widely used for weight los",
-    "source": "The Guardian Science",
-    "published": "2026-12-14T15:02:51+00:00",
-    "text_file": "state/sources/t805e5fd3.txt"
-  },
-  {
     "id": "t14dd2fcb",
     "origin": "feed",
     "title": "Sprawling panorama reveals Curiosity's big year on Mars | Space photo of the day for Dec. 14, 2026",
@@ -687,8 +736,7 @@
     "url": "https://eos.org/features/watching-earths-magnetosphere-for-superstorms-from-the-sun",
     "summary": "As civilization becomes more dependent on technology and space systems, old-school geomagnetic observatories are more vital than ever.",
     "source": "Eos (AGU)",
-    "published": "2026-12-14T14:19:13+00:00",
-    "text_file": "state/sources/td7bfb4bc.txt"
+    "published": "2026-12-14T14:19:13+00:00"
   },
   {
     "id": "t5bd785e9",
@@ -716,18 +764,7 @@
     "url": "https://www.newscientist.com/article/2593174-in-the-lost-world-of-zealandia-dinosaurs-thrived-long-after-the-asteroid-impact/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "Everyone knows the dinosaurs went extinct 66 million years ago. Except, actually, some lived on in a strange and inhospitable ecosystem now submerged beneath the sea",
     "source": "New Scientist",
-    "published": "2026-12-14T14:00:00+00:00",
-    "text_file": "state/sources/t952cac37.txt"
-  },
-  {
-    "id": "t86391445",
-    "origin": "feed",
-    "title": "SpaceX is bringing 1,000 of its Starlink satellites back down to Earth",
-    "url": "https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth",
-    "summary": "SpaceX didn't launch a single Starlink mission with its Falcon 9 rocket in November, the first time such a drought had occurred since November 2022.",
-    "source": "Space.com",
-    "published": "2026-12-14T14:00:00+00:00",
-    "text_file": "state/sources/t86391445.txt"
+    "published": "2026-12-14T14:00:00+00:00"
   },
   {
     "id": "tb7ad5da6",
@@ -735,6 +772,16 @@
     "title": "Canon EOS R1 review: Is the Canon EOS R1 everything astrophotographers dream of?",
     "url": "https://www.space.com/stargazing/skywatching-kit/canon-eos-r1-review-is-the-canon-eos-r1-everything-astrophotographers-dream-of",
     "summary": "The Canon EOS R1 is an impressive flagship camera built for sports and wildlife photography, but it’s no slouch for astrophotography.",
+    "source": "Space.com",
+    "published": "2026-12-14T14:00:00+00:00",
+    "text_file": "state/sources/tb7ad5da6.txt"
+  },
+  {
+    "id": "t86391445",
+    "origin": "feed",
+    "title": "SpaceX is bringing 1,000 of its Starlink satellites back down to Earth",
+    "url": "https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth",
+    "summary": "SpaceX didn't launch a single Starlink mission with its Falcon 9 rocket in November, the first time such a drought had occurred since November 2022.",
     "source": "Space.com",
     "published": "2026-12-14T14:00:00+00:00"
   },
@@ -804,15 +851,6 @@
     "source": "BBC Indonesia",
     "published": "2026-12-14T11:36:58+00:00",
     "text_file": "state/sources/t5d284318.txt"
-  },
-  {
-    "id": "t08251424",
-    "origin": "feed",
-    "title": "Australia’s week of cyber chaos is a taste of things to come",
-    "url": "https://www.newscientist.com/article/2604188-australias-week-of-cyber-chaos-is-a-taste-of-things-to-come/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "A wave of crippling cyberattacks targeting Australia’s largest food retailer, a major bank, government agencies and the national postal service illustrates how many organisations are vulnerable to criminals aided by AI",
-    "source": "New Scientist",
-    "published": "2026-12-14T11:11:04+00:00"
   },
   {
     "id": "t3f22e82b",
@@ -889,8 +927,7 @@
     "url": "https://www.livescience.com/chemistry/why-are-glass-and-liquid-water-transparent",
     "summary": "Water and ice are very different materials, but they're both transparent.",
     "source": "Live Science",
-    "published": "2026-12-14T10:00:00+00:00",
-    "text_file": "state/sources/tcd66cd89.txt"
+    "published": "2026-12-14T10:00:00+00:00"
   },
   {
     "id": "tcb441236",
@@ -899,8 +936,7 @@
     "url": "https://www.bbc.com/indonesia/articles/c6n4ekjwx2rjo?at_medium=RSS&at_campaign=rss",
     "summary": "Gangguan dilaporkan terjadi pada sejumlah layanan milik Meta, termasuk WhatsApp, Facebook, dan Instagram. Dalam pernyataan kepada BBC, Meta mengatakan pihaknya mengetahui bahwa \"sebagian pengguna mengalami kesulitan mengakses platform Meta\".",
     "source": "BBC Indonesia",
-    "published": "2026-12-14T09:45:48+00:00",
-    "text_file": "state/sources/tcb441236.txt"
+    "published": "2026-12-14T09:45:48+00:00"
   },
   {
     "id": "t4b304877",
@@ -931,15 +967,6 @@
     "source": "The Conversation Indonesia",
     "published": "2026-12-14T07:15:36+00:00",
     "text_file": "state/sources/t2ec31120.txt"
-  },
-  {
-    "id": "t78d1992f",
-    "origin": "feed",
-    "title": "In South Africa, sighting of long-lost crab highlights a new way to assess mangrove restoration",
-    "url": "https://news.mongabay.com/2026/12/in-south-africa-sighting-of-long-lost-crab-highlights-a-new-way-to-assess-mangrove-restoration/",
-    "summary": "In January 2026, a camera trained on the floor of a patch of mangroves on South Africa’s Indian Ocean coastline filmed a tiny crab sidling across the swampy sediment. Cranuca inversa, a fiddler crab found along the Red Sea and down the Western Indian Ocean’s shoreline, hadn’t been definitively recorded by scientists in South Africa […]",
-    "source": "Mongabay",
-    "published": "2026-12-14T06:22:27+00:00"
   },
   {
     "id": "t3255a6e2",
@@ -1354,15 +1381,6 @@
     "text_file": "state/sources/tb868047b.txt"
   },
   {
-    "id": "t21035d59",
-    "origin": "feed",
-    "title": "Seni makan sendirian ala Jepang dan mengapa banyak orang menikmatinya",
-    "url": "https://www.bbc.com/indonesia/articles/c6kgd9yyvek7o?at_medium=RSS&at_campaign=rss",
-    "summary": "Sikap masyarakat mulai berubah seiring berkembangnya budaya \"super solo\" di Jepang, yang mendorong orang untuk menikmati berbagai aktivitas seorang diri, mulai dari makan di restoran, karaoke, hingga bepergian.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-13T05:40:35+00:00"
-  },
-  {
     "id": "t48895e9b",
     "origin": "feed",
     "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
@@ -1390,15 +1408,6 @@
     "source": "Scientific American",
     "published": "2026-12-13T00:20:00+00:00",
     "text_file": "state/sources/te33e580f.txt"
-  },
-  {
-    "id": "t3f017001",
-    "origin": "feed",
-    "title": "Physicists just sent a message through a brick wall using only gravity and a 1950s elevator",
-    "url": "https://www.livescience.com/physics-mathematics/physicists-just-sent-a-message-through-a-brick-wall-using-only-gravity-and-a-1950s-elevator",
-    "summary": "Gravity can't be blocked by walls, metal or anything else. Physicists in Australia used that fact, an elevator counterweight and a decades-old gravity sensor to send the word \"gravity\" through a wall.",
-    "source": "Live Science",
-    "published": "2026-12-12T15:00:00+00:00"
   },
   {
     "id": "te660bbe3",
@@ -1668,15 +1677,6 @@
     "source": "Science News",
     "published": "2026-12-10T15:00:00+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t1181367f",
-    "origin": "feed",
-    "title": "Salton Sea Dust Raises Preterm Birth Risks",
-    "url": "https://eos.org/articles/salton-sea-dust-raises-preterm-birth-risks",
-    "summary": "Health risks were elevated even more for pregnant people from socially vulnerable communities.",
-    "source": "Eos (AGU)",
-    "published": "2026-12-10T14:24:40+00:00"
   },
   {
     "id": "t69da7ac0",
