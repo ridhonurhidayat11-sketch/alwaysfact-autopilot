@@ -1,0 +1,191 @@
+{
+  "topic": "Tikus tanah tanpa bulu ternyata bisa bernapas lewat kulit",
+  "image_query": "Heterocephalus glaber naked mole rat",
+  "pillar": "Hewan dan alam",
+  "hook_options": [
+    "Ada mamalia yang bernapas lewat kulitnya",
+    "Tikus tanah ini bisa bernapas lewat kulit"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "title": "Ada mamalia yang bernapas lewat kulitnya",
+      "body": "Tikus tanah tanpa bulu adalah hewan pengerat yang hidup di lubang bawah tanah dan berkoloni seperti semut.",
+      "image_query": "Heterocephalus glaber naked mole rat",
+      "icon": "magnifier"
+    },
+    {
+      "type": "fact",
+      "title": "Kita bernapas pakai paru-paru, kan?",
+      "body": "Ikan, katak, dan reptil biasa memakai kulit untuk napas. Mamalia seperti kita hampir tidak, kecuali saat masih bayi mungil.",
+      "takeaway": "Biasanya hanya hewan berdarah dingin yang bernapas lewat kulit.",
+      "icon": "fish"
+    },
+    {
+      "type": "fact",
+      "title": "Tikus tanah tanpa bulu melawan aturan itu",
+      "body": "Peneliti di Kanada mengukur 72 ekor. Bayinya menyalurkan **6,5 persen oksigen** lewat kulit.",
+      "image_query": "naked mole rat",
+      "takeaway": "Bayi tikus ini bernapas lewat kulit lebih banyak dari mamalia lain.",
+      "icon": "bulb"
+    },
+    {
+      "type": "compare",
+      "title": "Yang dewasa pun masih bisa",
+      "body": "Mamalia dewasa biasanya pakai kulit kurang dari 1 persen. Tikus dewasa ini membuang 2,7 persen karbon dioksida lewat kulit.",
+      "viz": {
+        "kind": "compare",
+        "items": [
+          {
+            "label": "Mamalia dewasa biasa",
+            "value": 1
+          },
+          {
+            "label": "Tikus tanah dewasa",
+            "value": 2.7
+          }
+        ],
+        "unit": "persen",
+        "caption": "Napas lewat kulit, batas atas mamalia biasa vs tikus tanah"
+      },
+      "takeaway": "Angkanya kecil, tapi lebih dari mamalia lain.",
+      "icon": "gas"
+    },
+    {
+      "type": "fact",
+      "title": "Kenapa kulitnya cocok?",
+      "body": "Kulitnya tanpa bulu dan penuh pembuluh darah. Lubang tempat tinggalnya juga sering kekurangan oksigen.",
+      "image_query": "naked mole rat colony",
+      "takeaway": "Kulit tipis plus pembuluh darah membuat gas mudah lewat.",
+      "icon": "droplet"
+    },
+    {
+      "type": "fact",
+      "title": "Kaitannya denganmu",
+      "body": "Kita mengira kulit hanya pelindung dan paru-paru yang bernapas. Kata peneliti, batasnya mungkin tidak sejelas itu.",
+      "takeaway": "Tubuh hewan masih menyimpan kejutan.",
+      "icon": "heart"
+    },
+    {
+      "type": "cta",
+      "title": "Kirim ke temanmu pencinta hewan aneh",
+      "body": "Ikuti @alwaysfact_ untuk fakta sains yang sering terlewat. Kirim ke temanmu yang suka hewan unik!",
+      "icon": "rocket"
+    }
+  ],
+  "caption": "Fakta sains: ada mamalia yang bisa bernapas lewat kulit! Tikus tanah tanpa bulu ternyata menyalurkan sebagian napasnya lewat kulit, sesuatu yang jarang pada mamalia. Para peneliti masih meneliti seberapa penting hal ini bagi tubuhnya.\n\nKirim ke temanmu pencinta hewan unik.\n\nSumber: New Scientist, 16 Desember 2026",
+  "hashtags": [
+    "faktasains",
+    "sains",
+    "hewanunik",
+    "tikustanah",
+    "alwaysfact",
+    "faktaunik"
+  ],
+  "claims": [
+    {
+      "text": "Tikus tanah tanpa bulu bisa bernapas lewat kulit.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2604552-naked-mole-rats-can-breathe-through-their-skin/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+    },
+    {
+      "text": "Peneliti mengamati 72 tikus tanah tanpa bulu dari berbagai umur.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2604552-naked-mole-rats-can-breathe-through-their-skin/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+    },
+    {
+      "text": "Pada bayi tikus tanah, 6,5 persen oksigen dan 9,5 persen karbon dioksida bergerak lewat kulit.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2604552-naked-mole-rats-can-breathe-through-their-skin/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+    },
+    {
+      "text": "Tikus tanah dewasa membuang 2,7 persen karbon dioksida lewat kulit, sedangkan kebanyakan mamalia dewasa memakai kulit kurang dari 1 persen untuk bernapas.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2604552-naked-mole-rats-can-breathe-through-their-skin/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+    },
+    {
+      "text": "Ikan, amfibi, dan reptil rutin bertukar gas lewat kulit, sedangkan mamalia hanya sedikit dan biasanya saat masih bayi.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2604552-naked-mole-rats-can-breathe-through-their-skin/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+    },
+    {
+      "text": "Kulit tikus tanah hampir tanpa rambut dan kelenjar serta penuh pembuluh darah, dan mereka tahan kadar oksigen sangat rendah di liangnya.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2604552-naked-mole-rats-can-breathe-through-their-skin/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+    }
+  ],
+  "music_suggestions": [
+    "ceria ringan tempo sedang",
+    "penasaran misterius tempo pelan",
+    "hangat santai akustik"
+  ],
+  "id": "097",
+  "status": "queued",
+  "verification": [
+    {
+      "claim": 1,
+      "verdict": "supported",
+      "evidence_url": "https://www.newscientist.com/article/2604552-naked-mole-rats-can-breathe-through-their-skin/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "quote": "Naked mole rats – subterranean rodents that live in ant-like colonies – can breathe through their skin.",
+      "note": "stated directly",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 2,
+      "verdict": "supported",
+      "evidence_url": "https://www.newscientist.com/article/2604552-naked-mole-rats-can-breathe-through-their-skin/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "quote": "the researchers studied how 72 naked mole rats of different ages were breathing",
+      "note": "72 rats",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 3,
+      "verdict": "supported",
+      "evidence_url": "https://www.newscientist.com/article/2604552-naked-mole-rats-can-breathe-through-their-skin/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "quote": "newborn naked mole rats moved an average of 6.5 per cent of their oxygen and 9.5 per cent of their carbon dioxide through their skin",
+      "note": "newborn figures",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 4,
+      "verdict": "supported",
+      "evidence_url": "https://www.newscientist.com/article/2604552-naked-mole-rats-can-breathe-through-their-skin/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "quote": "even adults breathed 2.7 per cent of their carbon dioxide out through their skin. Most adult mammals – even small ones – use their skin for less than 1 per cent of their breathing.",
+      "note": "adult figures",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 5,
+      "verdict": "supported",
+      "evidence_url": "https://www.newscientist.com/article/2604552-naked-mole-rats-can-breathe-through-their-skin/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "quote": "But mammals do this only minimally and typically only when very young and small.",
+      "note": "mammals minimal",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 6,
+      "verdict": "supported",
+      "evidence_url": "https://www.newscientist.com/article/2604552-naked-mole-rats-can-breathe-through-their-skin/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "quote": "They’re basically devoid of any hair or glands in their skin. [Their skin] is super vascularized [with blood vessels].",
+      "note": "skin traits",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 0,
+      "verdict": "supported",
+      "note": "slides and caption say nothing stronger than the claims"
+    }
+  ],
+  "origin": "routine",
+  "source_url": "https://www.newscientist.com/article/2604552-naked-mole-rats-can-breathe-through-their-skin/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+  "topic_id": "t6e86ab3a",
+  "image_credits": [
+    "Daderot / CC0 (Wikimedia Commons)",
+    "Javier Ábalos from Valencia, España / CC BY-SA 2.0 (Wikimedia Commons)",
+    "Javier Ábalos from Valencia, España / CC BY-SA 2.0 (Wikimedia Commons)",
+    "Paul Korecky / CC BY-SA 2.0 (Wikimedia Commons)",
+    "Paul Korecky / CC BY-SA 2.0 (Wikimedia Commons)",
+    "Rawpixel Ltd / CC BY 2.0 (Wikimedia Commons)",
+    "John Brighenti from Rockville, MD, United States / CC BY 2.0 (Wikimedia Commons)"
+  ]
+}
