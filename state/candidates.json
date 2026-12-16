@@ -1,5 +1,35 @@
 [
   {
+    "id": "t57204828",
+    "origin": "feed",
+    "title": "Miliarder Warren Buffett wariskan jutaan dolar untuk para karyawan lama di perusahaannya",
+    "url": "https://www.bbc.com/indonesia/articles/c8y5x63dxdkko?at_medium=RSS&at_campaign=rss",
+    "summary": "Istri filantropis legendaris itu mendapatkan $100 juta dan masing-masing dari ketiga anaknya akan mewarisi $20 juta - kurang dari 1% dari perkiraan kekayaannya.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-16T04:02:42+00:00",
+    "text_file": "state/sources/t57204828.txt"
+  },
+  {
+    "id": "t5c9af852",
+    "origin": "feed",
+    "title": "Immigration creates winners and losers in the labor market, and its effects depend on public policy",
+    "url": "https://phys.org/news/2026-12-immigration-winners-losers-labor-effects.html",
+    "summary": "The economic effects of immigration are more complex than public debate often suggests. Although there is no scientific consensus on the magnitude of its average impact on wages and employment, economic research shows that immigration generates benefits and costs that are unevenly distributed across different population groups. This is one of the main conclusions of a new report by the Universidad",
+    "source": "Phys.org",
+    "published": "2026-12-16T04:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t18508f4a",
+    "origin": "feed",
+    "title": "Hong Kong turns traditional shrimp ponds into smart wetlands to curb flooding",
+    "url": "https://news.mongabay.com/2026/12/hong-kong-turns-traditional-shrimp-ponds-into-smart-wetlands-to-curb-flooding/",
+    "summary": "HONG KONG — In September 2025, Super Typhoon Ragasa, one of the strongest storms that ever hit the city, brought the Asian financial hub to a halt for more than 42 hours, toppled more than 1,200 trees, and caused landslides and flooding in urban and rural areas. Luckily, Mai Po Nature Reserve, in Hong Kong’s […]",
+    "source": "Mongabay",
+    "published": "2026-12-16T03:50:49+00:00",
+    "text_file": "state/sources/t18508f4a.txt"
+  },
+  {
     "id": "t97a7de4b",
     "origin": "feed",
     "title": "Shoppers turn to AI for gift ideas, but keep the final decision personal",
@@ -18,6 +48,26 @@
     "source": "Phys.org",
     "published": "2026-12-16T03:20:01+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "taca6f42c",
+    "origin": "feed",
+    "title": "Scientists discover the brain’s secret weapon against cancer",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
+    "summary": "Scientists have discovered that the brain may possess a natural defense against aggressive brain tumors. While previous research has shown that certain types of brain activity can fuel cancer growth, researchers have now identified neural circuits that do just the opposite. By suppressing calcium signals inside glioma cells, inhibitory neurons effectively dampen the molecular machinery that drives",
+    "source": "ScienceDaily",
+    "published": "2026-12-16T03:15:28+00:00",
+    "text_file": "state/sources/taca6f42c.txt"
+  },
+  {
+    "id": "t28ef1ff9",
+    "origin": "feed",
+    "title": "Terapi hormon redakan keluhan menopause, tapi tak semua perempuan butuh",
+    "url": "https://theconversation.com/terapi-hormon-redakan-keluhan-menopause-tapi-tak-semua-perempuan-butuh-298255",
+    "summary": "Menopause bisa menimbulkan keluhan fisik dan stres yang sangat mengganggu. Meski keluhan bisa diredakan dengan terapi hormon, tidak semua perempuan membutuhkannya .",
+    "source": "The Conversation Indonesia",
+    "published": "2026-12-16T03:08:03+00:00",
+    "text_file": "state/sources/t28ef1ff9.txt"
   },
   {
     "id": "tc0c63f2e",
@@ -76,8 +126,7 @@
     "url": "https://phys.org/news/2026-12-materials-science-higher-burnup-fuels.html",
     "summary": "What if nuclear fuels were more efficient? That would prevent harmful byproducts from building up during plant operations. Increased burnup rates would mean less fissile waste—only around 6% of fuel rods actually get used—and potentially decrease the costs of nuclear energy production.",
     "source": "Phys.org",
-    "published": "2026-12-16T01:40:05+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-16T01:40:05+00:00"
   },
   {
     "id": "ta9e6ace8",
@@ -136,15 +185,6 @@
     "published": "2026-12-16T01:00:04+00:00"
   },
   {
-    "id": "tf0d25c1f",
-    "origin": "feed",
-    "title": "AI‑powered toys or trusty old favorites? What young brains need this Christmas",
-    "url": "https://phys.org/news/2026-12-aipowered-toys-trusty-favorites-young.html",
-    "summary": "Hula hoops, Cabbage Patch Kids, Furbies—and now AI-powered chatbot teddy bears.",
-    "source": "Phys.org",
-    "published": "2026-12-16T00:50:04+00:00"
-  },
-  {
     "id": "t54cc80fc",
     "origin": "feed",
     "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
@@ -153,6 +193,16 @@
     "source": "NASA",
     "published": "2026-12-16T00:30:35+00:00",
     "text_file": "state/sources/t54cc80fc.txt"
+  },
+  {
+    "id": "t5ce6b624",
+    "origin": "feed",
+    "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+    "summary": "NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light, potentially revealing distant planets previously impossible to photograph. The breakthrough lays the foundation for future missions that could capture images of Earth-like worlds and search for signs of alien life.",
+    "source": "ScienceDaily",
+    "published": "2026-12-16T00:19:24+00:00",
+    "text_file": "state/sources/t5ce6b624.txt"
   },
   {
     "id": "t4d7e49d5",
@@ -271,8 +321,7 @@
     "url": "https://news.mongabay.com/2026/12/new-york-governor-rejects-proposed-ban-on-tropical-rainforest-wood-for-public-projects/",
     "summary": "This story was produced in partnership with the Pulitzer Center’s Rainforest Investigations Network. As governments around the world face rising pressure to clean up their supply chains, Gov. Kathy Hochul in the U.S. state of New York rejected a bill on Monday night that would stop state government contractors from purchasing wood from tropical rainforests […]",
     "source": "Mongabay",
-    "published": "2026-12-15T19:48:02+00:00",
-    "text_file": "state/sources/t666b810d.txt"
+    "published": "2026-12-15T19:48:02+00:00"
   },
   {
     "id": "t965660c2",
@@ -489,15 +538,6 @@
     "summary": "Jane Goodall, one of the most famous and lauded conservationists of all time, died on Oct. 1, 2025, but her life’s work continues on. The Jane Goodall Legacy Foundation (JGLF), based in Geneva, has recently awarded grants to 10 projects around the world, totaling more than $1.5 million. “We build and steward the only endowment […]",
     "source": "Mongabay",
     "published": "2026-12-15T15:43:06+00:00"
-  },
-  {
-    "id": "te90969f6",
-    "origin": "feed",
-    "title": "New dog-faced bat species adds to Atlantic Forest’s remarkable biodiversity",
-    "url": "https://news.mongabay.com/2026/12/new-dog-faced-bat-species-adds-to-atlantic-forests-remarkable-biodiversity/",
-    "summary": "A new bat species in South America is a member of a genus colorfully known as the dog-faced bats, for their dog-shaped heads and snouts. Dubbed the southern rufous dog-faced bat or Molossops olrogi, the new species is found primarily in the Atlantic Forest of Brazil and northern Argentina. The new species of insectivorous bat […]",
-    "source": "Mongabay",
-    "published": "2026-12-15T15:02:57+00:00"
   },
   {
     "id": "tff86a7df",
@@ -862,8 +902,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
     "summary": "A physicist has challenged a decades-old assumption about dark matter, revealing that some primordial black hole models are more natural than widely favored particle theories. The findings could reopen promising avenues in the search for the universe’s elusive missing matter.",
     "source": "ScienceDaily",
-    "published": "2026-12-15T04:26:28+00:00",
-    "text_file": "state/sources/t9e857ab6.txt"
+    "published": "2026-12-15T04:26:28+00:00"
   },
   {
     "id": "t85418467",
@@ -882,8 +921,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
     "summary": "A newly discovered “fire amoeba” living in California’s volcanic hot springs can thrive at temperatures previously thought impossible for organisms with complex cells. The microscopic creature reproduces at 145°F and can survive exposure to 158°F by forming a protective outer layer. Scientists uncovered special genetic and molecular adaptations that may explain its extraordinary heat tolerance.",
     "source": "ScienceDaily",
-    "published": "2026-12-15T03:49:38+00:00",
-    "text_file": "state/sources/t9fba0a34.txt"
+    "published": "2026-12-15T03:49:38+00:00"
   },
   {
     "id": "tb97681b5",
@@ -1282,8 +1320,7 @@
     "url": "https://www.bbc.com/indonesia/articles/c54gndd4018eo?at_medium=RSS&at_campaign=rss",
     "summary": "Setidaknya 40 warga negara Indonesia (WNI) menjadi korban ledakan dahsyat di sebuah pabrik bahan peledakan di dekat ibu kota Serbia, Beograd, pada Sabtu (12/12) dini hari, ujar Kementerian Luar Negeri Indonesia.",
     "source": "BBC Indonesia",
-    "published": "2026-12-14T14:17:36+00:00",
-    "text_file": "state/sources/t9d4eff2a.txt"
+    "published": "2026-12-14T14:17:36+00:00"
   },
   {
     "id": "tde9356a0",
@@ -1348,15 +1385,6 @@
     "summary": "Data are shaky on increasingly popular “body contouring” injections such as alloClae and Renuva—here's what to know",
     "source": "Scientific American",
     "published": "2026-12-14T11:00:00+00:00"
-  },
-  {
-    "id": "tc0cddf7e",
-    "origin": "feed",
-    "title": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
-    "summary": "Ancient Australians deliberately hunted a wide variety of animals nearly 50,000 years ago, using sophisticated ecological knowledge to thrive in an unpredictable climate. The discovery overturns a traditional assumption that early humans only diversified their diets when preferred foods became scarce.",
-    "source": "ScienceDaily",
-    "published": "2026-12-14T10:57:00+00:00"
   },
   {
     "id": "tcb441236",
@@ -1427,32 +1455,13 @@
     "text_file": "state/sources/t90c1123e.txt"
   },
   {
-    "id": "tb3c539a9",
-    "origin": "feed",
-    "title": "Diamonds aren’t forever at eight times the speed of sound",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
-    "summary": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite, which helped absorb and dissipate the energy of the impact. This unexpected behavior could inspire a new generation of protective materials capable of withstanding extreme conditio",
-    "source": "ScienceDaily",
-    "published": "2026-12-14T04:16:38+00:00"
-  },
-  {
-    "id": "t0df25f6e",
-    "origin": "feed",
-    "title": "Baram, minuman ritual dalam tradisi Kaharingan Dayak Ngaju",
-    "url": "https://www.bbc.com/indonesia/articles/cdrpz8d2py0o?at_medium=RSS&at_campaign=rss",
-    "summary": "Baram, minuman fermentasi dari Kalimantan Tengah selalu menjadi bagian dari ritual agama Kaharingan. Tapi zaman telah menggeser nilainya.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-14T03:24:38+00:00"
-  },
-  {
     "id": "t0ca8d3a5",
     "origin": "feed",
     "title": "Catatan kolonial memperkirakan badak jawa tak cocok tinggal di Alas Purwo",
     "url": "https://theconversation.com/catatan-kolonial-memperkirakan-badak-jawa-tak-cocok-tinggal-di-alas-purwo-298246",
     "summary": "Ilmuwan alam kolonial sepakat bahwa bagian barat Pulau Jawa adalah wilayah tinggal yang ideal untuk badak jawa.",
     "source": "The Conversation Indonesia",
-    "published": "2026-12-14T02:01:55+00:00",
-    "text_file": "state/sources/t0ca8d3a5.txt"
+    "published": "2026-12-14T02:01:55+00:00"
   },
   {
     "id": "t05af86cb",
@@ -1708,15 +1717,6 @@
     "summary": "Film ‘Ngeri-Ngeri Sedap’ dan ‘Pulang Kampung’ menjadikan pengalaman Batak sebagai subjek cerita, bukan sekadar objek atau latar eksotis.",
     "source": "The Conversation Indonesia",
     "published": "2026-12-11T03:59:05+00:00"
-  },
-  {
-    "id": "t83922e1f",
-    "origin": "feed",
-    "title": "Rokok bikin BPJS Kesehatan boncos terus: Suntikan dana dari negara sia-sia",
-    "url": "https://theconversation.com/rokok-bikin-bpjs-kesehatan-boncos-terus-suntikan-dana-dari-negara-sia-sia-297834",
-    "summary": "Penyakit akibat rokok merupakan beban klaim terbesar bagi BPJS Kesehatan dengan Rp24 triliun pada 2025. Suntikan dana dari kas negara pun tak pernah cukup menambal defisit menahun BPJS Kesehatan.",
-    "source": "The Conversation Indonesia",
-    "published": "2026-12-11T02:02:56+00:00"
   },
   {
     "id": "t25c66628",
