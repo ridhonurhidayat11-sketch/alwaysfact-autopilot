@@ -1,53 +1,168 @@
 [
   {
-    "id": "t68073581",
+    "id": "t93ea43a9",
     "origin": "feed",
-    "title": "Mapping RNA-mediated enhancer–promoter interactions links noncoding variants to gene regulation",
-    "url": "https://phys.org/news/2026-12-rna-enhancerpromoter-interactions-links-noncoding.html",
-    "summary": "Researchers mapped 678,868 RNA interactions associated with enhancer–promoter communication and found that approximately 76% connect enhancers to promoters that are not the nearest ones based on linear genomic distance. The team then developed a framework to assess how noncoding genetic variants may alter these interactions and target gene expression.",
+    "title": "Beliefs versus behavior: Study reveals how students justify AI use",
+    "url": "https://phys.org/news/2026-12-beliefs-behavior-reveals-students-ai.html",
+    "summary": "When does using artificial intelligence (AI) to help with a college writing assignment cross the line into academic misconduct? For some students, the answer depends less on what their instructors say and more on what they believe is reasonable or necessary, according to a study led by researchers in the Penn State College of Information Sciences and Technology (IST).",
     "source": "Phys.org",
-    "published": "2026-12-16T19:30:01+00:00",
+    "published": "2026-12-16T21:40:08+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t4077be67",
+    "origin": "feed",
+    "title": "Like a stick stuck in the spokes of a wheel, a cell membrane can jam its own scaffolding to steer movement",
+    "url": "https://phys.org/news/2026-12-stuck-spokes-wheel-cell-membrane.html",
+    "summary": "A new study published in Cell has suggested a fundamentally new relationship between the cell membrane and the cell's ability to shift its shape and move—pointing to a potential new target for cancer treatments.",
+    "source": "Phys.org",
+    "published": "2026-12-16T21:40:06+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "te9795c42",
+    "origin": "feed",
+    "title": "Determining why therapeutic RNA gets trapped inside cells offers new clues to improving treatments",
+    "url": "https://phys.org/news/2026-12-therapeutic-rna-cells-clues-treatments.html",
+    "summary": "RNA-based therapies have opened up new possibilities for treating a wide range of diseases, from cancer to rare genetic disorders. However, delivering RNA molecules to the interior of cells, where they need to act, remains a major challenge. Lipid nanoparticles, tiny structures made of lipids that encapsulate and protect RNA, have emerged as one of the most promising solutions. Yet much of the RNA",
+    "source": "Phys.org",
+    "published": "2026-12-16T21:30:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t6a9b90bb",
+    "origin": "feed",
+    "title": "Distinct Ordovician carbonate ramp discovered in China",
+    "url": "https://phys.org/news/2026-12-distinct-ordovician-carbonate-ramp-china.html",
+    "summary": "Researchers have identified a distinct Ordovician carbonate ramp in Chuzhou, Anhui province. The finding challenges the long-held view that the area was part of the shallow-water Yangtze Platform. It also sheds new light on the ancient marine environment along the northeastern margin of the South China Block.",
+    "source": "Phys.org",
+    "published": "2026-12-16T21:20:04+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t93151e9a",
+    "origin": "feed",
+    "title": "New research shows how nature can shorten 1.5°C climate overshoot",
+    "url": "https://phys.org/news/2026-12-nature-shorten-15c-climate-overshoot.html",
+    "summary": "The world is now on course to exceed 1.5°C of global warming, but new research finds that accelerating efforts to protect and restore nature and better manage working lands—including forests, farmlands and grazing areas—could significantly shorten the time spent above that critical threshold.",
+    "source": "Phys.org",
+    "published": "2026-12-16T21:20:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tc847c069",
+    "origin": "feed",
+    "title": "Microplastics in children's tonsils: What the body's 'gatekeeper' can tell us about exposure risks",
+    "url": "https://phys.org/news/2026-12-microplastics-children-tonsils-body-gatekeeper.html",
+    "summary": "Your tonsils tell the story of what you eat, drink and inhale. For many children, that story includes a wide range of plastic pollutants, according to a new Stanford-led study. The paper, published in npj Emerging Contaminants on Nov. 23, is the first to analyze microscopic plastic particles in children's tonsils, the body's front line for detection of germs, bacteria and other contaminants.",
+    "source": "Phys.org",
+    "published": "2026-12-16T21:10:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t0b57fa83",
+    "origin": "feed",
+    "title": "Recategorizing a boomerang-headed amphibian from fast predator to prey on the run",
+    "url": "https://phys.org/news/2026-12-recategorizing-boomerang-amphibian-fast-predator.html",
+    "summary": "The history of life is full of extraordinary evolutionary adaptations that have allowed species to survive through constant changes in ecosystems over millions of years. A paradigmatic example is the skull of Diplocaulus, shaped like a boomerang. This genus of giant amphibians could grow up to 1 meter (3.3 feet) in length and lived during the Permian, around 290 million years ago, long before the ",
+    "source": "Phys.org",
+    "published": "2026-12-16T21:00:09+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t055fb7f3",
+    "origin": "feed",
+    "title": "NASA's Hubble catches an exploding star",
+    "url": "https://phys.org/news/2026-12-nasa-hubble-star.html",
+    "summary": "This new image from NASA's Hubble Space Telescope builds on one of the mission's defining scientific legacies: measuring the expansion rate of the universe, or the Hubble constant.",
+    "source": "Phys.org",
+    "published": "2026-12-16T21:00:07+00:00"
+  },
+  {
+    "id": "tc9c3b074",
+    "origin": "feed",
+    "title": "'Rogue One' at 10: Why didn't Lucasfilm learn more lessons from the 'Star Wars' film that broke the mold?",
+    "url": "https://www.space.com/entertainment/space-movies-shows/rogue-one-at-10-why-didnt-lucasfilm-learn-more-lessons-from-the-star-wars-film-that-broke-the-mold",
+    "summary": "The 'how we stole the Death Star plans' movie may just be the boldest movie in the franchise's history.",
+    "source": "Space.com",
+    "published": "2026-12-16T21:00:00+00:00",
+    "text_file": "state/sources/tc9c3b074.txt"
+  },
+  {
+    "id": "t95f5ba58",
+    "origin": "feed",
+    "title": "On this day in space! Dec. 16, 1962: NASA launches Explorer 16 spacecraft to hunt micrometeoroids near Earth",
+    "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-16-2026",
+    "summary": "On Dec. 16, 1962, NASA launched the Explorer 16 spacecraft to study micrometeoroids near Earth. Here's why it mattered.",
+    "source": "Space.com",
+    "published": "2026-12-16T20:59:15+00:00",
+    "text_file": "state/sources/t95f5ba58.txt"
+  },
+  {
+    "id": "t46e4827c",
+    "origin": "feed",
+    "title": "Solar geoengineering could complement emissions cuts by temporarily offsetting methane warming",
+    "url": "https://phys.org/news/2026-12-solar-geoengineering-complement-emissions-temporarily.html",
+    "summary": "Solar geoengineering is the idea of deliberately reflecting a small share of incoming sunlight back to space to cool the planet. Its best-studied form, stratospheric aerosol injection (SAI), would release tiny sulfur particles in the stratosphere, roughly 20 km (12 miles) above the ground. These particles fall back down within about two years, so injections must continue for as long as the warming",
+    "source": "Phys.org",
+    "published": "2026-12-16T20:50:01+00:00"
+  },
+  {
+    "id": "td9c387cc",
+    "origin": "feed",
+    "title": "Baby chick calls offer fresh 'peep' on brain development",
+    "url": "https://phys.org/news/2026-12-baby-chick-fresh-brain.html",
+    "summary": "Atypical early brain development may be associated with detectable changes in vocalization, a computational study of chick calls has suggested. The sounds made by newly hatched chicks could provide valuable insights into early brain development, according to research from Queen Mary University of London.",
+    "source": "Phys.org",
+    "published": "2026-12-16T20:40:08+00:00"
+  },
+  {
+    "id": "tfd018f10",
+    "origin": "feed",
+    "title": "Frontier supercomputer shines new light on the secret to self-heating fusion plasma",
+    "url": "https://phys.org/news/2026-12-frontier-supercomputer-secret-fusion-plasma.html",
+    "summary": "In the quest to harness fusion energy, keeping a fusion reaction going is as central a challenge as creating one. But whether certain particles released by fusion actually help or hinder the process has been an open question that researchers have pondered for decades. Now, simulations on the world's first exascale supercomputer are helping researchers find the answers.",
+    "source": "Phys.org",
+    "published": "2026-12-16T20:40:01+00:00"
+  },
+  {
+    "id": "tfcc170f9",
+    "origin": "feed",
+    "title": "From cattle dung to industrial chemicals? A cobalt catalyst could help bridge the gap",
+    "url": "https://phys.org/news/2026-12-cattle-dung-industrial-chemicals-cobalt.html",
+    "summary": "What if the gas produced from cattle dung and agricultural waste could do more than fuel a cooking stove? Biogas (mainly methane and carbon dioxide) is commonly used for cooking and heating. Through a process called biogas reforming, these gases can be converted into synthesis gas (syngas; hydrogen and carbon monoxide), a valuable raw material for making fuels and industrial chemicals.",
+    "source": "Phys.org",
+    "published": "2026-12-16T20:30:01+00:00"
+  },
+  {
+    "id": "t8a16b641",
+    "origin": "feed",
+    "title": "Good night, moon: Lunar gravity affects human sleep patterns, study suggests",
+    "url": "https://www.space.com/astronomy/moon/good-night-moon-lunar-gravity-affects-human-sleep-patterns-study-suggests",
+    "summary": "Could the moon's gravity be influencing your sleep here on Earth? It's possible, scientists say.",
+    "source": "Space.com",
+    "published": "2026-12-16T20:00:00+00:00",
+    "text_file": "state/sources/t8a16b641.txt"
+  },
+  {
+    "id": "t0fc912fa",
+    "origin": "feed",
+    "title": "57,000-year-old cut marks on Neanderthal bones reflect something far more complex than cannibalism, study suggests",
+    "url": "https://www.livescience.com/archaeology/neanderthals/57-000-year-old-cut-marks-on-neanderthal-bones-reflect-something-far-more-complex-than-cannibalism-study-suggests",
+    "summary": "A study of cut marks on Neanderthal and reindeer bones suggests our extinct cousins were probably not cannibals.",
+    "source": "Live Science",
+    "published": "2026-12-16T19:50:39+00:00",
+    "text_file": "state/sources/t0fc912fa.txt"
   },
   {
     "id": "tfe037f2f",
     "origin": "feed",
-    "title": "In the words of Chief Raoni, defender of the Amazon, who passed away in 2026",
+    "title": "In the words of Chief Raoni, defender of the Amazon, who has died",
     "url": "https://news.mongabay.com/2026/12/in-the-words-of-chief-raoni-who-passed-away-in-2026/",
     "summary": "Chief Raoni Metuktire, a prominent figure who pushed for the protection of the Amazon rainforest, died on Dec. 14, 2026. Since making contact with non-Indigenous Brazilians in the Xingu River Basin in the 1950s, the Kayapó Indigenous leader had been a continuous advocate of Indigenous land rights and biodiversity conservation. Throughout his life, he waged […]",
     "source": "Mongabay",
     "published": "2026-12-16T19:25:11+00:00",
     "text_file": "state/sources/tfe037f2f.txt"
-  },
-  {
-    "id": "tf0fa4a62",
-    "origin": "feed",
-    "title": "Wildfires drove a record rise in atmospheric carbon dioxide in 2024",
-    "url": "https://phys.org/news/2026-12-wildfires-drove-atmospheric-carbon-dioxide.html",
-    "summary": "A surge in wildfire emissions drove a record jump in atmospheric carbon dioxide in 2024, the hottest year on record, even as fossil fuel emissions stayed relatively flat, a new study in Science Advances said.",
-    "source": "Phys.org",
-    "published": "2026-12-16T19:22:19+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t8c078390",
-    "origin": "feed",
-    "title": "Mastering the song of the saw: The topological localization of singing saws",
-    "url": "https://phys.org/news/2026-12-mastering-song-topological-localization.html",
-    "summary": "If you've considered picking up a musical instrument for your next hobby, a few ideas might've come to mind: guitar, piano, perhaps the violin. But in all likelihood, you probably weren't thinking about picking up a singing saw—the popular vaudeville instrument played by drawing a violin bow against a musical saw blade bent into an S-shaped curve.",
-    "source": "Phys.org",
-    "published": "2026-12-16T19:20:11+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t99ab8f84",
-    "origin": "feed",
-    "title": "Scientists clear up the twisted history of corkscrew light",
-    "url": "https://phys.org/news/2026-12-scientists-history-corkscrew.html",
-    "summary": "When chemist Michael Zuerch agreed last year to be an external reviewer for a physics graduate student's qualifying exam—the final step before embarking on a Ph.D. project—he expected to hear a routine recitation of fundamental physics.",
-    "source": "Phys.org",
-    "published": "2026-12-16T19:20:08+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
     "id": "t56c13508",
@@ -58,45 +173,6 @@
     "source": "The Guardian Science",
     "published": "2026-12-16T19:11:48+00:00",
     "text_file": "state/sources/t56c13508.txt"
-  },
-  {
-    "id": "t64b8966b",
-    "origin": "feed",
-    "title": "Virtual reality challenges previous findings about fear and conservative political views",
-    "url": "https://phys.org/news/2026-12-virtual-reality-previous-political-views.html",
-    "summary": "We're all human, and so emotions play important roles in all aspects of our lives, including our political outlooks. However, the influence of emotionality has long been challenging to study due to its nuance and the difficulty of inducing particular emotions in a research setting.",
-    "source": "Phys.org",
-    "published": "2026-12-16T19:00:26+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "tf2b65f95",
-    "origin": "feed",
-    "title": "Higher social rank strengthens monkeys' antibody response to flu shots",
-    "url": "https://phys.org/news/2026-12-higher-social-monkeys-antibody-response.html",
-    "summary": "Our social circumstances can have a profound effect on our health. But how they get \"under the skin\" to influence the body's defenses is harder to untangle. A new study in rhesus macaque monkeys published in Science Advances, by researchers from the University of Chicago, Duke University and the Max Planck Institute for Evolutionary Anthropology, suggests that social status itself can shape the im",
-    "source": "Phys.org",
-    "published": "2026-12-16T19:00:24+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t36620429",
-    "origin": "feed",
-    "title": "Agricultural insurance policies dissuade U.S. farmers from adapting to climate change, study finds",
-    "url": "https://phys.org/news/2026-12-agricultural-policies-dissuade-farmers-climate.html",
-    "summary": "Risk management programs in the U.S. agricultural sector reward unsustainable behaviors rather than climate adaptation, leaving taxpayers—and the environment—more vulnerable in a warming world, according to a study by Silvia Secchi from the University of Iowa and colleagues, to be published in PLOS Climate.",
-    "source": "Phys.org",
-    "published": "2026-12-16T19:00:12+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t0882e8e8",
-    "origin": "feed",
-    "title": "'Living fossil' seaweed could warn of future climate-driven species loss",
-    "url": "https://phys.org/news/2026-12-fossil-seaweed-future-climate-driven.html",
-    "summary": "Scientists have discovered why a group of seaweeds has remained almost unchanged for more than half a billion years, making it one of nature's closest equivalents to a \"living fossil\"—and a potential early warning sign for future species loss due to climate change.",
-    "source": "Phys.org",
-    "published": "2026-12-16T19:00:10+00:00"
   },
   {
     "id": "tf4861025",
@@ -129,40 +205,14 @@
     "text_file": "state/sources/tc82fc84b.txt"
   },
   {
-    "id": "te7337dec",
+    "id": "t70e35e50",
     "origin": "feed",
-    "title": "Rapid, automated cooling system speeds neutron experiments",
-    "url": "https://phys.org/news/2026-12-rapid-automated-cooling-neutron.html",
-    "summary": "Scientists at the Department of Energy's (DOE) Oak Ridge National Laboratory (ORNL) and Georgia Tech, working in collaboration with Advanced Cooling Technologies (ACT), have demonstrated an automated cooling system at the Spallation Neutron Source (SNS) that cools vacuum furnaces in about the same amount of time it takes to make a cup of coffee.",
-    "source": "Phys.org",
-    "published": "2026-12-16T18:50:04+00:00"
-  },
-  {
-    "id": "t0bcc6de6",
-    "origin": "feed",
-    "title": "Acoustics can help reduce subjectivity in figure skating",
-    "url": "https://phys.org/news/2026-12-acoustics-subjectivity-figure-skating.html",
-    "summary": "Judging figure skaters is subjective. At the end of a skater's program, their score consists of a performance score and a technical score—but even the technical score, a breakdown of how the skater performed elements like jumps, spins and turns, is the result of a human process.",
-    "source": "Phys.org",
-    "published": "2026-12-16T18:50:02+00:00"
-  },
-  {
-    "id": "tc778bf77",
-    "origin": "feed",
-    "title": "Merriam‑Webster's word of the year gets at a strange human habit—seeing 'agency' where it doesn't exist",
-    "url": "https://phys.org/news/2026-12-merriamwebster-word-year-strange-human.html",
-    "summary": "What does it mean to be human, or even to be alive?",
-    "source": "Phys.org",
-    "published": "2026-12-16T18:40:08+00:00"
-  },
-  {
-    "id": "t3f1d5f8f",
-    "origin": "feed",
-    "title": "Simulations suggest that real-time fishing closures protect migrating fish more efficiently than static closures",
-    "url": "https://phys.org/news/2026-12-simulations-real-fishing-closures-migrating.html",
-    "summary": "Fisheries management has to balance conservation goals with the economic well-being of fishers. Restricting fishing in certain areas at certain times is a key part of the toolkit, but knowing when to implement the closures and when to lift them is vital to their successful use. In a new study published in Fisheries Science, a team of researchers from Thailand's Department of Fisheries, Kasetsart U",
-    "source": "Phys.org",
-    "published": "2026-12-16T18:40:03+00:00"
+    "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+    "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+    "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remote sensing to measure and monitor ecosystems. To learn more about […]",
+    "source": "NASA",
+    "published": "2026-12-16T18:53:01+00:00",
+    "text_file": "state/sources/t70e35e50.txt"
   },
   {
     "id": "te81748f4",
@@ -458,8 +508,7 @@
     "url": "https://www.space.com/stargazing/meteor-showers/astronaut-captures-rare-red-sprite-from-iss-space-photo-of-the-day-for-dec-16-2026",
     "summary": "NASA astronaut Luke Delaney captured this moment from the ISS, which includes a Geminid meteor and a bright red sprite in the atmosphere.",
     "source": "Space.com",
-    "published": "2026-12-16T15:00:00+00:00",
-    "text_file": "state/sources/t5ff67651.txt"
+    "published": "2026-12-16T15:00:00+00:00"
   },
   {
     "id": "t3b15f84b",
@@ -538,8 +587,7 @@
     "url": "https://www.space.com/astronomy/asteroids/building-blocks-of-life-found-in-asteroid-samples-nasa-returned-to-earth-this-may-be-the-biggest-discovery-of-the-mission",
     "summary": "New studies of asteroid samples brought to Earth by NASA's OSIRIS-REx mission uncover crucial, life-friendly phosphorus compounds that formed naturally in space.",
     "source": "Space.com",
-    "published": "2026-12-16T13:00:00+00:00",
-    "text_file": "state/sources/tf654ab0d.txt"
+    "published": "2026-12-16T13:00:00+00:00"
   },
   {
     "id": "t57d18171",
@@ -648,8 +696,7 @@
     "url": "https://www.space.com/astronomy/james-webb-space-telescope/nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst-couldnt-the-universes-mysterious-little-red-dots",
     "summary": "You may have heard there is a new space telescope on the block, the Nancy Grace Roman Space Telescope, and astronomers think it could be the key to solving the James Webb Space Telescope's Little Red Dots..",
     "source": "Space.com",
-    "published": "2026-12-16T11:00:00+00:00",
-    "text_file": "state/sources/tb27c0074.txt"
+    "published": "2026-12-16T11:00:00+00:00"
   },
   {
     "id": "t266084cf",
@@ -678,8 +725,7 @@
     "url": "https://www.livescience.com/technology/artificial-intelligence/ai-is-developing-its-own-language-but-is-neuralese-really-a-threat-to-humanity",
     "summary": "Microsoft has warned that AI systems are beginning to communicate in a language humans can't understand. But experts say the phenomenon is far from new and that the bigger danger lies in what these systems can do.",
     "source": "Live Science",
-    "published": "2026-12-16T10:36:24+00:00",
-    "text_file": "state/sources/t04cf892b.txt"
+    "published": "2026-12-16T10:36:24+00:00"
   },
   {
     "id": "tde8a0fe7",
@@ -903,8 +949,7 @@
     "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
     "summary": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration. The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who […]",
     "source": "NASA",
-    "published": "2026-12-16T00:30:35+00:00",
-    "text_file": "state/sources/t54cc80fc.txt"
+    "published": "2026-12-16T00:30:35+00:00"
   },
   {
     "id": "t5ce6b624",
@@ -924,6 +969,16 @@
     "summary": "Extraordinary hairless rodents can perform one of the highest degrees of gas exchange across the body's skin documented in any mammal to date.",
     "source": "Live Science",
     "published": "2026-12-16T00:01:00+00:00"
+  },
+  {
+    "id": "t9fe1bf63",
+    "origin": "feed",
+    "title": "Light from a lonely planet hints at a trio of exomoons",
+    "url": "https://www.nature.com/articles/d41586-026-04075-y",
+    "summary": "",
+    "source": "Nature",
+    "published": "2026-12-16T00:00:00+00:00",
+    "text_file": "state/sources/t9fe1bf63.txt"
   },
   {
     "id": "tbd311e11",
@@ -992,8 +1047,7 @@
     "url": "https://www.nature.com/articles/d41586-026-04138-0",
     "summary": "",
     "source": "Nature",
-    "published": "2026-12-16T00:00:00+00:00",
-    "text_file": "state/sources/t7acd756e.txt"
+    "published": "2026-12-16T00:00:00+00:00"
   },
   {
     "id": "t321d4e81",
@@ -1014,28 +1068,19 @@
     "published": "2026-12-16T00:00:00+00:00"
   },
   {
+    "id": "t01566a70",
+    "origin": "feed",
+    "title": "Old blood stem cells act young again after a course of a natural peptide",
+    "url": "https://www.nature.com/articles/d41586-026-04074-z",
+    "summary": "",
+    "source": "Nature",
+    "published": "2026-12-16T00:00:00+00:00"
+  },
+  {
     "id": "t55891c95",
     "origin": "feed",
     "title": "Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes",
     "url": "https://www.nature.com/articles/d41586-026-03701-z",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-16T00:00:00+00:00"
-  },
-  {
-    "id": "t079983ea",
-    "origin": "feed",
-    "title": "‘Alien’s-eye view’ of Earth could be used to find other habitable planets",
-    "url": "https://www.nature.com/articles/d41586-026-03857-8",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-16T00:00:00+00:00"
-  },
-  {
-    "id": "t08e9b238",
-    "origin": "feed",
-    "title": "The UN loses a science-focused leader at a time of peril",
-    "url": "https://www.nature.com/articles/d41586-026-03982-4",
     "summary": "",
     "source": "Nature",
     "published": "2026-12-16T00:00:00+00:00"
@@ -1079,15 +1124,6 @@
     "published": "2026-12-15T20:00:00+00:00"
   },
   {
-    "id": "t965660c2",
-    "origin": "feed",
-    "title": "On this day in space! Dec. 15, 1612: An astronomer observes the Andromeda Galaxy with a telescope for the 1st time",
-    "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-15-2026",
-    "summary": "On Dec. 15, 1612, the Andromeda galaxy was seen through a telescope for the first time by a German astronomer named Simon Marius. Here's why it mattered.",
-    "source": "Space.com",
-    "published": "2026-12-15T19:39:38+00:00"
-  },
-  {
     "id": "t3c2617b3",
     "origin": "feed",
     "title": "Dive into the most loved marine content from 2026",
@@ -1106,15 +1142,6 @@
     "source": "NOAA",
     "published": "2026-12-15T19:24:55+00:00",
     "text_file": "state/sources/t065d56c0.txt"
-  },
-  {
-    "id": "t94b7e90b",
-    "origin": "feed",
-    "title": "'Avengers: Doomsday': What is Battleworld?",
-    "url": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-what-is-battleworld",
-    "summary": "Battleworld is set to be the new battleground in the Avengers saga, but what is this place, and do you need a passport for it?",
-    "source": "Space.com",
-    "published": "2026-12-15T19:00:00+00:00"
   },
   {
     "id": "tcd1509e3",
@@ -1142,15 +1169,6 @@
     "summary": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module’s forward port for upcoming spacecraft operations. […]",
     "source": "NASA",
     "published": "2026-12-15T18:21:41+00:00"
-  },
-  {
-    "id": "t574284c5",
-    "origin": "feed",
-    "title": "NASA's next-generation Roman Space Telescope arrives at its orbital parking spot to start unveiling the cosmos",
-    "url": "https://www.space.com/astronomy/nasas-next-generation-roman-space-telescope-arrives-at-its-orbital-parking-spot-to-start-unveiling-the-cosmos",
-    "summary": "Fresh off the rush of its incredible first images, NASA's latest space telescope has reached its deep-space destination.",
-    "source": "Space.com",
-    "published": "2026-12-15T18:00:00+00:00"
   },
   {
     "id": "t7975bee9",
@@ -1217,15 +1235,6 @@
     "summary": "For decades, Rosalind Franklin's role in the discovery of DNA's structure has been debated. Now, researchers are taking another look at what she may have understood before Watson and Crick.",
     "source": "Live Science",
     "published": "2026-12-15T15:00:00+00:00"
-  },
-  {
-    "id": "t5afab52d",
-    "origin": "feed",
-    "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
-    "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
-    "summary": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos. The data unveiled structures like […]",
-    "source": "NASA",
-    "published": "2026-12-15T14:49:30+00:00"
   },
   {
     "id": "t824b9615",
@@ -1331,15 +1340,6 @@
     "summary": "A bizarre, hairy snail discovered in 99-million-year-old amber has been named after Keith Flint, the late lead singer of The Prodigy. Its unusual shell is covered in distinctive fringes that reminded scientists of the musician’s iconic hairstyle. Advanced 3D scans also revealed a mysterious cone-shaped “trapdoor” unlike anything found in its known fossil relatives.",
     "source": "ScienceDaily",
     "published": "2026-12-15T12:27:29+00:00"
-  },
-  {
-    "id": "t1631497a",
-    "origin": "feed",
-    "title": "December's Christmas Eve 'Cold Moon' will be the biggest and brightest supermoon since 2018",
-    "url": "https://www.livescience.com/space/the-moon/decembers-full-cold-moon-arrives-just-in-time-for-christmas-how-to-see-the-biggest-and-brightest-supermoon-since-2018",
-    "summary": "The final full moon of 2026 will be the biggest and brightest since January 2018, rising just before Christmas and appearing high in the winter night sky.",
-    "source": "Live Science",
-    "published": "2026-12-15T12:00:00+00:00"
   },
   {
     "id": "tda996a3d",
