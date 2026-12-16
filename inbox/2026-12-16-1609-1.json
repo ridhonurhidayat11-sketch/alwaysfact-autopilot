@@ -1,0 +1,39 @@
+{
+  "topic_id": "t7b83ec64",
+  "source_url": "https://www.newscientist.com/article/2604775-hannah-fry-there-are-3628800-possible-cooking-orders-for-christmas-dinner-where-to-start/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+  "risk": "low",
+  "post": {
+    "topic": "Masak 10 hidangan sekaligus punya jutaan urutan, ini kata matematika",
+    "image_query": "",
+    "pillar": "Sains yang disepelekan",
+    "hook_options": ["Masak 10 hidangan sekaligus punya 3.628.800 urutan", "Kenapa masak banyak menu sekaligus bikin pusing?"],
+    "slides": [
+      {"type": "hook", "title": "Masak 10 hidangan sekaligus punya 3.628.800 urutan", "body": "Matematikawan Hannah Fry menghitung betapa rumitnya mengatur urutan masak untuk satu makan besar keluarga.", "icon": "bulb"},
+      {"type": "fact", "title": "Kamu pasti pernah panik di dapur", "body": "Nasi, lauk, dan sayur harus matang bersamaan. Padahal kompor dan oven cuma sedikit. Ternyata matematika punya nama untuk kerumitan ini.", "takeaway": "Mengatur urutan masak itu memang soal matematika.", "icon": "flame"},
+      {"type": "fact", "title": "Satu alat, satu hidangan: gampang", "body": "Kalau cuma ada satu oven yang muat satu hidangan, urutan tidak penting. Total waktunya tinggal dijumlahkan.", "takeaway": "Satu alat masak membuat urusan jadi mudah.", "icon": "clock"},
+      {"type": "fact", "title": "Tahun 1954, ada rumus untuk dua alat", "body": "Seorang peneliti bernama Selmer Johnson membuat cara menyusun jadwal untuk dua alat, misalnya kompor lalu oven. Hasilnya terbukti paling singkat.", "takeaway": "Dua alat masih bisa dihitung dengan rumus rapi.", "icon": "magnifier"},
+      {"type": "fact", "title": "Tambah satu alat, rumusnya gagal", "body": "Dengan 10 hidangan dan tiga alat masak, ada **3.628.800 urutan** berbeda. Rumus Johnson tidak bisa lagi dipakai.", "takeaway": "Tiga alat membuat pilihan urutan meledak jadi jutaan.", "viz": {"kind": "stat", "value": "3.628.800", "label": "urutan masak", "note": "untuk 10 hidangan"}},
+      {"type": "fact", "title": "Pabrik dan bandara pusing juga", "body": "Pabrik mobil, jadwal operasi rumah sakit, dan pintu pesawat di bandara menghadapi masalah urutan yang sama persis.", "takeaway": "Masalah dapur ini juga dialami tempat-tempat besar.", "icon": "globe"},
+      {"type": "fact", "title": "Kaitannya denganmu: cari rantai terpanjang", "body": "Cari rangkaian tugas yang saling bergantung dan paling panjang. Susun semua pekerjaan lain di sekelilingnya. Itu cara mengurangi pilihan yang membingungkan.", "takeaway": "Mulai dari tugas terpanjang, lalu atur sisanya.", "icon": "bulb"},
+      {"type": "cta", "title": "Ikuti @alwaysfact_ untuk fakta sains lainnya", "body": "Kirim ke temanmu yang selalu panik saat masak untuk acara keluarga. Ikuti @alwaysfact_ dan simpan postingan ini."}
+    ],
+    "caption": "Fakta sains: masak 10 hidangan dengan tiga alat punya 3.628.800 urutan berbeda! Ternyata mengatur dapur itu soal matematika. Kirim ke temanmu yang jago masak, dan ikuti @alwaysfact_.\n\nSumber: New Scientist (kolom Hannah Fry), 16 Desember 2026.",
+    "hashtags": ["faktasains", "alwaysfact", "matematika", "masak", "sainsharian", "tahukahkamu", "fakta"],
+    "claims": [
+      {"text": "Dengan 10 hidangan dan tiga alat masak ada 3.628.800 urutan masak berbeda, dan cara pintas Johnson tidak lagi berlaku.", "source_name": "New Scientist", "source_url": "https://www.newscientist.com/article/2604775-hannah-fry-there-are-3628800-possible-cooking-orders-for-christmas-dinner-where-to-start/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"},
+      {"text": "Pada 1954 Selmer Johnson menerbitkan makalah tentang jadwal dua mesin yang berimplikasi langsung pada memasak makan besar.", "source_name": "New Scientist", "source_url": "https://www.newscientist.com/article/2604775-hannah-fry-there-are-3628800-possible-cooking-orders-for-christmas-dinner-where-to-start/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"},
+      {"text": "Pabrik mobil, jadwal operasi rumah sakit dan pintu bandara menghadapi masalah penjadwalan yang sama persis.", "source_name": "New Scientist", "source_url": "https://www.newscientist.com/article/2604775-hannah-fry-there-are-3628800-possible-cooking-orders-for-christmas-dinner-where-to-start/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"},
+      {"text": "Triknya adalah mencari rantai tugas terpanjang yang saling bergantung lalu menyusun semuanya di sekitarnya.", "source_name": "New Scientist", "source_url": "https://www.newscientist.com/article/2604775-hannah-fry-there-are-3628800-possible-cooking-orders-for-christmas-dinner-where-to-start/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"},
+      {"text": "Metode Johnson untuk dua mesin terbukti meminimalkan total waktu memasak.", "source_name": "New Scientist", "source_url": "https://www.newscientist.com/article/2604775-hannah-fry-there-are-3628800-possible-cooking-orders-for-christmas-dinner-where-to-start/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"}
+    ],
+    "music_suggestions": ["ceria, tempo sedang, ringan", "santai, tempo pelan, hangat", "penasaran, tempo sedang, playful"]
+  },
+  "verdicts": [
+    {"claim": 1, "verdict": "supported", "evidence_url": "https://www.newscientist.com/article/2604775-hannah-fry-there-are-3628800-possible-cooking-orders-for-christmas-dinner-where-to-start/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS", "quote": "With 10 dishes to cook and three machines, there are 3,628,800 possible cooking orders, and Johnson’s shortcut to finding the optimal schedule no longer works.", "note": "angka dan syarat persis"},
+    {"claim": 2, "verdict": "supported", "evidence_url": "https://www.newscientist.com/article/2604775-hannah-fry-there-are-3628800-possible-cooking-orders-for-christmas-dinner-where-to-start/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS", "quote": "In 1954, Selmer Johnson, while working for the Rand Corporation, published a paper that has direct implications for Christmas dinner.", "note": "tahun 1954"},
+    {"claim": 3, "verdict": "supported", "evidence_url": "https://www.newscientist.com/article/2604775-hannah-fry-there-are-3628800-possible-cooking-orders-for-christmas-dinner-where-to-start/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS", "quote": "Car factories, hospital operating schedules and airport gates all face exactly this same scheduling problem.", "note": "daftar contoh"},
+    {"claim": 4, "verdict": "supported", "evidence_url": "https://www.newscientist.com/article/2604775-hannah-fry-there-are-3628800-possible-cooking-orders-for-christmas-dinner-where-to-start/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS", "quote": "The trick was to find the longest chain of tasks that depend on one another, and then build everything around that.", "note": "trik PERT"},
+    {"claim": 5, "verdict": "supported", "evidence_url": "https://www.newscientist.com/article/2604775-hannah-fry-there-are-3628800-possible-cooking-orders-for-christmas-dinner-where-to-start/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS", "quote": "This method provably minimises the total cooking time, which is a real win for any chefs who were hoping to sit down at some point during the day.", "note": "terbukti meminimalkan"},
+    {"claim": 0, "verdict": "supported", "note": "slides and caption say nothing stronger than the claims"}
+  ]
+}
