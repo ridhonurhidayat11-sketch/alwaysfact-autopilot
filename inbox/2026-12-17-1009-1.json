@@ -1,0 +1,38 @@
+{
+ "topic_id": "t8a16b641",
+ "source_url": "https://www.space.com/astronomy/moon/good-night-moon-lunar-gravity-affects-human-sleep-patterns-study-suggests",
+ "risk": "low",
+ "post": {
+  "topic": "Jam tidurmu mungkin ikut ditarik Bulan",
+  "image_query": "Full moon",
+  "pillar": "Alam semesta dan fisika",
+  "hook_options": ["Jam tidurmu mungkin ikut diatur oleh Bulan", "Apakah Bulan ikut mengatur jam tidurmu?"],
+  "slides": [
+   {"type": "hook", "title": "Jam tidurmu mungkin ikut diatur oleh Bulan", "body": "Peneliti Amerika menemukan jam tidur manusia tampak mengikuti tarikan gravitasi Bulan, bukan cuma terang cahayanya.", "image_query": "Full moon", "icon": "planet"},
+   {"type": "fact", "title": "Kita tahu cahaya matahari mengatur tidur", "body": "Seperti hewan lain di Bumi, tubuh kita memakai petunjuk dari sekitar, misalnya sinar matahari, untuk mengatur kapan kita mengantuk.", "takeaway": "Matahari memang pengatur tidur utama kita.", "icon": "bulb", "image_query": "Sunrise"},
+   {"type": "fact", "title": "Penelitian ini berjalan sembilan tahun", "body": "Tim peneliti mengumpulkan data selama **sembilan tahun** dan menemukan hubungan antara waktu tidur dan tarikan gravitasi Bulan.", "takeaway": "Datanya bukan dari satu-dua malam saja.", "icon": "clock", "viz": {"kind": "stat", "value": "9", "label": "tahun data", "note": "tentang tidur dan Bulan"}},
+   {"type": "fact", "title": "Desa tanpa listrik pun ikut selaras", "body": "Peneliti melihat tidur warga suku Toba/Qom di Argentina selaras dengan perubahan Bulan, **baik yang punya listrik maupun yang tidak**.", "takeaway": "Tanpa lampu pun, pola itu tetap terlihat.", "icon": "bolt", "image_query": "Argentina Gran Chaco"},
+   {"type": "fact", "title": "Kota terang seperti Seattle juga sama", "body": "Tidur mahasiswa di Seattle, kota besar yang terang, ikut selaras dengan Bulan. Jadi **bukan sekadar karena cahaya bulan**.", "takeaway": "Cahaya bulan tidak cukup menjelaskan hasilnya.", "icon": "magnifier", "image_query": "Seattle skyline"},
+   {"type": "fact", "title": "Buat kamu: ini bukan alasan begadang", "body": "Menurut peneliti, tarikan Bulan tidak menggantikan jam tubuh 24 jam, tapi ikut menggeser **kapan** tidur terjadi. Ini masih temuan awal.", "takeaway": "Bulan mungkin ikut menggeser jam tidurmu.", "icon": "heart"},
+   {"type": "cta", "title": "Kirim ke temanmu yang susah tidur", "body": "Ikuti @alwaysfact_ untuk fakta sains yang sering terlewat, dan kirim post ini ke temanmu yang sering begadang.", "icon": "rocket"}
+  ],
+  "caption": "Apakah Bulan ikut mengatur jam tidurmu? Peneliti bilang itu mungkin. Mereka mengumpulkan data selama sembilan tahun dan melihat tidur warga suku Toba/Qom di Argentina serta mahasiswa di Seattle ikut selaras dengan perubahan Bulan. Ini temuan awal, belum jawaban pasti. Menurutmu, kamu pernah merasa susah tidur saat bulan purnama?\n\nSumber: Space.com, 16 Desember 2026",
+  "hashtags": ["sains", "faktasains", "bulan", "tidur", "alwaysfact", "faktaunik", "luarangkasa"],
+  "claims": [
+   {"text": "Peneliti mengumpulkan data selama sembilan tahun yang menunjukkan hubungan antara tidur dan gravitasi Bulan.", "source_name": "Space.com", "source_url": "https://www.space.com/astronomy/moon/good-night-moon-lunar-gravity-affects-human-sleep-patterns-study-suggests"},
+   {"text": "Tidur warga suku Toba/Qom di Argentina selaras dengan perubahan Bulan, baik di komunitas yang punya listrik maupun yang tidak.", "source_name": "Space.com", "source_url": "https://www.space.com/astronomy/moon/good-night-moon-lunar-gravity-affects-human-sleep-patterns-study-suggests"},
+   {"text": "Efek pada tidur mahasiswa di kota terang Seattle tidak bisa dijelaskan oleh cahaya bulan.", "source_name": "Space.com", "source_url": "https://www.space.com/astronomy/moon/good-night-moon-lunar-gravity-affects-human-sleep-patterns-study-suggests"},
+   {"text": "Sinar matahari adalah pengaruh besar pada kapan dan bagaimana kita tidur.", "source_name": "Space.com", "source_url": "https://www.space.com/astronomy/moon/good-night-moon-lunar-gravity-affects-human-sleep-patterns-study-suggests"},
+   {"text": "Gravitasi Bulan tidak menggantikan jam 24 jam, tetapi memodulasi kapan tidur terjadi di dalamnya.", "source_name": "Space.com", "source_url": "https://www.space.com/astronomy/moon/good-night-moon-lunar-gravity-affects-human-sleep-patterns-study-suggests"}
+  ],
+  "music_suggestions": ["tenang, malam hari, tempo lambat", "misterius ringan, tempo sedang", "hangat dan penasaran, tempo sedang"]
+ },
+ "verdicts": [
+  {"claim": 1, "verdict": "supported", "evidence_url": "https://www.space.com/astronomy/moon/good-night-moon-lunar-gravity-affects-human-sleep-patterns-study-suggests", "quote": "In the new study, the researchers collected evidence from over the last nine years that shows a correlation between sleep and the moon's gravity.", "note": "sembilan tahun, korelasi"},
+  {"claim": 2, "verdict": "supported", "evidence_url": "https://www.space.com/astronomy/moon/good-night-moon-lunar-gravity-affects-human-sleep-patterns-study-suggests", "quote": "The scientists saw sleep synchronizing with changes in the moon in Toba/Qom indigenous communities in Argentina.", "second_evidence_url": "https://www.space.com/astronomy/moon/good-night-moon-lunar-gravity-affects-human-sleep-patterns-study-suggests", "second_quote": "This remained true for communities in areas both with and without access to electric lights.", "note": "Toba/Qom, dengan dan tanpa listrik"},
+  {"claim": 3, "verdict": "supported", "evidence_url": "https://www.space.com/astronomy/moon/good-night-moon-lunar-gravity-affects-human-sleep-patterns-study-suggests", "quote": "These observations were especially significant, as Seattle is a bright, major city so the sleep effects couldn't be attributed to moonlight.", "note": "Seattle"},
+  {"claim": 4, "verdict": "supported", "evidence_url": "https://www.space.com/astronomy/moon/good-night-moon-lunar-gravity-affects-human-sleep-patterns-study-suggests", "quote": "We know that sunlight is a major influence on how and when we sleep.", "note": "matahari"},
+  {"claim": 5, "verdict": "supported", "evidence_url": "https://www.space.com/astronomy/moon/good-night-moon-lunar-gravity-affects-human-sleep-patterns-study-suggests", "quote": "\"Our data suggest that lunar gravity doesn't replace the 24-hour clock but modulates when sleep happens within it.\"", "note": "kutipan peneliti"},
+  {"claim": 0, "verdict": "supported", "note": "slides and caption say nothing stronger than the claims"}
+ ]
+}
