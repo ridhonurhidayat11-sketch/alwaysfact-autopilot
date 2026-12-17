@@ -1,5 +1,45 @@
 [
   {
+    "id": "t490c40e0",
+    "origin": "feed",
+    "title": "Scientists warn coral reefs on brink of new bleaching event",
+    "url": "https://phys.org/news/2026-12-scientists-coral-reefs-brink-event.html",
+    "summary": "The world's fragile coral reefs are expected to suffer another damaging bleaching event as climate change and El Niño collide to drive ocean temperatures skyward, scientists warned Thursday. The global bleaching episode is predicted to affect more than 90% of tropical coral reefs off Australia and across Asia and Africa during the next six months.",
+    "source": "Phys.org",
+    "published": "2026-12-17T10:21:11+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t85abe9da",
+    "origin": "feed",
+    "title": "Ancient cave bear graveyard uncovered in the Alps could reveal lost ice-age ecosystem",
+    "url": "https://www.livescience.com/animals/ancient-cave-bear-graveyard-uncovered-in-the-alps-could-reveal-lost-ice-age-ecosystem",
+    "summary": "Hundreds of bones belonging to extinct ice-age bears have been discovered in a cave high in the Alps.",
+    "source": "Live Science",
+    "published": "2026-12-17T10:17:27+00:00",
+    "text_file": "state/sources/t85abe9da.txt"
+  },
+  {
+    "id": "tac7299c6",
+    "origin": "feed",
+    "title": "Looking for food or picking a fight? Stickleback experiments challenge a textbook example of aggression",
+    "url": "https://phys.org/news/2026-12-food-stickleback-textbook-aggression.html",
+    "summary": "Animal sentience is a growing topic in ethological science that has brought old assumptions regarding animal behavior into a modern spotlight. Innate releasing mechanisms (IRMs) are a classic ethological concept proposing that specific stimuli automatically trigger innate behaviors.",
+    "source": "Phys.org",
+    "published": "2026-12-17T10:00:10+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t8228e4f4",
+    "origin": "feed",
+    "title": "Mammals share some molecular instructions with axolotls that regrow limbs",
+    "url": "https://phys.org/news/2026-12-mammals-molecular-axolotls-regrow-limbs.html",
+    "summary": "Losing a limb looks different for an axolotl than it does for most other animals. Within weeks, the salamander begins rebuilding the missing tissue, eventually growing a new limb with the right structures in the right places.",
+    "source": "Phys.org",
+    "published": "2026-12-17T10:00:08+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
     "id": "t096088ca",
     "origin": "feed",
     "title": "Explosive volcano may have caused ancient AMOC shutdown",
@@ -102,7 +142,7 @@
   {
     "id": "td164f72e",
     "origin": "feed",
-    "title": "What the film Interstellar got right about time travel – podcast",
+    "title": "Time travel is possible. Here’s how - podcast",
     "url": "https://www.theguardian.com/science/audio/2026/dec/17/science-time-royal-institution-christmas-lectures-interstellar-podcast",
     "summary": "Jim Al-Khalili is a professor of theoretical physics, author and broadcaster. This year he will give the prestigious Royal Institution Christmas lectures, in which he will be investigating the awe-inspiring science of time. Science correspondent Nicola Davis sat down with Al-Khalili to discuss the lectures, why time remains such a complex topic for us to wrap our heads around, and why he thinks ma",
     "source": "The Guardian Science",
@@ -186,8 +226,7 @@
     "url": "https://phys.org/news/2026-12-ai-million-acres-western-canada.html",
     "summary": "At the University of Saskatchewan (USask), researchers at the Nutrien Digital Agriculture Centre are mapping 180 million acres (73 million hectares) of Western Canada in increments of just three meters (10 feet). They're capturing detailed information not only about where crops are grown but also about the soils, vegetation, water tables, weather patterns and surrounding ecosystems, including wild",
     "source": "Phys.org",
-    "published": "2026-12-17T03:20:02+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-17T03:20:02+00:00"
   },
   {
     "id": "t370d5747",
@@ -206,8 +245,7 @@
     "url": "https://phys.org/news/2026-12-scientists-reveal-supramolecular-basis-energy.html",
     "summary": "When sunlight is captured for photosynthesis, some of that energy can \"spill over\" from one part of the photosynthetic machinery to another. By showing how these two parts are arranged in three different organisms, a new study revealed that they can link up directly or through an \"antenna bridge.\" In photosynthetic systems, antennas are light-harvesting structures consisting of pigments, such as c",
     "source": "Phys.org",
-    "published": "2026-12-17T03:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-17T03:00:01+00:00"
   },
   {
     "id": "tb423a838",
@@ -236,8 +274,7 @@
     "url": "https://phys.org/news/2026-12-guidance-fermenting-vegetables-youtube-advice.html",
     "summary": "People can learn knitting, car maintenance and more from YouTube—but the online video platform may not be the place to learn how to ferment vegetables at home. After reviewing 100 YouTube videos offering guidance on the home fermenting of vegetables—a practice that has become popular as more people learn to enjoy the unique flavors the food-preservation method creates and the perceived health bene",
     "source": "Phys.org",
-    "published": "2026-12-17T02:40:02+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-17T02:40:02+00:00"
   },
   {
     "id": "ta16a0989",
@@ -266,33 +303,6 @@
     "summary": "Generative artificial intelligence has become a routine part of graduate epidemiology education, with most students reporting that they use AI tools to understand concepts, write statistical code and improve their writing, according to a new study by researchers at Columbia University's Mailman School of Public Health. Until now, comparatively little research has examined how graduate epidemiology",
     "source": "Phys.org",
     "published": "2026-12-17T02:00:01+00:00"
-  },
-  {
-    "id": "t20c27533",
-    "origin": "feed",
-    "title": "How environmental concern has reshaped tourism research over three decades",
-    "url": "https://phys.org/news/2026-12-environmental-reshaped-tourism-decades.html",
-    "summary": "When we book a hotel, choose a vacation destination or decide how to travel, environmental considerations can influence our decisions. We may look for accommodations that use renewable energy, avoid activities that harm natural ecosystems or choose businesses that support local communities. But how has environmental concern become such an important part of the debate surrounding tourism?",
-    "source": "Phys.org",
-    "published": "2026-12-17T01:40:01+00:00"
-  },
-  {
-    "id": "t30c6e5d4",
-    "origin": "feed",
-    "title": "Scientists reveal how Myo9b autoinhibition regulates RhoA activity and cell migration",
-    "url": "https://phys.org/news/2026-12-scientists-reveal-myo9b-autoinhibition-rhoa.html",
-    "summary": "A new study has revealed how the motor protein Myo9b restricts its own RhoA-inactivating activity. The C-terminal helical domain (HD) of one Myo9b molecule inserts into the catalytic pocket of a neighboring molecule to form an asymmetric dimer, which blocks RhoA from binding. This insertion creates a spatial blockade that prevents RhoA from binding and keeps Myo9b-RhoGAP in an autoinhibited state.",
-    "source": "Phys.org",
-    "published": "2026-12-17T01:20:01+00:00"
-  },
-  {
-    "id": "t10926e52",
-    "origin": "feed",
-    "title": "Prison assaults and self-harm fall on wings run by specially trained and recruited officers",
-    "url": "https://phys.org/news/2026-12-prison-assaults-fall-wings-specially.html",
-    "summary": "Prisoners on wings run by teams of officers given special training were more than a third less likely to commit an assault and almost half as likely to self-harm, a major trial in two of England's most challenging prisons has found.",
-    "source": "Phys.org",
-    "published": "2026-12-17T01:00:01+00:00"
   },
   {
     "id": "te7e6dfc0",
@@ -958,8 +968,7 @@
     "url": "https://www.livescience.com/health/immune-system/doctors-couldnt-explain-a-newborns-rare-autoimmune-disease-until-they-uncovered-a-secret-about-how-he-was-born-diagnostic-dilemma",
     "summary": "The source of a baby boy's rare autoimmune condition was unclear, until doctors uncovered an aspect of the family's medical history that had initially been kept from them.",
     "source": "Live Science",
-    "published": "2026-12-16T11:00:00+00:00",
-    "text_file": "state/sources/t46661713.txt"
+    "published": "2026-12-16T11:00:00+00:00"
   },
   {
     "id": "tb27c0074",
@@ -1412,15 +1421,6 @@
     "text_file": "state/sources/ted457cdf.txt"
   },
   {
-    "id": "t80829a77",
-    "origin": "feed",
-    "title": "Brain recordings captured in the 'twilight' between life and death are revealing more about what happens when we die",
-    "url": "https://www.livescience.com/health/neuroscience/brain-recordings-captured-in-the-twilight-between-life-and-death-are-revealing-more-about-what-happens-when-we-die",
-    "summary": "In this interview, ICU doctor and neuroscientist Dr. Tarvez Tucker describes what she's learned sitting at the bedsides of patients in the moments before death.",
-    "source": "Live Science",
-    "published": "2026-12-15T13:00:00+00:00"
-  },
-  {
     "id": "t78760fa9",
     "origin": "feed",
     "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
@@ -1802,6 +1802,16 @@
     "published": "2026-12-10T13:00:00+00:00"
   },
   {
+    "id": "td4362a2d",
+    "origin": "feed",
+    "title": "Sumatera Selatan Banjir Durian, Setelah Kemarau Panjang dan El Nino Berlalu",
+    "url": "https://mongabay.co.id/2026/12/17/sumatera-selatan-banjir-durian-setelah-kemarau-panjang-dan-el-nino-berlalu/",
+    "summary": "Musim kemarau disertai El Nino pada 2026, tidak hanya berdampak negatif pada kehidupan masyarakat Sumatera Selatan, seperti terjadinya krisis air hingga bencana kabut asap akibat kebakaran hutan dan lahan (karhutla). Akan tetapi, kemarau panjang juga membawa berkah, yaitu banyak pohon durian (Durio zibethinus) berbuah dengan baik. Berdasarkan penelusuran Mongabay Indonesia sebulan terakhir, buah d",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/td4362a2d.txt"
+  },
+  {
     "id": "t3abbbaf2",
     "origin": "feed",
     "title": "Proyek Tanggul Raksasa Pantura Tak Transparan dan Minim Partisipasi Warga?",
@@ -1868,8 +1878,7 @@
     "url": "https://mongabay.co.id/2026/12/16/mengapa-buaya-muara-bisa-mencapai-7-meter-dan-lebih-dari-1-ton-mirip-godzilla-di-video-viral/",
     "summary": "Buaya muara (Crocodylus porosus) merupakan reptil hidup terbesar di dunia dan spesies buaya terbesar yang menghuni wilayah tropis Asia dan Pasifik, termasuk Indonesia. Di Indonesia, satwa ini juga disebut buaya air asin. Ia mampu hidup di berbagai perairan, mulai dari air tawar sampai air asin. Sebagai predator puncak, buaya muara berada di posisi teratas rantai […] The post Mengapa Buaya Muara Bi",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t9a62744c.txt"
+    "published": ""
   },
   {
     "id": "t5e7f18d1",
@@ -1904,15 +1913,6 @@
     "title": "Labu Siam Bisa Diolah Jadi Dodol hingga Bahan Penelitian Obat, Siapa Sangka?",
     "url": "https://mongabay.co.id/2026/12/15/labu-siam-bisa-diolah-jadi-dodol-hingga-bahan-penelitian-obat-siapa-sangka/",
     "summary": "Labu siam merupakan sayuran yang mudah ditemukan di pasar. Selain diolah menjadi tumisan atau sayur berkuah, tanaman merambat ini ternyata dapat dimanfaatkan sebagai bahan pembuatan dodol hingga menarik perhatian peneliti karena kandungan senyawa bioaktifnya. Tanaman bernama ilmiah Sechium edule ini berasal dari Meksiko dan dikenal pula dengan sebutan labu jipang. Di Indonesia, satu daerah penghas",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "tce03cbcb",
-    "origin": "feed",
-    "title": "Nelayan Lombok Sulit Melaut Imbas BBM Langka",
-    "url": "https://mongabay.co.id/2026/12/15/nelayan-lombok-sulit-melaut-imbas-bbm-langka/",
-    "summary": "Antrean kendaraan mengular di Stasiun Pengisian Bahan Bakar Umum (SPBU) di Kabupaten Lombok Utara, Nusa Tenggara Barat (NTB), Senin, (9/11/26). Di mereka, tampak Martodi, seorang nelayan asal Tanjung yang ikut mengantre. Bagi Martodi dan nelayan lainnya, bahan bakar menentukan apakah mereka bisa melaut atau tidak. BBM dia perlukan untuk mengoperasikan perahu. “Kalau tidak dapat, ya […] The post Ne",
     "source": "Mongabay Indonesia",
     "published": ""
   }
