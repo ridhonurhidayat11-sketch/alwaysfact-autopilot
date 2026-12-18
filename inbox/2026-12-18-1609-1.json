@@ -1,0 +1,176 @@
+{
+ "topic_id": "tfd4fc6d1",
+ "source_url": "https://www.space.com/stargazing/decembers-full-moon-is-the-biggest-of-2026-but-will-you-notice-the-difference",
+ "risk": "low",
+ "post": {
+  "topic": "Bulan purnama terbesar 2026 muncul bulan ini, tapi apa matamu bisa melihat bedanya?",
+  "image_query": "Supermoon full moon",
+  "pillar": "Alam semesta dan fisika",
+  "hook_options": [
+   "Bulan purnama terbesar 2026 muncul minggu ini. Terlihat beda?",
+   "Supermoon Desember 2026: matamu mungkin tidak melihat bedanya"
+  ],
+  "slides": [
+   {
+    "type": "hook",
+    "title": "Bulan purnama terbesar 2026 muncul minggu ini. Terlihat beda?",
+    "body": "Supermoon adalah sebutan untuk bulan purnama yang sedang berada paling dekat dengan Bumi dalam lintasannya.",
+    "image_query": "Supermoon full moon",
+    "takeaway": "Purnama paling besar tahun ini akan muncul.",
+    "icon": "globe"
+   },
+   {
+    "type": "fact",
+    "title": "Bulan tidak selalu berjarak sama dari Bumi",
+    "body": "Bulan mengitari Bumi dengan lintasan yang agak lonjong. Jadi kadang ia lebih dekat, kadang lebih jauh.",
+    "takeaway": "Jarak Bulan ke Bumi berubah-ubah.",
+    "icon": "planet",
+    "viz": {
+     "kind": "steps",
+     "items": [
+      "Bulan mengitari Bumi",
+      "Lintasannya lonjong",
+      "Jaraknya berubah"
+     ],
+     "caption": "Itu sebabnya ukuran purnama bisa berbeda."
+    }
+   },
+   {
+    "type": "fact",
+    "title": "Saat paling dekat, jaraknya 356.650 km",
+    "body": "Minggu ini, Bulan sampai di titik terdekatnya ke Bumi tahun ini. Itu **356.650 km**.",
+    "takeaway": "Itulah titik terdekat Bulan tahun ini.",
+    "icon": "bulb",
+    "viz": {
+     "kind": "stat",
+     "value": "356,650 km",
+     "label": "jarak terdekat Bulan di 2026",
+     "note": "titik terdekat 2026"
+    }
+   },
+   {
+    "type": "fact",
+    "title": "Selisih jaraknya cuma sekitar 3 persen",
+    "body": "Dari bulan ke bulan, jarak Bulan berubah sekitar **3 persen**. Kecil sekali untuk ukuran jarak sejauh itu.",
+    "takeaway": "Perubahan jaraknya sangat kecil.",
+    "icon": "magnifier",
+    "viz": {
+     "kind": "stat",
+     "value": "3%",
+     "label": "selisih jarak Bulan",
+     "note": "dari bulan ke bulan"
+    }
+   },
+   {
+    "type": "fact",
+    "title": "Kaitannya denganmu: jangan berharap Bulan raksasa",
+    "body": "Menurut penulis Space.com, perbedaan jarak itu sulit terlihat oleh kebanyakan orang yang menatap Bulan langsung. Nikmati saja, tanpa ekspektasi berlebihan.",
+    "takeaway": "Dengan mata biasa, bedanya sulit terasa.",
+    "icon": "bulb"
+   },
+   {
+    "type": "fact",
+    "title": "Tahun depan ada purnama yang lebih kecil",
+    "body": "Pada 18 Juli tahun depan, purnama jatuh saat Bulan paling jauh. Ukurannya tampak **13.9 persen** lebih kecil, disebut micromoon.",
+    "takeaway": "Ada juga purnama versi mini.",
+    "icon": "clock",
+    "viz": {
+     "kind": "stat",
+     "value": "13.9%",
+     "label": "lebih kecil dari yang terdekat",
+     "note": "micromoon, 18 Juli"
+    }
+   },
+   {
+    "type": "cta",
+    "title": "Ikuti @alwaysfact_ dan kirim ke temanmu",
+    "body": "Kirim post ini ke temanmu yang suka foto Bulan. Follow @alwaysfact_ untuk fakta sains tiap hari.",
+    "icon": "heart"
+   }
+  ],
+  "caption": "Purnama terbesar 2026 muncul minggu ini, tapi matamu mungkin tidak melihat bedanya.\n\nBulan mengitari Bumi dengan lintasan lonjong, jadi jaraknya berubah. Titik terdekat tahun ini sekitar 356.650 km, dan selisih jarak antarbulan hanya sekitar 3 persen. Penulis Space.com menyebut perbedaan itu tidak mudah terlihat oleh kebanyakan orang. Tahun depan ada purnama yang tampak 13.9 persen lebih kecil.\n\nKirim ke temanmu dan follow @alwaysfact_.\n\nSumber: Space.com (Joe Rao), 18 Desember 2026",
+  "hashtags": [
+   "sains",
+   "faktasains",
+   "supermoon",
+   "bulan",
+   "astronomi",
+   "purnama",
+   "alwaysfact"
+  ],
+  "claims": [
+   {
+    "text": "Bulan mencapai titik terdekatnya ke Bumi untuk 2026 pada jarak sekitar 356,650 km.",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/stargazing/decembers-full-moon-is-the-biggest-of-2026-but-will-you-notice-the-difference"
+   },
+   {
+    "text": "Purnama ini adalah purnama terbesar secara tampak pada 2026, disebut supermoon.",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/stargazing/decembers-full-moon-is-the-biggest-of-2026-but-will-you-notice-the-difference"
+   },
+   {
+    "text": "Perbedaan jarak Bulan tidak mudah terlihat oleh kebanyakan pengamat yang melihat Bulan langsung.",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/stargazing/decembers-full-moon-is-the-biggest-of-2026-but-will-you-notice-the-difference"
+   },
+   {
+    "text": "Jarak Bulan berubah sekitar 3 % dari bulan ke bulan.",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/stargazing/decembers-full-moon-is-the-biggest-of-2026-but-will-you-notice-the-difference"
+   },
+   {
+    "text": "Pada 18 Juli tahun depan purnama bertepatan dengan titik terjauh dan tampak 13.9 % lebih kecil.",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/stargazing/decembers-full-moon-is-the-biggest-of-2026-but-will-you-notice-the-difference"
+   }
+  ],
+  "music_suggestions": [
+   "tenang misterius, tempo pelan",
+   "ambient malam, tempo sedang",
+   "ringan penasaran, tempo sedang"
+  ]
+ },
+ "verdicts": [
+  {
+   "claim": 1,
+   "verdict": "supported",
+   "evidence_url": "https://www.space.com/stargazing/decembers-full-moon-is-the-biggest-of-2026-but-will-you-notice-the-difference",
+   "quote": "the moon will arrive at its closest point to the Earth for 2026: a perigee distance of 221,612 miles (356,650 km) away.",
+   "note": "jarak perigee 2026"
+  },
+  {
+   "claim": 2,
+   "verdict": "supported",
+   "evidence_url": "https://www.space.com/stargazing/decembers-full-moon-is-the-biggest-of-2026-but-will-you-notice-the-difference",
+   "quote": "It will, in fact, be the biggest full moon in apparent size in 2026",
+   "note": "purnama terbesar"
+  },
+  {
+   "claim": 3,
+   "verdict": "supported",
+   "evidence_url": "https://www.space.com/stargazing/decembers-full-moon-is-the-biggest-of-2026-but-will-you-notice-the-difference",
+   "quote": "the variation in the moon's distance is not readily apparent to most observers viewing the moon directly",
+   "note": "sulit terlihat"
+  },
+  {
+   "claim": 4,
+   "verdict": "supported",
+   "evidence_url": "https://www.space.com/stargazing/decembers-full-moon-is-the-biggest-of-2026-but-will-you-notice-the-difference",
+   "quote": "(its respective distances vary by 3 %)",
+   "note": "variasi 3 persen"
+  },
+  {
+   "claim": 5,
+   "verdict": "supported",
+   "evidence_url": "https://www.space.com/stargazing/decembers-full-moon-is-the-biggest-of-2026-but-will-you-notice-the-difference",
+   "quote": "Next year, on July 18, the full moon will coincide with apogee — its farthest point from Earth in its orbit — and it will appear 13.9 % smaller",
+   "note": "micromoon"
+  },
+  {
+   "claim": 0,
+   "verdict": "supported",
+   "note": "slides and caption say nothing stronger than the claims"
+  }
+ ]
+}
