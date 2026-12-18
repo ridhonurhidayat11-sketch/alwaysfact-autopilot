@@ -1,13 +1,121 @@
 [
   {
+    "id": "tbe2d9e7f",
+    "origin": "feed",
+    "title": "GLP‑1 drugs are forcing retailers to overhaul return policies for clothes",
+    "url": "https://phys.org/news/2026-12-glp1-drugs-retailers-overhaul-policies.html",
+    "summary": "Easy return policies have always been one of the biggest draws for online shopping. Not sure what's right? Just order that sweater in two or three sizes and send back the ones that don't fit.",
+    "source": "Phys.org",
+    "published": "2026-12-18T03:40:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t19692a6f",
+    "origin": "feed",
+    "title": "In the art of apologizing, timing matters",
+    "url": "https://phys.org/news/2026-12-art.html",
+    "summary": "Saying \"I'm sorry\" may seem like an obvious first step after breaking someone's trust. But deciding when to apologize can be more complicated. Is it better to wait until hurt feelings have settled? If it isn't delivered right away, will you have missed the moment? A new paper co-authored by Einav Hart, assistant professor of management at the Costello College of Business at George Mason University",
+    "source": "Phys.org",
+    "published": "2026-12-18T03:20:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t1d180f2b",
+    "origin": "feed",
+    "title": "Kisah pria Skotlandia menanti hari-hari terakhir kehidupannya akibat tertular HIV dari transfusi darah",
+    "url": "https://www.bbc.com/indonesia/articles/cmd611nzvgzno?at_medium=RSS&at_campaign=rss",
+    "summary": "Seorang pria dewasa tengah menanti hari-hari terakhirnya setelah mengidap HIV dalam sebuah skandal transfusi darah meluas di Inggris Raya pada 1980-an.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-18T03:02:54+00:00",
+    "text_file": "state/sources/t1d180f2b.txt"
+  },
+  {
+    "id": "tad904d00",
+    "origin": "feed",
+    "title": "There's no way to 'de‑extinct' lost species—and it distracts from the urgency of saving living ones",
+    "url": "https://phys.org/news/2026-12-deextinct-lost-species-distracts-urgency.html",
+    "summary": "This week's announcement that U.S. biotech company Colossal Biosciences is setting up operations in New Zealand to focus on \"resurrecting\" the moa was again accompanied by promises that reviving long-lost species could have some biodiversity conservation benefit.",
+    "source": "Phys.org",
+    "published": "2026-12-18T03:00:03+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t422cd137",
+    "origin": "feed",
+    "title": "What actually prevents school gun violence? Public health research points beyond door locks and security cameras",
+    "url": "https://phys.org/news/2026-12-school-gun-violence-health-door.html",
+    "summary": "Firearms are the leading cause of death among children and teens in the U.S. Since the 1999 mass shooting at Columbine High School in Colorado, nearly 400,000 students in kindergarten through 12th grade have been exposed to gun violence at school.",
+    "source": "Phys.org",
+    "published": "2026-12-18T02:40:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t0c38ca3b",
+    "origin": "feed",
+    "title": "AI and celestial mechanics turn brief asteroid sightings into initial orbit estimates",
+    "url": "https://phys.org/news/2026-12-ai-celestial-mechanics-asteroid-sightings.html",
+    "summary": "Researchers from the Shanghai Astronomical Observatory (SHAO) of the Chinese Academy of Sciences (CAS), in collaboration with Jinan University, have made new progress in near-Earth asteroid (NEA) orbit determination. By combining artificial intelligence (AI) with traditional celestial mechanics, the team has proposed a new method for the initial orbit determination of NEAs from too-short-arc (TSA)",
+    "source": "Phys.org",
+    "published": "2026-12-18T02:20:04+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tfdad0078",
+    "origin": "feed",
+    "title": "Alam Indonesia begitu kaya, tapi orangnya berjarak dengan lingkungan",
+    "url": "https://theconversation.com/alam-indonesia-begitu-kaya-tapi-orangnya-berjarak-dengan-lingkungan-299095",
+    "summary": "Indeks baru dari PBB menunjukkan Indonesia masih tertinggal soal ketersediaan ruang publik terbuka, konservasi habitat, dan koeksistensi manusia dengan alam.",
+    "source": "The Conversation Indonesia",
+    "published": "2026-12-18T02:03:28+00:00",
+    "text_file": "state/sources/tfdad0078.txt"
+  },
+  {
+    "id": "tac1cbeff",
+    "origin": "feed",
+    "title": "Mining to meet tech and data centers' insatiable need for critical minerals is fueling river pollution around the world",
+    "url": "https://phys.org/news/2026-12-tech-centers-insatiable-critical-minerals.html",
+    "summary": "On the west coast of the Australian island of Tasmania, the King River carries the legacy of a copper boom that began in the 1890s. For more than a century, the Mount Lyell mine discharged millions of tons of toxic tailings into the river system. Acid drainage still seeps into the river from the now-closed mine, and Tasmania's Environment Protection Authority describes stretches of the lower King ",
+    "source": "Phys.org",
+    "published": "2026-12-18T02:00:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t4d432372",
+    "origin": "feed",
+    "title": "Mesoamerican Reef hits record low as coral cover falls by nearly half",
+    "url": "https://news.mongabay.com/short-article/2026/12/mesoamerican-reef-hits-record-low-as-coral-cover-falls-by-nearly-half/",
+    "summary": "The Mesoamerican Reef stretches more than a thousand kilometers along the Caribbean coast from Mexico to Belize, Guatemala and Honduras. It’s the largest barrier reef system in the Western Hemisphere and a crucial ecosystem for marine life and local communities. However, the latest Mesoamerican Reef Report Card paints an alarming picture for the health of […]",
+    "source": "Mongabay",
+    "published": "2026-12-18T01:59:57+00:00",
+    "text_file": "state/sources/t4d432372.txt"
+  },
+  {
+    "id": "td5ff0049",
+    "origin": "feed",
+    "title": "Could hungry Martian microbes be breathing in the Red Planet's thin air?",
+    "url": "https://phys.org/news/2026-12-hungry-martian-microbes-red-planet.html",
+    "summary": "Follow the water. That has been the mantra of NASA's search for life on Mars for decades. Rovers have driven through dried-up lakebeds and river deltas, looking for signs of life. So far, they have effectively found none. But according to a new hypothesis in a paper available as a preprint on arXiv from astrobiologist Jan Špaček, founder of IMPRESS Spaceworks and a researcher at the Foundation for",
+    "source": "Phys.org",
+    "published": "2026-12-18T01:40:04+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t7f073791",
+    "origin": "feed",
+    "title": "Crowdfunding hype vs. expert opinion: Who really spots the winning startups?",
+    "url": "https://phys.org/news/2026-12-crowdfunding-hype-expert-opinion-startups.html",
+    "summary": "Imagine two companies asking people to invest through a crowdfunding platform. One attracts money very quickly. The other raises money more slowly but receives a better score from a panel of experts.",
+    "source": "Phys.org",
+    "published": "2026-12-18T01:20:02+00:00"
+  },
+  {
     "id": "t43f181fe",
     "origin": "feed",
     "title": "How does trust arise? Modeling social decisions with limited data",
     "url": "https://phys.org/news/2026-12-social-decisions-limited.html",
     "summary": "Social decisions—such as whether and to what extent we trust someone—are shaped by complex processes. However, measuring these realistically is difficult, and the data collected often capture only a small fraction of them.",
     "source": "Phys.org",
-    "published": "2026-12-18T01:00:06+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-18T01:00:06+00:00"
   },
   {
     "id": "tbb912b51",
@@ -16,8 +124,7 @@
     "url": "https://phys.org/news/2026-12-cruelty-wild-animals-exposes-power.html",
     "summary": "The horrific details of an investigation into the torture and killing of dozens of black bears in North Carolina—along with the disruption of a bear-poaching ring in the state—are the latest in a long line of incidents demonstrating the expansive nature of violence against predatory animals.",
     "source": "Phys.org",
-    "published": "2026-12-18T01:00:04+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-18T01:00:04+00:00"
   },
   {
     "id": "t94f959bb",
@@ -26,8 +133,7 @@
     "url": "https://phys.org/news/2026-12-exomoons-thought-orbit-planets-solar.html",
     "summary": "In December 2026, astronomers claimed the detection of three exomoons—moons orbiting a distant exoplanet. The findings are published in The Astrophysical Journal Letters. If confirmed, this finding would show that moons orbiting planets are not limited to our solar system.",
     "source": "Phys.org",
-    "published": "2026-12-18T00:40:06+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-18T00:40:06+00:00"
   },
   {
     "id": "tf12927db",
@@ -36,8 +142,7 @@
     "url": "https://phys.org/news/2026-12-twitch-chats-resemble-joyce-streams.html",
     "summary": "Conversations in some live-stream chats exhibit a hidden statistical order similar to patterns previously observed in literary works employing the stream-of-consciousness technique. Polish theoretical physicists made this surprising discovery using multifractal analysis. The researchers examined messages posted by thousands of users of the popular streaming platform Twitch.",
     "source": "Phys.org",
-    "published": "2026-12-18T00:40:04+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-18T00:40:04+00:00"
   },
   {
     "id": "t690f3d41",
@@ -50,26 +155,6 @@
     "text_file": "state/sources/t690f3d41.txt"
   },
   {
-    "id": "t3a7076b5",
-    "origin": "feed",
-    "title": "FDA approves first blood test to detect over 50 cancers—but caveats about its effectiveness remain",
-    "url": "https://phys.org/news/2026-12-fda-blood-cancers-caveats-effectiveness.html",
-    "summary": "When a blood test comes along that claims to be able to screen for over 50 cancers at once in a single blood draw before symptoms appear—as is the case for the Galleri test, by the biotech company GRAIL—it might seem like society has a holy grail of modern medicine at its fingertips, akin to the notorious claim from Elizabeth Holmes' defunct company Theranos that it could run multiple lab tests fr",
-    "source": "Phys.org",
-    "published": "2026-12-18T00:20:03+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "tdab1141a",
-    "origin": "feed",
-    "title": "Conversational AI tool makes it easier to learn what proteins do",
-    "url": "https://phys.org/news/2026-12-conversational-ai-tool-easier-proteins.html",
-    "summary": "A team led by engineers at the University of California San Diego has developed an artificial intelligence tool that can predict and explain what proteins do in everyday language, as well as suggest biological roles that may not have been previously documented.",
-    "source": "Phys.org",
-    "published": "2026-12-18T00:20:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
     "id": "td91323b9",
     "origin": "feed",
     "title": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
@@ -78,25 +163,6 @@
     "source": "Space.com",
     "published": "2026-12-18T00:04:09+00:00",
     "text_file": "state/sources/td91323b9.txt"
-  },
-  {
-    "id": "td637eda0",
-    "origin": "feed",
-    "title": "Scientists measure the changing aroma of Christmas trees",
-    "url": "https://phys.org/news/2026-12-scientists-aroma-christmas-trees.html",
-    "summary": "As many as 30 million Christmas trees are sold each year in the United States, and their piney, nostalgic aroma is an important factor for buyers. Scientists at Washington State University are studying how that scent changes as trees go from freshly cut to fully dried out, with Christmas-season display in between.",
-    "source": "Phys.org",
-    "published": "2026-12-18T00:00:06+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "te646e39f",
-    "origin": "feed",
-    "title": "Strong hurricanes are decaying faster after landfall while weaker storms linger longer",
-    "url": "https://phys.org/news/2026-12-strong-hurricanes-decaying-faster-landfall.html",
-    "summary": "Strong tropical cyclones are weakening faster after landfall than they did in past decades, while weaker storms are persisting longer, according to a study led by The University of Texas at Austin. The researchers link these opposing trends to changes in wind patterns, moisture and other conditions associated with a warming climate. They say that this diverging behavior is creating different threa",
-    "source": "Phys.org",
-    "published": "2026-12-18T00:00:04+00:00"
   },
   {
     "id": "tcdc36e6a",
@@ -117,42 +183,6 @@
     "source": "New Scientist",
     "published": "2026-12-18T00:00:00+00:00",
     "text_file": "state/sources/tb765f4a6.txt"
-  },
-  {
-    "id": "t6669b6b2",
-    "origin": "feed",
-    "title": "Glowing DNA spools speed the search for drugs targeting two enzymes linked to pancreatic cancer",
-    "url": "https://phys.org/news/2026-12-dna-spools-drugs-enzymes-linked.html",
-    "summary": "Inside every cell, about 2 meters (6.6 feet) of DNA are packed by wrapping around proteins called histones. Each of these \"spools\" is a nucleosome. Chemical marks are deposited on the histones and act as labels, telling the cell which parts of the genome to read and which to keep silent. This is known as epigenetic regulation, and it is carried out by families of enzymes that write these marks, re",
-    "source": "Phys.org",
-    "published": "2026-12-17T23:40:06+00:00"
-  },
-  {
-    "id": "t4c5bd330",
-    "origin": "feed",
-    "title": "Community service linked to fewer repeat court appearances",
-    "url": "https://phys.org/news/2026-12-community-linked-court.html",
-    "summary": "People who receive a community service order instead of a short prison term are less likely to be convicted again afterward and stay employed longer on average. This is shown by research by associate professor Hilde Wermink and colleagues involving more than 20,000 convicted individuals.",
-    "source": "Phys.org",
-    "published": "2026-12-17T23:40:04+00:00"
-  },
-  {
-    "id": "t58b4798b",
-    "origin": "feed",
-    "title": "How swimming bacteria occupy confined spaces",
-    "url": "https://phys.org/news/2026-12-bacteria-occupy-confined-spaces.html",
-    "summary": "Bacteria are ubiquitous in the environment, even occupying pores and channels barely wider than the cells themselves. Although crowding and frictional forces make these tight spaces hard to enter, some bacteria still find their way inside.",
-    "source": "Phys.org",
-    "published": "2026-12-17T23:20:06+00:00"
-  },
-  {
-    "id": "t1c38639d",
-    "origin": "feed",
-    "title": "Those three arrows don't always mean your Christmas packaging can be recycled",
-    "url": "https://phys.org/news/2026-12-arrows-dont-christmas-packaging-recycled.html",
-    "summary": "Once the Christmas presents have been unwrapped and the last of the festive food has been eaten, we're often left with a mountain of packaging to clean up.",
-    "source": "Phys.org",
-    "published": "2026-12-17T23:20:01+00:00"
   },
   {
     "id": "t196fbe7a",
@@ -401,8 +431,7 @@
     "url": "https://news.mongabay.com/2026/12/zambian-villagers-took-a-chinese-mining-company-to-court-a-campaign-of-intimidation-followed/",
     "summary": "MUTENDA/CHAMBISHI, Zambia — Almost two years after the disastrous collapse of Chinese state-owned company Sino-Metals Leach’s tailings dams, the company and the Zambian government have begun relocating affected community members in a controversial resettlement scheme. Sino-Metals Leach Zambia, a subsidiary of state-owned China Nonferrous Metal Mining (Group) Co. Ltd. (CNMC), operates a large open-",
     "source": "Mongabay",
-    "published": "2026-12-17T17:49:48+00:00",
-    "text_file": "state/sources/tb159a379.txt"
+    "published": "2026-12-17T17:49:48+00:00"
   },
   {
     "id": "tc0a5c65a",
@@ -791,15 +820,6 @@
     "source": "ScienceDaily",
     "published": "2026-12-17T05:50:58+00:00",
     "text_file": "state/sources/tb520a24c.txt"
-  },
-  {
-    "id": "tf3e703b8",
-    "origin": "feed",
-    "title": "Sri Lanka’s elephants suffer social breakdown as habitat degrades",
-    "url": "https://news.mongabay.com/short-article/2026/12/sri-lankas-elephants-suffer-social-breakdown-as-habitat-degrades/",
-    "summary": "Deaths and disappearance of adult female elephants in Sri Lanka’s Udawalawe National Park has triggered a major breakdown in elephant social networks there, according to a 12-year study, reports contributor Malaka Rodrigo for Mongabay. Researchers monitored 443 female Asian elephants (Elephas maximus) in Udawalawe between 2007 and 2018, and found that once-interconnected elephant communities had [",
-    "source": "Mongabay",
-    "published": "2026-12-17T05:24:27+00:00"
   },
   {
     "id": "ta424d72a",
@@ -1420,8 +1440,7 @@
     "url": "https://www.bbc.com/indonesia/articles/c8y5x63dxdkko?at_medium=RSS&at_campaign=rss",
     "summary": "Istri filantropis legendaris itu mendapatkan $100 juta dan masing-masing dari ketiga anaknya akan mewarisi $20 juta - kurang dari 1% dari perkiraan kekayaannya.",
     "source": "BBC Indonesia",
-    "published": "2026-12-16T04:02:42+00:00",
-    "text_file": "state/sources/t57204828.txt"
+    "published": "2026-12-16T04:02:42+00:00"
   },
   {
     "id": "taca6f42c",
@@ -1554,8 +1573,7 @@
     "url": "https://theconversation.com/indonesia-is-rich-in-nature-but-indonesians-arent-living-well-with-it-298245",
     "summary": "A new UN Index shows Indonesia falls short on access to urban space, protecting habitats and living alongside wildlife.",
     "source": "The Conversation Indonesia",
-    "published": "2026-12-15T10:03:18+00:00",
-    "text_file": "state/sources/t96a9fdee.txt"
+    "published": "2026-12-15T10:03:18+00:00"
   },
   {
     "id": "td12437f3",
@@ -1601,15 +1619,6 @@
     "summary": "Perempuan tidak harus membebaskan diri dari tradisi untuk berdaya. Kuasa perempuan juga dapat tumbuh dari peran keibuan, tradisi, dan komunitas.",
     "source": "The Conversation Indonesia",
     "published": "2026-12-15T03:17:56+00:00"
-  },
-  {
-    "id": "t2511b3e9",
-    "origin": "feed",
-    "title": "'Saya ketakutan setiap Desember, banjir pasti datang' – Belum pulih dari bencana tahun silam, banjir kembali hantam Bener Meriah Aceh",
-    "url": "https://www.bbc.com/indonesia/articles/c9dr144ep1kvo?at_medium=RSS&at_campaign=rss",
-    "summary": "Belum pulih dari dampak banjir bandang setahun silam, masyarakat Bener Meriah, Aceh, kembali dihantam bah. Warga minta sungai yang menenggelamkan desanya segera dinormalisasi. Namun pemerintah diingatkan tidak menutup mata atas masalah kerusakan hutan di hulu.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-15T02:43:15+00:00"
   },
   {
     "id": "tf57a57be",
@@ -1683,15 +1692,6 @@
     "summary": "Penurunan pengangguran belum cukup untuk menggambarkan bahwa kondisi pasar tenaga kerja dan kesejahteraan yang menjalaninya membaik",
     "source": "The Conversation Indonesia",
     "published": "2026-12-14T07:15:36+00:00"
-  },
-  {
-    "id": "t90c1123e",
-    "origin": "feed",
-    "title": "Platform data riset tutup: Apa risikonya bagi peneliti Indonesia?",
-    "url": "https://theconversation.com/platform-data-riset-tutup-apa-risikonya-bagi-peneliti-indonesia-298261",
-    "summary": "Repositori OSF dibatasi mulai tahun depan: Bagaimana peneliti mengakses data, kode, metode, dan dokumentasi riset?",
-    "source": "The Conversation Indonesia",
-    "published": "2026-12-14T04:20:17+00:00"
   },
   {
     "id": "t51d96012",
@@ -1792,6 +1792,16 @@
     "published": "2026-12-11T14:00:00+00:00"
   },
   {
+    "id": "t69d0149e",
+    "origin": "feed",
+    "title": "Kapal-Kapal Vietnam Terus Curi Ikan di Natuna",
+    "url": "https://mongabay.co.id/2026/12/18/kapal-kapal-vietnam-terus-curi-ikan-di-natuna/",
+    "summary": "Kapal-kapal ikan asing (KIA) terus membanjiri laut Natuna, Kepulauan Riau (Kepri). November lalu, misal, sepasang KIA asal Vietnam tengah menangkap ikan ilegal di wilayah yang kaya akan sumber daya ikan itu. “Laut Indonesia, sekarang jadi laut Vietnam. Negara Indonesia sudah jadi negara Vietnam,” kata Azuar, nelayan Natuna dalam sebuah rekaman video yang menggambarkan aktivitas kedua […] The post ",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t69d0149e.txt"
+  },
+  {
     "id": "t66db0b09",
     "origin": "feed",
     "title": "Cerita dari NTT, Tak Sekadar Sedia Air Lewat Pompa Energi Surya [2]",
@@ -1858,8 +1868,7 @@
     "url": "https://mongabay.co.id/2026/12/16/dulu-pembalak-kayu-kini-penjaga-hutan-nagari/",
     "summary": "Mata Aldiman menerawang ke kiri atas ketika mengingat masa-masa dulu ketika keluar masuk hutan Nagari Hulu Aia, Kecamatan Harau, Kabupaten Limapuluh Kota, Sumatera Barat (Sumbar) untuk menebang kayu. Aktivitas itu dia lakukan hampir saban hari demi memenuhi kebutuhan keluarganya. Dia biasanya mengajak beberapa rekan sambil membawa mesin chainsaw. Mereka menebang berbagai jenis pohon, antara lain [",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t0cb3e379.txt"
+    "published": ""
   },
   {
     "id": "t6b56865a",
@@ -1894,15 +1903,6 @@
     "title": "Lumba-lumba Ternyata Punya Cara Unik Merawat Kulit",
     "url": "https://mongabay.co.id/2026/12/16/lumba-lumba-ternyata-punya-cara-unik-merawat-kulit/",
     "summary": "Siapa sangka, lumba-lumba ternyata memiliki kebiasaan unik yang menyerupai perawatan kulit atau skincare. Mamalia laut ini terlihat menggosokkan tubuhnya pada jenis karang dan spons tertentu, yang diduga membantu menjaga kesehatan kulit dari gangguan mikroorganisme. Perilaku menarik tersebut ditemukan pada lumba-lumba hidung botol indo-pasifik (Tursiops aduncus) yang hidup di perairan Laut Merah, ",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "tbc28eb3b",
-    "origin": "feed",
-    "title": "Ketika Iklim Gerus Candi-Candi di Yogyakarta [1]",
-    "url": "https://mongabay.co.id/2026/12/15/ketika-iklim-gerus-candi-candi-di-yogyakarta-1/",
-    "summary": "Hari itu, Danang sedang memeriksa lapisan dinding luar Candi Sari. Juru pelihara candi ini menunjuk lapisan bajralepa yang mulai merapuh dan lepas dari relief di bawahnya. “Pasti kan kepanasan ambyar to. Begitu kena air hujan dan dengan tekanan yang enggak pasti, itu pasti ada kerontokan,” katanya yang sudah pelihara Candi Sari selama empat tahun […] The post Ketika Iklim Gerus Candi-Candi di Yogy",
     "source": "Mongabay Indonesia",
     "published": ""
   }
