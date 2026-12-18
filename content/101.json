@@ -1,0 +1,171 @@
+{
+  "topic": "Tambang batu bara bikin tanah di sekitar Tembok Besar Tiongkok ambles",
+  "image_query": "Great Wall of China",
+  "pillar": "Sains yang disepelekan",
+  "hook_options": [
+    "Tembok Besar Tiongkok pelan-pelan ambles ke tanah",
+    "Tembok berumur 2.200 tahun ini ternyata ikut ambles"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "title": "Tembok Besar Tiongkok pelan-pelan ambles ke tanah",
+      "body": "Tembok Besar Tiongkok adalah tembok kuno terkenal yang dibangun sekitar 2.200 tahun lalu, dan kini tanah di sekitarnya turun.",
+      "image_query": "Great Wall of China",
+      "takeaway": "Tanah di bawah tembok kuno ini turun.",
+      "icon": "globe"
+    },
+    {
+      "type": "fact",
+      "title": "Tembok ini sudah sangat tua",
+      "body": "Kaisar pertama Tiongkok mulai membangunnya sekitar **2.200 tahun lalu**. Tujuannya menahan serangan dari utara.",
+      "image_query": "Great Wall of China Jinshanling",
+      "takeaway": "Umurnya sekitar 2.200 tahun.",
+      "icon": "clock"
+    },
+    {
+      "type": "fact",
+      "title": "Satelit melihat tanahnya turun",
+      "body": "Dalam tiga tahun terakhir, satelit mencatat tanah di dekat tembok turun sampai **37,82 milimeter** per tahun di beberapa tempat.",
+      "takeaway": "Tanah turun sampai 37,82 mm per tahun.",
+      "icon": "planet",
+      "viz": {
+        "kind": "stat",
+        "value": "37,82 mm",
+        "label": "turun per tahun",
+        "note": "di beberapa area dekat tembok"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Itu sekitar 1,5 inci",
+      "body": "Angka itu sama dengan **1,5 inci** per tahun, kira-kira setebal ruas jari orang dewasa. Pelan, tapi terus berjalan.",
+      "takeaway": "Turun 1,5 inci tiap tahun.",
+      "icon": "magnifier",
+      "viz": {
+        "kind": "stat",
+        "value": "1,5 inci",
+        "label": "turun tiap tahun",
+        "note": "di area tertentu"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Biang keladinya tambang batu bara",
+      "body": "Wilayah itu ada di provinsi Shaanxi, tempat tambang batu bara bawah tanah Shenfu rutin digali. Tanah di atasnya ikut terkikis.",
+      "image_query": "coal mine",
+      "takeaway": "Penggalian batu bara bawah tanah merusak tanah.",
+      "icon": "flame"
+    },
+    {
+      "type": "fact",
+      "title": "Menara dan bangunan retak",
+      "body": "Peneliti menemukan menara api tua dan bangunan lain di tembok jadi **retak dan berubah bentuk** akibat tanah yang terkikis.",
+      "takeaway": "Bangunan tua retak dan melengkung.",
+      "icon": "burst"
+    },
+    {
+      "type": "fact",
+      "title": "Kaitannya denganmu",
+      "body": "Energi yang kita pakai punya harga tersembunyi. Menggali di bawah tanah bisa merusak warisan sejarah di atasnya.",
+      "takeaway": "Energi murah bisa merusak warisan dunia.",
+      "icon": "bulb"
+    },
+    {
+      "type": "cta",
+      "title": "Ikuti @alwaysfact_",
+      "body": "Kirim ke temanmu yang suka sejarah, lalu follow @alwaysfact_ untuk fakta sains yang sering terlewat.",
+      "icon": "heart"
+    }
+  ],
+  "caption": "Tembok Besar Tiongkok dibangun sekitar 2.200 tahun lalu, tapi kini tanah di sekitarnya turun karena tambang batu bara.\n\nCitra satelit tiga tahun terakhir menunjukkan tanah turun sampai 37,82 mm (1,5 inci) per tahun di beberapa area. Menara dan bangunan di tembok jadi retak.\n\nKirim ke temanmu dan follow @alwaysfact_!\n\nSumber: Scientific American, 17 Desember 2026.",
+  "hashtags": [
+    "faktasains",
+    "alwaysfact",
+    "temboktiongkok",
+    "sains",
+    "sejarah",
+    "tambang",
+    "batubara",
+    "tahukahkamu"
+  ],
+  "claims": [
+    {
+      "text": "Kaisar pertama Tiongkok mulai membangun Tembok Besar sekitar 2.200 tahun lalu.",
+      "source_name": "Scientific American",
+      "source_url": "https://www.scientificamerican.com/article/coal-mining-is-sinking-the-great-wall-of-china/"
+    },
+    {
+      "text": "Citra satelit tiga tahun terakhir menunjukkan tanah di sekitar tembok di provinsi Shaanxi turun sampai 37,82 mm (1,5 inci) per tahun di beberapa area.",
+      "source_name": "Scientific American",
+      "source_url": "https://www.scientificamerican.com/article/coal-mining-is-sinking-the-great-wall-of-china/"
+    },
+    {
+      "text": "Penggalian batu bara bawah tanah yang luas menyebabkan erosi tanah di banyak bagian tembok, sehingga menara api dan struktur lain retak dan berubah bentuk.",
+      "source_name": "Scientific American",
+      "source_url": "https://www.scientificamerican.com/article/coal-mining-is-sinking-the-great-wall-of-china/"
+    },
+    {
+      "text": "Provinsi itu adalah rumah bagi ladang batu bara Shenfu yang rutin ditambang batu bara bawah tanahnya.",
+      "source_name": "Scientific American",
+      "source_url": "https://www.scientificamerican.com/article/coal-mining-is-sinking-the-great-wall-of-china/"
+    }
+  ],
+  "music_suggestions": [
+    "calm curious ambient 80 bpm",
+    "soft cinematic piano 70 bpm",
+    "light playful pluck 95 bpm"
+  ],
+  "id": "101",
+  "status": "queued",
+  "verification": [
+    {
+      "claim": 1,
+      "verdict": "supported",
+      "evidence_url": "https://www.scientificamerican.com/article/coal-mining-is-sinking-the-great-wall-of-china/",
+      "quote": "Around 2,200 years ago the first emperor of China began construction of its now famous Great Wall",
+      "note": "kutipan langsung dari artikel",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 2,
+      "verdict": "supported",
+      "evidence_url": "https://www.scientificamerican.com/article/coal-mining-is-sinking-the-great-wall-of-china/",
+      "quote": "Satellite imagery compiled over the past three years shows that land around the wall in the northern region of the province of Shaanxi has been sinking by as much as 37.82 millimeters (1.5 inches) a year in some areas.",
+      "note": "kutipan langsung dari artikel",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 3,
+      "verdict": "supported",
+      "evidence_url": "https://www.scientificamerican.com/article/coal-mining-is-sinking-the-great-wall-of-china/",
+      "quote": "researchers report that extensive underground coal extraction has led to significant soil erosion around many sections of the wall , causing beacon towers and other structures to fracture and deform",
+      "note": "kutipan langsung dari artikel",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 4,
+      "verdict": "supported",
+      "evidence_url": "https://www.scientificamerican.com/article/coal-mining-is-sinking-the-great-wall-of-china/",
+      "quote": "The province is home to the Shenfu Coalfield, which is routinely mined for its rich underground coal deposits.",
+      "note": "kutipan langsung dari artikel",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 0,
+      "verdict": "supported",
+      "note": "slides and caption say nothing stronger than the claims"
+    }
+  ],
+  "origin": "routine",
+  "source_url": "https://www.scientificamerican.com/article/coal-mining-is-sinking-the-great-wall-of-china/",
+  "topic_id": "t189e90c9",
+  "image_credits": [
+    "CEphoto, Uwe Aranas / CC BY-SA 3.0 (Wikimedia Commons)",
+    "CEphoto, Uwe Aranas / CC BY-SA 3.0 (Wikimedia Commons)",
+    "Steven Sun / CC BY-SA 4.0 (Wikimedia Commons)",
+    "Steven Sun / CC BY-SA 4.0 (Wikimedia Commons)",
+    "Jakub Hałun / CC BY-SA 4.0 (Wikimedia Commons)",
+    "Jakub Hałun / CC BY-SA 3.0 (Wikimedia Commons)"
+  ]
+}
