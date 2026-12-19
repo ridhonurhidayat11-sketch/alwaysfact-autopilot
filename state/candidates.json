@@ -1,5 +1,55 @@
 [
   {
+    "id": "t7d00f227",
+    "origin": "feed",
+    "title": "Most small near-Earth asteroids are spinning wildly fast",
+    "url": "https://phys.org/news/2026-12-small-earth-asteroids-wildly-fast.html",
+    "summary": "Traditionally, people think of asteroids as stoic pieces of rock slowly moving through space. They're often depicted that way in videos, and for the bigger examples in the solar system, that image is largely correct. But at smaller scales, the rules change completely, at least according to a study published in Astronomy & Astrophysics earlier this year by astronomers using the newly commissioned T",
+    "source": "Phys.org",
+    "published": "2026-12-19T03:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t15e0abc1",
+    "origin": "feed",
+    "title": "Pengusaha showroom tewas dengan luka tembak di rumah anak mantan Kapolri, klaim bunuh diri dipertanyakan",
+    "url": "https://www.bbc.com/indonesia/articles/cmj6lll0rk07o?at_medium=RSS&at_campaign=rss",
+    "summary": "Meskipun masih dalam tahap penyelidikan, namun Kasat Reskrim Polres Metro Depok, Kompol Andre Tri Putra, mengklaim korban meninggal bukan karena dibunuh dengan cara ditembak, melainkan bunuh diri.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-19T02:42:47+00:00",
+    "text_file": "state/sources/t15e0abc1.txt"
+  },
+  {
+    "id": "ta0397114",
+    "origin": "feed",
+    "title": "IRS Direct File helped taxpayers but ended due to industry opposition, shifting political priorities",
+    "url": "https://phys.org/news/2026-12-irs-taxpayers-due-industry-opposition.html",
+    "summary": "In 2024, the U.S. Internal Revenue Service rolled out Direct File, a free online tax preparation and reporting service meant to increase the number of tax filers.",
+    "source": "Phys.org",
+    "published": "2026-12-19T02:00:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tc9ddf6fa",
+    "origin": "feed",
+    "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+    "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+    "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
+    "source": "BBC Science",
+    "published": "2026-12-19T01:58:10+00:00",
+    "text_file": "state/sources/tc9ddf6fa.txt"
+  },
+  {
+    "id": "t8972ab85",
+    "origin": "feed",
+    "title": "How a bacterial motor captures proteins during membrane translocation",
+    "url": "https://phys.org/news/2026-12-bacterial-motor-captures-proteins-membrane.html",
+    "summary": "Living cells constantly synthesize proteins, many of which must cross biological membranes to reach the places where they carry out their functions. In bacteria, many unfolded protein chains pass through a membrane channel called SecYEG in a process known as translocation. Because this channel cannot transport proteins alone, it relies on molecular motors like SecA and SecDF. While SecA pushes pro",
+    "source": "Phys.org",
+    "published": "2026-12-19T01:20:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
     "id": "t7c920591",
     "origin": "feed",
     "title": "East Asia sees more heat waves followed by heavy rainfall",
@@ -14,7 +64,7 @@
     "origin": "feed",
     "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
     "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
-    "summary": "Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking news email , free app or daily news podcast The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian of the Year, astronaut Katherine Bennell-Pegg, to the International Space Station. The science minister, Tim Ayres, sa",
+    "summary": "Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking news email , free app or daily news podcast The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian of the Year, astronaut Katherine Bennell-Pegg, to the International Space Station. The mission, which was slated for 2",
     "source": "The Guardian Science",
     "published": "2026-12-19T00:16:00+00:00",
     "text_file": "state/sources/ta948348c.txt"
@@ -66,8 +116,7 @@
     "url": "https://phys.org/news/2026-12-kerr-effect-interfacial-strong-bulk.html",
     "summary": "Water is an isotropic, centrosymmetric fluid, meaning that its macroscopic structure remains unchanged under spatial inversion about a central point. This inversion symmetry also influences its electro-optic properties, which refer to changes in a material's optical properties in response to an applied electric field. Two such effects are the Pockels effect, wherein the refractive index changes li",
     "source": "Phys.org",
-    "published": "2026-12-18T22:40:04+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-18T22:40:04+00:00"
   },
   {
     "id": "t9d037463",
@@ -76,8 +125,7 @@
     "url": "https://phys.org/news/2026-12-auroras-ice-pathway-life-chemical.html",
     "summary": "How did a lifeless planet become a place where complex molecules could eventually organize into living systems? Scientists have long investigated the chemical ingredients and energy sources that might have contributed to the origin of life. Lightning, ultraviolet radiation, volcanic activity and hydrothermal environments have all been considered possible contributors to prebiotic chemistry.",
     "source": "Phys.org",
-    "published": "2026-12-18T22:40:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-18T22:40:01+00:00"
   },
   {
     "id": "te1daf7c8",
@@ -96,8 +144,7 @@
     "url": "https://phys.org/news/2026-12-odyssey-true-story-greek-mercenaries.html",
     "summary": "\"The Odyssey\" is one of the oldest surviving poems about an adventurous journey between fantasy and real-world geography. But Odysseus was not the only ancient Greek to face the dangers of the unknown.",
     "source": "Phys.org",
-    "published": "2026-12-18T22:20:04+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-18T22:20:04+00:00"
   },
   {
     "id": "tfbfca514",
@@ -118,15 +165,6 @@
     "published": "2026-12-18T22:00:04+00:00"
   },
   {
-    "id": "t98d7a02d",
-    "origin": "feed",
-    "title": "We excavated fireplaces deep in the Gulf of Carpentaria and found evidence of Indonesian seafarers from 275 years ago",
-    "url": "https://phys.org/news/2026-12-excavated-fireplaces-deep-gulf-carpentaria.html",
-    "summary": "The precolonial trepang (sea cucumber) industry in the Gulf of Carpentaria, in Australia's far north, was of a huge scale. By the 19th century, 40 or 50 ships from Indonesia carrying around 1,000 men undertook the two-week voyage to Arnhem Land and the Gulf of Carpentaria each year.",
-    "source": "Phys.org",
-    "published": "2026-12-18T22:00:01+00:00"
-  },
-  {
     "id": "t7b6b0b62",
     "origin": "feed",
     "title": "'Dune: Part Three' vs 'Dune: Messiah': The 5 biggest changes between the movie and the book",
@@ -135,24 +173,6 @@
     "source": "Space.com",
     "published": "2026-12-18T22:00:00+00:00",
     "text_file": "state/sources/t7b6b0b62.txt"
-  },
-  {
-    "id": "t2bd854d1",
-    "origin": "feed",
-    "title": "Climate change may reshape where harmful algal blooms threaten coastlines",
-    "url": "https://phys.org/news/2026-12-climate-reshape-algal-blooms-threaten.html",
-    "summary": "Scientists are warning that algal blooms are moving significant distances as a result of climate change. Professor Iestyn Woolway, an NERC independent research fellow at Bangor University, is a contributor to the paper, published in Nature Ecology & Evolution, on the redistribution of coastal harmful algal blooms in the Northern Hemisphere.",
-    "source": "Phys.org",
-    "published": "2026-12-18T21:40:03+00:00"
-  },
-  {
-    "id": "t3ff366ee",
-    "origin": "feed",
-    "title": "Experimental vaccine offers a new approach to preventing drug-resistant bacterial infections",
-    "url": "https://phys.org/news/2026-12-experimental-vaccine-approach-drug-resistant.html",
-    "summary": "Dozens of different bacteria, fungi and viruses can cause pneumonia, making therapeutic decisions difficult. Treating an infection caused by a particular bacterium, Klebsiella pneumoniae, is even more challenging for clinicians because the bacterium frequently develops resistance to several antibiotics.",
-    "source": "Phys.org",
-    "published": "2026-12-18T21:40:01+00:00"
   },
   {
     "id": "tfddc35b5",
@@ -685,16 +705,6 @@
     "text_file": "state/sources/t47f1d288.txt"
   },
   {
-    "id": "t15e0abc1",
-    "origin": "feed",
-    "title": "Pengusaha showroom tewas ditembak di rumah anak mantan Kapolri, polisi klaim penyebabnya bunuh diri",
-    "url": "https://www.bbc.com/indonesia/articles/cmj6lll0rk07o?at_medium=RSS&at_campaign=rss",
-    "summary": "Meskipun masih dalam tahap penyelidikan, namun Kasat Reskrim Polres Metro Depok, Kompol Andre Tri Putra, mengklaim korban meninggal bukan karena dibunuh dengan cara ditembak, melainkan bunuh diri.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-18T11:34:27+00:00",
-    "text_file": "state/sources/t15e0abc1.txt"
-  },
-  {
     "id": "t52e1dde8",
     "origin": "feed",
     "title": "How prehistoric poop may have changed life on Earth forever",
@@ -878,8 +888,7 @@
     "url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
     "summary": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
     "source": "BBC Science",
-    "published": "2026-12-18T06:03:26+00:00",
-    "text_file": "state/sources/taf5dff75.txt"
+    "published": "2026-12-18T06:03:26+00:00"
   },
   {
     "id": "t6ef56e4d",
@@ -1298,15 +1307,6 @@
     "summary": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges long-held beliefs about how genetic changes drive evolutionary innovation.",
     "source": "ScienceDaily",
     "published": "2026-12-17T11:43:09+00:00"
-  },
-  {
-    "id": "tba9f206b",
-    "origin": "feed",
-    "title": "Why it matters that 2026 will become UK's warmest year on record",
-    "url": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
-    "summary": "This year will be the UK's warmest on record, but why does that matter and what does it mean for the year ahead",
-    "source": "BBC Science",
-    "published": "2026-12-17T11:41:37+00:00"
   },
   {
     "id": "t1e6e3e9d",
@@ -1820,6 +1820,26 @@
     "text_file": "state/sources/tde419662.txt"
   },
   {
+    "id": "t40f8c077",
+    "origin": "feed",
+    "title": "Mengenal Kepiting Jenis Baru dari Atambua",
+    "url": "https://mongabay.co.id/2026/12/19/mengenal-kepiting-jenis-baru-dari-atambua/",
+    "summary": "Penelitian Nutrition-sensitive Fisheries Management (NFM) oleh Badan Riset dan Inovasi Nasional (BRIN) di Atambua membawa temuan baru jenis kepiting di Indonesia, Macrophthalmus atambua, dari famili Macrophthalmus. Berbeda dengan spesies lain, spesies baru ini memiliki karakter morfologi khas, terutama karapas atau cangkang punggung yang sangat lebar dengan permukaan dipenuhi tonjolan kecil atau t",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t40f8c077.txt"
+  },
+  {
+    "id": "t17155d02",
+    "origin": "feed",
+    "title": "Gaboon Viper, Ular Bertaring 5 Sentimeter yang Menyamar sebagai Daun Kering di Hutan",
+    "url": "https://mongabay.co.id/2026/12/19/gaboon-viper-ular-bertaring-5-sentimeter-yang-menyamar-sebagai-daun-kering-di-hutan/",
+    "summary": "Lantai hutan tropis dihuni banyak pemangsa yang berburu tanpa perlu mengejar. Pemangsa semacam ini telah berevolusi selama jutaan tahun dan menjadi bagian dari keseimbangan ekosistem. Sebagian besar mengandalkan penyamaran di antara serasah daun, lalu menunggu mangsa lewat dalam jangkauan serangan. Keberadaan pemangsa di dasar hutan ikut menjaga populasi hewan pengerat dan satwa kecil lain agar […",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t17155d02.txt"
+  },
+  {
     "id": "tc17c4eec",
     "origin": "feed",
     "title": "Nestapa Nelayan Karawang di Sekitar PLTGU Jawa-1",
@@ -1876,8 +1896,7 @@
     "url": "https://mongabay.co.id/2026/12/18/bukan-cerita-fiksi-parasit-cymothoa-exigua-bisa-gantikan-fungsi-lidah-ikan/",
     "summary": "Bayangkan seekor ikan membuka mulutnya, tetapi yang terlihat bukan lidah, melainkan hewan kecil dengan tubuh beruas dan tujuh pasang kaki. Pemandangan ini bukan cerita fiksi, melainkan fenomena nyata yang disebabkan oleh parasit bernama Cymothoa exigua. Parasit ini dikenal sebagai kutu pemakan lidah atau tongue-eating louse. Keunikannya terletak pada kemampuan menggantikan fungsi lidah ikan yang m",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/te7de6935.txt"
+    "published": ""
   },
   {
     "id": "t69d0149e",
@@ -1886,8 +1905,7 @@
     "url": "https://mongabay.co.id/2026/12/18/kapal-kapal-vietnam-terus-curi-ikan-di-natuna/",
     "summary": "Kapal-kapal ikan asing (KIA) terus membanjiri laut Natuna, Kepulauan Riau (Kepri). November lalu, misal, sepasang KIA asal Vietnam tengah menangkap ikan ilegal di wilayah yang kaya akan sumber daya ikan itu. “Laut Indonesia, sekarang jadi laut Vietnam. Negara Indonesia sudah jadi negara Vietnam,” kata Azuar, nelayan Natuna dalam sebuah rekaman video yang menggambarkan aktivitas kedua […] The post ",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t69d0149e.txt"
+    "published": ""
   },
   {
     "id": "t66db0b09",
@@ -1913,24 +1931,6 @@
     "title": "Sumatera Selatan Banjir Durian, Setelah Kemarau Panjang dan El Nino Berlalu",
     "url": "https://mongabay.co.id/2026/12/17/sumatera-selatan-banjir-durian-setelah-kemarau-panjang-dan-el-nino-berlalu/",
     "summary": "Musim kemarau disertai El Nino pada 2026, tidak hanya berdampak negatif pada kehidupan masyarakat Sumatera Selatan, seperti terjadinya krisis air hingga bencana kabut asap akibat kebakaran hutan dan lahan (karhutla). Akan tetapi, kemarau panjang juga membawa berkah, yaitu banyak pohon durian (Durio zibethinus) berbuah dengan baik. Berdasarkan penelusuran Mongabay Indonesia sebulan terakhir, buah d",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t3abbbaf2",
-    "origin": "feed",
-    "title": "Proyek Tanggul Raksasa Pantura Tak Transparan dan Minim Partisipasi Warga?",
-    "url": "https://mongabay.co.id/2026/12/17/proyek-tanggul-raksasa-pantura-tak-transparan-dan-minim-partisipasi-warga/",
-    "summary": "“Bedono Ora Sirno, Bedono Menolak Hilang.” “Bedono Menolak Tenggelam.” Begitu bendera yang berkibar di depan rumah Saiful Rozi, warga Desa Bedono, Demak, Jawa Tengah (Jateng), tidak jauh dari puluhan hunian dan lahan-lahan yang tenggelam. Bendera itu bak jadi penyemangat pencari kerang itu dan ratusan warga lainnya yang bertahan, meski alam di wilayah mereka rusak akibat […] The post Proyek Tanggu",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t6d644eb7",
-    "origin": "feed",
-    "title": "Komantin Saèbu, Tumbuhan Obat dari Madura yang Kian Sulit Ditemukan",
-    "url": "https://mongabay.co.id/short-article/2026/12/komantin-saebu-tumbuhan-obat-dari-madura-yang-kian-sulit-ditemukan/",
-    "summary": "Di Pulau Madura, Jawa Timur, terdapat tumbuhan liar yang sejak lama dipercaya masyarakat memiliki beragam khasiat pengobatan. Namanya komantin saèbu (Glossocardia leschenaultii), tanaman kecil yang tumbuh di kawasan pesisir dan perbukitan kapur. Meski dikenal dalam pengobatan tradisional, keberadaan tumbuhan ini semakin sulit ditemukan. Perubahan fungsi lahan, aktivitas pertambangan kapur, hingga ",
     "source": "Mongabay Indonesia",
     "published": ""
   }
