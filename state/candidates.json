@@ -1,5 +1,185 @@
 [
   {
+    "id": "t10347c35",
+    "origin": "feed",
+    "title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
+    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
+    "summary": "SpaceX gave one of its competitors a lift today (Dec. 19), launching 24 of Amazon's internet satellites to orbit on a Falcon 9 rocket.",
+    "source": "Space.com",
+    "published": "2026-12-19T15:07:51+00:00",
+    "text_file": "state/sources/t10347c35.txt"
+  },
+  {
+    "id": "t14c1f4c7",
+    "origin": "feed",
+    "title": "'Farting' comet does something never seen before",
+    "url": "https://www.livescience.com/space/comets/farting-comet-does-something-never-seen-before",
+    "summary": "In 2017, the Hubble Space Telescope saw something strange happening to Comet 41P Tuttle-Giacobini-Kresák.",
+    "source": "Live Science",
+    "published": "2026-12-19T15:00:00+00:00",
+    "text_file": "state/sources/t14c1f4c7.txt"
+  },
+  {
+    "id": "t49a2e4ef",
+    "origin": "feed",
+    "title": "Will we ever be able to accurately predict the northern lights?",
+    "url": "https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights",
+    "summary": "Scientists know how to improve aurora forecasts, but everything depends on investment in space missions that collect the data forecasting models — including AI — need.",
+    "source": "Space.com",
+    "published": "2026-12-19T15:00:00+00:00",
+    "text_file": "state/sources/t49a2e4ef.txt"
+  },
+  {
+    "id": "tc33ac09e",
+    "origin": "feed",
+    "title": "AI is helping solve famous 'Millennium' math problems—but what are these problems and why do they matter?",
+    "url": "https://phys.org/news/2026-12-ai-famous-millennium-math-problems.html",
+    "summary": "A researcher at the AI company Anthropic made a splash in the field of mathematics on Nov. 20, 2026, when he announced he'd used an AI model to solve a famous math problem called the Riemann hypothesis. Similarly, a month earlier, researchers at OpenAI claimed they had used AI to solve the famous Navier-Stokes problem, though mathematicians are still debating whether they've actually solved the pr",
+    "source": "Phys.org",
+    "published": "2026-12-19T14:30:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t00033282",
+    "origin": "feed",
+    "title": "Accidental discovery leads to a flu test that uses an airborne signal",
+    "url": "https://phys.org/news/2026-12-accidental-discovery-flu-airborne.html",
+    "summary": "Imagine a small device—much like a smoke detector—mounted on the ceiling, keeping watch for airborne influenza particles. The technology could be installed in classrooms, hospitals or livestock barns to help prevent unnecessary transmission—perhaps even sending a notification to your phone if particle levels cross a certain threshold.",
+    "source": "Phys.org",
+    "published": "2026-12-19T14:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t4f209c4c",
+    "origin": "feed",
+    "title": "A common reaction may be damaging sperm in ways fertility tests may miss",
+    "url": "https://www.scientificamerican.com/article/a-common-reaction-may-be-damaging-sperm-in-ways-fertility-tests-may-miss/",
+    "summary": "The chemistry of sugar could play an underappreciated role in sperm health",
+    "source": "Scientific American",
+    "published": "2026-12-19T14:00:00+00:00",
+    "text_file": "state/sources/t4f209c4c.txt"
+  },
+  {
+    "id": "t9bf40b15",
+    "origin": "feed",
+    "title": "Targeted litter fell after Canada's plastic ban, but researchers say bigger problems remain",
+    "url": "https://phys.org/news/2026-12-litter-fell-canada-plastic-bigger.html",
+    "summary": "Canada implemented regulations in 2022 banning six categories of single-use plastics, including grocery store bags, straws, stir sticks and cutlery.",
+    "source": "Phys.org",
+    "published": "2026-12-19T13:30:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t060af247",
+    "origin": "feed",
+    "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+    "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+    "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+    "source": "BBC Science",
+    "published": "2026-12-19T13:01:23+00:00",
+    "text_file": "state/sources/t060af247.txt"
+  },
+  {
+    "id": "t9cab69be",
+    "origin": "feed",
+    "title": "New chemistry strategy opens access to hard-to-make chiral 3D molecules for drug discovery",
+    "url": "https://phys.org/news/2026-12-chemistry-strategy-access-hard-chiral.html",
+    "summary": "A long-standing problem in chemistry is constructing the desired form of certain target molecules. One example is a chiral tertiary alcohol, a structure with an alcohol group attached to a central carbon that also carries three different carbon-based groups. These structures are found in many biologically active molecules and are important in medicinal chemistry. Similar to left and right hands, s",
+    "source": "Phys.org",
+    "published": "2026-12-19T13:00:06+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tb61b33dc",
+    "origin": "feed",
+    "title": "A woman buried in France 23,000 years ago carried Siberian DNA, revealing long-distance contacts during the ice age",
+    "url": "https://phys.org/news/2026-12-woman-france-years-siberian-dna.html",
+    "summary": "At the peak of the last glacial maximum—25,000–20,000 years ago—ice sheets covered much of northern Europe, bordered by frozen tundra and arid steppe grasslands.",
+    "source": "Phys.org",
+    "published": "2026-12-19T13:00:04+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t5aa1c7e2",
+    "origin": "feed",
+    "title": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live",
+    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+    "summary": "SpaceX plans to launch the 16th test flight of its Starship megarocket on Sunday afternoon (Dec. 20), and you can watch the action live.",
+    "source": "Space.com",
+    "published": "2026-12-19T13:00:00+00:00",
+    "text_file": "state/sources/t5aa1c7e2.txt"
+  },
+  {
+    "id": "t64de78fc",
+    "origin": "feed",
+    "title": "'We'll be able to expand that horizon': New study aims to analyze the ways people are using psychedelics 'in the wild'",
+    "url": "https://www.livescience.com/health/neuroscience/well-be-able-to-expand-that-horizon-new-study-aims-to-analyze-the-ways-people-are-using-psychedelics-in-the-wild",
+    "summary": "Live Science spoke with Hannes Kettner and Will Lucas of UCSF about a new study of recreational psychedelic use.",
+    "source": "Live Science",
+    "published": "2026-12-19T12:00:00+00:00",
+    "text_file": "state/sources/t64de78fc.txt"
+  },
+  {
+    "id": "tb9a15703",
+    "origin": "feed",
+    "title": "Why shrinking like Ant-Man would not be nearly as fun as it looks",
+    "url": "https://www.scientificamerican.com/article/why-shrinking-like-ant-man-would-not-be-nearly-as-fun-as-it-looks/",
+    "summary": "It would take a superheroic effort to not pass out or throw up from the effects on your senses",
+    "source": "Scientific American",
+    "published": "2026-12-19T11:30:00+00:00",
+    "text_file": "state/sources/tb9a15703.txt"
+  },
+  {
+    "id": "t7c519513",
+    "origin": "feed",
+    "title": "Designs sought for new public art trail",
+    "url": "https://www.bbc.co.uk/news/articles/cq1k999ympgro?at_medium=RSS&at_campaign=rss",
+    "summary": "Artists are being invited to submit designs for Jersey Zoo's new public art trail.",
+    "source": "BBC Science",
+    "published": "2026-12-19T11:22:34+00:00",
+    "text_file": "state/sources/t7c519513.txt"
+  },
+  {
+    "id": "t5dcc529c",
+    "origin": "feed",
+    "title": "Doomsday is here! 5 sci-fi movies where the world actually does end",
+    "url": "https://www.space.com/entertainment/space-movies-shows/doomsday-is-here-5-sci-fi-movies-where-the-world-actually-does-end",
+    "summary": "Avengers: Doomsday is bringing annihilation, but there are other sci-fi movies about the end of the world that you need to watch.",
+    "source": "Space.com",
+    "published": "2026-12-19T11:00:00+00:00",
+    "text_file": "state/sources/t5dcc529c.txt"
+  },
+  {
+    "id": "t4f5a3f4b",
+    "origin": "feed",
+    "title": "Are some trees immortal?",
+    "url": "https://www.livescience.com/planet-earth/plants/are-some-trees-immortal",
+    "summary": "Ancient trees can grow for hundreds or thousands of years. But could some actually be immortal?",
+    "source": "Live Science",
+    "published": "2026-12-19T10:00:00+00:00",
+    "text_file": "state/sources/t4f5a3f4b.txt"
+  },
+  {
+    "id": "t6c8a3d6f",
+    "origin": "feed",
+    "title": "When the Amazon is your aquarium",
+    "url": "https://news.mongabay.com/video/2026/12/when-the-amazon-is-your-aquarium/",
+    "summary": "RIO NEGRO BASIN, Brazil — For generations, traditional fishing families have made a living catching colorful ornamental fish in the Rio Negro Basin, one of the most pristine river systems in the Brazilian Amazon. Known as piabeiros, these fishermen are often overlooked in the global aquarium industry, a market estimated to be worth up to […]",
+    "source": "Mongabay",
+    "published": "2026-12-19T09:56:31+00:00",
+    "text_file": "state/sources/t6c8a3d6f.txt"
+  },
+  {
+    "id": "t3a3ced6e",
+    "origin": "feed",
+    "title": "‘A closer moon, a brighter moon’: cold supermoon to usher in Christmas Eve",
+    "url": "https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve",
+    "summary": "The year’s last full moon will be the closest it has been to Earth in eight years leading up to 24 December One typically hears the phrase “do you see what I see” in the days leading up to Christmas since it’s a line from a classic holiday song – though for this festive season it may also be because the closest full moon in eight years is expected. The year’s last full moon is going to be at peak ",
+    "source": "The Guardian Science",
+    "published": "2026-12-19T09:00:32+00:00",
+    "text_file": "state/sources/t3a3ced6e.txt"
+  },
+  {
     "id": "tbd87965e",
     "origin": "feed",
     "title": "'Kami pikir dia akan meninggal' – Nyawa bayi diselamatkan berkat cangkok paru-paru mungil",
@@ -146,8 +326,7 @@
     "url": "https://phys.org/news/2026-12-bacterial-motor-captures-proteins-membrane.html",
     "summary": "Living cells constantly synthesize proteins, many of which must cross biological membranes to reach the places where they carry out their functions. In bacteria, many unfolded protein chains pass through a membrane channel called SecYEG in a process known as translocation. Because this channel cannot transport proteins alone, it relies on molecular motors like SecA and SecDF. While SecA pushes pro",
     "source": "Phys.org",
-    "published": "2026-12-19T01:20:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-19T01:20:01+00:00"
   },
   {
     "id": "t7c920591",
@@ -156,8 +335,7 @@
     "url": "https://phys.org/news/2026-12-east-asia-heavy-rainfall.html",
     "summary": "What if a climate disaster expected once every 223 years began striking about once a decade? A new study finds that compound climate extremes, in which a heat wave is followed by bouts of heavy rain, have already become more likely because of climate change and will strike more often as the planet warms. If global average temperatures rise 3°C above preindustrial levels, the Korean Peninsula could",
     "source": "Phys.org",
-    "published": "2026-12-19T00:20:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-19T00:20:01+00:00"
   },
   {
     "id": "tad3cfad8",
@@ -176,8 +354,7 @@
     "url": "https://phys.org/news/2026-12-wings-duty-flight-generating-loss.html",
     "summary": "Any athlete who has performed in cold weather knows that decreasing temperatures can result in a drop in dexterity and overall performance. While humans can use layers of clothing to trap body heat, animal athletes are reliant on biological insulators like fat, feathers and fur. But within the animal kingdom, there is an animal that faces a unique thermoregulation challenge while performing fantas",
     "source": "Phys.org",
-    "published": "2026-12-18T23:20:02+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-18T23:20:02+00:00"
   },
   {
     "id": "t88b03fcc",
@@ -186,8 +363,7 @@
     "url": "https://phys.org/news/2026-12-el-nio-submerges-paraguayan-village.html",
     "summary": "Flooding powered by the El Niño weather phenomenon displaced tens of thousands of people around Paraguay and submerged almost an entire village, AFP journalists at the scene said Friday.",
     "source": "Phys.org",
-    "published": "2026-12-18T23:00:06+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-18T23:00:06+00:00"
   },
   {
     "id": "t6742a3e3",
@@ -196,26 +372,7 @@
     "url": "https://phys.org/news/2026-12-fluctuation-dark-reshape-materials.html",
     "summary": "There's a rapidly advancing new way to manipulate quantum materials, one that does not rely on pressure, heat, lasers, magnets or other external driving forces. It's called fluctuation engineering, an interdisciplinary approach that instead relies on manipulating electromagnetic fields. A new review paper published in the journal Nature Physics by an international team of researchers, including Co",
     "source": "Phys.org",
-    "published": "2026-12-18T23:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t8092bce4",
-    "origin": "feed",
-    "title": "Kerr effect in interfacial water estimated to be several times as strong as in bulk water",
-    "url": "https://phys.org/news/2026-12-kerr-effect-interfacial-strong-bulk.html",
-    "summary": "Water is an isotropic, centrosymmetric fluid, meaning that its macroscopic structure remains unchanged under spatial inversion about a central point. This inversion symmetry also influences its electro-optic properties, which refer to changes in a material's optical properties in response to an applied electric field. Two such effects are the Pockels effect, wherein the refractive index changes li",
-    "source": "Phys.org",
-    "published": "2026-12-18T22:40:04+00:00"
-  },
-  {
-    "id": "t9d037463",
-    "origin": "feed",
-    "title": "From auroras to ice: A possible pathway toward life's chemical beginnings",
-    "url": "https://phys.org/news/2026-12-auroras-ice-pathway-life-chemical.html",
-    "summary": "How did a lifeless planet become a place where complex molecules could eventually organize into living systems? Scientists have long investigated the chemical ingredients and energy sources that might have contributed to the origin of life. Lightning, ultraviolet radiation, volcanic activity and hydrothermal environments have all been considered possible contributors to prebiotic chemistry.",
-    "source": "Phys.org",
-    "published": "2026-12-18T22:40:01+00:00"
+    "published": "2026-12-18T23:00:01+00:00"
   },
   {
     "id": "te1daf7c8",
@@ -226,33 +383,6 @@
     "source": "The Guardian Science",
     "published": "2026-12-18T22:38:28+00:00",
     "text_file": "state/sources/te1daf7c8.txt"
-  },
-  {
-    "id": "t4a67d016",
-    "origin": "feed",
-    "title": "Forget 'The Odyssey'—follow the true story of 10,000 Greek mercenaries fighting for their lives across ancient Persia",
-    "url": "https://phys.org/news/2026-12-odyssey-true-story-greek-mercenaries.html",
-    "summary": "\"The Odyssey\" is one of the oldest surviving poems about an adventurous journey between fantasy and real-world geography. But Odysseus was not the only ancient Greek to face the dangers of the unknown.",
-    "source": "Phys.org",
-    "published": "2026-12-18T22:20:04+00:00"
-  },
-  {
-    "id": "tfbfca514",
-    "origin": "feed",
-    "title": "UV laser pulses open a cobalt cage and let water in",
-    "url": "https://phys.org/news/2026-12-uv-laser-pulses-cobalt-cage.html",
-    "summary": "To prevent heavy metals from reacting further, chemists can expose them to chelating agents, which surround heavy metals like a cage. This strategy can be used, for example, to remove heavy metals from water. But are these caged heavy metals really completely inert?",
-    "source": "Phys.org",
-    "published": "2026-12-18T22:20:02+00:00"
-  },
-  {
-    "id": "tf2a79fd6",
-    "origin": "feed",
-    "title": "Shakespeare excerpts from 'Much Ado About Nothing' discovered in late 16th-century 'notebook'",
-    "url": "https://phys.org/news/2026-12-shakespeare-excerpts-ado-late-16th.html",
-    "summary": "Extracts from Much Ado About Nothing have been discovered in a late 16th-century manuscript giving fascinating new evidence of the early reception of Shakespeare's plays. The discovery gives insight into how the play, first printed in 1600, was read and interpreted by contemporary readers.",
-    "source": "Phys.org",
-    "published": "2026-12-18T22:00:04+00:00"
   },
   {
     "id": "t7b6b0b62",
@@ -311,8 +441,7 @@
     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
     "summary": "SpaceX's last Starship flight of 2026 will launch on Dec. 20 to attempt a historic double landing. Here's what time to see it.",
     "source": "Space.com",
-    "published": "2026-12-18T20:51:42+00:00",
-    "text_file": "state/sources/tb8115145.txt"
+    "published": "2026-12-18T20:51:42+00:00"
   },
   {
     "id": "t49192e3b",
@@ -371,8 +500,7 @@
     "url": "https://www.space.com/astronomy/stars/the-star-of-bethlehem-may-not-have-been-a-star-at-all-or-any-other-cosmic-object",
     "summary": "The Christmas Star in the story of the nativity may not have been a star at all. A new study suggests its movements weren't consistent with those of a natural celestial object.",
     "source": "Space.com",
-    "published": "2026-12-18T19:00:00+00:00",
-    "text_file": "state/sources/t0c54d3d7.txt"
+    "published": "2026-12-18T19:00:00+00:00"
   },
   {
     "id": "t48609564",
@@ -381,8 +509,7 @@
     "url": "https://www.space.com/astronomy/james-webb-space-telescope/the-james-webb-space-telescope-is-finally-leading-astronomers-to-the-universes-first-stars",
     "summary": "The James Webb Space Telescope has observed a \"pristine\" galaxy unspoiled by heavy elements, leading scientists closer to the first stars born just 100 million years after the Big Bang.",
     "source": "Space.com",
-    "published": "2026-12-18T19:00:00+00:00",
-    "text_file": "state/sources/t48609564.txt"
+    "published": "2026-12-18T19:00:00+00:00"
   },
   {
     "id": "tcbca2c9a",
@@ -411,8 +538,7 @@
     "url": "https://www.space.com/astronomy/saturn/a-precursor-to-the-building-blocks-of-life-has-turned-up-in-the-atmosphere-of-saturns-moon-titan",
     "summary": "Saturn's largest moon Titan is the only moon in the solar system known to have an atmosphere, and ALMA has found some chemistry essential to life going on there.",
     "source": "Space.com",
-    "published": "2026-12-18T18:00:00+00:00",
-    "text_file": "state/sources/t5c468352.txt"
+    "published": "2026-12-18T18:00:00+00:00"
   },
   {
     "id": "teb5088ee",
@@ -571,24 +697,6 @@
     "text_file": "state/sources/t232ade5a.txt"
   },
   {
-    "id": "tb2636c80",
-    "origin": "feed",
-    "title": "Super Heavy rolls through KSC ahead of 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026",
-    "url": "https://www.space.com/space-exploration/launches-spacecraft/super-heavy-rolls-through-ksc-ahead-of-1st-starship-florida-launch-space-photo-of-the-day-for-dec-18-2026",
-    "summary": "SpaceX is gearing up for its first-ever Starship liftoff from Florida, and the megarocket's Super Heavy booster has made its way to the launch site.",
-    "source": "Space.com",
-    "published": "2026-12-18T15:00:00+00:00"
-  },
-  {
-    "id": "t01e027b0",
-    "origin": "feed",
-    "title": "Our favorite last-minute Christmas gifts for space fans 2026",
-    "url": "https://www.space.com/entertainment/space-movies-shows/our-favorite-last-minute-christmas-gifts-for-space-fans-2026",
-    "summary": "With so many new telescopes, star projectors, Lego sets, streaming deals and other space merch released this year, here's our favorite picks from 2026 that you can still get as gifts in time for Christmas",
-    "source": "Space.com",
-    "published": "2026-12-18T15:00:00+00:00"
-  },
-  {
     "id": "t61dc41be",
     "origin": "feed",
     "title": "January 2027: Science history from 50, 100 and 150 years ago",
@@ -639,15 +747,6 @@
     "text_file": "state/sources/t897ea444.txt"
   },
   {
-    "id": "t0ee75275",
-    "origin": "feed",
-    "title": "Incoming coronal mass ejection could spark northern lights across parts of the US this weekend — here's when to look",
-    "url": "https://www.space.com/stargazing/auroras/incoming-coronal-mass-ejection-could-spark-northern-lights-across-parts-of-the-us-this-weekend-heres-when-to-look",
-    "summary": "A slow-moving coronal mass ejection (CME) could trigger minor geomagnetic storm conditions on Dec. 20-21, potentially bringing northern lights as far south as northern Michigan and Maine.",
-    "source": "Space.com",
-    "published": "2026-12-18T14:00:02+00:00"
-  },
-  {
     "id": "tce806934",
     "origin": "feed",
     "title": "Energy drinks may raise kids’ blood pressure. What would a sales ban change?",
@@ -664,8 +763,7 @@
     "url": "https://news.mongabay.com/2026/12/a-traditional-sri-lankan-salt-pot-may-hold-clues-to-reducing-microplastics-study-reveals/",
     "summary": "COLOMBO — For generations, Sri Lankan households have relied on the traditional lunu polkatta, a salt container made from a coconut shell. The salt pot was a regular item until containers made of glass or plastic found their way into local kitchens. The lunu polkatta carried cultural value, with the layer of salt known as […]",
     "source": "Mongabay",
-    "published": "2026-12-18T13:54:38+00:00",
-    "text_file": "state/sources/tb29793bf.txt"
+    "published": "2026-12-18T13:54:38+00:00"
   },
   {
     "id": "t316ddfea",
@@ -695,15 +793,6 @@
     "source": "New Scientist",
     "published": "2026-12-18T13:03:04+00:00",
     "text_file": "state/sources/t4bd5d926.txt"
-  },
-  {
-    "id": "tf7c154bb",
-    "origin": "feed",
-    "title": "Mystery radio signal from nearby star could be coming from a hidden planet",
-    "url": "https://www.space.com/astronomy/exoplanets/mystery-radio-signal-from-nearby-star-could-be-coming-from-a-hidden-planet",
-    "summary": "Astronomers have detected a mystery radio signal from a close-by star system which could indicate the presence of a hidden exoplanet.",
-    "source": "Space.com",
-    "published": "2026-12-18T13:00:00+00:00"
   },
   {
     "id": "t0dbe5ad7",
@@ -791,8 +880,7 @@
     "url": "https://www.scientificamerican.com/article/the-11-most-incredible-nature-images-of-2026-according-to-scientific-american/",
     "summary": "Fungi, fruit flies, a very phallic life-form, and more make our list of the best pictures of the natural world",
     "source": "Scientific American",
-    "published": "2026-12-18T11:30:00+00:00",
-    "text_file": "state/sources/t5a52f19e.txt"
+    "published": "2026-12-18T11:30:00+00:00"
   },
   {
     "id": "t51dc4020",
@@ -811,8 +899,7 @@
     "url": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
     "summary": "How, when and where can I best view the Ursid meteor shower?",
     "source": "BBC Science",
-    "published": "2026-12-18T11:23:49+00:00",
-    "text_file": "state/sources/t443588e7.txt"
+    "published": "2026-12-18T11:23:49+00:00"
   },
   {
     "id": "t885af2b7",
@@ -831,8 +918,7 @@
     "url": "https://www.scientificamerican.com/podcast/episode/elf-on-the-shelf-and-the-new-normal-of-childhood-under-surveillance/",
     "summary": "How can Elf on the Shelf help us talk to our kids about digital privacy?",
     "source": "Scientific American",
-    "published": "2026-12-18T11:00:00+00:00",
-    "text_file": "state/sources/tb30dddb4.txt"
+    "published": "2026-12-18T11:00:00+00:00"
   },
   {
     "id": "t6c0f5ffb",
@@ -922,34 +1008,6 @@
     "published": "2026-12-18T08:41:03+00:00"
   },
   {
-    "id": "t2d592c2d",
-    "origin": "feed",
-    "title": "Heath's restoration to 'cut fire and flood risk'",
-    "url": "https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo?at_medium=RSS&at_campaign=rss",
-    "summary": "Works aim to store water in the landscape, capture carbon and increase vegetation and biodiversity.",
-    "source": "BBC Science",
-    "published": "2026-12-18T06:15:31+00:00",
-    "text_file": "state/sources/t2d592c2d.txt"
-  },
-  {
-    "id": "t5b6d921c",
-    "origin": "feed",
-    "title": "Nepal’s ‘Pure as Paradise’ tourism hub struggles with a waste crisis",
-    "url": "https://news.mongabay.com/2026/12/nepals-pure-as-paradise-tourism-hub-struggles-with-a-waste-crisis/",
-    "summary": "POKHARA, Nepal — There are days, sometimes weeks, when the streets of Pokhara, Nepal’s main tourism hub, are littered with piles of garbage. Visitors from around the world who flock here for the fresh Himalayan mountain air end up being hit with the stench of rotting garbage instead. Nepal promotes the city, the country’s second […]",
-    "source": "Mongabay",
-    "published": "2026-12-18T06:11:12+00:00"
-  },
-  {
-    "id": "tbc6c2937",
-    "origin": "feed",
-    "title": "Volunteers claim secrecy is slowing nurdle clean up",
-    "url": "https://www.bbc.co.uk/news/articles/cqdj18kpj8rmo?at_medium=RSS&at_campaign=rss",
-    "summary": "Nurdle clean-up volunteers say they are not being told how decisions are made or how they can help.",
-    "source": "BBC Science",
-    "published": "2026-12-18T06:10:03+00:00"
-  },
-  {
     "id": "taf5dff75",
     "origin": "feed",
     "title": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
@@ -965,8 +1023,7 @@
     "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
     "summary": "Scientists investigate patient who became torpid every winter and displayed traits found in hibernating animals In winter many animals go into hibernation, a state of reduced metabolic activity with markedly low body temperature. This adaptation helps them survive the cold weather and reduced food supply. As a rule primates, including humans, do not hibernate. This is why a recent finding by the A",
     "source": "The Guardian Science",
-    "published": "2026-12-18T06:00:04+00:00",
-    "text_file": "state/sources/t6ef56e4d.txt"
+    "published": "2026-12-18T06:00:04+00:00"
   },
   {
     "id": "t2e882446",
@@ -1175,8 +1232,7 @@
     "url": "https://www.livescience.com/space/biblical-star-of-bethlehem-couldnt-have-been-a-real-object-physicist-claims-but-not-everyone-is-convinced",
     "summary": "Simulations of more than 1.5 billion orbits and an analysis of ancient Greek texts suggest the biblical guiding star never moved across the first-century sky.",
     "source": "Live Science",
-    "published": "2026-12-17T21:11:41+00:00",
-    "text_file": "state/sources/t034f7eb2.txt"
+    "published": "2026-12-17T21:11:41+00:00"
   },
   {
     "id": "t9f26315a",
@@ -1194,8 +1250,7 @@
     "url": "https://www.livescience.com/archaeology/7-000-year-old-skull-reveals-man-was-beaten-and-scalped-in-stone-age-germany",
     "summary": "A 7,000-year-old skull with evidence of scalping is giving archaeologists new information about violence in Stone Age Europe.",
     "source": "Live Science",
-    "published": "2026-12-17T20:40:31+00:00",
-    "text_file": "state/sources/t2560f265.txt"
+    "published": "2026-12-17T20:40:31+00:00"
   },
   {
     "id": "t101a789c",
@@ -1213,8 +1268,7 @@
     "url": "https://www.livescience.com/archaeology/human-evolution/humans-settled-in-arabia-more-than-100-000-years-ago-stone-tools-suggest-but-a-climatic-shift-doomed-them-to-fail",
     "summary": "Early human migrations out of Africa failed because the climate dramatically worsened, turning the Arabian Peninsula into an arid landscape, a new study finds.",
     "source": "Live Science",
-    "published": "2026-12-17T19:00:00+00:00",
-    "text_file": "state/sources/t8e3c3a6a.txt"
+    "published": "2026-12-17T19:00:00+00:00"
   },
   {
     "id": "tbff520f2",
@@ -1253,24 +1307,6 @@
     "published": "2026-12-17T17:07:04+00:00"
   },
   {
-    "id": "t87291ebd",
-    "origin": "feed",
-    "title": "We've cracked the physics of flying cars — so why haven't they taken off?",
-    "url": "https://www.livescience.com/technology/weve-cracked-the-physics-of-flying-cars-so-why-havent-they-taken-off",
-    "summary": "In this excerpt from \"Try Turning It Off and On Again: The Wonder and Weirdness of the Software That Runs Our World,\" author Claire Le Goues describes why flying cars will never take off.",
-    "source": "Live Science",
-    "published": "2026-12-17T17:03:02+00:00"
-  },
-  {
-    "id": "t92b4dba6",
-    "origin": "feed",
-    "title": "What if the fundamental constants of the universe aren't constant? Nuclear clocks could detect tiny changes set to unravel reality.",
-    "url": "https://www.livescience.com/physics-mathematics/what-if-the-fundamental-constants-of-the-universe-arent-constant-nuclear-clocks-could-detect-tiny-changes-set-to-unravel-reality",
-    "summary": "The world's most precise clocks could upend the laws of the universe, if physicists can perfect their designs.",
-    "source": "Live Science",
-    "published": "2026-12-17T17:00:00+00:00"
-  },
-  {
     "id": "t1c3f7530",
     "origin": "feed",
     "title": "Five countries first to receive cash from UN loss and damage climate fund",
@@ -1288,24 +1324,6 @@
     "source": "Science News",
     "published": "2026-12-17T16:00:00+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t52a2f53b",
-    "origin": "feed",
-    "title": "Was the Star of Bethlehem real? A physicist rules out popular astronomical explanations",
-    "url": "https://www.scientificamerican.com/article/was-the-star-of-bethlehem-real-a-physicist-rules-out-popular-astronomical-explanations/",
-    "summary": "Millions of simulations suggest the description of the star in the Gospel of Matthew would be physically impossible",
-    "source": "Scientific American",
-    "published": "2026-12-17T16:00:00+00:00"
-  },
-  {
-    "id": "t5d0d83b7",
-    "origin": "feed",
-    "title": "New robotic heart can mimics one of the most common and least understood forms of heart failure",
-    "url": "https://www.livescience.com/health/heart-circulation/new-robotic-heart-can-mimics-one-of-the-most-common-and-least-understood-forms-of-heart-failure",
-    "summary": "Scientists built a soft robotic heart that can mimic the stiffness seen in a mysterious form of heart failure, potentially giving researchers a new way of studying the disease and develop new treatments.",
-    "source": "Live Science",
-    "published": "2026-12-17T15:00:00+00:00"
   },
   {
     "id": "tf30e2b58",
@@ -1459,15 +1477,6 @@
     "published": "2026-12-16T23:39:42+00:00"
   },
   {
-    "id": "t2d9840d4",
-    "origin": "feed",
-    "title": "Popular anti-flu drug does not improve survival of critically ill patients, study finds",
-    "url": "https://www.theguardian.com/science/2026/dec/16/tamiflu-influenza-flu-critically-ill-patients-study",
-    "summary": "Clinical trial to assess efficacy of Tamiflu in sickest patients finds it may cause harm A common antiviral treatment for the flu does not improve survival in critically ill patients and may even cause harm, according to a clinical trial that assessed the drug’s effectiveness in intensive care units. Tamiflu, or oseltamivir, has been prescribed for influenza for more than two decades, with studies",
-    "source": "The Guardian Science",
-    "published": "2026-12-16T23:30:57+00:00"
-  },
-  {
     "id": "t56c13508",
     "origin": "feed",
     "title": "What the 500m-year-old ‘penis worm’ reveals about the tree of life",
@@ -1475,15 +1484,6 @@
     "summary": "Research brings fresh insights into Priapulus caudatus, which have kept their ancestral blueprint since the Cambrian explosion Lurking in the mud at the bottom of the sea, a handful of species of marine worm were named “penis worms” by early taxonomists because of their unmistakable appearance. Now the aesthetically challenged worms are helping to redraw the tree of life, revealing new secrets wit",
     "source": "The Guardian Science",
     "published": "2026-12-16T19:11:48+00:00"
-  },
-  {
-    "id": "tc82fc84b",
-    "origin": "feed",
-    "title": "The theory that Neanderthals were cannibals may be all wrong",
-    "url": "https://www.scientificamerican.com/article/the-theory-that-neanderthals-were-cannibals-may-be-all-wrong/",
-    "summary": "Cut marks on Neanderthal bones differ from those made on the bones of reindeer butchered by these ancient hominins",
-    "source": "Scientific American",
-    "published": "2026-12-16T19:00:00+00:00"
   },
   {
     "id": "t8b522ea7",
@@ -1820,6 +1820,16 @@
     "text_file": "state/sources/tde419662.txt"
   },
   {
+    "id": "t404e3443",
+    "origin": "feed",
+    "title": "Empat Jenis Kucing Liar Dilindungi Terpantau di Bentang Alam Kayan Mentarang",
+    "url": "https://mongabay.co.id/2026/12/19/empat-jenis-kucing-liar-dilindungi-terpantau-di-bentang-alam-kayan-mentarang/",
+    "summary": "Dataran tinggi Krayan, Kabupaten Nunukan, Kalimantan Utara, bentang rimba yang berbatasan langsung dengan Sarawak, Malaysia, menyimpan jejak kehidupan karnivora di hutan Kalimantan. Hasil rekaman kamera trap tiga tahun terakhir di wilayah kerja Seksi Pengelolaan Taman Nasional (SPTN) Wilayah I Long Bawan, Balai Taman Nasional Kayan Mentarang (TNKM), mencatat kehadiran empat spesies dari Famili Fel",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t404e3443.txt"
+  },
+  {
     "id": "te9813b8b",
     "origin": "feed",
     "title": "Komunitas Pulo Tareba, Ikhtiar Anak Muda Ternate Jaga Habitat Kuskus Mata Biru",
@@ -1886,8 +1896,7 @@
     "url": "https://mongabay.co.id/2026/12/18/taman-keanekaragaman-hayati-sanggau-masa-depan-pohon-lokal-kalimantan/",
     "summary": "Berbagai jenis pohon khas Kalimantan berdiri tegak di Taman Keanekaragaman Hayati (Kehati) Sanggau, Kalimantan Barat. Pohon tengkawang (Shorea stenoptera) menjadi yang menarik perhatian Zaen Abdi Muzaki, yang aktif di Samudra Bekudong’k, lembaga penggerak orang muda kreatif Sanggau. “Jenis ini merupakan kekayaan Kalimantan,” jelasnya, Kamis (12/11/2026). Kekayaan flora tersebut terdokumentasi dala",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/tcd4a5bbb.txt"
+    "published": ""
   },
   {
     "id": "tafdc4777",
@@ -1922,15 +1931,6 @@
     "title": "Kapal-Kapal Vietnam Terus Curi Ikan di Natuna",
     "url": "https://mongabay.co.id/2026/12/18/kapal-kapal-vietnam-terus-curi-ikan-di-natuna/",
     "summary": "Kapal-kapal ikan asing (KIA) terus membanjiri laut Natuna, Kepulauan Riau (Kepri). November lalu, misal, sepasang KIA asal Vietnam tengah menangkap ikan ilegal di wilayah yang kaya akan sumber daya ikan itu. “Laut Indonesia, sekarang jadi laut Vietnam. Negara Indonesia sudah jadi negara Vietnam,” kata Azuar, nelayan Natuna dalam sebuah rekaman video yang menggambarkan aktivitas kedua […] The post ",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t66db0b09",
-    "origin": "feed",
-    "title": "Cerita dari NTT, Tak Sekadar Sedia Air Lewat Pompa Energi Surya [2]",
-    "url": "https://mongabay.co.id/2026/12/17/cerita-dari-ntt-tak-sekadar-sedia-air-lewat-pompa-energi-surya-2/",
-    "summary": "Margaretha Toulasik berasal dari Sumba Barat Daya. Sampai SMP, Yuni, nama kecilnya, tinggal di Flores. Saat SMA, dia sempat setahun di Kupang sebelum pindah ke Jawa Barat. Pada masa itu dia bahkan tak ingin kembali ke Nusa tenggara Timur (NTT). Dia menyelesaikan SMA di Sumedang, Jawa Barat, pada 2012. Kemudian kuliah di Yogyakarta jurusan […] The post Cerita dari NTT, Tak Sekadar Sedia Air Lewat P",
     "source": "Mongabay Indonesia",
     "published": ""
   }
