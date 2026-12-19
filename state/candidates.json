@@ -1,10 +1,30 @@
 [
   {
+    "id": "tdb4a6b3b",
+    "origin": "feed",
+    "title": "New shrew found hiding out in the Rockies",
+    "url": "https://phys.org/news/2026-12-shrew-rockies.html",
+    "summary": "All of 3 inches (7.6 centimeters) from nose to rump and lighter than a nickel, a tiny new species of shrew has been found in the southern Rocky Mountains, the first land mammal discovered in the United States in nearly nine decades.",
+    "source": "Phys.org",
+    "published": "2026-12-19T20:30:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t19bca94c",
+    "origin": "feed",
+    "title": "First images from Roman telescope foretell bright future",
+    "url": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html",
+    "summary": "The first images from NASA's new flagship observatory, the Nancy Grace Roman Space Telescope, demonstrate how productive the telescope is going to be, according to a Cornell researcher who is leading part of the project.",
+    "source": "Phys.org",
+    "published": "2026-12-19T20:00:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
     "id": "t7a1e7e09",
     "origin": "feed",
     "title": "Wales' longest drought in 20 years comes to an end",
     "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
-    "summary": "In 2026, Wales experienced its longest drought in 20 years.",
+    "summary": "Parts of the country were under drought status for a total of 148 days.",
     "source": "BBC Science",
     "published": "2026-12-19T19:17:14+00:00",
     "text_file": "state/sources/t7a1e7e09.txt"
@@ -76,8 +96,7 @@
     "url": "https://phys.org/news/2026-12-psychology.html",
     "summary": "Anyone who has ever tried to organize a group trip will recognize the challenge: How do you keep everyone happy and engaged from start to finish? Let's say you're going to Barcelona. Do you kick things off with a blockbuster like the Sagrada Familia, or do you save the highlight for last, giving everyone something to look forward to?",
     "source": "Phys.org",
-    "published": "2026-12-19T16:00:03+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-19T16:00:03+00:00"
   },
   {
     "id": "t7927c856",
@@ -86,8 +105,7 @@
     "url": "https://phys.org/news/2026-12-short-polymer-chains-semiconductors.html",
     "summary": "Semiconductors are essential to modern electronics and are used in everything from mobile phones to solar cells. Most conventional semiconductors are made from silicon, and their production requires large amounts of energy and may involve environmentally harmful chemicals.",
     "source": "Phys.org",
-    "published": "2026-12-19T16:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-19T16:00:01+00:00"
   },
   {
     "id": "t15e0abc1",
@@ -177,15 +195,6 @@
     "text_file": "state/sources/t4f209c4c.txt"
   },
   {
-    "id": "t9bf40b15",
-    "origin": "feed",
-    "title": "Targeted litter fell after Canada's plastic ban, but researchers say bigger problems remain",
-    "url": "https://phys.org/news/2026-12-litter-fell-canada-plastic-bigger.html",
-    "summary": "Canada implemented regulations in 2022 banning six categories of single-use plastics, including grocery store bags, straws, stir sticks and cutlery.",
-    "source": "Phys.org",
-    "published": "2026-12-19T13:30:01+00:00"
-  },
-  {
     "id": "t060af247",
     "origin": "feed",
     "title": "Sydney to host William's environmental Earthshot Prize in 2027",
@@ -194,15 +203,6 @@
     "source": "BBC Science",
     "published": "2026-12-19T13:01:23+00:00",
     "text_file": "state/sources/t060af247.txt"
-  },
-  {
-    "id": "t9cab69be",
-    "origin": "feed",
-    "title": "New chemistry strategy opens access to hard-to-make chiral 3D molecules for drug discovery",
-    "url": "https://phys.org/news/2026-12-chemistry-strategy-access-hard-chiral.html",
-    "summary": "A long-standing problem in chemistry is constructing the desired form of certain target molecules. One example is a chiral tertiary alcohol, a structure with an alcohol group attached to a central carbon that also carries three different carbon-based groups. These structures are found in many biologically active molecules and are important in medicinal chemistry. Similar to left and right hands, s",
-    "source": "Phys.org",
-    "published": "2026-12-19T13:00:06+00:00"
   },
   {
     "id": "t5aa1c7e2",
