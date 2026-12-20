@@ -1,5 +1,15 @@
 [
   {
+    "id": "tb25457a8",
+    "origin": "feed",
+    "title": "Wetlands in the Murray-Darling Basin aren't getting enough water: New research",
+    "url": "https://phys.org/news/2026-12-wetlands-murray-darling-basin.html",
+    "summary": "The Murray-Darling Basin is brimming with impressive and diverse landscapes. This geographical region covers more than 1 million square kilometers (386,000 square miles) of southern Australia—an area bigger than South Australia—from semiarid Queensland down to Victoria's alpine peaks.",
+    "source": "Phys.org",
+    "published": "2026-12-20T15:30:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
     "id": "t3004246f",
     "origin": "feed",
     "title": "On this day in space! Dec. 20, 1904: Mount Wilson Observatory is founded in to observe the stars from Southern California",
@@ -296,8 +306,7 @@
     "url": "https://phys.org/news/2026-12-protein-clues-neurons-synapses.html",
     "summary": "Every thought, memory and movement depends on billions of neurons exchanging signals with each other. For this communication to happen reliably, neurons must build specialized junctions called synapses, where chemical messages are transmitted from one cell to the next.",
     "source": "Phys.org",
-    "published": "2026-12-19T22:00:08+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-19T22:00:08+00:00"
   },
   {
     "id": "t7865f26d",
@@ -344,15 +353,6 @@
     "summary": "Observing the night sky from the ground is like looking at an object at the bottom of a swimming pool: its image becomes blurred due to the turbulence of the water. In the same way, images of celestial bodies lose their sharpness when their light passes through Earth's atmosphere, due to variations in temperature, humidity and pressure.",
     "source": "Phys.org",
     "published": "2026-12-19T19:00:06+00:00"
-  },
-  {
-    "id": "t6e41f640",
-    "origin": "feed",
-    "title": "Two-tesla field shifts exciton energies by a record amount in a layered semiconductor",
-    "url": "https://phys.org/news/2026-12-tesla-field-shifts-exciton-energies.html",
-    "summary": "A team from the Faculty of Physics at the University of Warsaw, in collaboration with scientists from Wrocław University of Science and Technology and from research centers in Münster, Prague and Grenoble, has observed a remarkably strong effect of a magnetic field on excitons in a layered magnetic semiconductor. A relatively modest field, on the order of 2 tesla, is enough to produce the effect. ",
-    "source": "Phys.org",
-    "published": "2026-12-19T19:00:01+00:00"
   },
   {
     "id": "ta7a03a1f",
@@ -1770,26 +1770,6 @@
     "source": "Antara Tekno",
     "published": "2026-12-13T15:43:56+00:00",
     "text_file": "state/sources/t1b719eee.txt"
-  },
-  {
-    "id": "te8ac5da8",
-    "origin": "feed",
-    "title": "9 lokasi GTA VI yang terinspirasi dari tempat nyata di Florida",
-    "url": "https://www.antaranews.com/berita/5918727/9-lokasi-gta-vi-yang-terinspirasi-dari-tempat-nyata-di-florida",
-    "summary": "Grand Theft Auto VI (GTA VI) resmi dirilis pada 19 November 2026 untuk PlayStation 5 dan Xbox Series X|S. Gim terbaru ...",
-    "source": "Antara Tekno",
-    "published": "2026-12-13T15:35:14+00:00",
-    "text_file": "state/sources/te8ac5da8.txt"
-  },
-  {
-    "id": "t5610a951",
-    "origin": "feed",
-    "title": "8 Easter egg dan misteri tersembunyi di GTA VI, ada Bigfoot!",
-    "url": "https://www.antaranews.com/berita/5918723/8-easter-egg-dan-misteri-tersembunyi-di-gta-vi-ada-bigfoot",
-    "summary": "Grand Theft Auto VI (GTA VI) resmi dirilis pada 19 November 2026 untuk PlayStation 5 dan Xbox Series X|S. Gim terbaru ...",
-    "source": "Antara Tekno",
-    "published": "2026-12-13T15:30:27+00:00",
-    "text_file": "state/sources/t5610a951.txt"
   },
   {
     "id": "t93be4c60",
