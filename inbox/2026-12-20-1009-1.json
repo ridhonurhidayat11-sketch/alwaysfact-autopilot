@@ -1,0 +1,43 @@
+{
+  "topic_id": "ta04ae13b",
+  "source_url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+  "risk": "low",
+  "post": {
+    "topic": "Lebah jantan ternyata punya senjata rahasia lawan parasit mematikan",
+    "image_query": "Apis mellifera honey bee",
+    "pillar": "Hewan dan alam",
+    "hook_options": ["Lebah jantan ternyata punya senjata rahasia lawan parasit", "Asam di lemon ternyata bisa menolong lebah madu"],
+    "slides": [
+      {"type": "hook", "title": "Lebah jantan ternyata punya senjata rahasia lawan parasit", "body": "Lebah madu adalah serangga penghasil madu, dan makhluk kecil bernama Nosema bisa membuatnya mati dari dalam perut.", "image_query": "Apis mellifera honey bee", "icon": "bulb"},
+      {"type": "fact", "title": "Nosema, parasit yang menumpang di perut lebah", "body": "Parasit adalah makhluk kecil yang hidup menumpang di tubuh lain. Nosema hidup di usus lebah dan memakan jaringannya.", "takeaway": "Lebah yang terinfeksi bisa kelaparan dari dalam.", "icon": "bacteria", "image_query": "Apis mellifera honey bee"},
+      {"type": "fact", "title": "Lebah tampak sehat, padahal umurnya makin pendek", "body": "Lebah yang kena Nosema bisa terlihat sehat. Usus yang rusak membuatnya sulit mencerna dan **bisa mati kelaparan**.", "takeaway": "Dari luar tampak sehat, di dalam sedang diserang.", "icon": "magnifier"},
+      {"type": "fact", "title": "Panen madu bisa tinggal setengah", "body": "Di satu penelitian lapangan di Spanyol, sarang lebah terinfeksi yang tidak diobati menghasilkan madu **sekitar setengahnya**.", "takeaway": "Parasit kecil ini bisa merugikan peternak lebah.", "icon": "droplet"},
+      {"type": "fact", "title": "Tiga asam yang jadi senjata", "body": "Peneliti Universitas California, Riverside, menemukan tiga asam di cairan lebah jantan: asam benzoat, asam sitrat, dan asam oksalat. Asam sitrat juga ada di lemon.", "takeaway": "Salah satu senjatanya juga ada di jeruk lemon.", "icon": "flask", "image_query": "Lemon fruit"},
+      {"type": "chart", "title": "Infeksi turun 73 persen", "body": "Di laboratorium, lebah yang diberi tambahan asam di air gulanya mengalami **sekitar 73% lebih sedikit infeksi**.", "takeaway": "Air gula plus asam alami membantu lebah melawan parasit.", "icon": "bolt", "viz": {"kind": "stat", "value": "73%", "label": "lebih sedikit infeksi", "note": "pada lebah di laboratorium"}},
+      {"type": "fact", "title": "Kaitannya denganmu", "body": "Madu di dapurmu berasal dari lebah yang sehat. Peneliti berharap temuan ini bisa membantu peternak menjaga sarangnya. Tapi baru diuji di laboratorium.", "takeaway": "Lebah sehat berarti madu tetap tersedia.", "icon": "heart"},
+      {"type": "cta", "title": "Ikuti @alwaysfact_", "body": "Ikuti @alwaysfact_ untuk fakta sains yang sering terlewat. Kirim ke temanmu yang suka madu atau penasaran soal lebah!", "icon": "rocket"}
+    ],
+    "caption": "Fakta sains: lebah jantan ternyata membawa pertahanan alami melawan parasit Nosema. Peneliti menemukan tiga asam di cairannya, dan asam serupa ada di lemon. Di laboratorium, lebah yang diberi tambahan asam mengalami sekitar 73% lebih sedikit infeksi. Hasilnya belum diuji di sarang sungguhan. Kirim ke temanmu yang suka madu!\n\nSumber: ScienceDaily (University of California - Riverside), 18 Desember 2026.",
+    "hashtags": ["faktasains", "lebah", "madu", "alam", "sains", "faktaunik", "hewan", "alwaysfact"],
+    "claims": [
+      {"text": "Peneliti Universitas California, Riverside, menemukan bahwa asam dalam cairan lebah jantan membantu melawan infeksi parasit Nosema.", "source_name": "ScienceDaily", "source_url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"},
+      {"text": "Nosema hidup di usus lebah dan memakan jaringannya, sehingga lebah bisa kelaparan dari dalam.", "source_name": "ScienceDaily", "source_url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"},
+      {"text": "Dalam satu penelitian lapangan di Spanyol, sarang terinfeksi yang tidak diobati menghasilkan sekitar setengah madu dibanding yang diobati.", "source_name": "ScienceDaily", "source_url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"},
+      {"text": "Peneliti mengidentifikasi tiga asam antijamur: asam benzoat, asam sitrat, dan asam oksalat.", "source_name": "ScienceDaily", "source_url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"},
+      {"text": "Di laboratorium, lebah yang diberi tambahan asam mengalami sekitar 73% lebih sedikit infeksi.", "source_name": "ScienceDaily", "source_url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"},
+      {"text": "Sebagian asam pelindung ini ada secara alami di lemon dan rhubarb.", "source_name": "ScienceDaily", "source_url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"},
+      {"text": "Peneliti ingin menguji efektivitasnya di sarang sungguhan; hasil sejauh ini dari laboratorium.", "source_name": "ScienceDaily", "source_url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"}
+    ],
+    "music_suggestions": ["lembut ingin tahu, tempo sedang", "ceria ringan, tempo cepat", "akustik hangat, tempo santai"]
+  },
+  "verdicts": [
+    {"claim": 1, "verdict": "supported", "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm", "quote": "have discovered that acids in male honeybees' seminal fluid help combat the infection.", "note": "sesuai teks"},
+    {"claim": 2, "verdict": "supported", "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm", "quote": "When bees can't digest their food anymore or absorb nutrients, they can starve from the inside out.", "note": "sesuai teks"},
+    {"claim": 3, "verdict": "supported", "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm", "quote": "In one field study in Spain, untreated infected colonies produced roughly half as much honey as colonies that received treatment.", "note": "sesuai teks"},
+    {"claim": 4, "verdict": "supported", "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm", "quote": "three acids already known for their antifungal properties: benzoic acid, citric acid, and oxalic acid.", "note": "sesuai teks"},
+    {"claim": 5, "verdict": "supported", "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm", "quote": "bees receiving supplemental acids experienced approximately 73% less infection than those given sugar water alone.", "note": "sesuai teks"},
+    {"claim": 6, "verdict": "supported", "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm", "quote": "some of which occur naturally in lemons and rhubarb, can significantly strengthen their defenses.", "note": "sesuai teks"},
+    {"claim": 7, "verdict": "supported", "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm", "quote": "the researchers now hope to evaluate their effectiveness in active hives.", "note": "sesuai teks"},
+    {"claim": 0, "verdict": "supported", "note": "slides and caption say nothing stronger than the claims"}
+  ]
+}
