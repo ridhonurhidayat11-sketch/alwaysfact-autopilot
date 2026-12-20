@@ -1,5 +1,175 @@
 [
   {
+    "id": "t3004246f",
+    "origin": "feed",
+    "title": "On this day in space! Dec. 20, 1904: Mount Wilson Observatory is founded in to observe the stars from Southern California",
+    "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-20-2026",
+    "summary": "On Dec. 20, 1904, the Mount Wilson Observatory was founded in the mountains of Southern California. Here's why it mattered.",
+    "source": "Space.com",
+    "published": "2026-12-20T15:08:16+00:00",
+    "text_file": "state/sources/t3004246f.txt"
+  },
+  {
+    "id": "t04cc88bd",
+    "origin": "feed",
+    "title": "Fossil hunters uncover Japan's oldest known mammal relative",
+    "url": "https://phys.org/news/2026-12-fossil-hunters-uncover-japan-oldest.html",
+    "summary": "Late Triassic Japan has yielded plenty of fossil plants, insects and even fish, but what exactly walked on land is less clear. Now, paleontologists working in Japan may have just discovered the country's first dicynodont, a plant-eating relative of early mammals.",
+    "source": "Phys.org",
+    "published": "2026-12-20T15:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tf77c31fd",
+    "origin": "feed",
+    "title": "Watch world's smallest crocodile hunt bats in never-before-seen cave footage",
+    "url": "https://www.livescience.com/animals/alligators-crocodiles/watch-worlds-smallest-crocodile-hunt-bats-in-never-before-seen-cave-footage",
+    "summary": "Exclusive footage captures these mysterious, cave-dwelling reptiles in action, revealing a hunting behavior that has never been filmed before.",
+    "source": "Live Science",
+    "published": "2026-12-20T15:00:00+00:00",
+    "text_file": "state/sources/tf77c31fd.txt"
+  },
+  {
+    "id": "t44bea2cc",
+    "origin": "feed",
+    "title": "OpenAI solves million-dollar math problem, the Birch and Swinnerton-Dyer conjecture",
+    "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/",
+    "summary": "Just two of the seven famous “Clay problems” now remain fully intact. Only one was solved by a human alone",
+    "source": "Scientific American",
+    "published": "2026-12-20T14:30:00+00:00",
+    "text_file": "state/sources/t44bea2cc.txt"
+  },
+  {
+    "id": "t648d6f9f",
+    "origin": "feed",
+    "title": "People in cities know less about nature than those in the countryside",
+    "url": "https://phys.org/news/2026-12-people-cities-nature-countryside.html",
+    "summary": "People living in cities have less knowledge of nature than those living in rural areas, according to a new study by researchers at the University of Copenhagen, which for the first time provides a comprehensive picture of the Danish population's relationship with nature. The study also shows that people across Denmark do not agree on what should be classified as nature.",
+    "source": "Phys.org",
+    "published": "2026-12-20T14:00:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t4408d166",
+    "origin": "feed",
+    "title": "After 'Avengers: Doomsday', Dr Doom is right — It really is time for Marvel's multiverse to die",
+    "url": "https://www.space.com/entertainment/space-movies-shows/after-avengers-doomsday-dr-doom-is-right-it-really-is-time-for-marvels-multiverse-to-die",
+    "summary": "Overlapping dimensions had been creating problems for the MCU long before \"Avengers: Doomsday\" made worlds collide.",
+    "source": "Space.com",
+    "published": "2026-12-20T14:00:00+00:00",
+    "text_file": "state/sources/t4408d166.txt"
+  },
+  {
+    "id": "t9e8a33be",
+    "origin": "feed",
+    "title": "FDA approves clinical trial for Chinese national to inject cancer patients with bleach: ‘This is insane’",
+    "url": "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach",
+    "summary": "Group greenlights Xuewu Liu, who calls himself ‘an independent inventor’, using chlorine dioxide on 100 people The US Food and Drug Administration (FDA) has given the green light to a clinical trial in which highly concentrated bleach solution will be injected directly into the tumors of up to 100 patients with advanced-stage cancer. The FDA issued a “study may proceed” letter last month to Xuewu ",
+    "source": "The Guardian Science",
+    "published": "2026-12-20T13:10:23+00:00",
+    "text_file": "state/sources/t9e8a33be.txt"
+  },
+  {
+    "id": "tc5623591",
+    "origin": "feed",
+    "title": "‘Mom, there’s no way’: why do some pro athletes think the US moon landing was fake?",
+    "url": "https://www.theguardian.com/us-news/2026/dec/21/sports-athletes-moon-landing-conspiracy-theory",
+    "summary": "Experts caution against sports teams promoting conspiracy theories as quirky hot takes in an age of misinformation St Louis Blues forward Dylan Holloway recently said his mother “fully believes” in the moon landing, which did, in fact, happen. The ice hockey player’s take? “Mom, there’s no way,” Holloway recalled from a conversation with her. “Like, it’s so far away.” Continue reading...",
+    "source": "The Guardian Science",
+    "published": "2026-12-20T13:00:07+00:00",
+    "text_file": "state/sources/tc5623591.txt"
+  },
+  {
+    "id": "tec175094",
+    "origin": "feed",
+    "title": "New research uncovers hidden steps in breaking down 'forever chemicals'",
+    "url": "https://phys.org/news/2026-12-uncovers-hidden-chemicals.html",
+    "summary": "Scientists have long investigated ways to destroy PFAS, the persistent synthetic chemicals commonly known as \"forever chemicals.\" But even when exposed to extreme heat, the compounds undergo a series of chemical reactions that have remained difficult to fully understand.",
+    "source": "Phys.org",
+    "published": "2026-12-20T13:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "td117a045",
+    "origin": "feed",
+    "title": "Ursids 2026: How to see Christmas 'shooting stars' on the longest night of the year",
+    "url": "https://www.livescience.com/space/meteoroids/ursid-meteor-shower-2026-when-to-see-christmas-shooting-stars-as-the-moon-meets-the-seven-sisters",
+    "summary": "The Ursid meteor shower peaks Dec. 21-22 as the moon passes close to the Pleiades star cluster, giving skywatchers two celestial sights on the longest night of the year.",
+    "source": "Live Science",
+    "published": "2026-12-20T12:00:00+00:00",
+    "text_file": "state/sources/td117a045.txt"
+  },
+  {
+    "id": "t1d565817",
+    "origin": "feed",
+    "title": "Why endometriosis extends beyond the reproductive system",
+    "url": "https://www.scientificamerican.com/article/why-endometriosis-extends-beyond-the-reproductive-system/",
+    "summary": "Endometriosis effects millions of women in the U.S., but it is often undiagnosed",
+    "source": "Scientific American",
+    "published": "2026-12-20T12:00:00+00:00",
+    "text_file": "state/sources/t1d565817.txt"
+  },
+  {
+    "id": "tf24ba8cb",
+    "origin": "feed",
+    "title": "Rudolph isn’t the only deer that glows",
+    "url": "https://www.scientificamerican.com/article/rudolph-isnt-the-only-deer-that-glows/",
+    "summary": "White-tailed deer glow under ultraviolet light, with their famously bushy tails shining brightest of all",
+    "source": "Scientific American",
+    "published": "2026-12-20T12:00:00+00:00",
+    "text_file": "state/sources/tf24ba8cb.txt"
+  },
+  {
+    "id": "t1652e090",
+    "origin": "feed",
+    "title": "NASA's Europa Clipper spacecraft snaps mesmerizing infrared views of Earth",
+    "url": "https://www.livescience.com/space/nasas-europa-clipper-spacecraft-takes-a-stunning-snap-of-earth-on-its-way-to-jupiter-space-photo-of-the-week",
+    "summary": "NASA's Europa Clipper spacecraft captured striking infrared images of Earth during a gravity assist on the way to Jupiter's icy moon Europa.",
+    "source": "Live Science",
+    "published": "2026-12-20T11:00:00+00:00",
+    "text_file": "state/sources/t1652e090.txt"
+  },
+  {
+    "id": "tba5c5685",
+    "origin": "feed",
+    "title": "Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what to expect",
+    "url": "https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect",
+    "summary": "The Ursid meteor shower peaks overnight on Dec. 21-22 as Earth plunges through the debris stream from Comet 8P/Tuttle. Here's what you need to know.",
+    "source": "Space.com",
+    "published": "2026-12-20T11:00:00+00:00",
+    "text_file": "state/sources/tba5c5685.txt"
+  },
+  {
+    "id": "tc3d86e64",
+    "origin": "feed",
+    "title": "'Kami harus bertahan hidup bersama, bukan sendiri-sendiri' – Kisah keputusan hidup dan mati para penyintas kecelakaan pesawat di Andes pada 1972",
+    "url": "https://www.bbc.com/indonesia/articles/cmjwjjp2wle0o?at_medium=RSS&at_campaign=rss",
+    "summary": "Para penyintas menceritakan kepada BBC bagaimana mereka bertahan hidup, sebelum akhirnya berjalan kaki melintasi pegunungan untuk mencari pertolongan.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-20T10:58:19+00:00",
+    "text_file": "state/sources/tc3d86e64.txt"
+  },
+  {
+    "id": "t219580d1",
+    "origin": "feed",
+    "title": "What do animals do before going to 'war'?",
+    "url": "https://www.livescience.com/animals/what-do-animals-do-before-going-to-war",
+    "summary": "Much like humans, animals' battle preparations are just as complex as the fighting itself.",
+    "source": "Live Science",
+    "published": "2026-12-20T10:00:00+00:00",
+    "text_file": "state/sources/t219580d1.txt"
+  },
+  {
+    "id": "t38a96c99",
+    "origin": "feed",
+    "title": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region.",
+    "url": "https://www.livescience.com/health/neuroscience/embedded-deep-within-the-brainstem-how-maternal-love-reveals-the-power-and-dynamism-of-the-brains-most-primitive-region",
+    "summary": "In this excerpt from \"The Brain at Twilight: The Neuroscience of Our Last Words and Moments,\" neuroscientist Tarvez Tucker recounts the story of a woman who hovered near death — and what it shows about the deep-seated nature of maternal love.",
+    "source": "Live Science",
+    "published": "2026-12-20T10:00:00+00:00",
+    "text_file": "state/sources/t38a96c99.txt"
+  },
+  {
     "id": "t3fb450c2",
     "origin": "feed",
     "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
@@ -136,8 +306,7 @@
     "url": "https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html",
     "summary": "University of Birmingham astrophysicists are part of an international collaboration that has confirmed 100 new gravitational wave signals—revealing new clues about how black holes form, grow and collide.",
     "source": "Phys.org",
-    "published": "2026-12-19T22:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-19T22:00:01+00:00"
   },
   {
     "id": "tdb4a6b3b",
@@ -146,8 +315,7 @@
     "url": "https://phys.org/news/2026-12-shrew-rockies.html",
     "summary": "All of 3 inches (7.6 centimeters) from nose to rump and lighter than a nickel, a tiny new species of shrew has been found in the southern Rocky Mountains, the first land mammal discovered in the United States in nearly nine decades.",
     "source": "Phys.org",
-    "published": "2026-12-19T20:30:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-19T20:30:01+00:00"
   },
   {
     "id": "t19bca94c",
@@ -156,8 +324,7 @@
     "url": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html",
     "summary": "The first images from NASA's new flagship observatory, the Nancy Grace Roman Space Telescope, demonstrate how productive the telescope is going to be, according to a Cornell researcher who is leading part of the project.",
     "source": "Phys.org",
-    "published": "2026-12-19T20:00:02+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-19T20:00:02+00:00"
   },
   {
     "id": "t7a1e7e09",
@@ -188,15 +355,6 @@
     "published": "2026-12-19T19:00:01+00:00"
   },
   {
-    "id": "tb8ebb2bf",
-    "origin": "feed",
-    "title": "Cleaner shipping fuels could be warming the planet more than previously thought",
-    "url": "https://phys.org/news/2026-12-cleaner-shipping-fuels-planet-previously.html",
-    "summary": "In 2020, the International Maritime Organization (IMO) brought in new rules that cut the sulfur content of ship fuels, reducing sulfur dioxide emissions from shipping by roughly 80%. While this was good news for air quality, it also removed many of the tiny sulfate particles that form from these emissions—and with them, a significant source of cooling that had been partially offsetting the warming",
-    "source": "Phys.org",
-    "published": "2026-12-19T18:20:01+00:00"
-  },
-  {
     "id": "ta7a03a1f",
     "origin": "feed",
     "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
@@ -205,24 +363,6 @@
     "source": "Space.com",
     "published": "2026-12-19T17:45:09+00:00",
     "text_file": "state/sources/ta7a03a1f.txt"
-  },
-  {
-    "id": "tc719ccfd",
-    "origin": "feed",
-    "title": "AI amplifies injustice already embedded in policing, study argues",
-    "url": "https://phys.org/news/2026-12-ai-amplifies-injustice-embedded-policing.html",
-    "summary": "Artificial intelligence amplifies existing inequalities in policing because it is being introduced into a justice system that is not itself neutral, new University of Bath research argues.",
-    "source": "Phys.org",
-    "published": "2026-12-19T17:30:01+00:00"
-  },
-  {
-    "id": "ta21f5a18",
-    "origin": "feed",
-    "title": "Genomes reveal the unique history of Norway's ancient brewing yeast",
-    "url": "https://phys.org/news/2026-12-genomes-reveal-unique-history-norway.html",
-    "summary": "For thousands of years, people have relied on the yeast species Saccharomyces cerevisiae to make food and drink. Kveik is a distinctive variety of this yeast that has been used to brew beer in Western Norway for generations.",
-    "source": "Phys.org",
-    "published": "2026-12-19T17:00:02+00:00"
   },
   {
     "id": "t15e0abc1",
@@ -271,8 +411,7 @@
     "url": "https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights",
     "summary": "Scientists know how to improve aurora forecasts, but everything depends on investment in space missions that collect the data forecasting models — including AI — need.",
     "source": "Space.com",
-    "published": "2026-12-19T15:00:00+00:00",
-    "text_file": "state/sources/t49a2e4ef.txt"
+    "published": "2026-12-19T15:00:00+00:00"
   },
   {
     "id": "t4f209c4c",
@@ -301,8 +440,7 @@
     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
     "summary": "SpaceX plans to launch the 16th test flight of its Starship megarocket on Sunday afternoon (Dec. 20), and you can watch the action live.",
     "source": "Space.com",
-    "published": "2026-12-19T13:00:00+00:00",
-    "text_file": "state/sources/t5aa1c7e2.txt"
+    "published": "2026-12-19T13:00:00+00:00"
   },
   {
     "id": "t64de78fc",
@@ -331,8 +469,7 @@
     "url": "https://www.space.com/entertainment/space-movies-shows/doomsday-is-here-5-sci-fi-movies-where-the-world-actually-does-end",
     "summary": "Avengers: Doomsday is bringing annihilation, but there are other sci-fi movies about the end of the world that you need to watch.",
     "source": "Space.com",
-    "published": "2026-12-19T11:00:00+00:00",
-    "text_file": "state/sources/t5dcc529c.txt"
+    "published": "2026-12-19T11:00:00+00:00"
   },
   {
     "id": "t4f5a3f4b",
@@ -341,8 +478,7 @@
     "url": "https://www.livescience.com/planet-earth/plants/are-some-trees-immortal",
     "summary": "Ancient trees can grow for hundreds or thousands of years. But could some actually be immortal?",
     "source": "Live Science",
-    "published": "2026-12-19T10:00:00+00:00",
-    "text_file": "state/sources/t4f5a3f4b.txt"
+    "published": "2026-12-19T10:00:00+00:00"
   },
   {
     "id": "t6c8a3d6f",
@@ -523,24 +659,6 @@
     "published": "2026-12-18T21:02:34+00:00"
   },
   {
-    "id": "t268cfac1",
-    "origin": "feed",
-    "title": "NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment (video)",
-    "url": "https://www.space.com/technology/aerospace/nasa-tests-skyfall-mars-helicopters-in-wind-tunnel-ahead-of-daring-midair-deployment-video",
-    "summary": "SkyFall aims to take the Ingenuity helicopter's design to soar further on Mars, with three helicopters soaring in Red Planet skies.",
-    "source": "Space.com",
-    "published": "2026-12-18T21:00:00+00:00"
-  },
-  {
-    "id": "tb8115145",
-    "origin": "feed",
-    "title": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
-    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
-    "summary": "SpaceX's last Starship flight of 2026 will launch on Dec. 20 to attempt a historic double landing. Here's what time to see it.",
-    "source": "Space.com",
-    "published": "2026-12-18T20:51:42+00:00"
-  },
-  {
     "id": "t49192e3b",
     "origin": "feed",
     "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
@@ -577,8 +695,7 @@
     "url": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
     "summary": "Leaf photosynthesis rose by a quarter between 1901 and 2014, according to a global study of tree species Forests have responded to a century of mounting carbon pollution by increasing their rate of photosynthesis, research shows, in an “encouraging” finding for efforts to stop the planet from heating. Leaf photosynthesis rose 25% between 1901 and 2014, according to the study of tree rings from 144",
     "source": "The Guardian Science",
-    "published": "2026-12-18T19:00:15+00:00",
-    "text_file": "state/sources/td1931fef.txt"
+    "published": "2026-12-18T19:00:15+00:00"
   },
   {
     "id": "t2693de74",
@@ -587,16 +704,6 @@
     "url": "https://www.livescience.com/planet-earth/plants/forests-may-be-adapting-to-rising-levels-of-co2-in-the-atmosphere-and-thats-a-good-thing",
     "summary": "New research shows that trees around the globe have dialed up photosynthesis in reaction to rising atmospheric carbon dioxide levels, but it's unclear how long they can keep thriving.",
     "source": "Live Science",
-    "published": "2026-12-18T19:00:00+00:00",
-    "text_file": "state/sources/t2693de74.txt"
-  },
-  {
-    "id": "t0c54d3d7",
-    "origin": "feed",
-    "title": "The Star of Bethlehem may not have been a star at all — or any other cosmic object",
-    "url": "https://www.space.com/astronomy/stars/the-star-of-bethlehem-may-not-have-been-a-star-at-all-or-any-other-cosmic-object",
-    "summary": "The Christmas Star in the story of the nativity may not have been a star at all. A new study suggests its movements weren't consistent with those of a natural celestial object.",
-    "source": "Space.com",
     "published": "2026-12-18T19:00:00+00:00"
   },
   {
@@ -606,8 +713,7 @@
     "url": "https://www.livescience.com/technology/get-your-favorite-live-science-stories-on-the-go-with-our-new-app",
     "summary": "The Live Science app is free to download, so give it a try now!",
     "source": "Live Science",
-    "published": "2026-12-18T18:22:53+00:00",
-    "text_file": "state/sources/tcbca2c9a.txt"
+    "published": "2026-12-18T18:22:53+00:00"
   },
   {
     "id": "t12538160",
@@ -656,8 +762,7 @@
     "url": "https://www.livescience.com/space/harvard-professor-claims-mysterious-spheres-on-ocean-floor-are-of-interstellar-origin-others-arent-convinced",
     "summary": "In 2023, a research team dredged tiny metallic spherules from the bottom of the Pacific Ocean. Harvard professor Avi Loeb claims they came from outside our solar system, but others have a different explanation.",
     "source": "Live Science",
-    "published": "2026-12-18T17:07:14+00:00",
-    "text_file": "state/sources/tb9ad0ac1.txt"
+    "published": "2026-12-18T17:07:14+00:00"
   },
   {
     "id": "t8da0d768",
@@ -763,8 +868,7 @@
     "url": "https://www.scientificamerican.com/article/january-2027-science-history-from-50-100-and-150-years-ago/",
     "summary": "In 1877 we described a “mutual dissection and decapitation society” among physicians in France",
     "source": "Scientific American",
-    "published": "2026-12-18T15:00:00+00:00",
-    "text_file": "state/sources/t61dc41be.txt"
+    "published": "2026-12-18T15:00:00+00:00"
   },
   {
     "id": "t22386466",
@@ -841,8 +945,7 @@
     "url": "https://www.theguardian.com/science/2026/dec/18/dogs-study-investigates-puppy-dog-eyes",
     "summary": "Researchers to investigate when the doleful expression first emerges and want to enlist pets and their owners to help It is a doleful, imploring look that can make dog owners melt. Now researchers are exploring just when canine companions develop the ability to pull the puppy-dog eyes – and they want retriever owners to help. Experts are hoping to unpick at what age dogs start to pull this and oth",
     "source": "The Guardian Science",
-    "published": "2026-12-18T13:10:16+00:00",
-    "text_file": "state/sources/t25de0a97.txt"
+    "published": "2026-12-18T13:10:16+00:00"
   },
   {
     "id": "t4bd5d926",
@@ -909,8 +1012,7 @@
     "url": "https://www.scientificamerican.com/article/the-best-quotes-scientific-american-heard-all-year-in-2026/",
     "summary": "The most interesting, weirdest and shocking things scientists and other experts told us in 2026",
     "source": "Scientific American",
-    "published": "2026-12-18T12:00:00+00:00",
-    "text_file": "state/sources/t93fd293d.txt"
+    "published": "2026-12-18T12:00:00+00:00"
   },
   {
     "id": "t47f1d288",
@@ -919,8 +1021,7 @@
     "url": "https://www.scientificamerican.com/article/is-the-milky-way-andromeda-collision-canceled-not-so-fast/",
     "summary": "New cosmic discoveries come at you fast. If you don’t stop and look around once in a while, you could miss them",
     "source": "Scientific American",
-    "published": "2026-12-18T11:45:00+00:00",
-    "text_file": "state/sources/t47f1d288.txt"
+    "published": "2026-12-18T11:45:00+00:00"
   },
   {
     "id": "t52e1dde8",
@@ -957,8 +1058,7 @@
     "url": "https://www.livescience.com/animals/birds/turkey-vulture-watch-out-this-bird-can-spit-acid-up-to-10-feet",
     "summary": "Meet the turkey vulture, a large scavenger that lives in shrublands, forests and deserts from Canada to South America.",
     "source": "Live Science",
-    "published": "2026-12-18T11:00:00+00:00",
-    "text_file": "state/sources/t885af2b7.txt"
+    "published": "2026-12-18T11:00:00+00:00"
   },
   {
     "id": "tb30dddb4",
@@ -1006,8 +1106,7 @@
     "url": "https://www.bbc.com/indonesia/articles/cxr5gg9813yjo?at_medium=RSS&at_campaign=rss",
     "summary": "Dua gugatan warga negara atau Citizen Lawsuit terhadap Presiden Prabowo dan jajarannya terkait bencana banjir dan longsor di Aceh, Sumatra Utara, dan Sumatra Barat kandas. Pengadilan Tata Usaha Negara (PTUN) Jakarta memutus dua gugatan itu tidak diterima pada Kamis (17/12).",
     "source": "BBC Indonesia",
-    "published": "2026-12-18T10:09:42+00:00",
-    "text_file": "state/sources/ta343e11f.txt"
+    "published": "2026-12-18T10:09:42+00:00"
   },
   {
     "id": "t823b3bb6",
@@ -1253,78 +1352,6 @@
     "text_file": "state/sources/td2629a22.txt"
   },
   {
-    "id": "t034f7eb2",
-    "origin": "feed",
-    "title": "Astronomer searches for true source of biblical 'Star of Bethlehem' in study of 1.5 billion orbits",
-    "url": "https://www.livescience.com/space/biblical-star-of-bethlehem-couldnt-have-been-a-real-object-physicist-claims-but-not-everyone-is-convinced",
-    "summary": "Simulations of more than 1.5 billion orbits and an analysis of ancient Greek texts suggest the biblical guiding star never moved across the first-century sky.",
-    "source": "Live Science",
-    "published": "2026-12-17T21:11:41+00:00"
-  },
-  {
-    "id": "t2560f265",
-    "origin": "feed",
-    "title": "7,000-year-old skull reveals man was beaten and scalped in Stone Age Germany",
-    "url": "https://www.livescience.com/archaeology/7-000-year-old-skull-reveals-man-was-beaten-and-scalped-in-stone-age-germany",
-    "summary": "A 7,000-year-old skull with evidence of scalping is giving archaeologists new information about violence in Stone Age Europe.",
-    "source": "Live Science",
-    "published": "2026-12-17T20:40:31+00:00"
-  },
-  {
-    "id": "t101a789c",
-    "origin": "feed",
-    "title": "Claude mined genetic data for possible discoveries—Anthropic is asking scientists to help test them",
-    "url": "https://www.scientificamerican.com/article/claude-mined-genetic-data-for-possible-discoveries-anthropic-is-asking-scientists-to-help-test-them/",
-    "summary": "The company is spending up to $100 million to fund research that can verify or disprove the theories that its AI model has found",
-    "source": "Scientific American",
-    "published": "2026-12-17T20:00:00+00:00"
-  },
-  {
-    "id": "t8e3c3a6a",
-    "origin": "feed",
-    "title": "Humans settled in Arabia more than 100,000 years ago, stone tools suggest — but a climatic shift doomed them to fail",
-    "url": "https://www.livescience.com/archaeology/human-evolution/humans-settled-in-arabia-more-than-100-000-years-ago-stone-tools-suggest-but-a-climatic-shift-doomed-them-to-fail",
-    "summary": "Early human migrations out of Africa failed because the climate dramatically worsened, turning the Arabian Peninsula into an arid landscape, a new study finds.",
-    "source": "Live Science",
-    "published": "2026-12-17T19:00:00+00:00"
-  },
-  {
-    "id": "tbff520f2",
-    "origin": "feed",
-    "title": "How Christmas church bells ring in hidden mathematical patterns",
-    "url": "https://www.scientificamerican.com/article/how-christmas-church-bells-ring-in-hidden-mathematical-patterns/",
-    "summary": "Church bell ringers turned numerical permutations into music long before mathematicians formalized the theory behind it",
-    "source": "Scientific American",
-    "published": "2026-12-17T19:00:00+00:00"
-  },
-  {
-    "id": "t189e90c9",
-    "origin": "feed",
-    "title": "Coal mining is sinking the Great Wall of China",
-    "url": "https://www.scientificamerican.com/article/coal-mining-is-sinking-the-great-wall-of-china/",
-    "summary": "Land near the famous ancient landmark is sinking by as much as 1.5 inches a year",
-    "source": "Scientific American",
-    "published": "2026-12-17T18:55:00+00:00"
-  },
-  {
-    "id": "teee757a9",
-    "origin": "feed",
-    "title": "Physicists are planning a new, giant telescope beneath Antarctica to search for mysterious 'ghost' particles — and it's 8 times bigger than the last one",
-    "url": "https://www.livescience.com/physics-mathematics/particle-physics/physicists-are-planning-a-new-giant-telescope-beneath-antarctica-to-search-for-mysterious-ghost-particles-and-its-8-times-bigger-than-the-last-one",
-    "summary": "Researchers have received NSF funding to plan IceCube-Gen2, a giant upgrade to the IceCube observatory that discovered high-energy astrophysical neutrinos at the South Pole.",
-    "source": "Live Science",
-    "published": "2026-12-17T18:54:19+00:00"
-  },
-  {
-    "id": "tc770d2e2",
-    "origin": "feed",
-    "title": "Nuclear fusion record smashed as Chinese company sustains superhot plasma for 5.5 hours",
-    "url": "https://www.livescience.com/planet-earth/nuclear-energy/nuclear-fusion-record-smashed-as-chinese-company-sustains-superhot-plasma-for-5-5-hours",
-    "summary": "China-based Energy Singularity claims to have sustained superhot fusion plasma for 19,835 seconds, or about 5.5 hours, smashing the previous record of 18,974 seconds set by Japan's TRIAM-1M reactor in 2003.",
-    "source": "Live Science",
-    "published": "2026-12-17T17:07:04+00:00"
-  },
-  {
     "id": "tafcb31c6",
     "origin": "feed",
     "title": "Excitement and career anxiety were mixed at a major AI conference",
@@ -1382,15 +1409,6 @@
     "published": "2026-12-17T11:43:09+00:00"
   },
   {
-    "id": "t1e6e3e9d",
-    "origin": "feed",
-    "title": "‘Billions of pixels’: zoom in and explore Nasa’s astounding new images of the cosmos",
-    "url": "https://www.theguardian.com/science/ng-interactive/2026/dec/17/billions-of-pixels-zoom-in-and-explore-nasas-astounding-new-images-of-the-cosmos",
-    "summary": "Take a deep dive into four panoramas taken by the Nancy Grace Roman space telescope’s 300-megapixel camera Nasa has released a series of images of the universe from its new high-powered telescope that are unfathomably large. Many of these initial images from the Nancy Grace Roman space telescope are in fact multiple shots, stitched together by supercomputers into extremely high-resolution panorama",
-    "source": "The Guardian Science",
-    "published": "2026-12-17T08:55:55+00:00"
-  },
-  {
     "id": "t75eea847",
     "origin": "feed",
     "title": "A rockslide on I-64 in Virginia and an update on the Mount Maunganui landslide in New Zealand",
@@ -1429,15 +1447,6 @@
     "text_file": "state/sources/t753b062d.txt"
   },
   {
-    "id": "td164f72e",
-    "origin": "feed",
-    "title": "Time travel is possible. Here’s how - podcast",
-    "url": "https://www.theguardian.com/science/audio/2026/dec/17/science-time-royal-institution-christmas-lectures-interstellar-podcast",
-    "summary": "Jim Al-Khalili is a professor of theoretical physics, author and broadcaster. This year he will give the prestigious Royal Institution Christmas lectures, in which he will be investigating the awe-inspiring science of time. Science correspondent Nicola Davis sat down with Al-Khalili to discuss the lectures, why time remains such a complex topic for us to wrap our heads around, and why he thinks ma",
-    "source": "The Guardian Science",
-    "published": "2026-12-17T05:00:05+00:00"
-  },
-  {
     "id": "td6e7c8d1",
     "origin": "feed",
     "title": "Mengapa jurnal ilmiah semakin menyesuaikan diri dengan AI?",
@@ -1456,15 +1465,6 @@
     "source": "The Conversation Indonesia",
     "published": "2026-12-17T02:59:29+00:00",
     "text_file": "state/sources/tb423a838.txt"
-  },
-  {
-    "id": "tc775c1e4",
-    "origin": "feed",
-    "title": "Trump peringatkan 'akan terjadi sesuatu dalam waktu dekat' di Kuba – Apakah AS akan invasi Kuba?",
-    "url": "https://www.bbc.com/indonesia/articles/cmy0er61pj3yo?at_medium=RSS&at_campaign=rss",
-    "summary": "Setelah Presiden Amerika Serikat, Donald Trump, menyatakan bahwa keruntuhan rezim Kuba akan “segera terjadi”, sejumlah pakar mengatakan kepada BBC News World Service bahwa tiga pekan ke depan merupakan “masa yang sangat berbahaya” bagi Havana.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-17T02:52:54+00:00"
   },
   {
     "id": "tb3a85780",
