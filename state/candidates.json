@@ -1,5 +1,35 @@
 [
   {
+    "id": "t8c32588a",
+    "origin": "feed",
+    "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
+    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
+    "summary": "SpaceX wanted to launch the 16th test flight of its Starship megarocket on Sunday afternoon (Dec. 20), but a leak in the propellant-loading system nixed that plan.",
+    "source": "Space.com",
+    "published": "2026-12-20T21:29:41+00:00",
+    "text_file": "state/sources/t8c32588a.txt"
+  },
+  {
+    "id": "t15f7027e",
+    "origin": "feed",
+    "title": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
+    "url": "https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html",
+    "summary": "Every year, astronomers use observatories in space to discover hundreds of exoplanets—planets outside our solar system. But on Dec. 2, 2026, something special happened.",
+    "source": "Phys.org",
+    "published": "2026-12-20T20:30:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t4220a7b6",
+    "origin": "feed",
+    "title": "Marine invertebrates offer clues to fertility and aging",
+    "url": "https://phys.org/news/2026-12-marine-invertebrates-clues-fertility-aging.html",
+    "summary": "At first glance, you might be surprised—maybe even offended—to learn that you share close to 75% of your genes with a marine invertebrate called Botryllus. After all, it is a spineless creature that forms colonies on the seafloor, reproduces both asexually and sexually, and cycles rapidly through generations. But tunicates, the group to which Botryllus belongs, are our closest living invertebrate ",
+    "source": "Phys.org",
+    "published": "2026-12-20T20:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
     "id": "t5676398a",
     "origin": "feed",
     "title": "Studying spotted lanternflies' pee could help researchers devise ways to control these invasive insects",
@@ -66,8 +96,7 @@
     "url": "https://phys.org/news/2026-12-cursed-cow-unlucky-charm-conviction.html",
     "summary": "The last witchcraft execution to take place in England might have been almost half a century later than previously thought, according to new research by emeritus Professor Bernard Capp of the University of Warwick.",
     "source": "Phys.org",
-    "published": "2026-12-20T16:00:02+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-20T16:00:02+00:00"
   },
   {
     "id": "tb25457a8",
@@ -76,8 +105,7 @@
     "url": "https://phys.org/news/2026-12-wetlands-murray-darling-basin.html",
     "summary": "The Murray-Darling Basin is brimming with impressive and diverse landscapes. This geographical region covers more than 1 million square kilometers (386,000 square miles) of southern Australia—an area bigger than South Australia—from semiarid Queensland down to Victoria's alpine peaks.",
     "source": "Phys.org",
-    "published": "2026-12-20T15:30:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-20T15:30:01+00:00"
   },
   {
     "id": "t3004246f",
@@ -227,16 +255,6 @@
     "text_file": "state/sources/tc3d86e64.txt"
   },
   {
-    "id": "t219580d1",
-    "origin": "feed",
-    "title": "What do animals do before going to 'war'?",
-    "url": "https://www.livescience.com/animals/what-do-animals-do-before-going-to-war",
-    "summary": "Much like humans, animals' battle preparations are just as complex as the fighting itself.",
-    "source": "Live Science",
-    "published": "2026-12-20T10:00:00+00:00",
-    "text_file": "state/sources/t219580d1.txt"
-  },
-  {
     "id": "t38a96c99",
     "origin": "feed",
     "title": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region.",
@@ -245,6 +263,16 @@
     "source": "Live Science",
     "published": "2026-12-20T10:00:00+00:00",
     "text_file": "state/sources/t38a96c99.txt"
+  },
+  {
+    "id": "t219580d1",
+    "origin": "feed",
+    "title": "What do animals do before going to 'war'?",
+    "url": "https://www.livescience.com/animals/what-do-animals-do-before-going-to-war",
+    "summary": "Much like humans, animals' battle preparations are just as complex as the fighting itself.",
+    "source": "Live Science",
+    "published": "2026-12-20T10:00:00+00:00",
+    "text_file": "state/sources/t219580d1.txt"
   },
   {
     "id": "t3fb450c2",
@@ -327,24 +355,6 @@
     "text_file": "state/sources/t9be48abe.txt"
   },
   {
-    "id": "t50b1528e",
-    "origin": "feed",
-    "title": "Digital transformation together with eco-innovation improves company productivity",
-    "url": "https://phys.org/news/2026-12-digital-eco-company-productivity.html",
-    "summary": "Digital transformation and sustainability are playing an increasingly important role in corporate strategies. However, most research analyzing their impact on productivity has examined these two factors separately. But what happens when the potential of both together is analyzed?",
-    "source": "Phys.org",
-    "published": "2026-12-20T01:30:01+00:00"
-  },
-  {
-    "id": "td2d936b1",
-    "origin": "feed",
-    "title": "Researchers develop new ways to understand binding in complex proteins",
-    "url": "https://phys.org/news/2026-12-ways-complex-proteins.html",
-    "summary": "Amyloids, long chains of misfolded proteins associated with diseases like Alzheimer's, clump together to form plaques. These plaques can bind sugars, metals and proteins naturally found in the body, creating amyloid coronas. Rice University's Angel Martí recently published a paper in Biophysical Journal describing an important component of this binding process.",
-    "source": "Phys.org",
-    "published": "2026-12-20T00:30:01+00:00"
-  },
-  {
     "id": "t2bd746e8",
     "origin": "feed",
     "title": "Discovering birdsong's secret language during my painful year",
@@ -387,7 +397,7 @@
   {
     "id": "t276caab0",
     "origin": "feed",
-    "title": "SpaceX Starship Flight 16 live updates: SpaceX eyes weather for Starship launch today",
+    "title": "SpaceX Starship Flight 16 live updates: ABORT! SpaceX calls off Starship Flight 16 due to pad leak",
     "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt",
     "summary": "Follow live updates as SpaceX attempts its Starship Flight 16 test flight with first double landings.",
     "source": "Space.com",
@@ -401,8 +411,7 @@
     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
     "summary": "SpaceX gave one of its competitors a lift today (Dec. 19), launching 24 of Amazon's internet satellites to orbit on a Falcon 9 rocket.",
     "source": "Space.com",
-    "published": "2026-12-19T15:07:51+00:00",
-    "text_file": "state/sources/t10347c35.txt"
+    "published": "2026-12-19T15:07:51+00:00"
   },
   {
     "id": "t14c1f4c7",
@@ -446,7 +455,7 @@
   {
     "id": "t5aa1c7e2",
     "origin": "feed",
-    "title": "Watch SpaceX launch its Starship megarocket on Flight 16 test today (livestream schedule)",
+    "title": "Watch SpaceX launch its Starship Flight 16 megarocket on Dec. 21 after pad abort (livestream schedule)",
     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
     "summary": "SpaceX plans to launch the 16th test flight of its Starship megarocket on Sunday afternoon (Dec. 20), and you can watch the action live.",
     "source": "Space.com",
@@ -658,15 +667,6 @@
     "source": "Mongabay",
     "published": "2026-12-18T21:14:22+00:00",
     "text_file": "state/sources/t315dd651.txt"
-  },
-  {
-    "id": "t25fc85e1",
-    "origin": "feed",
-    "title": "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
-    "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026",
-    "summary": "On Dec. 18, 1999, NASA launched its flagship Terra satellite into Earth's orbit to collect data about Earth's changing climate. Here's why it mattered.",
-    "source": "Space.com",
-    "published": "2026-12-18T21:02:34+00:00"
   },
   {
     "id": "t49192e3b",
