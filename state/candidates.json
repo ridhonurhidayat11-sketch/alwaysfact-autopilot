@@ -1,5 +1,55 @@
 [
   {
+    "id": "t8dd4d14f",
+    "origin": "feed",
+    "title": "BI-Rate meningkat lima kali sepanjang 2026 – Cicilan KPR 'naik, naik, naik'",
+    "url": "https://www.bbc.com/indonesia/articles/cve877lz341jo?at_medium=RSS&at_campaign=rss",
+    "summary": "BI-Rate atau suku bunga acuan mengalami kenaikan lima kali sepanjang tahun 2026, dari 4,75% menjadi 6,25%. Apa itu BI-Rate dan mengapa kenaikannya berdampak pada kelompok kelas menengah dan pengusaha UMKM?",
+    "source": "BBC Indonesia",
+    "published": "2026-12-21T03:04:53+00:00",
+    "text_file": "state/sources/t8dd4d14f.txt"
+  },
+  {
+    "id": "t36ad2bab",
+    "origin": "feed",
+    "title": "US braces for storm that could bring Christmas travel disruption",
+    "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+    "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+    "source": "BBC Science",
+    "published": "2026-12-21T02:09:25+00:00",
+    "text_file": "state/sources/t36ad2bab.txt"
+  },
+  {
+    "id": "tfdcd5467",
+    "origin": "feed",
+    "title": "22 tahun Tsunami Aceh, warga masih tertatih di kampung relokasi",
+    "url": "https://theconversation.com/22-tahun-tsunami-aceh-warga-masih-tertatih-di-kampung-relokasi-297755",
+    "summary": "22 tahun pascatsunami Aceh membuktikan bahwa pemulihan tidak cukup hanya dengan memberi rumah. Tanpa jalan yang layak, rencana usaha, dan tempat mencari nafkah, warga tetap hidup susah.",
+    "source": "The Conversation Indonesia",
+    "published": "2026-12-21T02:03:54+00:00",
+    "text_file": "state/sources/tfdcd5467.txt"
+  },
+  {
+    "id": "t60a7c2cb",
+    "origin": "feed",
+    "title": "In memoriam: 94 lives devoted to nature",
+    "url": "https://news.mongabay.com/2026/12/in-memoriam-94-lives-devoted-to-nature/",
+    "summary": "2026 was another year of notable losses in conservation. They range from the world famous like Raoni Metuktire, Birutė Galdikas, Peter Raven, and Ted Turner to the less well known, like Justin Claude Rakotoarisoa, Delma Olvera, Marcilene Liana Guajajara, and Filip Damen. Some, like Lydia Möcklinghoff and Alexine Keuroghlian spent decades primarily studying a single […]",
+    "source": "Mongabay",
+    "published": "2026-12-21T01:36:55+00:00",
+    "text_file": "state/sources/t60a7c2cb.txt"
+  },
+  {
+    "id": "t7967ffea",
+    "origin": "feed",
+    "title": "Q&A: How does a film crew's experience affect box office success—or failure?",
+    "url": "https://phys.org/news/2026-12-qa-crew-affect-office-success.html",
+    "summary": "In the classic hero's journey, a film's protagonist overcomes challenges, doubts and setbacks before breaking through even stronger than before. According to new research by faculty at Penn State and the University of California, Los Angeles, however, the production teams behind those very same films may not find failure as effective a mentor.",
+    "source": "Phys.org",
+    "published": "2026-12-21T01:30:04+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
     "id": "t422235dc",
     "origin": "feed",
     "title": "Sugar transport in plants is key to crop yields and plant protection",
@@ -86,8 +136,7 @@
     "url": "https://phys.org/news/2026-12-lanternflies-pee-ways-invasive-insects.html",
     "summary": "We know you're supposed to squash these guys if you ever happen to meet one. But not here, at a U.S. Department of Agriculture lab in Massachusetts, where our high-speed cameras with high-magnification lenses focused on spotted lanternflies. These enigmatic red, white and black bugs, native to Asia but invasive in the United States, sat calmly on potted plants in cages while we waited for them to ",
     "source": "Phys.org",
-    "published": "2026-12-20T19:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-20T19:00:01+00:00"
   },
   {
     "id": "t6a008ec8",
@@ -134,15 +183,6 @@
     "summary": "The shipping industry is still waiting on a new global climate framework. This is the second postponement, as member states of the International Maritime Organization (IMO) have yet again been unable to agree. At the recent session of the IMO's Marine Environment Protection Committee (MEPC 85) in London, member states once again failed to formally adopt the Net-Zero Framework, which aims to bring ",
     "source": "Phys.org",
     "published": "2026-12-20T17:00:04+00:00"
-  },
-  {
-    "id": "td8630bed",
-    "origin": "feed",
-    "title": "The cursed cow and the unlucky charm: The conviction of England's last 'witch'",
-    "url": "https://phys.org/news/2026-12-cursed-cow-unlucky-charm-conviction.html",
-    "summary": "The last witchcraft execution to take place in England might have been almost half a century later than previously thought, according to new research by emeritus Professor Bernard Capp of the University of Warwick.",
-    "source": "Phys.org",
-    "published": "2026-12-20T16:00:02+00:00"
   },
   {
     "id": "t3004246f",
@@ -580,16 +620,6 @@
     "text_file": "state/sources/tf14c29cd.txt"
   },
   {
-    "id": "t8dd4d14f",
-    "origin": "feed",
-    "title": "BI-Rate meningkat lima kali sepanjang 2026 – Cicilan KPR 'naik, naik, naik'",
-    "url": "https://www.bbc.com/indonesia/articles/cve877lz341jo?at_medium=RSS&at_campaign=rss",
-    "summary": "BI-Rate atau suku bunga acuan mengalami kenaikan lima kali sepanjang tahun 2026, dari 4,75% menjadi 6,25%. Apa itu BI-Rate dan mengapa kenaikannya berdampak pada kelompok kelas menengah dan pengusaha UMKM?",
-    "source": "BBC Indonesia",
-    "published": "2026-12-19T04:26:20+00:00",
-    "text_file": "state/sources/t8dd4d14f.txt"
-  },
-  {
     "id": "ta04ae13b",
     "origin": "feed",
     "title": "Honeybee semen contains a secret weapon against a deadly parasite",
@@ -791,8 +821,7 @@
     "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
     "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
     "source": "BBC Science",
-    "published": "2026-12-18T17:01:26+00:00",
-    "text_file": "state/sources/t8da0d768.txt"
+    "published": "2026-12-18T17:01:26+00:00"
   },
   {
     "id": "tcfcb1db4",
@@ -907,8 +936,7 @@
     "url": "https://news.mongabay.com/2026/12/vantaras-10-year-conservation-deal-with-madagascar-draws-scrutiny/",
     "summary": "Madagascar’s Ministry of Environment and Sustainable Development has entered a 10-year Memorandum of Understanding (MoU) to support wildlife conservation and rehabilitation with the Greens Zoological Rescue and Rehabilitation Centre (GZRRC), overseen by Vantara, an organization founded by Anant Ambani, son of one of India’s richest men, Mukesh Ambani. The MoU was signed on Nov. 24, […]",
     "source": "Mongabay",
-    "published": "2026-12-18T14:21:35+00:00",
-    "text_file": "state/sources/tf14d58de.txt"
+    "published": "2026-12-18T14:21:35+00:00"
   },
   {
     "id": "t75d0f8d3",
@@ -1061,15 +1089,6 @@
     "published": "2026-12-18T11:30:00+00:00"
   },
   {
-    "id": "t443588e7",
-    "origin": "feed",
-    "title": "Ursid meteor shower to light up the night sky this week",
-    "url": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
-    "summary": "How, when and where can I best view the Ursid meteor shower?",
-    "source": "BBC Science",
-    "published": "2026-12-18T11:23:49+00:00"
-  },
-  {
     "id": "t885af2b7",
     "origin": "feed",
     "title": "Watch out, this bird can spit acid up to 10 feet!",
@@ -1161,15 +1180,6 @@
     "summary": "Ecology detection dogs may offer a faster and more accurate way to map and track invasive marine species, such as carpet sea squirts, at aquaculture and restoration sites",
     "source": "New Scientist",
     "published": "2026-12-18T09:00:00+00:00"
-  },
-  {
-    "id": "t07a6a469",
-    "origin": "feed",
-    "title": "Can lab-grown coral save threatened reefs?",
-    "url": "https://news.mongabay.com/short-article/2026/12/can-lab-grown-coral-save-threatened-reefs/",
-    "summary": "As coral reefs around the world face increasing threats to their survival, more scientists are turning to a conservation technique that would help give baby corals a headstart in life. Coral IVF refers to the method where scientists fertilize embryos in the lab, and allow them to grow under a controlled setting. The technique not […]",
-    "source": "Mongabay",
-    "published": "2026-12-18T08:41:03+00:00"
   },
   {
     "id": "t6ef56e4d",
@@ -1571,8 +1581,7 @@
     "url": "https://theconversation.com/terapi-hormon-redakan-keluhan-menopause-tapi-tak-semua-perempuan-butuh-298255",
     "summary": "Menopause bisa menimbulkan keluhan fisik dan stres yang sangat mengganggu. Meski keluhan bisa diredakan dengan terapi hormon, tidak semua perempuan membutuhkannya .",
     "source": "The Conversation Indonesia",
-    "published": "2026-12-16T03:08:03+00:00",
-    "text_file": "state/sources/t28ef1ff9.txt"
+    "published": "2026-12-16T03:08:03+00:00"
   },
   {
     "id": "ta69c8aa5",
@@ -1723,13 +1732,34 @@
     "published": "2026-12-14T09:21:47+00:00"
   },
   {
-    "id": "t2ec31120",
+    "id": "t109f345b",
     "origin": "feed",
-    "title": "Potret pekerja Indonesia 2026: Masih bekerja keras menahan gempuran inflasi",
-    "url": "https://theconversation.com/potret-pekerja-indonesia-2026-masih-bekerja-keras-menahan-gempuran-inflasi-296826",
-    "summary": "Penurunan pengangguran belum cukup untuk menggambarkan bahwa kondisi pasar tenaga kerja dan kesejahteraan yang menjalaninya membaik",
-    "source": "The Conversation Indonesia",
-    "published": "2026-12-14T07:15:36+00:00"
+    "title": "Anjing Laut Gajah Utara, Ahlinya Tidur Singkat 20 Menit di Kedalaman Laut",
+    "url": "https://mongabay.co.id/2026/12/21/anjing-laut-gajah-utara-ahlinya-tidur-singkat-20-menit-di-kedalaman-laut/",
+    "summary": "Tidur merupakan kebutuhan penting bagi hampir semua mamalia. Namun, tidak semua hewan memiliki waktu istirahat yang sama. Anjing laut gajah utara (Mirounga angustirostris), misalnya, mampu menjalani perjalanan berbulan di lautan dengan waktu tidur rata-rata hanya dua jam sehari. Fakta menarik ini terungkap melalui penelitian yang diterbitkan dalam jurnal Science pada 2023. Para ilmuwan menemukan b",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t109f345b.txt"
+  },
+  {
+    "id": "tdc9b33d3",
+    "origin": "feed",
+    "title": "Peneliti Terkejut Saat Hiu Macan Muntahkan Echidna, Hewan Darat Berduri yang Masih Utuh",
+    "url": "https://mongabay.co.id/2026/12/21/peneliti-terkejut-saat-hiu-macan-muntahkan-echidna-hewan-darat-berduri-yang-masih-utuh/",
+    "summary": "Hiu macan (Galeocerdo cuvier) termasuk predator terbesar di lautan dan dikenal sebagai pemakan yang tidak pilih-pilih. Isi perutnya sudah berkali-kali mengejutkan peneliti, mulai dari ban bekas hingga pelat nomor kendaraan. Reputasi itu membuatnya dijuluki “tempat sampah lautan”. Meski begitu, masih ada temuan yang bisa membuat peneliti yang berpengalaman sekalipun terkejut dan terdiam sejenak.Tem",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/tdc9b33d3.txt"
+  },
+  {
+    "id": "tf4fd3098",
+    "origin": "feed",
+    "title": "Bunga Kecil Berbintik Ungu, Spesies Baru dari Pegunungan Kalimantan",
+    "url": "https://mongabay.co.id/2026/12/21/bunga-kecil-berbintik-ungu-spesies-baru-dari-pegunungan-kalimantan/",
+    "summary": "Di tengah hutan pegunungan Kalimantan, pada ketinggian sekitar 1.400 meter di atas permukaan laut, para peneliti menemukan tumbuhan merambat yang selama ini belum dikenal dunia sains. Tumbuhan tersebut diperkenalkan sebagai spesies baru bernama Hoya bukitrayaensis. Penemuan ini berasal dari kawasan Gunung Bukit Raya, bagian dari lanskap Taman Nasional Bukit Baka Bukit Raya (TNBBBR) yang membentang",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/tf4fd3098.txt"
   },
   {
     "id": "t17561c8b",
@@ -1778,8 +1808,7 @@
     "url": "https://mongabay.co.id/2026/12/20/warga-waswas-banjir-pasca-kebakaran-hutan-dan-lahan/",
     "summary": "Aerosinandy, warga Palangkaraya, Kalimantan Tengah (Kalteng), harus membiasakan diri dengan kondisi langit akhir November yang tidak lagi oranye seperti tiga bulan belakangan yang penuh kabut pekat karena kebakaran hutan dan lahan (karhutla). Siang itu, langit mendung gelap, awan cumulonimbus jelas terlihat di beberapa titik, tanda hujan segera turun. “Terus terang, kami di Kalteng ini hanya […] T",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t5f4f6de1.txt"
+    "published": ""
   },
   {
     "id": "tbb362295",
@@ -1788,8 +1817,7 @@
     "url": "https://mongabay.co.id/2026/12/20/keresahan-mateus-sakaliou-dan-suara-satwa-yang-mulai-hilang-dari-sipora/",
     "summary": "Belasan tahun menyusuri hutan Pulau Sipora, Mateus Sakaliou mengenali beragam suara penghuninya. Nyanyian bilou, kicauan burung, dan suara primata lainnya menjadi bagian dari kesehariannya sebagai fotografer satwa liar dan pemandu wisata. Namun, seiring berjalannya waktu, sebagian suara yang dahulu akrab di telinganya semakin jarang terdengar. Pertengahan November lalu, kepalanya menengadah, mempe",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/tbb362295.txt"
+    "published": ""
   },
   {
     "id": "tee975b56",
@@ -1798,8 +1826,7 @@
     "url": "https://mongabay.co.id/2026/12/20/sapi-yang-kita-kenal-sekarang-darimana-asalnya/",
     "summary": "Sapi merupakan hewan ternak yang paling dekat dengan kehidupan manusia. Selain menjadi sumber daging dan susu, sapi telah dimanfaatkan selama ribuan tahun untuk membantu pekerjaan pertanian. Namun, pernahkah Anda bertanya dari mana asal nenek moyang hewan ini? Sapi domestik yang kita kenal sekarang berasal dari kelompok sapi liar yang disebut aurochs (Bos primigenius). Hewan bertubuh […] The post ",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/tee975b56.txt"
+    "published": ""
   },
   {
     "id": "tc8f02230",
@@ -1816,33 +1843,6 @@
     "title": "Masyarakat Dairi Menanti Palu Adil Hakim PTUN Jakarta",
     "url": "https://mongabay.co.id/2026/12/19/masyarakat-dairi-menanti-palu-adil-hakim-ptun-jakarta/",
     "summary": "Beragam poster dan spanduk berisikan tuntutan masyarakat Dairi bentangkan di depan PTUN Jakarta, 12 November lalu. Mereka sedang berupaya lewat jalur hukum demi mempertahankan ruang hidup atas kehadiran perusahaan tambang seng dan timbal, PT Dairi Prima Mineral (DPM). “Kelayakan Lingkungan PT DPM Pembangkangan Hukum terhadap putusan Mahkamah Agung” “Dairi butuh hasil pertanian bukan limbah […] The",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t5a883372",
-    "origin": "feed",
-    "title": "Apakah Ikan Asin Tetap Awet dengan Garam Lebih Sedikit?",
-    "url": "https://mongabay.co.id/2026/12/19/apakah-ikan-asin-tetap-awet-dengan-garam-lebih-sedikit/",
-    "summary": "Garam dan sinar matahari sudah lama menjadi andalan pengolah ikan untuk mengawetkan hasil tangkapan. Garam membantu menghambat kerusakan ikan, sedangkan penjemuran mengurangi kandungan air. Namun, garam yang digunakan dalam jumlah banyak membuat ikan terasa sangat asin. Bisakah ikan asin dibuat dengan lebih sedikit garam, tanpa mengorbankan mutu dan daya simpannya? Joko Santoso, Guru Besar bidang ",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t404e3443",
-    "origin": "feed",
-    "title": "Empat Jenis Kucing Liar Dilindungi Terpantau di Bentang Alam Kayan Mentarang",
-    "url": "https://mongabay.co.id/2026/12/19/empat-jenis-kucing-liar-dilindungi-terpantau-di-bentang-alam-kayan-mentarang/",
-    "summary": "Dataran tinggi Krayan, Kabupaten Nunukan, Kalimantan Utara, bentang rimba yang berbatasan langsung dengan Sarawak, Malaysia, menyimpan jejak kehidupan karnivora di hutan Kalimantan. Hasil rekaman kamera trap tiga tahun terakhir di wilayah kerja Seksi Pengelolaan Taman Nasional (SPTN) Wilayah I Long Bawan, Balai Taman Nasional Kayan Mentarang (TNKM), mencatat kehadiran empat spesies dari Famili Fel",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "te9813b8b",
-    "origin": "feed",
-    "title": "Komunitas Pulo Tareba, Ikhtiar Anak Muda Ternate Jaga Habitat Kuskus Mata Biru",
-    "url": "https://mongabay.co.id/2026/12/19/komunitas-pulo-tareba-ikhtiar-anak-muda-ternate-jaga-habitat-kuskus-mata-biru/",
-    "summary": "“Dulu saya pemburu. Saya salah satu pemburu kuskus dan burung di hutan ini. Tapi saya sadar dan menyesali. Itu karena tak paham saja,” ujar Junaidi Ibrahim (34), Ketua Komuntias Pulo Tareba memulai pengakuan pribadinya. Kini, bersama anak-anak muda Kelurahan Takome, Kecamatan Ternate Barat, Junaidi justru menjadi salah satu orang yang berada di garis depan perlindungan […] The post Komunitas Pulo ",
     "source": "Mongabay Indonesia",
     "published": ""
   }
