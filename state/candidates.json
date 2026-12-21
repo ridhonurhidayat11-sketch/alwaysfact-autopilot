@@ -1,5 +1,55 @@
 [
   {
+    "id": "t422235dc",
+    "origin": "feed",
+    "title": "Sugar transport in plants is key to crop yields and plant protection",
+    "url": "https://phys.org/news/2026-12-sugar-key-crop-yields.html",
+    "summary": "How does sugar travel from a plant's leaves to its fruits, roots or tubers? The phloem is responsible for transporting nutrients. It carries energy-rich substances produced during photosynthesis to the plant's organs and, as a result, also affects yields. However, its nutrient-rich sap also makes it attractive to pests.",
+    "source": "Phys.org",
+    "published": "2026-12-21T00:30:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tcccc6f99",
+    "origin": "feed",
+    "title": "Kematian pengusaha showroom mobil – Mengapa klaim korban menembak diri sendiri diragukan?",
+    "url": "https://www.bbc.com/indonesia/articles/cmqll35n0v0vo?at_medium=RSS&at_campaign=rss",
+    "summary": "Kematian pengusaha showroom mobil — Mengapa klaim korban menembak diri sendiri diragukan?",
+    "source": "BBC Indonesia",
+    "published": "2026-12-21T00:23:35+00:00",
+    "text_file": "state/sources/tcccc6f99.txt"
+  },
+  {
+    "id": "t389dd770",
+    "origin": "feed",
+    "title": "Using satellites and traditional knowledge to map nature's grocery store",
+    "url": "https://phys.org/news/2026-12-satellites-traditional-knowledge-nature-grocery.html",
+    "summary": "Wetlands are nature's grocery store, and just as in a grocery store, it's important to know what's in stock and where. Weather conditions, remoteness and accessibility make northern Australia's wetlands notoriously hard to map, but a combination of satellite imagery, Indigenous knowledge and machine learning is creating a clearer picture of this crucial landscape.",
+    "source": "Phys.org",
+    "published": "2026-12-20T23:30:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tbc489ac7",
+    "origin": "feed",
+    "title": "Blind cave shrimp and other strange creatures are hiding underground in WA. How did they get there?",
+    "url": "https://phys.org/news/2026-12-cave-shrimp-strange-creatures-underground.html",
+    "summary": "If you venture deep into Australian caves, you can find strange creatures very few people ever get to see. You might encounter the ancient blind cave shrimp, Stygiocaris stylifera, or the blind cave eel Ophisternon candidum.",
+    "source": "Phys.org",
+    "published": "2026-12-20T22:00:06+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t714ff81a",
+    "origin": "feed",
+    "title": "Machine learning finds thousands of previously undetected earthquakes off Puerto Rico",
+    "url": "https://phys.org/news/2026-12-machine-thousands-previously-undetected-earthquakes.html",
+    "summary": "An SMU-led research team has more than doubled the number of earthquakes detected in a seismically active zone north of Puerto Rico and the Virgin Islands by combining several existing machine learning tools. Many of the earthquakes were small. The results reveal a gap in deeper seismicity that suggests a possible tear in a tectonic plate beneath the region.",
+    "source": "Phys.org",
+    "published": "2026-12-20T22:00:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
     "id": "t8c32588a",
     "origin": "feed",
     "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
@@ -56,8 +106,7 @@
     "url": "https://phys.org/news/2026-12-lanternfly-sticky-built-catapult.html",
     "summary": "The spotted lanternfly, one of the most wanted invasive insects in the United States, has a remarkable way of peeing. By whipping an appendage on its behind with greater acceleration than a cheetah can muster in a sprint, the bug uses a mechanism similar to a catapult to fling its sticky liquid waste away.",
     "source": "Phys.org",
-    "published": "2026-12-20T18:00:03+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-20T18:00:03+00:00"
   },
   {
     "id": "t26ff5ecc",
@@ -66,8 +115,7 @@
     "url": "https://phys.org/news/2026-12-vivo-phage-display-uncovers-distinct.html",
     "summary": "Peptides are naturally occurring chains of amino acids that can be used to treat various diseases. The discovery of new peptides facilitates the development of new therapies, and research has usually focused on identifying individual sequences recovered from target organs.",
     "source": "Phys.org",
-    "published": "2026-12-20T18:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-20T18:00:01+00:00"
   },
   {
     "id": "t60cd1c5f",
@@ -76,8 +124,7 @@
     "url": "https://phys.org/news/2026-12-lost-sea-slug-species-beneath.html",
     "summary": "Syracuse is a busy port on the southeastern coast of Sicily with commercial ships, pleasure yachts and fishing boats all passing through its waters. There is plenty going on beneath the waves too, as a recent survey of the port's sea slugs revealed.",
     "source": "Phys.org",
-    "published": "2026-12-20T17:10:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-20T17:10:01+00:00"
   },
   {
     "id": "t8b06b6b0",
@@ -86,8 +133,7 @@
     "url": "https://phys.org/news/2026-12-delay-global-climate-framework-shipping.html",
     "summary": "The shipping industry is still waiting on a new global climate framework. This is the second postponement, as member states of the International Maritime Organization (IMO) have yet again been unable to agree. At the recent session of the IMO's Marine Environment Protection Committee (MEPC 85) in London, member states once again failed to formally adopt the Net-Zero Framework, which aims to bring ",
     "source": "Phys.org",
-    "published": "2026-12-20T17:00:04+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-20T17:00:04+00:00"
   },
   {
     "id": "td8630bed",
@@ -99,15 +145,6 @@
     "published": "2026-12-20T16:00:02+00:00"
   },
   {
-    "id": "tb25457a8",
-    "origin": "feed",
-    "title": "Wetlands in the Murray-Darling Basin aren't getting enough water: New research",
-    "url": "https://phys.org/news/2026-12-wetlands-murray-darling-basin.html",
-    "summary": "The Murray-Darling Basin is brimming with impressive and diverse landscapes. This geographical region covers more than 1 million square kilometers (386,000 square miles) of southern Australia—an area bigger than South Australia—from semiarid Queensland down to Victoria's alpine peaks.",
-    "source": "Phys.org",
-    "published": "2026-12-20T15:30:01+00:00"
-  },
-  {
     "id": "t3004246f",
     "origin": "feed",
     "title": "On this day in space! Dec. 20, 1904: Mount Wilson Observatory is founded in to observe the stars from Southern California",
@@ -116,15 +153,6 @@
     "source": "Space.com",
     "published": "2026-12-20T15:08:16+00:00",
     "text_file": "state/sources/t3004246f.txt"
-  },
-  {
-    "id": "t04cc88bd",
-    "origin": "feed",
-    "title": "Fossil hunters uncover Japan's oldest known mammal relative",
-    "url": "https://phys.org/news/2026-12-fossil-hunters-uncover-japan-oldest.html",
-    "summary": "Late Triassic Japan has yielded plenty of fossil plants, insects and even fish, but what exactly walked on land is less clear. Now, paleontologists working in Japan may have just discovered the country's first dicynodont, a plant-eating relative of early mammals.",
-    "source": "Phys.org",
-    "published": "2026-12-20T15:00:01+00:00"
   },
   {
     "id": "tf77c31fd",
@@ -145,15 +173,6 @@
     "source": "Scientific American",
     "published": "2026-12-20T14:30:00+00:00",
     "text_file": "state/sources/t44bea2cc.txt"
-  },
-  {
-    "id": "t648d6f9f",
-    "origin": "feed",
-    "title": "People in cities know less about nature than those in the countryside",
-    "url": "https://phys.org/news/2026-12-people-cities-nature-countryside.html",
-    "summary": "People living in cities have less knowledge of nature than those living in rural areas, according to a new study by researchers at the University of Copenhagen, which for the first time provides a comprehensive picture of the Danish population's relationship with nature. The study also shows that people across Denmark do not agree on what should be classified as nature.",
-    "source": "Phys.org",
-    "published": "2026-12-20T14:00:02+00:00"
   },
   {
     "id": "t4408d166",
@@ -184,15 +203,6 @@
     "source": "The Guardian Science",
     "published": "2026-12-20T13:00:07+00:00",
     "text_file": "state/sources/tc5623591.txt"
-  },
-  {
-    "id": "tec175094",
-    "origin": "feed",
-    "title": "New research uncovers hidden steps in breaking down 'forever chemicals'",
-    "url": "https://phys.org/news/2026-12-uncovers-hidden-chemicals.html",
-    "summary": "Scientists have long investigated ways to destroy PFAS, the persistent synthetic chemicals commonly known as \"forever chemicals.\" But even when exposed to extreme heat, the compounds undergo a series of chemical reactions that have remained difficult to fully understand.",
-    "source": "Phys.org",
-    "published": "2026-12-20T13:00:01+00:00"
   },
   {
     "id": "td117a045",
@@ -255,16 +265,6 @@
     "text_file": "state/sources/tc3d86e64.txt"
   },
   {
-    "id": "t38a96c99",
-    "origin": "feed",
-    "title": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region.",
-    "url": "https://www.livescience.com/health/neuroscience/embedded-deep-within-the-brainstem-how-maternal-love-reveals-the-power-and-dynamism-of-the-brains-most-primitive-region",
-    "summary": "In this excerpt from \"The Brain at Twilight: The Neuroscience of Our Last Words and Moments,\" neuroscientist Tarvez Tucker recounts the story of a woman who hovered near death — and what it shows about the deep-seated nature of maternal love.",
-    "source": "Live Science",
-    "published": "2026-12-20T10:00:00+00:00",
-    "text_file": "state/sources/t38a96c99.txt"
-  },
-  {
     "id": "t219580d1",
     "origin": "feed",
     "title": "What do animals do before going to 'war'?",
@@ -273,6 +273,16 @@
     "source": "Live Science",
     "published": "2026-12-20T10:00:00+00:00",
     "text_file": "state/sources/t219580d1.txt"
+  },
+  {
+    "id": "t38a96c99",
+    "origin": "feed",
+    "title": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region.",
+    "url": "https://www.livescience.com/health/neuroscience/embedded-deep-within-the-brainstem-how-maternal-love-reveals-the-power-and-dynamism-of-the-brains-most-primitive-region",
+    "summary": "In this excerpt from \"The Brain at Twilight: The Neuroscience of Our Last Words and Moments,\" neuroscientist Tarvez Tucker recounts the story of a woman who hovered near death — and what it shows about the deep-seated nature of maternal love.",
+    "source": "Live Science",
+    "published": "2026-12-20T10:00:00+00:00",
+    "text_file": "state/sources/t38a96c99.txt"
   },
   {
     "id": "t3fb450c2",
@@ -397,7 +407,7 @@
   {
     "id": "t276caab0",
     "origin": "feed",
-    "title": "SpaceX Starship Flight 16 live updates: ABORT! SpaceX calls off Starship Flight 16 due to pad leak",
+    "title": "SpaceX Starship Flight 16 live updates: Starship launch now set for Dec. 21 after abort",
     "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt",
     "summary": "Follow live updates as SpaceX attempts its Starship Flight 16 test flight with first double landings.",
     "source": "Space.com",
@@ -457,7 +467,7 @@
     "origin": "feed",
     "title": "Watch SpaceX launch its Starship Flight 16 megarocket on Dec. 21 after pad abort (livestream schedule)",
     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
-    "summary": "SpaceX plans to launch the 16th test flight of its Starship megarocket on Sunday afternoon (Dec. 20), and you can watch the action live.",
+    "summary": "SpaceX now plans to launch the 16th test flight of its Starship megarocket on Monday (Dec. 21) after a Sunday pad abort, and you can watch the action live.",
     "source": "Space.com",
     "published": "2026-12-19T13:00:00+00:00"
   },
@@ -917,8 +927,7 @@
     "url": "https://www.bbc.com/indonesia/articles/cr868zy1l516o?at_medium=RSS&at_campaign=rss",
     "summary": "Bareskrim Polri menetapkan Kombes Pol Ferli Hidayat (FH) sebagai tersangka baru dalam kasus dugaan makar terhadap Presiden Prabowo Subianto yang telah menyeret sejumlah perwira tinggi kepolisian. Dengan demikian, total terdapat 10 tersangka dalam kasus ini.",
     "source": "BBC Indonesia",
-    "published": "2026-12-18T14:10:02+00:00",
-    "text_file": "state/sources/t897ea444.txt"
+    "published": "2026-12-18T14:10:02+00:00"
   },
   {
     "id": "tce806934",
@@ -1428,15 +1437,6 @@
     "published": "2026-12-17T08:16:48+00:00"
   },
   {
-    "id": "t3deca5a7",
-    "origin": "feed",
-    "title": "Tiga pimpinan LPEM UI diberhentikan, mengapa diduga ada tekanan dari Istana Presiden?",
-    "url": "https://www.bbc.com/indonesia/articles/cq78229lr0rdo?at_medium=RSS&at_campaign=rss",
-    "summary": "Pencopotan tiga pimpinan Lembaga Penyelidikan Ekonomi dan Masyarakat (LPEM)) Fakultas Ekonomi dan Bisnis Universitas Indonesia karena diduga mengkritik kebijakan ekonomi Presiden Prabowo disebut “berbahaya” terhadap kebebasan akademik.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-17T06:55:30+00:00"
-  },
-  {
     "id": "t753b062d",
     "origin": "feed",
     "title": "Gerobak kopi menyerbu jalanan: Sinyal buruk kualitas lapangan kerja Indonesia",
@@ -1732,14 +1732,14 @@
     "published": "2026-12-14T07:15:36+00:00"
   },
   {
-    "id": "t51d96012",
+    "id": "t17561c8b",
     "origin": "feed",
-    "title": "Tracking data on cyberattacks and security vulnerabilities",
-    "url": "https://ourworldindata.org/cyberattacks",
-    "summary": "Explore data on security vulnerabilities, those used in cyberattacks, malicious code, and reported data breaches.",
-    "source": "Our World in Data",
-    "published": "2026-12-14T00:00:00+00:00",
-    "text_file": "state/sources/t51d96012.txt"
+    "title": "Ketika Ruang Hidup dan Budaya Masyarakat Adat di Merauke Terenggut PSN",
+    "url": "https://mongabay.co.id/2026/12/20/ketika-ruang-hidup-dan-budaya-masyarakat-adat-di-merauke-terenggut-psn/",
+    "summary": "Sejak 2024 hingga kini, perusahaan pengembang proyek strategis nasional (PSN) untuk pengembangan Kawasan Sentra Produksi Pangan dan Energi sudah lakukan pembukaan lahan, penggusuran hutan, dusun pangan, serta kawasan rawa yang menjadi bagian dari wilayah adat di Kampung Wanam, Distrik Ilwayab, dan Kampung Salamepe, Nakias, serta Tagaepe, Distrik Ngguti, Merauke. Upaya warga mempertahankan wilayah ",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t17561c8b.txt"
   },
   {
     "id": "t645b4232",
@@ -1808,8 +1808,7 @@
     "url": "https://mongabay.co.id/2026/12/20/jaguarundi-kucing-liar-mirip-berang-berang-yang-mengeluarkan-13-suara-berbeda/",
     "summary": "Kucing liar biasanya dikenali dari ciri yang mencolok, seperti totol pada ocelot atau kelincahan margay memanjat pohon. Jaguarundi tidak punya ciri semacam itu, sehingga ia termasuk kucing liar yang paling sulit dikenali, bahkan oleh orang yang sudah terbiasa mengamati satwa liar. Tubuhnya memanjang, kepalanya pipih, telinganya kecil dan bulat, dan bulunya polos tanpa satu pun […] The post Jaguaru",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/tc8f02230.txt"
+    "published": ""
   },
   {
     "id": "tbeae37f2",
@@ -1844,15 +1843,6 @@
     "title": "Komunitas Pulo Tareba, Ikhtiar Anak Muda Ternate Jaga Habitat Kuskus Mata Biru",
     "url": "https://mongabay.co.id/2026/12/19/komunitas-pulo-tareba-ikhtiar-anak-muda-ternate-jaga-habitat-kuskus-mata-biru/",
     "summary": "“Dulu saya pemburu. Saya salah satu pemburu kuskus dan burung di hutan ini. Tapi saya sadar dan menyesali. Itu karena tak paham saja,” ujar Junaidi Ibrahim (34), Ketua Komuntias Pulo Tareba memulai pengakuan pribadinya. Kini, bersama anak-anak muda Kelurahan Takome, Kecamatan Ternate Barat, Junaidi justru menjadi salah satu orang yang berada di garis depan perlindungan […] The post Komunitas Pulo ",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t7d543253",
-    "origin": "feed",
-    "title": "Namanya Monster Kepala Datar dari Kutub Utara, tapi Tubuhnya Sebesar Butiran Pasir",
-    "url": "https://mongabay.co.id/2026/12/19/namanya-monster-kepala-datar-dari-kutub-utara-tapi-tubuhnya-sebesar-butiran-pasir/",
-    "summary": "Di balik hamparan es Kutub Utara, terdapat kehidupan laut yang belum banyak diketahui manusia. Salah satunya adalah Monstrillopsis planifrons, spesies plankton berukuran sangat kecil dengan bentuk tubuh unik yang membuat para ilmuwan menjulukinya monster kecil berkepala datar. Meski memiliki nama menyeramkan, hewan ini hanya berukuran beberapa milimeter. Penampilannya yang tidak biasa justru mempe",
     "source": "Mongabay Indonesia",
     "published": ""
   }
