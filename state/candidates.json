@@ -1,23 +1,318 @@
 [
   {
-    "id": "t0fde95d4",
+    "id": "t61401a74",
     "origin": "feed",
-    "title": "How NASA flies moon spacecraft for decades on 1 tank of fuel",
-    "url": "https://phys.org/news/2026-12-nasa-flies-moon-spacecraft-decades.html",
-    "summary": "Nearly two decades into a mission planned to last only three years, NASA's LRO (Lunar Reconnaissance Orbiter) has enough fuel left in the tank to continue exploring the moon until about 2040.",
+    "title": "Young men want to help end violence against women and girls—our research shows how to reach them",
+    "url": "https://phys.org/news/2026-12-young-men-violence-women-girls.html",
+    "summary": "From Russell Brand's conviction to Joanne Young's bold public statements about being drugged and raped by her husband, 2026 has seen multiple high-profile cases of sexual violence against women and girls, as well as men held accountable for these kinds of crimes.",
     "source": "Phys.org",
-    "published": "2026-12-22T15:40:03+00:00",
+    "published": "2026-12-22T21:00:06+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "tc16f8ac4",
+    "id": "t706b3333",
     "origin": "feed",
-    "title": "6 apps that encourage family bonding during school breaks",
-    "url": "https://phys.org/news/2026-12-apps-family-bonding-school.html",
-    "summary": "Choosing the right app for your kids can sometimes feel like an impossible task.",
+    "title": "What makes a cat keep purring—math may have the answer",
+    "url": "https://phys.org/news/2026-12-cat-purring-math.html",
+    "summary": "Researchers at the University of Sussex have developed a mathematical model that offers an explanation for why cats purr after you stop stroking them, combining neural and mechanical aspects of how the sound is produced.",
     "source": "Phys.org",
-    "published": "2026-12-22T15:40:01+00:00",
+    "published": "2026-12-22T21:00:01+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t6d10a99c",
+    "origin": "feed",
+    "title": "'Dune: Part Three' confirms it: Denis Villeneuve's trilogy really is the 'Star Wars' of our times",
+    "url": "https://www.space.com/entertainment/space-movies-shows/dune-part-three-seals-it-denis-villeneuves-trilogy-really-is-the-star-wars-of-our-times",
+    "summary": "In a complicated world, the morally gray 'Dune' is the ideal space opera for now",
+    "source": "Space.com",
+    "published": "2026-12-22T21:00:00+00:00",
+    "text_file": "state/sources/t6d10a99c.txt"
+  },
+  {
+    "id": "teec4ab53",
+    "origin": "feed",
+    "title": "How bystander intervention training can make science more inclusive",
+    "url": "https://phys.org/news/2026-12-bystander-intervention-science-inclusive.html",
+    "summary": "The ADVANCEGeo Partnership is an initiative developed by Earth scientists to reduce bullying, harassment, discrimination and other types of exclusionary behaviors that contribute to talented scientists leaving their fields or feeling uncomfortable or unsafe in their work and research environments. These behaviors can range from overt sexual, racial or identity-based harassment to more subtle types",
+    "source": "Phys.org",
+    "published": "2026-12-22T20:50:04+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t217ed96f",
+    "origin": "feed",
+    "title": "First measurement of charm baryon flow offers clues to how quarks bind together as plasma cools",
+    "url": "https://phys.org/news/2026-12-charm-baryon-clues-quarks-plasma.html",
+    "summary": "When lead nuclei collide at the extremely high energies reached at CERN's Large Hadron Collider (LHC), they produce a hot, dense state of matter known as a quark–gluon plasma (QGP). Within the QGP, which also existed during the very earliest moments of the universe, quarks and gluons are not confined within hadrons, as they are normally. How these quarks become confined to form hadrons is not yet ",
+    "source": "Phys.org",
+    "published": "2026-12-22T20:50:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t84ec00b7",
+    "origin": "feed",
+    "title": "Severe weather threatens busy US holiday travel",
+    "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+    "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+    "source": "BBC Science",
+    "published": "2026-12-22T20:45:49+00:00",
+    "text_file": "state/sources/t84ec00b7.txt"
+  },
+  {
+    "id": "t3ccaebd2",
+    "origin": "feed",
+    "title": "After centuries of unverified claims, scientists finally confirm that nautiluses make pearls too",
+    "url": "https://phys.org/news/2026-12-centuries-unverified-scientists-nautiluses-pearls.html",
+    "summary": "Oysters and mussels are well known for forming pearls, but legend has it that a cousin of squids and octopuses—the nautilus—can also make these valuable gems. While \"nautilus pearls\" can be found on the market, there was never any real proof that the nautilus could produce pearls. But now, a group of researchers has finally provided that proof with the help of DNA analysis. Their results are publi",
+    "source": "Phys.org",
+    "published": "2026-12-22T20:40:08+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t47a82040",
+    "origin": "feed",
+    "title": "The little-known story of how germ warfare against rabbits in Australia backfired in Europe",
+    "url": "https://phys.org/news/2026-12-story-germ-warfare-rabbits-australia.html",
+    "summary": "In Australia, the story of myxomatosis is usually told as a triumph.",
+    "source": "Phys.org",
+    "published": "2026-12-22T20:40:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t2027ec03",
+    "origin": "feed",
+    "title": "Enzyme that tags proteins may help clean up toxic clumps in Parkinson's disease",
+    "url": "https://phys.org/news/2026-12-enzyme-tags-proteins-toxic-clumps.html",
+    "summary": "Parkinson's disease is a progressive neurodegenerative disorder characterized by the loss of dopamine-producing neurons in the brain. One of its key pathological features is the accumulation of α-synuclein, a protein that can form abnormal aggregates inside cells. Although cells have mechanisms to maintain protein quality by removing unwanted or misfolded proteins, how they deal with toxic α-synuc",
+    "source": "Phys.org",
+    "published": "2026-12-22T20:30:04+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t8df5ee39",
+    "origin": "feed",
+    "title": "'Brainless' sea anemone reveals unexpected neural complexity around its mouth",
+    "url": "https://phys.org/news/2026-12-brainless-sea-anemone-reveals-unexpected.html",
+    "summary": "For humans, behavior that involves thinking, feeling and moving seems inseparable from having a brain and spinal cord. The sea anemone Nematostella vectensis has neither, yet it can coordinate a multistep feeding routine, snaring swimming brine shrimp with its tentacles and passing them to its mouth.",
+    "source": "Phys.org",
+    "published": "2026-12-22T20:30:02+00:00"
+  },
+  {
+    "id": "t36d7c72d",
+    "origin": "feed",
+    "title": "Caterpillars for kids, wild yams for adults: What BaYaka foragers bring home",
+    "url": "https://phys.org/news/2026-12-caterpillars-kids-wild-yams-adults.html",
+    "summary": "A study published in PNAS Nexus explores the role of hunting and foraging skill development in childhood. Children in some contemporary hunter-gatherer communities can gather enough food to feed themselves, but in other hunter-gatherer communities children do not forage independently until adolescence.",
+    "source": "Phys.org",
+    "published": "2026-12-22T20:20:13+00:00"
+  },
+  {
+    "id": "t7e32bf66",
+    "origin": "feed",
+    "title": "How farming waste and fungi could help build habitats in outer space",
+    "url": "https://phys.org/news/2026-12-farming-fungi-habitats-outer-space.html",
+    "summary": "Waste from food crops grown in space could be combined with fungi to produce sustainable building materials on site on the moon or Mars, new research from the University of Technology Sydney (UTS) suggests.",
+    "source": "Phys.org",
+    "published": "2026-12-22T20:20:08+00:00"
+  },
+  {
+    "id": "t7ea07264",
+    "origin": "feed",
+    "title": "SpaceX makes historic double catch of Starship rocket",
+    "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+    "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+    "source": "BBC Science",
+    "published": "2026-12-22T20:13:34+00:00",
+    "text_file": "state/sources/t7ea07264.txt"
+  },
+  {
+    "id": "t3938209e",
+    "origin": "feed",
+    "title": "Tiny magnetic whirlwinds reveal nanoscale flaws inside next-gen quantum devices",
+    "url": "https://phys.org/news/2026-12-tiny-magnetic-whirlwinds-reveal-nanoscale.html",
+    "summary": "Brown University physicists have discovered a new method for probing the key physical properties of magnetic tunnel junctions (MTJs), quantum devices used in cutting-edge computer memory systems and ultrapowerful sensors. The technology could improve advanced computer memory and sensor devices.",
+    "source": "Phys.org",
+    "published": "2026-12-22T20:10:01+00:00"
+  },
+  {
+    "id": "t2526cc80",
+    "origin": "feed",
+    "title": "Weighted octahedron and icosahedron right themselves without changing shape",
+    "url": "https://phys.org/news/2026-12-weighted-octahedron-icosahedron.html",
+    "summary": "Place a die on a table, and it can rest stably on any of its six faces. But is it possible to build a regular geometric solid that, despite its outward symmetry, can remain in stable equilibrium on only one face? Research by scientists at HUN-REN and the Budapest University of Technology and Economics (BME) shows that, for certain solids, this is not merely a mathematical possibility but can also ",
+    "source": "Phys.org",
+    "published": "2026-12-22T20:00:05+00:00"
+  },
+  {
+    "id": "t4c0c12d0",
+    "origin": "feed",
+    "title": "SpaceX catches the entire Starship on Flight 16, sparking a new era for spaceflight",
+    "url": "https://www.scientificamerican.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight/",
+    "summary": "Both halves of the largest rocket ever built returned to their launch site on Tuesday. The harder test will be flying them again",
+    "source": "Scientific American",
+    "published": "2026-12-22T19:46:00+00:00",
+    "text_file": "state/sources/t4c0c12d0.txt"
+  },
+  {
+    "id": "t99b0b372",
+    "origin": "feed",
+    "title": "The King Tides are back. That means Christmas flooding for California",
+    "url": "https://www.scientificamerican.com/article/the-king-tides-are-back-that-means-christmas-flooding-for-california/",
+    "summary": "The highest high tides of the year mean more coastal flooding and erosion is in store for the West Coast",
+    "source": "Scientific American",
+    "published": "2026-12-22T19:41:00+00:00",
+    "text_file": "state/sources/t99b0b372.txt"
+  },
+  {
+    "id": "t24016426",
+    "origin": "feed",
+    "title": "Severe storm to cause major holiday disruption in the US",
+    "url": "https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo?at_medium=RSS&at_campaign=rss",
+    "summary": "Heavy rain, snowfall and flash flooding are all likely as the storm pushes east across the United States states during the Christmas travel period.",
+    "source": "BBC Science",
+    "published": "2026-12-22T19:30:55+00:00",
+    "text_file": "state/sources/t24016426.txt"
+  },
+  {
+    "id": "t9ec596d5",
+    "origin": "feed",
+    "title": "NASA looks to legendary Apollo director Gene Kranz for advice on Moon Base command and control",
+    "url": "https://www.space.com/space-exploration/artemis/nasa-looks-to-legendary-apollo-director-gene-kranz-for-advice-on-moon-base-command-and-control",
+    "summary": "NASA welcomed back legendary Apollo flight director Gene Kranz for a discussion about the past and soon-to-be-future of command and control, with a focus on the moon.",
+    "source": "Space.com",
+    "published": "2026-12-22T19:00:00+00:00",
+    "text_file": "state/sources/t9ec596d5.txt"
+  },
+  {
+    "id": "t2f1b64a5",
+    "origin": "feed",
+    "title": "Farey fractions create beautiful fractal images",
+    "url": "https://www.scientificamerican.com/article/farey-fractions-create-beautiful-fractal-images/",
+    "summary": "The surprising consequences of a set of Farey fractions, or “freshman sums”",
+    "source": "Scientific American",
+    "published": "2026-12-22T19:00:00+00:00",
+    "text_file": "state/sources/t2f1b64a5.txt"
+  },
+  {
+    "id": "t6590048d",
+    "origin": "feed",
+    "title": "A ‘potent’ Christmas storm is coming for the Northeast and NYC",
+    "url": "https://www.scientificamerican.com/article/a-potent-christmas-storm-is-coming-for-the-northeast-and-nyc/",
+    "summary": "New York City, one of the world’s busiest travel hubs, will be slammed with extreme weather, meteorologists say",
+    "source": "Scientific American",
+    "published": "2026-12-22T18:59:00+00:00",
+    "text_file": "state/sources/t6590048d.txt"
+  },
+  {
+    "id": "tcbc01d61",
+    "origin": "feed",
+    "title": "'I spent the next decade second-guessing myself': How researchers discovered the first new US land mammal in 88 years",
+    "url": "https://www.livescience.com/animals/land-mammals/i-spent-the-next-decade-second-guessing-myself-how-researchers-discovered-the-first-new-us-land-mammal-in-88-years",
+    "summary": "The Miipʉvʉchi shrew (Sorex miipuvuchi) is the first U.S. land mammal to be discovered since 1938.",
+    "source": "Live Science",
+    "published": "2026-12-22T18:58:43+00:00",
+    "text_file": "state/sources/tcbc01d61.txt"
+  },
+  {
+    "id": "tb116be91",
+    "origin": "feed",
+    "title": "Young Maasai warriors swap lion-killing for Olympic sports to test prowess",
+    "url": "https://news.mongabay.com/short-article/2026/12/young-maasai-warriors-swap-lion-killing-for-olympic-sports-to-test-prowess/",
+    "summary": "At least 140 youthful warriors-in-waiting turned up for the seventh edition of the Maasai Olympics, with a resolve to eschew the tradition of killing lions to mark their ascent to manhood — and to instead protect the threatened cats. The conservation tournament was held in Kimana, in the Greater Amboseli Ecosystem, a dramatic savannah-scape dotted […]",
+    "source": "Mongabay",
+    "published": "2026-12-22T18:34:59+00:00",
+    "text_file": "state/sources/tb116be91.txt"
+  },
+  {
+    "id": "t285fc822",
+    "origin": "feed",
+    "title": "At least 23 killed in second deadly mudslide in Peru",
+    "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+    "summary": "It comes just five days after at least 25 people were killed in another landslide in the country.",
+    "source": "BBC Science",
+    "published": "2026-12-22T18:26:43+00:00",
+    "text_file": "state/sources/t285fc822.txt"
+  },
+  {
+    "id": "t129b4cf6",
+    "origin": "feed",
+    "title": "On this day in space! Dec. 22, 1966: The experimental HL-10 Lifting Body aircaft takes flight for the 1st time to test reentry vehicle concepts",
+    "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-22-2026",
+    "summary": "On Dec. 22, 1966, the strange HL-10 Lifting Body took its first flight over the California desert. Here's why it mattered.",
+    "source": "Space.com",
+    "published": "2026-12-22T18:16:43+00:00",
+    "text_file": "state/sources/t129b4cf6.txt"
+  },
+  {
+    "id": "te52fd9ad",
+    "origin": "feed",
+    "title": "How AI hacked the Internet in 2026",
+    "url": "https://www.scientificamerican.com/article/how-ai-hacked-the-internet-in-2026/",
+    "summary": "A wave of AI-powered hacking has exposed long-standing security flaws, and the people who patch compromised systems are struggling to keep up",
+    "source": "Scientific American",
+    "published": "2026-12-22T17:01:00+00:00",
+    "text_file": "state/sources/te52fd9ad.txt"
+  },
+  {
+    "id": "teb4e155d",
+    "origin": "feed",
+    "title": "Biological clocks can give very different results at different times of the day",
+    "url": "https://www.newscientist.com/article/2605960-biological-clocks-can-give-very-different-reults-at-different-times-of-the-day/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "summary": "Clocks that gauge our biological age, which can diverge from our chronological one, are increasingly popular. But the results of two tests a few hours apart can drastically differ",
+    "source": "New Scientist",
+    "published": "2026-12-22T17:00:00+00:00",
+    "text_file": "state/sources/teb4e155d.txt"
+  },
+  {
+    "id": "t9282095f",
+    "origin": "feed",
+    "title": "Papua’s ‘noken mothers’ fear loss of customary forests could threaten cultural heritage",
+    "url": "https://news.mongabay.com/2026/12/papuas-noken-mothers-fear-loss-of-customary-forests-could-threaten-cultural-heritage/",
+    "summary": "SOUTH SORONG, Indonesia — Devianti Sesa has long moved freely through the forests of her Nafswa community’s customary territory in the Teminabuan area of Southwest Papua province, in eastern Indonesia. But the 37-year-old worries that could change amid tension between state conservation policies and customary forest use in one of Asia’s largest intact rainforests. “For […]",
+    "source": "Mongabay",
+    "published": "2026-12-22T16:01:53+00:00",
+    "text_file": "state/sources/t9282095f.txt"
+  },
+  {
+    "id": "t64c5b826",
+    "origin": "feed",
+    "title": "This fish’s cells can be turned into tiny lasers",
+    "url": "https://www.sciencenews.org/article/neon-tetra-fish-cells-lasers-light",
+    "summary": "The natural world has long inspired laser physicists. To emit a focused beam, neon tetra fish’s cells just need a dye and a power boost.",
+    "source": "Science News",
+    "published": "2026-12-22T16:00:00+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "td24e6b89",
+    "origin": "feed",
+    "title": "Let's take a 'marvel-ous' journey across multiverse science for 'Avengers: Doomsday'",
+    "url": "https://www.space.com/astronomy/dark-universe/lets-take-a-marvel-ous-journey-across-multiverse-science-for-avengers-doomsday",
+    "summary": "As the heroes of the Marvel Cinematic Universe have discovered, the multiverse is a fascinating but dangerous concept. Space.com takes you on a trip through the multiverse, exploring scientific concepts of other universes.",
+    "source": "Space.com",
+    "published": "2026-12-22T16:00:00+00:00",
+    "text_file": "state/sources/td24e6b89.txt"
+  },
+  {
+    "id": "t05d48ffc",
+    "origin": "feed",
+    "title": "'Spaceballs: The New One' mocks 'Avengers: Doomsday' and Infinity Vision with latest trailer (video)",
+    "url": "https://www.space.com/entertainment/space-movies-shows/spaceballs-the-new-one-mocks-avengers-doomsday-and-infinity-vision-with-latest-trailer-video",
+    "summary": "\"We’re in the endgame now. Again.\"",
+    "source": "Space.com",
+    "published": "2026-12-22T16:00:00+00:00",
+    "text_file": "state/sources/t05d48ffc.txt"
+  },
+  {
+    "id": "te3ab6c93",
+    "origin": "feed",
+    "title": "From fishing to cleaning rivers: How pollution changed lives of Pune fisherfolk",
+    "url": "https://news.mongabay.com/2026/12/from-fishing-to-cleaning-rivers-how-pollution-changed-lives-of-pune-fisherfolk/",
+    "summary": "One afternoon in Pune, a city in India’s Maharashtra state, a group of fishers along the Pawna riverside worked together beside the water, though this time they were not fishing. The Pawna River is an upstream tributary of the Mula River, which then joins the Mutha River to form the Mula-Mutha River. As the city’s […]",
+    "source": "Mongabay",
+    "published": "2026-12-22T15:47:44+00:00",
+    "text_file": "state/sources/te3ab6c93.txt"
   },
   {
     "id": "t5b236d59",
@@ -28,36 +323,6 @@
     "source": "ScienceDaily",
     "published": "2026-12-22T15:37:12+00:00",
     "text_file": "state/sources/t5b236d59.txt"
-  },
-  {
-    "id": "tdce055c3",
-    "origin": "feed",
-    "title": "Laughing mountain parrots find their place in the sun",
-    "url": "https://phys.org/news/2026-12-mountain-parrots-sun.html",
-    "summary": "The international research explores signals of positive emotion in three very different animals: western chimpanzees, bottlenose dolphins and New Zealand's endangered mountain kea.",
-    "source": "Phys.org",
-    "published": "2026-12-22T15:20:05+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "tf77d964f",
-    "origin": "feed",
-    "title": "Do white clothes actually keep us cooler in summer? Not always",
-    "url": "https://phys.org/news/2026-12-white-cooler-summer.html",
-    "summary": "Many of us grow up hearing the same advice: wear white when it's hot outside, and avoid black because dark colors absorb heat and will make you feel hotter.",
-    "source": "Phys.org",
-    "published": "2026-12-22T15:20:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t2a66d2c4",
-    "origin": "feed",
-    "title": "El Niño to peak in January, then stay strong: UN",
-    "url": "https://phys.org/news/2026-12-el-nio-peak-january-stay.html",
-    "summary": "El Niño is expected to peak in January, the United Nations' weather and climate agency said Tuesday, while warning that it will remain \"very strong\" over the next three months.",
-    "source": "Phys.org",
-    "published": "2026-12-22T15:09:00+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
     "id": "t2994defe",
@@ -80,26 +345,6 @@
     "text_file": "state/sources/t0bdb0f62.txt"
   },
   {
-    "id": "t86e3d8d2",
-    "origin": "feed",
-    "title": "Dinosaur tail preserves tooth marks from a Pyrenees predator's meal",
-    "url": "https://phys.org/news/2026-12-dinosaur-tail-tooth-pyrenees-predator.html",
-    "summary": "A research team led by the Institut Català de Paleontologia Miquel Crusafont (ICP-CERCA) has described one of the most unusual dinosaur fossils discovered in the Pyrenees. It is a semiarticulated fragment of the tail of a herbivorous dinosaur from the hadrosaur group, whose members are popularly known as \"duck-billed\" dinosaurs. The study, published in Scientific Reports, shows that the carcass wa",
-    "source": "Phys.org",
-    "published": "2026-12-22T15:00:06+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t4775826e",
-    "origin": "feed",
-    "title": "Christmas screen time: Counting the hours your children spend gaming may be the wrong approach",
-    "url": "https://phys.org/news/2026-12-christmas-screen-hours-children-gaming.html",
-    "summary": "With schools closed and usual routines disrupted, many children and teenagers will spend more time playing video games over the Christmas holidays. Perhaps you've bought your children new games or consoles for Christmas and are worried about how much time they'll spend playing.",
-    "source": "Phys.org",
-    "published": "2026-12-22T15:00:04+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
     "id": "t9b41a5c4",
     "origin": "feed",
     "title": "Are these the world’s oldest known poison weapons?",
@@ -118,24 +363,6 @@
     "source": "Space.com",
     "published": "2026-12-22T15:00:00+00:00",
     "text_file": "state/sources/tbae2d21d.txt"
-  },
-  {
-    "id": "t585c8593",
-    "origin": "feed",
-    "title": "Asteroid samples suggest half of Earth's mercury came from the outer solar system",
-    "url": "https://phys.org/news/2026-12-asteroid-samples-earth-mercury-outer.html",
-    "summary": "Most of the rock that built Earth came from the inner solar system. Yet material from much farther out could have supplied roughly half of Earth's mercury, new simulations suggest.",
-    "source": "Phys.org",
-    "published": "2026-12-22T14:40:06+00:00"
-  },
-  {
-    "id": "tc809a02d",
-    "origin": "feed",
-    "title": "Why parents divide parental benefits so differently",
-    "url": "https://phys.org/news/2026-12-parents-parental-benefits-differently.html",
-    "summary": "Among couples in which both parents were born in Sweden, the most common pattern is for both parents to receive income-related parental benefits over longer periods. When both parents migrated to Sweden as adults, the most common pattern is instead a shorter period of leave for the mother, largely paid at the basic rate.",
-    "source": "Phys.org",
-    "published": "2026-12-22T14:40:01+00:00"
   },
   {
     "id": "t83036ec8",
@@ -168,24 +395,6 @@
     "text_file": "state/sources/te75d8463.txt"
   },
   {
-    "id": "ta4698c53",
-    "origin": "feed",
-    "title": "Q&A: How to avoid a 'conversational catastrophe' when talking about science",
-    "url": "https://phys.org/news/2026-12-qa-conversational-catastrophe-science.html",
-    "summary": "Pop culture loves an absent-minded professor or a mad scientist—a fictional character so absorbed in their own brilliant thoughts that they struggle to interact with the everyday people around them. These tropes persist for a reason: They contain at least a kernel of truth. When a scientist spends decades studying something specific and all-consuming, they might find it challenging to connect with",
-    "source": "Phys.org",
-    "published": "2026-12-22T14:20:03+00:00"
-  },
-  {
-    "id": "t287dc64e",
-    "origin": "feed",
-    "title": "Where did carbon go during Earth's ice ages?",
-    "url": "https://phys.org/news/2026-12-carbon-earth-ice-ages.html",
-    "summary": "When Earth slipped into the last ice age, carbon dioxide levels in the atmosphere dropped, which helped the planet cool. Scientists have long argued the deep ocean was the main destination for all of that carbon—nearly 200 billion tons of it.",
-    "source": "Phys.org",
-    "published": "2026-12-22T14:20:01+00:00"
-  },
-  {
     "id": "ta5c792d6",
     "origin": "feed",
     "title": "How Bystander Intervention Training Can Make Science More Inclusive",
@@ -214,15 +423,6 @@
     "source": "BBC Indonesia",
     "published": "2026-12-22T14:03:17+00:00",
     "text_file": "state/sources/t2c82c748.txt"
-  },
-  {
-    "id": "te3b834c1",
-    "origin": "feed",
-    "title": "How a minimal length and the shape of a sample tame the electric force in a flat, two-dimensional world",
-    "url": "https://phys.org/news/2026-12-minimal-length-sample-electric-flat.html",
-    "summary": "How much energy does it take to pull two opposite electric charges apart? In our three-dimensional world, the energy of two point charges has no finite value when they touch, yet charges a little apart can be separated for good at a finite cost, because the force between them weakens in proportion to the inverse square of the distance.",
-    "source": "Phys.org",
-    "published": "2026-12-22T14:00:05+00:00"
   },
   {
     "id": "te7963263",
@@ -311,8 +511,7 @@
     "url": "https://www.space.com/astronomy/stars/this-newly-discovered-ancient-star-is-a-mysterious-christmas-present-for-astronomers",
     "summary": "Astronomers have been given a mystery Christmas present to unwrap, in the form of a newly detected ancient star that could reveal how the first stars were born and how the universe evolved.",
     "source": "Space.com",
-    "published": "2026-12-22T13:00:00+00:00",
-    "text_file": "state/sources/tc8f97f50.txt"
+    "published": "2026-12-22T13:00:00+00:00"
   },
   {
     "id": "t598b7199",
@@ -321,8 +520,7 @@
     "url": "https://www.scientificamerican.com/article/nasa-faces-a-nuclear-power-crunch-in-2028/",
     "summary": "Fueled by fresh supplies of plutonium, NASA is planning multiple ambitious missions that could spark a new, nuclear-powered space age",
     "source": "Scientific American",
-    "published": "2026-12-22T13:00:00+00:00",
-    "text_file": "state/sources/t598b7199.txt"
+    "published": "2026-12-22T13:00:00+00:00"
   },
   {
     "id": "t09bf2b58",
@@ -341,8 +539,7 @@
     "url": "https://www.scientificamerican.com/article/a-pancreatic-cancer-drug-is-one-of-the-biggest-breakthroughs-of-2026/",
     "summary": "Daraxonrasib could have a transformational effect on cancer medicine",
     "source": "Scientific American",
-    "published": "2026-12-22T12:00:00+00:00",
-    "text_file": "state/sources/tcbd35306.txt"
+    "published": "2026-12-22T12:00:00+00:00"
   },
   {
     "id": "t1438dafb",
@@ -391,8 +588,7 @@
     "url": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss",
     "summary": "The Woodland Trust has vowed to 'protect and restore' historic Nannau estate, in Eryri, north Wales.",
     "source": "BBC Science",
-    "published": "2026-12-22T11:04:36+00:00",
-    "text_file": "state/sources/tf7ae0ef5.txt"
+    "published": "2026-12-22T11:04:36+00:00"
   },
   {
     "id": "tbe82086b",
@@ -419,20 +615,19 @@
     "origin": "feed",
     "title": "1,800-year-old Roman dagger found in Portugal was the same type used to kill Julius Caesar",
     "url": "https://www.livescience.com/archaeology/romans/1-800-year-old-roman-dagger-found-in-portugal-was-the-same-type-used-to-kill-julius-caesar",
-    "summary": "A rare 1,800 year-old dagger has been discovered at a site in Portugal that was likely a rural Roman farmstead.",
+    "summary": "A rare 1,800-year-old dagger has been discovered at a site in Portugal that was likely a rural Roman farmstead.",
     "source": "Live Science",
     "published": "2026-12-22T11:00:00+00:00",
     "text_file": "state/sources/td440f817.txt"
   },
   {
-    "id": "tae48ee7f",
+    "id": "tef921653",
     "origin": "feed",
-    "title": "SpaceX will try to recover Starship upper stage today, wrapping up epic double-catch Flight 16: Watch it live",
-    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-upper-stage-chopsticks-catch-starbase",
-    "summary": "SpaceX will attempt to finish off the historic double-catch Starship Flight 16 with the recovery of the vehicle's Ship upper stage today. Here's how to watch it live.",
+    "title": "SpaceX achieves 'holy grail of rocketry' with back-to-back Starship landings, the 1st-ever full recovery of an orbital rocket (video)",
+    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success",
+    "summary": "SpaceX achieved a historic double-catch Starship Flight 16 with the recovery of the vehicle's Ship upper stage today. Here's how it happened.",
     "source": "Space.com",
-    "published": "2026-12-22T11:00:00+00:00",
-    "text_file": "state/sources/tae48ee7f.txt"
+    "published": "2026-12-22T11:00:00+00:00"
   },
   {
     "id": "t60728679",
@@ -441,8 +636,7 @@
     "url": "https://www.scientificamerican.com/article/here-are-the-stunning-climate-records-earth-broke-this-year/",
     "summary": "Global warming and a super strong El Niño pushed the world into dangerous new territory in 2026",
     "source": "Scientific American",
-    "published": "2026-12-22T11:00:00+00:00",
-    "text_file": "state/sources/t60728679.txt"
+    "published": "2026-12-22T11:00:00+00:00"
   },
   {
     "id": "t9d6bed70",
@@ -451,8 +645,7 @@
     "url": "https://www.scientificamerican.com/article/how-2026-changed-math-forever/",
     "summary": "The craziest year in the field’s five-millennium history is finally over—what’s next?",
     "source": "Scientific American",
-    "published": "2026-12-22T11:00:00+00:00",
-    "text_file": "state/sources/t9d6bed70.txt"
+    "published": "2026-12-22T11:00:00+00:00"
   },
   {
     "id": "t11c9982f",
@@ -463,16 +656,6 @@
     "source": "BBC Indonesia",
     "published": "2026-12-22T10:54:26+00:00",
     "text_file": "state/sources/t11c9982f.txt"
-  },
-  {
-    "id": "t6bdfd79f",
-    "origin": "feed",
-    "title": "How to watch the Ursid meteor shower",
-    "url": "https://www.bbc.co.uk/news/videos/c32l5y4l7kn2o?at_medium=RSS&at_campaign=rss",
-    "summary": "The Ursid meteor shower runs between 17 to 26 December, peaking around 22 December.",
-    "source": "BBC Science",
-    "published": "2026-12-22T10:47:39+00:00",
-    "text_file": "state/sources/t6bdfd79f.txt"
   },
   {
     "id": "t0193a10c",
@@ -515,16 +698,6 @@
     "text_file": "state/sources/td20b31f0.txt"
   },
   {
-    "id": "t716d6ef2",
-    "origin": "feed",
-    "title": "SpaceX successfully catches booster after Starship rocket launch",
-    "url": "https://www.bbc.co.uk/news/videos/cq988y3x8d04o?at_medium=RSS&at_campaign=rss",
-    "summary": "SpaceX has successfully launched a Starship rocket and caught the Super Heavy booster on its return to Earth.",
-    "source": "BBC Science",
-    "published": "2026-12-22T08:53:39+00:00",
-    "text_file": "state/sources/t716d6ef2.txt"
-  },
-  {
     "id": "t5f1bbfc9",
     "origin": "feed",
     "title": "14-mile-long Siberian ‘snowman’ stands out along Russian coastline",
@@ -563,16 +736,6 @@
     "source": "Mongabay",
     "published": "2026-12-22T06:42:36+00:00",
     "text_file": "state/sources/t1b13cff6.txt"
-  },
-  {
-    "id": "tc6d986d4",
-    "origin": "feed",
-    "title": "Plans to expand Atlantic rainforest on remote Highland peninsula",
-    "url": "https://www.bbc.co.uk/news/articles/cw4ggx83v9l2o?at_medium=RSS&at_campaign=rss",
-    "summary": "The community-owned Knoydart Estate hopes to expand areas of its native woodland.",
-    "source": "BBC Science",
-    "published": "2026-12-22T06:04:16+00:00",
-    "text_file": "state/sources/tc6d986d4.txt"
   },
   {
     "id": "t4477ec5c",
@@ -615,16 +778,6 @@
     "text_file": "state/sources/t123c1d24.txt"
   },
   {
-    "id": "t6c2d31b9",
-    "origin": "feed",
-    "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
-    "summary": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and […]",
-    "source": "NASA",
-    "published": "2026-12-22T05:05:00+00:00",
-    "text_file": "state/sources/t6c2d31b9.txt"
-  },
-  {
     "id": "t1ce126aa",
     "origin": "feed",
     "title": "Best of 2026: We’re reading less. And it’s making us stupid – podcast",
@@ -645,23 +798,13 @@
     "text_file": "state/sources/t089e7258.txt"
   },
   {
-    "id": "t77233cae",
-    "origin": "feed",
-    "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-    "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-    "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
-    "source": "BBC Science",
-    "published": "2026-12-22T03:30:59+00:00"
-  },
-  {
     "id": "t3dad2e06",
     "origin": "feed",
     "title": "NASA working to fix faulty cooling unit on the International Space Station",
     "url": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station",
     "summary": "One of the ISS' two external cooling systems shut down unexpectedly today (Dec. 21), but the astronauts are safe and the orbiting lab is stable, NASA says.",
     "source": "Space.com",
-    "published": "2026-12-22T02:49:33+00:00",
-    "text_file": "state/sources/t3dad2e06.txt"
+    "published": "2026-12-22T02:49:33+00:00"
   },
   {
     "id": "tcf447f36",
@@ -672,15 +815,6 @@
     "source": "The Conversation Indonesia",
     "published": "2026-12-22T01:59:52+00:00",
     "text_file": "state/sources/tcf447f36.txt"
-  },
-  {
-    "id": "t5ab255fd",
-    "origin": "feed",
-    "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
-    "url": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
-    "summary": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.",
-    "source": "BBC Science",
-    "published": "2026-12-22T01:03:42+00:00"
   },
   {
     "id": "t00460fe6",
@@ -699,8 +833,7 @@
     "url": "https://news.mongabay.com/2026/12/new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-rainforest-mountains/",
     "summary": "JAKARTA — A team of scientists has described a new frog species on Indonesia’s Sulawesi island that lays its eggs in a jelly-like mass, a method not previously documented among the island’s flying frogs. The frog, Rhacophorus kurniatiae, was described in a paper published in the journal Zootaxa in November — 15 years after its […]",
     "source": "Mongabay",
-    "published": "2026-12-22T00:11:12+00:00",
-    "text_file": "state/sources/t14b50090.txt"
+    "published": "2026-12-22T00:11:12+00:00"
   },
   {
     "id": "t75db1c30",
@@ -773,34 +906,13 @@
     "text_file": "state/sources/t4c1a0be0.txt"
   },
   {
-    "id": "t9c6d3897",
-    "origin": "feed",
-    "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
-    "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]",
-    "source": "NASA",
-    "published": "2026-12-21T23:43:48+00:00",
-    "text_file": "state/sources/t9c6d3897.txt"
-  },
-  {
-    "id": "tbd01c2ae",
-    "origin": "feed",
-    "title": "NASA Awards Contracts to Expand Moon Base Development",
-    "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-    "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface […]",
-    "source": "NASA",
-    "published": "2026-12-21T22:06:50+00:00",
-    "text_file": "state/sources/tbd01c2ae.txt"
-  },
-  {
     "id": "t13bac8a6",
     "origin": "feed",
     "title": "Caribbean fish conservation must look beyond reefs (commentary)",
     "url": "https://news.mongabay.com/2026/12/caribbean-fish-conservation-must-look-beyond-reefs-commentary/",
     "summary": "Protecting Caribbean reef fish requires more than conserving the reefs where adults are most visible. It also means paying attention to the coastal habitats young fish use, the environmental pressures affecting those places, and the connections between shorelines and reef ecosystems. Caribbean marine conservation should give these nearshore environments a more consistent place in monitoring […]",
     "source": "Mongabay",
-    "published": "2026-12-21T21:54:50+00:00",
-    "text_file": "state/sources/t13bac8a6.txt"
+    "published": "2026-12-21T21:54:50+00:00"
   },
   {
     "id": "t41ce4b9d",
@@ -809,18 +921,7 @@
     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
     "summary": "For the first time in nearly two years, SpaceX has recovered the first stage of its Starship megarocket —and it has a chance to complete a historic double-catch tomorrow (Dec. 22).",
     "source": "Space.com",
-    "published": "2026-12-21T21:48:39+00:00",
-    "text_file": "state/sources/t41ce4b9d.txt"
-  },
-  {
-    "id": "t90266676",
-    "origin": "feed",
-    "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-    "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
-    "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut […]",
-    "source": "NASA",
-    "published": "2026-12-21T21:27:20+00:00",
-    "text_file": "state/sources/t90266676.txt"
+    "published": "2026-12-21T21:48:39+00:00"
   },
   {
     "id": "t358f7949",
@@ -829,8 +930,7 @@
     "url": "https://www.space.com/entertainment/space-movies-shows/aliens-and-the-terminator-actor-lance-henriksen-has-died-at-86",
     "summary": "\"Family and friends will remember his generous spirit, his impish and often irreverent sense of humor, and his fearless heart.\"",
     "source": "Space.com",
-    "published": "2026-12-21T21:19:08+00:00",
-    "text_file": "state/sources/t358f7949.txt"
+    "published": "2026-12-21T21:19:08+00:00"
   },
   {
     "id": "t379ef510",
@@ -839,18 +939,7 @@
     "url": "https://www.newscientist.com/article/2605819-darkness-shouldnt-be-something-we-have-to-journey-to-find/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "Christmas lights can be charming, but our overly bright winter nights are taking a toll on us, says Richard Smyth",
     "source": "New Scientist",
-    "published": "2026-12-21T21:07:50+00:00",
-    "text_file": "state/sources/t379ef510.txt"
-  },
-  {
-    "id": "t717fa506",
-    "origin": "feed",
-    "title": "NASA Looks Ahead to Moon Base Mission Control",
-    "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
-    "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
-    "source": "NASA",
-    "published": "2026-12-21T21:05:16+00:00",
-    "text_file": "state/sources/t717fa506.txt"
+    "published": "2026-12-21T21:07:50+00:00"
   },
   {
     "id": "tabb05f6f",
@@ -859,37 +948,7 @@
     "url": "https://news.mongabay.com/short-article/2026/12/combatting-trafficking-giant-african-rats-demonstrate-scent-detection-skills-at-california-zoo/",
     "summary": "Some rats are heroes. African giant pouched rats have an extraordinary sense of smell and can be trained to detect everything from landmines and tuberculosis to illegal wildlife products to help stop trafficking. APOPO, a nonprofit rat training organization based in the Sokoine University of Agriculture (SUA) in Tanzania is in the final stage of training giant […]",
     "source": "Mongabay",
-    "published": "2026-12-21T21:03:42+00:00",
-    "text_file": "state/sources/tabb05f6f.txt"
-  },
-  {
-    "id": "t3139b811",
-    "origin": "feed",
-    "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-    "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
-    "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
-    "source": "NASA",
-    "published": "2026-12-21T20:28:21+00:00",
-    "text_file": "state/sources/t3139b811.txt"
-  },
-  {
-    "id": "t9e3087d6",
-    "origin": "feed",
-    "title": "On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight",
-    "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-21-2026",
-    "summary": "On Dec. 21, 1968, NASA's Apollo 8 mission launched three astronauts to the moon and back. Here's why it mattered.",
-    "source": "Space.com",
-    "published": "2026-12-21T19:59:48+00:00"
-  },
-  {
-    "id": "t9c60b82d",
-    "origin": "feed",
-    "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-    "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
-    "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will support NASA’s […]",
-    "source": "NASA",
-    "published": "2026-12-21T19:56:24+00:00",
-    "text_file": "state/sources/t9c60b82d.txt"
+    "published": "2026-12-21T21:03:42+00:00"
   },
   {
     "id": "t7d38c44b",
@@ -898,8 +957,7 @@
     "url": "https://www.livescience.com/archaeology/americas/the-clovis-may-have-overlapped-with-another-ice-age-group-in-wyoming-12-900-years-ago-controversial-study-claims",
     "summary": "Archaeologists found Clovis and Folsom spearpoints together in the same 12,900-year-old Wyoming sediment layer.",
     "source": "Live Science",
-    "published": "2026-12-21T19:30:43+00:00",
-    "text_file": "state/sources/t7d38c44b.txt"
+    "published": "2026-12-21T19:30:43+00:00"
   },
   {
     "id": "t1e68b5d1",
@@ -920,15 +978,6 @@
     "published": "2026-12-21T18:59:31+00:00"
   },
   {
-    "id": "t42169fb5",
-    "origin": "feed",
-    "title": "How a Galápagos flycatcher is winning the battle against habitat loss",
-    "url": "https://news.mongabay.com/2026/12/how-a-galapagos-flycatcher-is-winning-the-battle-against-habitat-loss/",
-    "summary": "A few years ago, the brujo flycatcher (Pyrocephalus nanus), a small bird endemic to the Galápagos Archipelago, in Ecuador, was close to extinction on Santa Cruz Island. Now, the species’ population is starting to recover with the help of scientists and conservationists. Although the results are encouraging, the bird’s survival still depends on protecting the […]",
-    "source": "Mongabay",
-    "published": "2026-12-21T18:53:54+00:00"
-  },
-  {
     "id": "tdbbd23c9",
     "origin": "feed",
     "title": "New, experimental high-tide flooding outlook predicts up to 6 months ahead",
@@ -939,41 +988,13 @@
     "fetch_error": "ValueError: page text too short"
   },
   {
-    "id": "t668610f1",
-    "origin": "feed",
-    "title": "Kenyan communities take nuclear power plant concerns to UK-based accountability body",
-    "url": "https://news.mongabay.com/short-article/2026/12/kenyan-communities-take-nuclear-power-plant-concerns-to-uk-based-accountability-body/",
-    "summary": "In November 2026, communities affected by Kenya’s proposed first nuclear power plant project filed a complaint with the United Kingdom’s National Contact Point (NCP), a government body which handles complaints related to corporate conduct under the Organisation for Economic Co-operation and Development (OECD) guidelines. The complaint targets Utilico Emerging Markets Trust plc (Utilico EMT), a […]",
-    "source": "Mongabay",
-    "published": "2026-12-21T18:25:45+00:00"
-  },
-  {
-    "id": "ta04ed6a1",
-    "origin": "feed",
-    "title": "Brace yourself for two trippy new 'Neuromancer' teaser trailers (video)",
-    "url": "https://www.space.com/entertainment/space-movies-shows/brace-yourself-for-two-trippy-new-neuromancer-teaser-trailers-video",
-    "summary": "\"All the world’s knowledge, intelligently delivered to your mind.\"",
-    "source": "Space.com",
-    "published": "2026-12-21T18:00:00+00:00"
-  },
-  {
     "id": "t1a3b578c",
     "origin": "feed",
     "title": "The Ursid meteor shower peaks and a Christmas supermoon—don’t miss the last celestial shows of the year",
     "url": "https://www.scientificamerican.com/article/the-ursid-meteor-shower-peaks-and-a-christmas-supermoon-dont-miss-the-last-celestial-shows-of-the-year/",
     "summary": "The moon on Thursday will be the closest it’s been to Earth on any December 24 in more than 200 years, which should make for an incredible sight",
     "source": "Scientific American",
-    "published": "2026-12-21T18:00:00+00:00",
-    "text_file": "state/sources/t1a3b578c.txt"
-  },
-  {
-    "id": "ta135dc20",
-    "origin": "feed",
-    "title": "A copper mine is still spilling contaminated water into a Chilean river, official says",
-    "url": "https://news.mongabay.com/short-article/2026/12/a-copper-mine-is-still-spilling-contaminated-water-into-a-chilean-river-official-says/",
-    "summary": "MONTEVIDEO, Uruguay (AP) — The London-based mining giant Anglo American was still spilling contaminated water into a river in Chile on Sunday, the country’s mining minister said, a day after authorities ordered a 10-day temporary suspension of operations at the site. The spill was first reported on Saturday by Chile’s National Disaster Prevention and Response […]",
-    "source": "Mongabay",
-    "published": "2026-12-21T17:53:19+00:00"
+    "published": "2026-12-21T18:00:00+00:00"
   },
   {
     "id": "ta0ef1d75",
@@ -985,15 +1006,6 @@
     "published": "2026-12-21T17:00:25+00:00"
   },
   {
-    "id": "t719c00bf",
-    "origin": "feed",
-    "title": "What's the real story behind the infamous 'Face on Mars'?",
-    "url": "https://www.space.com/astronomy/mars/whats-the-real-story-behind-the-infamous-face-on-mars",
-    "summary": "In 1976, NASA's Viking 1 probe spotted what appeared to resemble a human face peering back at it from the surface of Mars. How did the popular legend gain so much traction?",
-    "source": "Space.com",
-    "published": "2026-12-21T17:00:00+00:00"
-  },
-  {
     "id": "tc83572b9",
     "origin": "feed",
     "title": "Did you solve it? A right box of crackers",
@@ -1002,15 +1014,6 @@
     "source": "The Guardian Science",
     "published": "2026-12-21T16:52:34+00:00",
     "text_file": "state/sources/tc83572b9.txt"
-  },
-  {
-    "id": "tc2511438",
-    "origin": "feed",
-    "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-    "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
-    "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of […]",
-    "source": "NASA",
-    "published": "2026-12-21T16:36:57+00:00"
   },
   {
     "id": "t0f6e4ab7",
@@ -1033,6 +1036,16 @@
     "text_file": "state/sources/t45a6ab48.txt"
   },
   {
+    "id": "t4a1ed1fd",
+    "origin": "feed",
+    "title": "Holiday week weather: Strong winter storm to bring arctic blast, travel troubles",
+    "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
+    "summary": "Holiday week weather: Strong winter storm to bring arctic blast, travel troubles A car drives along a road during a winter storm on January 21, 2025, in Tallahassee, Florida (Image credit: M. Rodriguez/Getty Images) December 22, 2026 Weather this week will likely bring major holiday hassles to many Americans trying to get to their destinations — whether traveling by road, rail or air. A powerful w",
+    "source": "NOAA",
+    "published": "2026-12-21T16:11:08+00:00",
+    "text_file": "state/sources/t4a1ed1fd.txt"
+  },
+  {
     "id": "tcd26634d",
     "origin": "feed",
     "title": "Following health tips can take up to 22 hours daily. Who has that?",
@@ -1052,15 +1065,6 @@
     "published": "2026-12-21T15:14:36+00:00"
   },
   {
-    "id": "t7d18bd3a",
-    "origin": "feed",
-    "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
-    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
-    "summary": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
-    "source": "NASA",
-    "published": "2026-12-21T15:00:28+00:00"
-  },
-  {
     "id": "tb7e3d68f",
     "origin": "feed",
     "title": "Humpback whale mom's heartbreaking behavior captured in first-of-its-kind footage",
@@ -1068,24 +1072,6 @@
     "summary": "Researchers in Australia captured footage of a female humpback whale repeatedly diving to make eye contact with her stillborn calf and lying next to its body on the seafloor.",
     "source": "Live Science",
     "published": "2026-12-21T15:00:00+00:00"
-  },
-  {
-    "id": "t5783fefd",
-    "origin": "feed",
-    "title": "Hubble watches a star explode | Space photo of the day for Dec. 21, 2026",
-    "url": "https://www.space.com/astronomy/hubble-space-telescope/hubble-watches-a-star-explode-space-photo-of-the-day-for-dec-21-2026",
-    "summary": "A Hubble Space Telescope image of the supernova 2023ONO inside of the galaxy ESO 480-G11.",
-    "source": "Space.com",
-    "published": "2026-12-21T15:00:00+00:00"
-  },
-  {
-    "id": "t473e80d1",
-    "origin": "feed",
-    "title": "The US was premature in approving a cancer-detecting blood test",
-    "url": "https://www.newscientist.com/article/2605582-the-us-was-premature-in-approving-a-cancer-detecting-blood-test/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "Blood tests for detecting cancer shouldn't be rolled out without robust evidence that they save lives – the US's recent approval was premature, says Deborah Cohen",
-    "source": "New Scientist",
-    "published": "2026-12-21T14:55:48+00:00"
   },
   {
     "id": "t46ecc40a",
@@ -1096,15 +1082,6 @@
     "source": "Science News",
     "published": "2026-12-21T14:20:49+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "tc42f3918",
-    "origin": "feed",
-    "title": "Watch the 1st epic trailer for 'Einstein's Incredible Universe' (exclusive)",
-    "url": "https://www.space.com/entertainment/space-movies-shows/watch-the-1st-epic-trailer-for-einsteins-incredible-universe-exclusive",
-    "summary": "Keegan-Michael Key narrates a journey across time and space to explore the incredible mind of Albert Einstein.",
-    "source": "Space.com",
-    "published": "2026-12-21T14:00:00+00:00"
   },
   {
     "id": "ta41e9f69",
@@ -1156,24 +1133,6 @@
     "published": "2026-12-21T12:00:00+00:00"
   },
   {
-    "id": "t719fc870",
-    "origin": "feed",
-    "title": "Oil supplies will stay down in 2027—will CO2 emissions?",
-    "url": "https://www.scientificamerican.com/article/oil-supplies-will-stay-down-in-2027-will-co2-emissions/",
-    "summary": "Supplies are crunched, and oil and gas demand is lagging, but whether future CO 2 emissions will decline is less certain",
-    "source": "Scientific American",
-    "published": "2026-12-21T12:00:00+00:00"
-  },
-  {
-    "id": "t4610bce5",
-    "origin": "feed",
-    "title": "What are the odds of a White Christmas?",
-    "url": "https://www.scientificamerican.com/article/what-are-the-odds-of-a-white-christmas/",
-    "summary": "El Niño has put a damper on the chances of seasonal snowfall for many parts of the U.S.",
-    "source": "Scientific American",
-    "published": "2026-12-21T11:30:00+00:00"
-  },
-  {
     "id": "t1d80030f",
     "origin": "feed",
     "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
@@ -1198,24 +1157,6 @@
     "url": "https://www.livescience.com/archaeology/marriage-ring-with-scenes-from-the-life-of-christ-a-1-300-year-old-wedding-ring-featuring-a-prayer-in-pictures",
     "summary": "This rare octagonal ring depicts scenes from the life of Christ and may have been worn as a wedding band in Byzantine times.",
     "source": "Live Science",
-    "published": "2026-12-21T11:00:00+00:00"
-  },
-  {
-    "id": "t3963e341",
-    "origin": "feed",
-    "title": "The world’s first nuclear clock is ticking",
-    "url": "https://www.scientificamerican.com/article/the-worlds-first-nuclear-clock-is-ticking/",
-    "summary": "With work, this could become the world’s most accurate timekeeping device",
-    "source": "Scientific American",
-    "published": "2026-12-21T11:00:00+00:00"
-  },
-  {
-    "id": "tafb93300",
-    "origin": "feed",
-    "title": "New COVID variant, Home Alone concussions and fun science history",
-    "url": "https://www.scientificamerican.com/podcast/episode/new-covid-variant-home-alone-concussions-and-fun-science-history/",
-    "summary": "Why COVID is on the rise again, why the BBC once thought women shouldn’t be radio announcers, and why burglars from the popular holiday movie Home Alone make a great concussion case study",
-    "source": "Scientific American",
     "published": "2026-12-21T11:00:00+00:00"
   },
   {
@@ -1301,15 +1242,6 @@
     "source": "The Conversation Indonesia",
     "published": "2026-12-21T06:07:14+00:00",
     "text_file": "state/sources/t43a7ab33.txt"
-  },
-  {
-    "id": "tac9e7a33",
-    "origin": "feed",
-    "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
-    "summary": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: […]",
-    "source": "NASA",
-    "published": "2026-12-21T05:05:00+00:00"
   },
   {
     "id": "t43a78e0c",
@@ -1420,24 +1352,6 @@
     "summary": "",
     "source": "Nature",
     "published": "2026-12-21T00:00:00+00:00"
-  },
-  {
-    "id": "tf77c31fd",
-    "origin": "feed",
-    "title": "Watch world's smallest crocodile hunt bats in never-before-seen cave footage",
-    "url": "https://www.livescience.com/animals/alligators-crocodiles/watch-worlds-smallest-crocodile-hunt-bats-in-never-before-seen-cave-footage",
-    "summary": "Exclusive footage captures these mysterious, cave-dwelling reptiles in action, revealing a hunting behavior that has never been filmed before.",
-    "source": "Live Science",
-    "published": "2026-12-20T15:00:00+00:00"
-  },
-  {
-    "id": "t44bea2cc",
-    "origin": "feed",
-    "title": "OpenAI solves million-dollar math problem, the Birch and Swinnerton-Dyer conjecture",
-    "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/",
-    "summary": "Just two of the seven famous “Clay problems” now remain fully intact. Only one of the other five was solved by a human alone",
-    "source": "Scientific American",
-    "published": "2026-12-20T14:30:00+00:00"
   },
   {
     "id": "t60a60874",
@@ -1553,8 +1467,7 @@
     "url": "https://www.sciencenews.org/article/ai-conference-report-neurips-anxious",
     "summary": "At NeurIPS, researchers weighed what AI could do for science and what its growing capabilities might mean for the people who do it.",
     "source": "Science News",
-    "published": "2026-12-17T16:00:00+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-17T16:00:00+00:00"
   },
   {
     "id": "tf30e2b58",
@@ -1701,35 +1614,6 @@
     "summary": "Salafism offers a path to individual piety, but risks obscuring structural inequalities and perpetuating elite interests.",
     "source": "The Conversation Indonesia",
     "published": "2026-12-16T06:05:27+00:00"
-  },
-  {
-    "id": "ta69c8aa5",
-    "origin": "feed",
-    "title": "The FDA has approved the first multicancer detection blood test",
-    "url": "https://www.sciencenews.org/article/fda-galleri-multicancer-detection-blood-test",
-    "summary": "Approval of the Galleri test came despite reservations from experts. But many say next-generation versions could be beneficial.",
-    "source": "Science News",
-    "published": "2026-12-15T22:15:27+00:00"
-  },
-  {
-    "id": "t3c2617b3",
-    "origin": "feed",
-    "title": "Dive into the most loved marine content from 2026",
-    "url": "https://www.noaa.gov/stories/making-splash-2026s-most-popular-ocean-stories-videos-and-posts-ext",
-    "summary": "Dive into the most loved marine content from 2026 Sea lions swim underwater. Credit: NOAA Fisheries/David Huff (Image credit: NOAA Fisheries/David Huff) Download Image December 15, 2026 0 Off",
-    "source": "NOAA",
-    "published": "2026-12-15T19:27:58+00:00",
-    "text_file": "state/sources/t3c2617b3.txt"
-  },
-  {
-    "id": "t065d56c0",
-    "origin": "feed",
-    "title": "Festive fisheries holiday cards",
-    "url": "https://www.noaa.gov/stories/shell-ebrate-holidays-with-festive-fisheries-cards-ext",
-    "summary": "Festive fisheries holiday cards (Image credit: NOAA Fisheries) Download Image December 15, 2026 0 Off",
-    "source": "NOAA",
-    "published": "2026-12-15T19:24:55+00:00",
-    "text_file": "state/sources/t065d56c0.txt"
   },
   {
     "id": "t716be248",
