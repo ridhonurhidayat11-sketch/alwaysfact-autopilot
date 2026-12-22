@@ -1,13 +1,151 @@
 [
   {
+    "id": "t88b04896",
+    "origin": "feed",
+    "title": "AI claims another Millennium Prize Problem — the third this year",
+    "url": "https://www.newscientist.com/article/2606029-ai-claims-another-millennium-prize-problem-the-third-this-year/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "summary": "With a proof almost 900 pages long, OpenAI’s team has confirmed the Birch and Swinnerton-Dyer conjecture, a revered maths problem related to elliptic curves",
+    "source": "New Scientist",
+    "published": "2026-12-22T21:40:31+00:00",
+    "text_file": "state/sources/t88b04896.txt"
+  },
+  {
+    "id": "t9d4100a7",
+    "origin": "feed",
+    "title": "Samples suggest that meteorite IM1 was part of an interstellar object",
+    "url": "https://phys.org/news/2026-12-samples-meteorite-im1-interstellar.html",
+    "summary": "The Galileo Project, an international scientific initiative co-founded by Professor Avi Loeb and Frank H. Laukien in 2021, has announced new results from the study of meteorite CNEOS 2014-01-08 (IM1). In June 2023, an expedition (led by Loeb and coordinated by Rob McCallum of EYOS Expeditions) traveled to the South Pacific to retrieve samples of a meteorite that exploded off the coast of Papua New",
+    "source": "Phys.org",
+    "published": "2026-12-22T21:40:06+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tbcc029b8",
+    "origin": "feed",
+    "title": "Record-breaking heat events can be predicted up to a year in advance, new study shows",
+    "url": "https://phys.org/news/2026-12-events-year-advance.html",
+    "summary": "Extreme heat can severely affect health, ecosystems, crops and infrastructure. When temperatures exceed historical records, the impacts can be particularly severe because they subject human and natural systems to conditions they did not previously experience, testing their capacity to adapt. Global warming is increasing the probability of these events, which reinforces the need to anticipate them ",
+    "source": "Phys.org",
+    "published": "2026-12-22T21:40:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t87642be1",
+    "origin": "feed",
+    "title": "SpaceX’s Starship fully caught upon Earth re-entry for first time: ‘It could not have been more perfect’",
+    "url": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
+    "summary": "Historic capture marks breakthrough in Elon Musk’s drive to make space launches cheaper via reusable spacecraft SpaceX ’s Starship returned from orbit on Tuesday and both parts of the rocket were caught in the grip of the steel launch pad arms simultaneously, for the first time. As it was grabbed by the tower in Texas, it marked a breakthrough in owner Elon Musk ’s drive to make space launches che",
+    "source": "The Guardian Science",
+    "published": "2026-12-22T21:31:11+00:00",
+    "text_file": "state/sources/t87642be1.txt"
+  },
+  {
+    "id": "t978f96cb",
+    "origin": "feed",
+    "title": "Even the most accurate AI model misses nearly half of protein fragments in benchmark study",
+    "url": "https://phys.org/news/2026-12-accurate-ai-protein-fragments-benchmark.html",
+    "summary": "Proteins build, regulate and maintain almost all of the body's functions. When proteins are analyzed, they are broken down into short fragments called peptides. A mass spectrometer breaks the peptides down further, producing a signal pattern for each peptide called a fragmentation spectrum.",
+    "source": "Phys.org",
+    "published": "2026-12-22T21:30:03+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t360182ba",
+    "origin": "feed",
+    "title": "Nepal's deadly flood is a warning for Himalayan valleys below unstable slopes, scientists say",
+    "url": "https://phys.org/news/2026-12-nepal-deadly-himalayan-valleys-unstable.html",
+    "summary": "On the morning of Aug. 26, 2026, ice and rock broke away from a glacier on the northern side of the Langtang range in Nepal and fell into the Lhende Khola in China, about 20 km (12 miles) upstream of the Rasuwagadhi border point, setting off a flood that crossed back into Nepal and traveled almost 200 km (124 miles) down the Bhote Koshi–Trishuli–Narayani river system. As of Dec. 3, 2026, Nepal rep",
+    "source": "Phys.org",
+    "published": "2026-12-22T21:30:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t84ec00b7",
+    "origin": "feed",
+    "title": "Severe weather threatens busy US holiday travel",
+    "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+    "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+    "source": "BBC Science",
+    "published": "2026-12-22T21:24:46+00:00",
+    "text_file": "state/sources/t84ec00b7.txt"
+  },
+  {
+    "id": "t64e134e2",
+    "origin": "feed",
+    "title": "Physicists predict 'magic angles' in new family of twisted materials",
+    "url": "https://phys.org/news/2026-12-physicists-magic-angles-family-materials.html",
+    "summary": "Loughborough University physicists have shown that a recently made class of ultrathin materials could share the remarkable \"magic angle\" properties of twisted graphene.",
+    "source": "Phys.org",
+    "published": "2026-12-22T21:20:03+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t7c95c823",
+    "origin": "feed",
+    "title": "SpaceX catches Starship booster, setting stage for a rocket milestone",
+    "url": "https://phys.org/news/2026-12-spacex-starship-booster-stage-rocket.html",
+    "summary": "With a dramatic launch-pad grab, SpaceX took the first step toward what it hopes will be the first double recovery of its Super Heavy booster and Starship upper stage.",
+    "source": "Phys.org",
+    "published": "2026-12-22T21:20:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t3ff48b42",
+    "origin": "feed",
+    "title": "Volunteer fire brigades face hurdles and funding gaps as Brazil’s Amazon burns",
+    "url": "https://news.mongabay.com/2026/12/volunteer-fire-brigades-face-hurdles-and-funding-gaps-as-brazils-amazon-burns/",
+    "summary": "Beyond fighting outbreaks, units build resilient communities in an increasingly flammable rainforest.",
+    "source": "Mongabay",
+    "published": "2026-12-22T21:15:13+00:00",
+    "text_file": "state/sources/t3ff48b42.txt"
+  },
+  {
+    "id": "t87750063",
+    "origin": "feed",
+    "title": "The hidden work that keeps fashion rental in circulation",
+    "url": "https://phys.org/news/2026-12-hidden-fashion-rental-circulation.html",
+    "summary": "Renting out an unworn dress may sound simple. Its owner lists it online, sends it to a borrower and earns money when it is rented again. But new research from King's Business School finds that keeping clothes moving between renters requires far more. The research is published in the Journal of the Association for Consumer Research.",
+    "source": "Phys.org",
+    "published": "2026-12-22T21:10:03+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t294f0327",
+    "origin": "feed",
+    "title": "Laser light permanently changes diamond surfaces to tune tiny quantum defects",
+    "url": "https://phys.org/news/2026-12-laser-permanently-diamond-surfaces-tune.html",
+    "summary": "Researchers from the University of Basel have demonstrated that the chemical properties of diamond surfaces can be controlled and permanently altered using laser light. The study could pave the way for the development of powerful quantum technologies.",
+    "source": "Phys.org",
+    "published": "2026-12-22T21:10:01+00:00"
+  },
+  {
+    "id": "tc4a2ae13",
+    "origin": "feed",
+    "title": "'We can't show that … Oh, we're gonna show that': Ryan Reynolds narrates sea slug decapitation in upcoming 'Animal Oddballs' series",
+    "url": "https://www.livescience.com/animals/mollusks/we-cant-show-that-oh-were-gonna-show-that-ryan-reynolds-narrates-sea-slug-decapitation-in-upcoming-animal-oddballs-series",
+    "summary": "Filmmakers captured the moment a sea slug separated its head from the rest of its body and survived in National Geographic's upcoming series \"Animal Oddballs,\" narrated by Ryan Reynolds.",
+    "source": "Live Science",
+    "published": "2026-12-22T21:09:47+00:00",
+    "text_file": "state/sources/tc4a2ae13.txt"
+  },
+  {
+    "id": "tabb45cfb",
+    "origin": "feed",
+    "title": "What’s in a name? For little-known kelp forests, the chance at protection",
+    "url": "https://news.mongabay.com/podcast/2026/12/whats-in-a-name-for-little-known-kelp-forests-the-chance-at-protection/",
+    "summary": "Swati Thiyagarajan and Craig Foster are two of the filmmakers behind the Oscar-winning documentary feature My Octopus Teacher, which won for Best Documentary Feature at the 93rd Academy Awards in 2020. Their organization, the Sea Change Project, has been documenting the biodiversity of the Great African Seaforest, one of only a few named kelp forests […]",
+    "source": "Mongabay",
+    "published": "2026-12-22T21:08:05+00:00",
+    "text_file": "state/sources/tabb45cfb.txt"
+  },
+  {
     "id": "t61401a74",
     "origin": "feed",
     "title": "Young men want to help end violence against women and girls—our research shows how to reach them",
     "url": "https://phys.org/news/2026-12-young-men-violence-women-girls.html",
     "summary": "From Russell Brand's conviction to Joanne Young's bold public statements about being drugged and raped by her husband, 2026 has seen multiple high-profile cases of sexual violence against women and girls, as well as men held accountable for these kinds of crimes.",
     "source": "Phys.org",
-    "published": "2026-12-22T21:00:06+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-22T21:00:06+00:00"
   },
   {
     "id": "t706b3333",
@@ -16,8 +154,7 @@
     "url": "https://phys.org/news/2026-12-cat-purring-math.html",
     "summary": "Researchers at the University of Sussex have developed a mathematical model that offers an explanation for why cats purr after you stop stroking them, combining neural and mechanical aspects of how the sound is produced.",
     "source": "Phys.org",
-    "published": "2026-12-22T21:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-22T21:00:01+00:00"
   },
   {
     "id": "t6d10a99c",
@@ -36,8 +173,7 @@
     "url": "https://phys.org/news/2026-12-bystander-intervention-science-inclusive.html",
     "summary": "The ADVANCEGeo Partnership is an initiative developed by Earth scientists to reduce bullying, harassment, discrimination and other types of exclusionary behaviors that contribute to talented scientists leaving their fields or feeling uncomfortable or unsafe in their work and research environments. These behaviors can range from overt sexual, racial or identity-based harassment to more subtle types",
     "source": "Phys.org",
-    "published": "2026-12-22T20:50:04+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-22T20:50:04+00:00"
   },
   {
     "id": "t217ed96f",
@@ -46,75 +182,17 @@
     "url": "https://phys.org/news/2026-12-charm-baryon-clues-quarks-plasma.html",
     "summary": "When lead nuclei collide at the extremely high energies reached at CERN's Large Hadron Collider (LHC), they produce a hot, dense state of matter known as a quark–gluon plasma (QGP). Within the QGP, which also existed during the very earliest moments of the universe, quarks and gluons are not confined within hadrons, as they are normally. How these quarks become confined to form hadrons is not yet ",
     "source": "Phys.org",
-    "published": "2026-12-22T20:50:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-22T20:50:01+00:00"
   },
   {
-    "id": "t84ec00b7",
+    "id": "t672bfcba",
     "origin": "feed",
-    "title": "Severe weather threatens busy US holiday travel",
-    "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-    "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
-    "source": "BBC Science",
-    "published": "2026-12-22T20:45:49+00:00",
-    "text_file": "state/sources/t84ec00b7.txt"
-  },
-  {
-    "id": "t3ccaebd2",
-    "origin": "feed",
-    "title": "After centuries of unverified claims, scientists finally confirm that nautiluses make pearls too",
-    "url": "https://phys.org/news/2026-12-centuries-unverified-scientists-nautiluses-pearls.html",
-    "summary": "Oysters and mussels are well known for forming pearls, but legend has it that a cousin of squids and octopuses—the nautilus—can also make these valuable gems. While \"nautilus pearls\" can be found on the market, there was never any real proof that the nautilus could produce pearls. But now, a group of researchers has finally provided that proof with the help of DNA analysis. Their results are publi",
-    "source": "Phys.org",
-    "published": "2026-12-22T20:40:08+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t47a82040",
-    "origin": "feed",
-    "title": "The little-known story of how germ warfare against rabbits in Australia backfired in Europe",
-    "url": "https://phys.org/news/2026-12-story-germ-warfare-rabbits-australia.html",
-    "summary": "In Australia, the story of myxomatosis is usually told as a triumph.",
-    "source": "Phys.org",
-    "published": "2026-12-22T20:40:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t2027ec03",
-    "origin": "feed",
-    "title": "Enzyme that tags proteins may help clean up toxic clumps in Parkinson's disease",
-    "url": "https://phys.org/news/2026-12-enzyme-tags-proteins-toxic-clumps.html",
-    "summary": "Parkinson's disease is a progressive neurodegenerative disorder characterized by the loss of dopamine-producing neurons in the brain. One of its key pathological features is the accumulation of α-synuclein, a protein that can form abnormal aggregates inside cells. Although cells have mechanisms to maintain protein quality by removing unwanted or misfolded proteins, how they deal with toxic α-synuc",
-    "source": "Phys.org",
-    "published": "2026-12-22T20:30:04+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t8df5ee39",
-    "origin": "feed",
-    "title": "'Brainless' sea anemone reveals unexpected neural complexity around its mouth",
-    "url": "https://phys.org/news/2026-12-brainless-sea-anemone-reveals-unexpected.html",
-    "summary": "For humans, behavior that involves thinking, feeling and moving seems inseparable from having a brain and spinal cord. The sea anemone Nematostella vectensis has neither, yet it can coordinate a multistep feeding routine, snaring swimming brine shrimp with its tentacles and passing them to its mouth.",
-    "source": "Phys.org",
-    "published": "2026-12-22T20:30:02+00:00"
-  },
-  {
-    "id": "t36d7c72d",
-    "origin": "feed",
-    "title": "Caterpillars for kids, wild yams for adults: What BaYaka foragers bring home",
-    "url": "https://phys.org/news/2026-12-caterpillars-kids-wild-yams-adults.html",
-    "summary": "A study published in PNAS Nexus explores the role of hunting and foraging skill development in childhood. Children in some contemporary hunter-gatherer communities can gather enough food to feed themselves, but in other hunter-gatherer communities children do not forage independently until adolescence.",
-    "source": "Phys.org",
-    "published": "2026-12-22T20:20:13+00:00"
-  },
-  {
-    "id": "t7e32bf66",
-    "origin": "feed",
-    "title": "How farming waste and fungi could help build habitats in outer space",
-    "url": "https://phys.org/news/2026-12-farming-fungi-habitats-outer-space.html",
-    "summary": "Waste from food crops grown in space could be combined with fungi to produce sustainable building materials on site on the moon or Mars, new research from the University of Technology Sydney (UTS) suggests.",
-    "source": "Phys.org",
-    "published": "2026-12-22T20:20:08+00:00"
+    "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+    "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+    "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space […]",
+    "source": "NASA",
+    "published": "2026-12-22T20:29:55+00:00",
+    "text_file": "state/sources/t672bfcba.txt"
   },
   {
     "id": "t7ea07264",
@@ -125,24 +203,6 @@
     "source": "BBC Science",
     "published": "2026-12-22T20:13:34+00:00",
     "text_file": "state/sources/t7ea07264.txt"
-  },
-  {
-    "id": "t3938209e",
-    "origin": "feed",
-    "title": "Tiny magnetic whirlwinds reveal nanoscale flaws inside next-gen quantum devices",
-    "url": "https://phys.org/news/2026-12-tiny-magnetic-whirlwinds-reveal-nanoscale.html",
-    "summary": "Brown University physicists have discovered a new method for probing the key physical properties of magnetic tunnel junctions (MTJs), quantum devices used in cutting-edge computer memory systems and ultrapowerful sensors. The technology could improve advanced computer memory and sensor devices.",
-    "source": "Phys.org",
-    "published": "2026-12-22T20:10:01+00:00"
-  },
-  {
-    "id": "t2526cc80",
-    "origin": "feed",
-    "title": "Weighted octahedron and icosahedron right themselves without changing shape",
-    "url": "https://phys.org/news/2026-12-weighted-octahedron-icosahedron.html",
-    "summary": "Place a die on a table, and it can rest stably on any of its six faces. But is it possible to build a regular geometric solid that, despite its outward symmetry, can remain in stable equilibrium on only one face? Research by scientists at HUN-REN and the Budapest University of Technology and Economics (BME) shows that, for certain solids, this is not merely a mathematical possibility but can also ",
-    "source": "Phys.org",
-    "published": "2026-12-22T20:00:05+00:00"
   },
   {
     "id": "t4c0c12d0",
@@ -305,6 +365,16 @@
     "text_file": "state/sources/t05d48ffc.txt"
   },
   {
+    "id": "ta63d4eb1",
+    "origin": "feed",
+    "title": "Space Out in the Large Magellanic Cloud",
+    "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+    "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. […]",
+    "source": "NASA",
+    "published": "2026-12-22T15:57:10+00:00",
+    "text_file": "state/sources/ta63d4eb1.txt"
+  },
+  {
     "id": "te3ab6c93",
     "origin": "feed",
     "title": "From fishing to cleaning rivers: How pollution changed lives of Pune fisherfolk",
@@ -463,16 +533,6 @@
     "source": "ScienceDaily",
     "published": "2026-12-22T13:59:40+00:00",
     "text_file": "state/sources/t518b52d1.txt"
-  },
-  {
-    "id": "ta08d93bf",
-    "origin": "feed",
-    "title": "Moment Space X launches and catches rocket booster from mid-air - video",
-    "url": "https://www.theguardian.com/us-news/video/2026/dec/22/moment-space-x-launches-and-catches-rocket-booster-from-mid-air-video",
-    "summary": "Space X successfully caught the first-stage Starship rocket booster, as the company hopes to pull off a historic 'double catch' mission. Last month, Elon Musk’s aerospace company successfully caught Starship, but the booster ended up in pieces in the Gulf of Mexico. Recovering and recycling both sections would set it apart from previous space vehicles and allow for cheaper, rapid-fire launches. Th",
-    "source": "The Guardian Science",
-    "published": "2026-12-22T13:43:20+00:00",
-    "text_file": "state/sources/ta08d93bf.txt"
   },
   {
     "id": "tc1aebdda",
@@ -704,8 +764,7 @@
     "url": "https://www.livescience.com/planet-earth/arctic/14-mile-long-siberian-snowman-stands-out-along-russian-coastline-earth-from-space",
     "summary": "A 2025 satellite photo shows a series of adjacent frozen lagoons that look surprisingly like an icy snowman. The festive figure, located along Russia's Chukchi Peninsula, is around the size of Manhattan.",
     "source": "Live Science",
-    "published": "2026-12-22T08:00:00+00:00",
-    "text_file": "state/sources/t5f1bbfc9.txt"
+    "published": "2026-12-22T08:00:00+00:00"
   },
   {
     "id": "t669ac843",
@@ -714,8 +773,7 @@
     "url": "https://news.mongabay.com/short-article/2026/12/cashew-boom-puts-sacred-forests-under-pressure/",
     "summary": "As Cambodia’s cashew industry expands rapidly to satisfy a rising global demand, Indigenous Kuy communities say that new plantations are encroaching on forests that contain sacred sites and places of cultural importance. They allege that one of Cambodia’s leading cashew companies is responsible for clearing the forest. The company denies the allegations.",
     "source": "Mongabay",
-    "published": "2026-12-22T07:24:19+00:00",
-    "text_file": "state/sources/t669ac843.txt"
+    "published": "2026-12-22T07:24:19+00:00"
   },
   {
     "id": "t9673bc7a",
@@ -734,8 +792,7 @@
     "url": "https://news.mongabay.com/short-article/2026/12/hong-kongs-urban-sparrow-population-plunges-to-historic-low-census-finds/",
     "summary": "The urban population of Eurasian tree sparrows in Hong Kong has fallen to a record low, according to data from the Hong Kong Bird Watching Society (HKBWS). The HKBWS census shows that the sparrows (Passer montanus) have declined to approximately 208,000 individuals, representing an 8% single-year drop and a 30% decline over the past decade. […]",
     "source": "Mongabay",
-    "published": "2026-12-22T06:42:36+00:00",
-    "text_file": "state/sources/t1b13cff6.txt"
+    "published": "2026-12-22T06:42:36+00:00"
   },
   {
     "id": "t4477ec5c",
@@ -764,8 +821,7 @@
     "url": "https://www.newscientist.com/article/2603726-regulations-around-data-centre-noise-may-be-failing-to-capture-the-wider-impact/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "Data centres are regulated by noise limits measured in a certain frequency band, but many sites are far louder in frequencies not captured by rules",
     "source": "New Scientist",
-    "published": "2026-12-22T06:00:00+00:00",
-    "text_file": "state/sources/t622a8e41.txt"
+    "published": "2026-12-22T06:00:00+00:00"
   },
   {
     "id": "t123c1d24",
@@ -776,6 +832,16 @@
     "source": "BBC Indonesia",
     "published": "2026-12-22T05:23:31+00:00",
     "text_file": "state/sources/t123c1d24.txt"
+  },
+  {
+    "id": "t6c2d31b9",
+    "origin": "feed",
+    "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+    "summary": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and […]",
+    "source": "NASA",
+    "published": "2026-12-22T05:05:00+00:00",
+    "text_file": "state/sources/t6c2d31b9.txt"
   },
   {
     "id": "t1ce126aa",
@@ -906,6 +972,26 @@
     "text_file": "state/sources/t4c1a0be0.txt"
   },
   {
+    "id": "t9c6d3897",
+    "origin": "feed",
+    "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+    "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]",
+    "source": "NASA",
+    "published": "2026-12-21T23:43:48+00:00",
+    "text_file": "state/sources/t9c6d3897.txt"
+  },
+  {
+    "id": "tbd01c2ae",
+    "origin": "feed",
+    "title": "NASA Awards Contracts to Expand Moon Base Development",
+    "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+    "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface […]",
+    "source": "NASA",
+    "published": "2026-12-21T22:06:50+00:00",
+    "text_file": "state/sources/tbd01c2ae.txt"
+  },
+  {
     "id": "t13bac8a6",
     "origin": "feed",
     "title": "Caribbean fish conservation must look beyond reefs (commentary)",
@@ -922,6 +1008,16 @@
     "summary": "For the first time in nearly two years, SpaceX has recovered the first stage of its Starship megarocket —and it has a chance to complete a historic double-catch tomorrow (Dec. 22).",
     "source": "Space.com",
     "published": "2026-12-21T21:48:39+00:00"
+  },
+  {
+    "id": "t90266676",
+    "origin": "feed",
+    "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+    "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+    "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut […]",
+    "source": "NASA",
+    "published": "2026-12-21T21:27:20+00:00",
+    "text_file": "state/sources/t90266676.txt"
   },
   {
     "id": "t358f7949",
@@ -942,6 +1038,16 @@
     "published": "2026-12-21T21:07:50+00:00"
   },
   {
+    "id": "t717fa506",
+    "origin": "feed",
+    "title": "NASA Looks Ahead to Moon Base Mission Control",
+    "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+    "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
+    "source": "NASA",
+    "published": "2026-12-21T21:05:16+00:00",
+    "text_file": "state/sources/t717fa506.txt"
+  },
+  {
     "id": "tabb05f6f",
     "origin": "feed",
     "title": "Combatting trafficking: Giant African rats demonstrate scent detection skills at California zoo",
@@ -951,6 +1057,24 @@
     "published": "2026-12-21T21:03:42+00:00"
   },
   {
+    "id": "t3139b811",
+    "origin": "feed",
+    "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+    "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+    "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
+    "source": "NASA",
+    "published": "2026-12-21T20:28:21+00:00"
+  },
+  {
+    "id": "t9c60b82d",
+    "origin": "feed",
+    "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+    "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+    "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will support NASA’s […]",
+    "source": "NASA",
+    "published": "2026-12-21T19:56:24+00:00"
+  },
+  {
     "id": "t7d38c44b",
     "origin": "feed",
     "title": "The Clovis may have overlapped with another ice age group in Wyoming 12,900 years ago, controversial study claims",
@@ -958,24 +1082,6 @@
     "summary": "Archaeologists found Clovis and Folsom spearpoints together in the same 12,900-year-old Wyoming sediment layer.",
     "source": "Live Science",
     "published": "2026-12-21T19:30:43+00:00"
-  },
-  {
-    "id": "t1e68b5d1",
-    "origin": "feed",
-    "title": "How a Maasai women’s finance group turned to grassland restoration to hedge against droughts",
-    "url": "https://news.mongabay.com/2026/12/how-a-maasai-womens-finance-group-turned-to-grassland-restoration-to-hedge-against-droughts/",
-    "summary": "SAKALA, Tanzania — In the past two years, Normeshuki Senge lost nearly 50 of her livestock. It was a moment that spurred her to focus a women’s finance support group she founded on grassland restoration near the famed Serengeti–Mara ecosystem. The loss happened mainly during prolonged dry seasons, when pasture and water became increasingly difficult […]",
-    "source": "Mongabay",
-    "published": "2026-12-21T19:27:20+00:00"
-  },
-  {
-    "id": "t187348d2",
-    "origin": "feed",
-    "title": "Tiny Colorado shrew is the first new US land mammal named in 88 years",
-    "url": "https://news.mongabay.com/2026/12/tiny-colorado-shrew-is-the-first-new-us-land-mammal-named-in-88-years/",
-    "summary": "For the first time in 88 years, scientists have named a new-to-science mammal from the United States. It’s a tiny shrew from the mountains of southwestern Colorado state, about as long as an index finger and lighter than a ping-pong ball. “It’s incredibly exciting to find a new species, especially a mammal, right here in […]",
-    "source": "Mongabay",
-    "published": "2026-12-21T18:59:31+00:00"
   },
   {
     "id": "tdbbd23c9",
@@ -1016,6 +1122,15 @@
     "text_file": "state/sources/tc83572b9.txt"
   },
   {
+    "id": "tc2511438",
+    "origin": "feed",
+    "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+    "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+    "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of […]",
+    "source": "NASA",
+    "published": "2026-12-21T16:36:57+00:00"
+  },
+  {
     "id": "t0f6e4ab7",
     "origin": "feed",
     "title": "Congress Passes Weather Forecasting Modernization Act",
@@ -1054,15 +1169,6 @@
     "source": "Science News",
     "published": "2026-12-21T16:00:00+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "te9dfae6b",
-    "origin": "feed",
-    "title": "Intense breathwork causes similar brain changes to psychedelics",
-    "url": "https://www.newscientist.com/article/2605731-intense-breathwork-causes-similar-brain-changes-to-psychedelics/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "The brain states induced by breathwork and psychedelics like DMT may have “a shared neural signature”. With psychedelic drugs increasingly showing potential for treating mental health conditions, the finding suggests that breathwork may be a more accessible alternative",
-    "source": "New Scientist",
-    "published": "2026-12-21T15:14:36+00:00"
   },
   {
     "id": "tb7e3d68f",
@@ -1167,15 +1273,6 @@
     "summary": "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone layer’s long-term recovery remains on track.",
     "source": "ScienceDaily",
     "published": "2026-12-21T10:18:40+00:00"
-  },
-  {
-    "id": "t29e44ed3",
-    "origin": "feed",
-    "title": "How did early Christians celebrate Christmas?",
-    "url": "https://www.livescience.com/archaeology/how-did-early-christians-celebrate-christmas",
-    "summary": "Today, Christmas is an important Christian holiday celebrated in many ways. But how did the party start?",
-    "source": "Live Science",
-    "published": "2026-12-21T10:00:00+00:00"
   },
   {
     "id": "t8476c31e",
