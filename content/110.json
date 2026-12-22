@@ -1,0 +1,195 @@
+{
+  "topic": "Hutan yang tenggelam jadi rumah ikan di dasar laut",
+  "image_query": "Bazaruto Archipelago",
+  "pillar": "Hewan dan alam",
+  "hook_options": [
+    "Bekas hutan ini kini jadi rumah ikan di dasar laut",
+    "Hutan tenggelam ternyata jadi rumah ikan"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "title": "Bekas hutan ini kini jadi rumah ikan di dasar laut",
+      "body": "Di lepas pantai Mozambique, Afrika, hutan pesisir yang tenggelam berubah menjadi terumbu tempat ikan hidup.",
+      "image_query": "Bazaruto Archipelago",
+      "icon": "fish",
+      "takeaway": "Hutan yang tenggelam bisa jadi rumah baru ikan."
+    },
+    {
+      "type": "fact",
+      "title": "Dulu daratan, sekarang dasar laut",
+      "body": "Pantai di sana dulu berupa hutan dan rawa. Tanaman yang mati menumpuk jadi gambut, yaitu tanah gelap dari sisa tumbuhan. Lalu air laut naik pelan-pelan dan menenggelamkannya.",
+      "icon": "leaf",
+      "takeaway": "Naiknya air laut menenggelamkan hutan pesisir."
+    },
+    {
+      "type": "compare",
+      "title": "Umurnya bukan jutaan tahun",
+      "body": "Pengukuran menunjukkan gambut itu terbentuk antara **300 sampai 5.000 tahun lalu**.",
+      "viz": {
+        "kind": "stat",
+        "value": "300-5.000",
+        "label": "tahun umur gambut",
+        "note": "hasil uji penanggalan radiokarbon"
+      },
+      "icon": "clock",
+      "takeaway": "Gambut ini berumur ratusan sampai ribuan tahun."
+    },
+    {
+      "type": "fact",
+      "title": "Tanpa karang hidup, tetap ramai",
+      "body": "Di sana tidak ada karang hidup sama sekali. Tapi kehidupan laut tetap berlimpah di sana.",
+      "image_query": "Seagrass",
+      "icon": "fish",
+      "takeaway": "Tanpa karang hidup pun, kehidupan laut berkembang."
+    },
+    {
+      "type": "compare",
+      "title": "Sama ramainya dengan terumbu karang",
+      "body": "Satu terumbu gambut dihuni **26 sampai 36 jenis ikan kecil**. Keragaman ikannya mirip terumbu karang di dekatnya.",
+      "viz": {
+        "kind": "stat",
+        "value": "26-36",
+        "label": "jenis ikan kecil",
+        "note": "di satu terumbu gambut"
+      },
+      "icon": "fish",
+      "takeaway": "Ikan di sana sama beragamnya dengan di terumbu karang."
+    },
+    {
+      "type": "fact",
+      "title": "Hidup di tempat yang keras",
+      "body": "Terumbu gambut hanya **2 sampai 4 meter** di bawah laut, kira-kira dua kali tinggi pintu rumah. Saat air surut, bagiannya bisa terbuka dan terkena matahari langsung.",
+      "viz": {
+        "kind": "stat",
+        "value": "2-4 m",
+        "label": "kedalaman air",
+        "note": "dangkal, kena sinar matahari"
+      },
+      "icon": "droplet",
+      "takeaway": "Tempat tinggal ikan ini dangkal dan keras."
+    },
+    {
+      "type": "fact",
+      "title": "Kaitannya denganmu",
+      "body": "Tempat seperti ini jarang tercatat di peta. Para peneliti menduga yang serupa mungkin ada di pantai lain, dan bisa jadi tempat berlindung bagi hewan laut.",
+      "icon": "globe",
+      "takeaway": "Tempat baru ini bisa jadi cadangan rumah ikan."
+    },
+    {
+      "type": "cta",
+      "title": "Ikuti @alwaysfact_",
+      "body": "Ikuti @alwaysfact_ untuk fakta sains tak terduga tiap hari. Kirim ke temanmu yang suka laut!",
+      "icon": "bulb"
+    }
+  ],
+  "caption": "Hutan pantai yang tenggelam ternyata berubah jadi rumah ikan.\n\nDi Mozambique, air laut yang naik menenggelamkan hutan pesisir. Sisa tumbuhannya, yaitu gambut, kini jadi rumah bagi banyak kehidupan laut, padahal tanpa karang hidup.\n\nKirim ke temanmu yang suka laut!\n\nSumber: ScienceDaily (Scientific Reports, studi BCSS Ocean Observatory)",
+  "hashtags": [
+    "sains",
+    "faktasains",
+    "alwaysfact",
+    "laut",
+    "terumbukarang",
+    "alam",
+    "hewan",
+    "edukasi"
+  ],
+  "claims": [
+    {
+      "text": "Kenaikan air laut selama beberapa ribu tahun terakhir menenggelamkan daratan pesisir, dan terumbu gambut terbentuk dari sisa tumbuhan hutan serta rawa pantai.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm"
+    },
+    {
+      "text": "Gambut itu terbentuk antara sekitar 300 dan 5.000 tahun lalu menurut penanggalan radiokarbon.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm"
+    },
+    {
+      "text": "Terumbu gambut tidak memiliki karang hidup, tetapi dihuni banyak kehidupan laut.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm"
+    },
+    {
+      "text": "Satu terumbu gambut dihuni 26 sampai 36 jenis ikan kecil, dengan keragaman ikan yang sebanding dengan terumbu karang di dekatnya.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm"
+    },
+    {
+      "text": "Terumbu gambut berada di air sedalam 2 sampai 4 meter dan sering terbuka saat air pasang surut.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm"
+    },
+    {
+      "text": "Formasi serupa mungkin belum ditemukan di pesisir Asia Tenggara, Karibia, dan Afrika Barat, dan bisa menjadi tempat berlindung bagi sebagian hewan laut.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm"
+    }
+  ],
+  "music_suggestions": [
+    "tenang dan penasaran, tempo sedang",
+    "ambient laut lembut, tempo lambat",
+    "ceria ringan, tempo sedang"
+  ],
+  "id": "110",
+  "status": "queued",
+  "verification": [
+    {
+      "claim": 1,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
+      "quote": "Rising sea levels gradually submerged these landscapes over the past several thousand years, a process that continues today.",
+      "note": "kalimat langsung dari teks sumber",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 2,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
+      "quote": "Using radiocarbon dating (14C), researchers determined that the peat formed between approximately 300 and 5,000 years ago.",
+      "note": "kalimat langsung dari teks sumber",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 3,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
+      "quote": "Although the peat reefs contain no living coral, they support an abundance of marine life.",
+      "note": "kalimat langsung dari teks sumber",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 4,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
+      "quote": "Individual peat reefs supported between 26 and 36 species of small fish, with patterns of fish diversity comparable to those observed on the coral reef.",
+      "note": "kalimat langsung dari teks sumber",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 5,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
+      "quote": "Located in water just 2 to 4 meters deep, they are regularly exposed by changing tides and receive considerably more sunlight than the deeper coral reef.",
+      "note": "kalimat langsung dari teks sumber",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 6,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
+      "quote": "Similar formations may remain undiscovered along coastlines in Southeast Asia, the Caribbean, and West Africa.",
+      "note": "kalimat langsung dari teks sumber",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 0,
+      "verdict": "supported",
+      "note": "slides and caption say nothing stronger than the claims"
+    }
+  ],
+  "origin": "routine",
+  "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
+  "topic_id": "ta9d55101",
+  "image_credits": []
+}
