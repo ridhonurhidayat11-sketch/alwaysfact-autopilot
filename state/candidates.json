@@ -1,10 +1,40 @@
 [
   {
+    "id": "t6bdfd79f",
+    "origin": "feed",
+    "title": "How to watch the Ursid meteor shower",
+    "url": "https://www.bbc.co.uk/news/videos/c32l5y4l7kn2o?at_medium=RSS&at_campaign=rss",
+    "summary": "The Ursid meteor shower runs between 17 to 26 December, peaking around 22 December.",
+    "source": "BBC Science",
+    "published": "2026-12-22T10:47:39+00:00",
+    "text_file": "state/sources/t6bdfd79f.txt"
+  },
+  {
+    "id": "t36ad2bab",
+    "origin": "feed",
+    "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
+    "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+    "summary": "Further rain, snow, and powerful winds are forecast on Tuesday as millions try to make journeys for Christmas.",
+    "source": "BBC Science",
+    "published": "2026-12-22T10:46:00+00:00",
+    "text_file": "state/sources/t36ad2bab.txt"
+  },
+  {
+    "id": "t0193a10c",
+    "origin": "feed",
+    "title": "Can we boost our own GLP-1 as an alternative to drugs like Ozempic?",
+    "url": "https://www.newscientist.com/article/2602270-can-we-boost-our-own-glp-1-as-an-alternative-to-drugs-like-ozempic/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "summary": "Weight-loss drugs based on satiety hormones such as GLP-1 are incredibly effective, but research is revealing many ways to stimulate your natural levels",
+    "source": "New Scientist",
+    "published": "2026-12-22T10:30:00+00:00",
+    "text_file": "state/sources/t0193a10c.txt"
+  },
+  {
     "id": "t71cb753e",
     "origin": "feed",
     "title": "'Mau seperti apa kondisinya, saya ikhlaskan' – Duka Desa Situsaeur setelah puluhan warganya jadi korban kecelakaan KM Virgo",
     "url": "https://www.bbc.com/indonesia/articles/c6vggelnjn00o?at_medium=RSS&at_campaign=rss",
-    "summary": "Dari ratusan korban KM Virgo Transport 8, puluhan orang berasal dari sebuah desa di Kabupaten Garut, bernama Desa Situsaeur.",
+    "summary": "Dari ratusan korban KM Virgo Transport 8 yang tenggelam di Laut Jawa, puluhan orang berasal dari sebuah desa di Kabupaten Garut, bernama Desa Situsaeur.",
     "source": "BBC Indonesia",
     "published": "2026-12-22T09:34:26+00:00",
     "text_file": "state/sources/t71cb753e.txt"
@@ -190,16 +220,6 @@
     "text_file": "state/sources/t1ce126aa.txt"
   },
   {
-    "id": "t36ad2bab",
-    "origin": "feed",
-    "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
-    "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-    "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-    "source": "BBC Science",
-    "published": "2026-12-22T03:36:05+00:00",
-    "text_file": "state/sources/t36ad2bab.txt"
-  },
-  {
     "id": "t77233cae",
     "origin": "feed",
     "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
@@ -317,6 +337,46 @@
     "published": "2026-12-22T00:00:02+00:00"
   },
   {
+    "id": "t75db1c30",
+    "origin": "feed",
+    "title": "Job satisfaction trends need a closer look",
+    "url": "https://www.nature.com/articles/d41586-026-04182-w",
+    "summary": "",
+    "source": "Nature",
+    "published": "2026-12-22T00:00:00+00:00",
+    "text_file": "state/sources/t75db1c30.txt"
+  },
+  {
+    "id": "t31a44a41",
+    "origin": "feed",
+    "title": "What is the function of consciousness? The answer could shape AI",
+    "url": "https://www.nature.com/articles/d41586-026-04185-7",
+    "summary": "",
+    "source": "Nature",
+    "published": "2026-12-22T00:00:00+00:00",
+    "text_file": "state/sources/t31a44a41.txt"
+  },
+  {
+    "id": "t96d73e96",
+    "origin": "feed",
+    "title": "Scientific responsibility does not end at publication",
+    "url": "https://www.nature.com/articles/d41586-026-04183-9",
+    "summary": "",
+    "source": "Nature",
+    "published": "2026-12-22T00:00:00+00:00",
+    "text_file": "state/sources/t96d73e96.txt"
+  },
+  {
+    "id": "t4a40efcd",
+    "origin": "feed",
+    "title": "Journals mustn’t penalize authors who use AI for language support",
+    "url": "https://www.nature.com/articles/d41586-026-04184-8",
+    "summary": "",
+    "source": "Nature",
+    "published": "2026-12-22T00:00:00+00:00",
+    "text_file": "state/sources/t4a40efcd.txt"
+  },
+  {
     "id": "t9c6d3897",
     "origin": "feed",
     "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
@@ -361,8 +421,7 @@
     "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
     "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
     "source": "BBC Science",
-    "published": "2026-12-21T22:13:31+00:00",
-    "text_file": "state/sources/t9c9fb2d6.txt"
+    "published": "2026-12-21T22:13:31+00:00"
   },
   {
     "id": "tbd01c2ae",
@@ -668,15 +727,6 @@
     "text_file": "state/sources/te9dfae6b.txt"
   },
   {
-    "id": "tccb27d73",
-    "origin": "feed",
-    "title": "How to spot the peak of the Ursid meteor shower this week",
-    "url": "https://www.bbc.co.uk/weather/articles/c6742x7npkywo?at_medium=RSS&at_campaign=rss",
-    "summary": "The peak of the last meteor shower of the year is set to light up the night sky this week.",
-    "source": "BBC Science",
-    "published": "2026-12-21T15:00:51+00:00"
-  },
-  {
     "id": "t7d18bd3a",
     "origin": "feed",
     "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
@@ -712,8 +762,7 @@
     "url": "https://www.newscientist.com/article/2605582-the-us-was-premature-in-approving-a-cancer-detecting-blood-test/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "Blood tests for detecting cancer shouldn't be rolled out without robust evidence that they save lives – the US's recent approval was premature, says Deborah Cohen",
     "source": "New Scientist",
-    "published": "2026-12-21T14:55:48+00:00",
-    "text_file": "state/sources/t473e80d1.txt"
+    "published": "2026-12-21T14:55:48+00:00"
   },
   {
     "id": "t46ecc40a",
@@ -941,15 +990,6 @@
     "text_file": "state/sources/t6f4504f2.txt"
   },
   {
-    "id": "t24b46720",
-    "origin": "feed",
-    "title": "A mysterious octopus explosion is taking the UK coast by storm – will it last?",
-    "url": "https://www.newscientist.com/article/2604787-uks-unprecedented-octopus-explosion-set-to-continue-as-seas-heat-up/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "An unprecedented bloom in octopus numbers around south-west England has brought opportunities and challenges for the fishing industry, raising questions about how to handle their impact on other species",
-    "source": "New Scientist",
-    "published": "2026-12-21T08:00:00+00:00"
-  },
-  {
     "id": "ta0fd58eb",
     "origin": "feed",
     "title": "Can you solve it? A right box of crackers",
@@ -1091,8 +1131,7 @@
     "url": "https://www.nature.com/articles/d41586-026-03968-2",
     "summary": "",
     "source": "Nature",
-    "published": "2026-12-21T00:00:00+00:00",
-    "text_file": "state/sources/ta4a1d4f6.txt"
+    "published": "2026-12-21T00:00:00+00:00"
   },
   {
     "id": "tafee9441",
@@ -1101,8 +1140,7 @@
     "url": "https://www.nature.com/articles/s41586-026-11551-y",
     "summary": "",
     "source": "Nature",
-    "published": "2026-12-21T00:00:00+00:00",
-    "text_file": "state/sources/tafee9441.txt"
+    "published": "2026-12-21T00:00:00+00:00"
   },
   {
     "id": "tb942fab9",
@@ -1111,8 +1149,7 @@
     "url": "https://www.nature.com/articles/d41586-026-04045-4",
     "summary": "",
     "source": "Nature",
-    "published": "2026-12-21T00:00:00+00:00",
-    "text_file": "state/sources/tb942fab9.txt"
+    "published": "2026-12-21T00:00:00+00:00"
   },
   {
     "id": "t82dc2eb4",
@@ -1121,23 +1158,13 @@
     "url": "https://www.nature.com/articles/d41586-026-04177-7",
     "summary": "",
     "source": "Nature",
-    "published": "2026-12-21T00:00:00+00:00",
-    "text_file": "state/sources/t82dc2eb4.txt"
+    "published": "2026-12-21T00:00:00+00:00"
   },
   {
     "id": "tfae04625",
     "origin": "feed",
     "title": "Microbe mug shots: what drawing cartoons taught me about communicating science",
     "url": "https://www.nature.com/articles/d41586-026-03477-2",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-21T00:00:00+00:00"
-  },
-  {
-    "id": "tc49e36f5",
-    "origin": "feed",
-    "title": "Tragic gene-editing deaths in children expose weaknesses in China’s ethics governance",
-    "url": "https://www.nature.com/articles/d41586-026-04135-3",
     "summary": "",
     "source": "Nature",
     "published": "2026-12-21T00:00:00+00:00"
@@ -1392,15 +1419,6 @@
     "published": "2026-12-19T02:35:19+00:00"
   },
   {
-    "id": "tf31ab281",
-    "origin": "feed",
-    "title": "100 Years of Attenborough: a festive song by Nature",
-    "url": "https://www.nature.com/articles/d41586-026-04164-y",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-19T00:00:00+00:00"
-  },
-  {
     "id": "te1daf7c8",
     "origin": "feed",
     "title": "Scientists discover first new land mammal in the US for 88 years",
@@ -1487,24 +1505,6 @@
     "source": "The Conversation Indonesia",
     "published": "2026-12-18T02:03:28+00:00",
     "text_file": "state/sources/tfdad0078.txt"
-  },
-  {
-    "id": "tb44c4b21",
-    "origin": "feed",
-    "title": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
-    "url": "https://www.nature.com/articles/s41586-026-11216-w",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-18T00:00:00+00:00"
-  },
-  {
-    "id": "t845532c7",
-    "origin": "feed",
-    "title": "Magical leaves and dug-up poetry: Books in brief",
-    "url": "https://www.nature.com/articles/d41586-026-04046-3",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-18T00:00:00+00:00"
   },
   {
     "id": "td2629a22",
@@ -1742,6 +1742,16 @@
     "text_file": "state/sources/ted457cdf.txt"
   },
   {
+    "id": "t716be248",
+    "origin": "feed",
+    "title": "Tambak Udang Ganggu Akses Nelayan Lombok",
+    "url": "https://mongabay.co.id/2026/12/22/tambak-udang-ganggu-akses-nelayan-lombok/",
+    "summary": "Bau menyengat menusuk hidung saat melintasi jalan raya Desa Gumantar, Kecamatan Kayangan, Kabupaten Lombok Utara (KLU) Rabu, (11/11/26). Warga menyebut, aroma tak sedap itu berasal dari tambak udang yang banyak bertebaran di sekitar desa. Nawilah, pemilik warung di pinggir jalan sudah lama mengeluhkan keberadaan tambak-tambak itu. Terutama saat panen yang acapkali menimbulkan bau tak sedap. […] Th",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t716be248.txt"
+  },
+  {
     "id": "te566dcc2",
     "origin": "feed",
     "title": "Apa Peran Jamur dalam Ekosistem Hutan?",
@@ -1808,8 +1818,7 @@
     "url": "https://mongabay.co.id/2026/12/21/ikan-gobi-dari-maluku-si-mungil-ukuran-21-milimeter-yang-baru-dikenal-dunia-sains/",
     "summary": "Ukurannya hanya sekitar 16-21 milimeter. Namun ikan kecil dari Pulau Ambon dan Pulau Seram, perairan Maluku ini, kini resmi tercatat sebagai spesies baru bagi ilmu pengetahuan: Gobiodon limmoni. Temuan itu diterbitkan dalam Raffles Bulletin of Zoology pada 6 April 2026. Tim peneliti dari Badan Riset dan Inovasi Nasional (BRIN) dipimpin Kunto Wibowo dan Tonisman Harefa. […] The post Ikan Gobi dari ",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/tb1eed18f.txt"
+    "published": ""
   },
   {
     "id": "t109f345b",
@@ -1844,15 +1853,6 @@
     "title": "Ketika Ruang Hidup dan Budaya Masyarakat Adat di Merauke Terenggut PSN",
     "url": "https://mongabay.co.id/2026/12/20/ketika-ruang-hidup-dan-budaya-masyarakat-adat-di-merauke-terenggut-psn/",
     "summary": "Sejak 2024 hingga kini, perusahaan pengembang proyek strategis nasional (PSN) untuk pengembangan Kawasan Sentra Produksi Pangan dan Energi sudah lakukan pembukaan lahan, penggusuran hutan, dusun pangan, serta kawasan rawa yang menjadi bagian dari wilayah adat di Kampung Wanam, Distrik Ilwayab, dan Kampung Salamepe, Nakias, serta Tagaepe, Distrik Ngguti, Merauke. Upaya warga mempertahankan wilayah ",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t645b4232",
-    "origin": "feed",
-    "title": "Akankah Nasib Awak Kapal Perikanan Membaik Setelah Indonesia Bertahan di Tier 2?",
-    "url": "https://mongabay.co.id/2026/12/20/akankah-nasib-awak-kapal-perikanan-membaik-setelah-indonesia-bertahan-di-tier-2/",
-    "summary": "Indonesia dinilai belum layak masuk kelompok negara di dunia yang menyandang predikat Tier 2 dalam Laporan Perdagangan Orang 2026 yang dirilis Departemen Luar Negeri Amerika Serikat. Sebaliknya, Indonesia layak masuk Tier 2 Watch List. Tier 2 Watch List atau masih dalam pantauan khusus adalah negara yang belum sepenuhnya memenuhi standar minimum undang-undang antiperdagangan orang AS. […] The post",
     "source": "Mongabay Indonesia",
     "published": ""
   }
