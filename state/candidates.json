@@ -1,5 +1,45 @@
 [
   {
+    "id": "t3a4e83b0",
+    "origin": "feed",
+    "title": "Physicists use light to 'see' an atom, without actually illuminating it",
+    "url": "https://phys.org/news/2026-12-physicists-atom-illuminating.html",
+    "summary": "Imagine that shining a flashlight into a pitch-black room allowed you to \"see\" an object that was still in the dark, entirely outside of the light's beam. That's essentially what MIT physicists have managed to do at the quantum scale.",
+    "source": "Phys.org",
+    "published": "2026-12-23T21:40:03+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tebc04b45",
+    "origin": "feed",
+    "title": "Zebra finches use the same brain clock to remember songs and sing them",
+    "url": "https://phys.org/news/2026-12-zebra-finches-brain-clock-songs.html",
+    "summary": "The distinctive song of a zebra finch—a reliable sequence of sounds that the bird sings again and again, never missing a beat—is the result of months of practice. Baby songbirds learn their tune from a parent, then fine-tune their own song until they get it right.",
+    "source": "Phys.org",
+    "published": "2026-12-23T21:20:04+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "te5a02636",
+    "origin": "feed",
+    "title": "'Bat-friendly' amber lighting may not be so bat-friendly after all",
+    "url": "https://phys.org/news/2026-12-friendly-amber.html",
+    "summary": "Switching to \"wildlife-friendly\" LED lights may not be enough to protect a rare species of bat, say scientists at the University of Bath, who have published new research highlighting that reducing artificial light at night is far more effective than changing its color.",
+    "source": "Phys.org",
+    "published": "2026-12-23T21:00:08+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t5ac4a9f1",
+    "origin": "feed",
+    "title": "The hidden language barrier of math word problems",
+    "url": "https://phys.org/news/2026-12-hidden-language-barrier-math-word.html",
+    "summary": "A teacher buys three packs of pencils, each containing 24 pencils of red, blue and green. She distributes the pencils equally among six students. How many pencils does each student receive? If you're stumped, it might not be because of your math skills. The difficulty comes from how the problem is written.",
+    "source": "Phys.org",
+    "published": "2026-12-23T21:00:06+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
     "id": "tf9046ab7",
     "origin": "feed",
     "title": "How ancient Mesopotamians built the world's first trade networks",
@@ -36,8 +76,7 @@
     "url": "https://phys.org/news/2026-12-stacked-graphene-hosts-unusual-magnetic.html",
     "summary": "Graphene, a material composed of a single layer of carbon atoms arranged in a hexagonal honeycomb lattice, is used for various applications due to its numerous advantageous properties. When multiple graphene layers are stacked on top of each other, the way in which they are aligned can produce markedly different electronic properties.",
     "source": "Phys.org",
-    "published": "2026-12-23T20:20:05+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-23T20:20:05+00:00"
   },
   {
     "id": "t50135a91",
@@ -46,8 +85,7 @@
     "url": "https://phys.org/news/2026-12-cooling-captured-amines-ice-crystals.html",
     "summary": "Researchers in Japan have discovered that carbon dioxide (CO2) already captured by amines can be retained in ice-like cage crystals known as clathrate hydrates simply by adding tetrahydrofuran (THF) and cooling the solution. The resulting hydrates incorporate both the amines and their CO2-bound chemical species (such as carbamates), and several of the crystals exhibited a distinct blue color. The ",
     "source": "Phys.org",
-    "published": "2026-12-23T20:00:10+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-23T20:00:10+00:00"
   },
   {
     "id": "t7bf42084",
@@ -56,8 +94,7 @@
     "url": "https://phys.org/news/2026-12-citizen-science-memory-fukushima-alive.html",
     "summary": "How do societies remember disasters whose consequences continue long after the events themselves have faded from public attention? A new book chapter by Yasuhito Abe, an associate professor at Doshisha University, explores this question through the citizen-led radiation monitoring activities that emerged in Japan following the 2011 Fukushima Daiichi nuclear disaster. Published in \"The Routledge Co",
     "source": "Phys.org",
-    "published": "2026-12-23T20:00:05+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-23T20:00:05+00:00"
   },
   {
     "id": "t98a00f18",
@@ -66,8 +103,7 @@
     "url": "https://phys.org/news/2026-12-tuning-tin-thickness-electron-electrical.html",
     "summary": "Next-generation computers could use the magnetic properties of electrons to store and process information with less power. Known as spintronics, this approach leverages electron spin, the physical property that makes electrons behave like tiny magnets. To read information stored in spin states, however, devices must convert spin currents into electrical signals efficiently enough to detect even we",
     "source": "Phys.org",
-    "published": "2026-12-23T19:40:08+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-23T19:40:08+00:00"
   },
   {
     "id": "td251c1bb",
@@ -89,15 +125,6 @@
     "text_file": "state/sources/te033c2e2.txt"
   },
   {
-    "id": "tceed2fb8",
-    "origin": "feed",
-    "title": "Quantum interface links more than 100 atoms to one optical fiber while keeping each accessible",
-    "url": "https://phys.org/news/2026-12-quantum-interface-links-atoms-optical.html",
-    "summary": "Connecting quantum devices into larger networks requires interfaces linking individually controllable atoms with photons in optical fibers. In a recent study, researchers from Japan developed a quantum interface coupling more than 100 individually addressable cesium atoms to an optical nanofiber. Their approach allows selected atoms to be excited with a focused laser and their emitted photons to c",
-    "source": "Phys.org",
-    "published": "2026-12-23T19:00:01+00:00"
-  },
-  {
     "id": "t623e9dc1",
     "origin": "feed",
     "title": "'Avengers: Doomsday' mid-credits and post-credits scenes explained",
@@ -108,15 +135,6 @@
     "text_file": "state/sources/t623e9dc1.txt"
   },
   {
-    "id": "tc7ddb6eb",
-    "origin": "feed",
-    "title": "A simpler route to polymers that change color under mechanical force",
-    "url": "https://phys.org/news/2026-12-simpler-route-polymers-mechanical.html",
-    "summary": "Have you ever wondered whether a piece of plastic could tell you when it has been stretched, compressed or damaged? Imagine pulling a polymer and watching it change color, providing a visible record of the mechanical forces it has experienced. This is one of the possibilities offered by polymer mechanochemistry, a field that explores how mechanical forces can trigger chemical reactions.",
-    "source": "Phys.org",
-    "published": "2026-12-23T18:40:01+00:00"
-  },
-  {
     "id": "t4b220425",
     "origin": "feed",
     "title": "The Guardian view on the star of Bethlehem: modern humanity needs its guiding lights too. | Editorial",
@@ -125,24 +143,6 @@
     "source": "The Guardian Science",
     "published": "2026-12-23T18:30:39+00:00",
     "text_file": "state/sources/t4b220425.txt"
-  },
-  {
-    "id": "t110c2960",
-    "origin": "feed",
-    "title": "NASA's Curiosity Mars rover sets record for longest-operating surface mission",
-    "url": "https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html",
-    "summary": "On Wednesday, NASA's Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more day than NASA's Opportunity rover operated on Mars.",
-    "source": "Phys.org",
-    "published": "2026-12-23T18:30:01+00:00"
-  },
-  {
-    "id": "tafac4356",
-    "origin": "feed",
-    "title": "Tough, self-healing hydrogels that mimic hagfish slime could help limit flood damage",
-    "url": "https://phys.org/news/2026-12-tough-hydrogels-mimic-hagfish-slime.html",
-    "summary": "Taking inspiration from the defensive mechanism used by hagfish, NTU Singapore scientists have created synthetic hydrogels that mirror the fish's slime. Synthesized from commonly used industrial chemicals, the hydrogel polymers swell within hours when immersed in seawater. They are also highly stretchable, reaching nearly 20 times their original length.",
-    "source": "Phys.org",
-    "published": "2026-12-23T18:20:08+00:00"
   },
   {
     "id": "t9db1b988",
@@ -245,16 +245,6 @@
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "te2d27c72",
-    "origin": "feed",
-    "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
-    "url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
-    "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
-    "source": "Space.com",
-    "published": "2026-12-23T16:00:00+00:00",
-    "text_file": "state/sources/te2d27c72.txt"
-  },
-  {
     "id": "tc42e3851",
     "origin": "feed",
     "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
@@ -263,6 +253,16 @@
     "source": "Space.com",
     "published": "2026-12-23T16:00:00+00:00",
     "text_file": "state/sources/tc42e3851.txt"
+  },
+  {
+    "id": "te2d27c72",
+    "origin": "feed",
+    "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
+    "url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
+    "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
+    "source": "Space.com",
+    "published": "2026-12-23T16:00:00+00:00",
+    "text_file": "state/sources/te2d27c72.txt"
   },
   {
     "id": "t66d53762",
@@ -563,21 +563,21 @@
     "text_file": "state/sources/tae292bfe.txt"
   },
   {
-    "id": "t6ed059de",
-    "origin": "feed",
-    "title": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch",
-    "url": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
-    "summary": "Now that SpaceX has pulled off a full return of its giant Starship launch vehicle, attention is shifting to 2027 and Florida.",
-    "source": "Space.com",
-    "published": "2026-12-23T11:00:00+00:00",
-    "text_file": "state/sources/t6ed059de.txt"
-  },
-  {
     "id": "t5e67e1df",
     "origin": "feed",
     "title": "Christmas Eve supermoon: The closest full moon since 2018 rises tonight! Here's what to expect",
     "url": "https://www.space.com/stargazing/christmas-eve-supermoon-the-closest-full-moon-since-2018-rises-tonight-heres-what-to-expect",
     "summary": "The December full moon rises tonight as a spectacular supermoon — aka the ultimate Christmas bauble.",
+    "source": "Space.com",
+    "published": "2026-12-23T11:00:00+00:00",
+    "text_file": "state/sources/t5e67e1df.txt"
+  },
+  {
+    "id": "t6ed059de",
+    "origin": "feed",
+    "title": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch",
+    "url": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
+    "summary": "Now that SpaceX has pulled off a full return of its giant Starship launch vehicle, attention is shifting to 2027 and Florida.",
     "source": "Space.com",
     "published": "2026-12-23T11:00:00+00:00"
   },
