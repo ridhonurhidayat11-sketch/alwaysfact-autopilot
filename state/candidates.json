@@ -1,33 +1,238 @@
 [
   {
+    "id": "t242d6c97",
+    "origin": "feed",
+    "title": "Revisits signal serious interest, but motives shape who buys online",
+    "url": "https://phys.org/news/2026-12-revisits-buys-online.html",
+    "summary": "When people shop online, they rarely move in a straight line. They click on one option, read a few details about the product or service, move to another option, and then almost inevitably return to something they already saw.",
+    "source": "Phys.org",
+    "published": "2026-12-23T01:40:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t5e422f64",
+    "origin": "feed",
+    "title": "Satgas Tim Penatar Pemerintah (TPP) lawan disinformasi mulai bekerja Januari 2027 – 'Ini seperti humas pemerintah dan rawan bungkam suara kritis'",
+    "url": "https://www.bbc.com/indonesia/articles/cqm22nr4xnk4o?at_medium=RSS&at_campaign=rss",
+    "summary": "Pembentukan Satgas Tim Penatar Pemerintah (TPP) untuk melawan disinformasi dinilai akademisi dan masyarakat sipil tidak tepat sasaran dan cenderung berfungsi sebagai humas pemerintah. Bahkan keberadaannya rawan membungkam suara kritis yang selama ini muncul.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-23T01:38:29+00:00",
+    "text_file": "state/sources/t5e422f64.txt"
+  },
+  {
+    "id": "t6a57e0af",
+    "origin": "feed",
+    "title": "New method patterns water-loving and water-repelling zones on 3D objects",
+    "url": "https://phys.org/news/2026-12-method-patterns-repelling-zones-3d.html",
+    "summary": "Fog harvesting uses specially engineered surfaces to obtain fresh water from tiny droplets suspended in air. However, designing efficient water-collecting surfaces with complex three-dimensional structures remains challenging. To address this issue, researchers have developed a method for creating precisely patterned water-attracting and water-repelling regions on 3D-printed objects. Their approac",
+    "source": "Phys.org",
+    "published": "2026-12-23T01:20:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tadda2c27",
+    "origin": "feed",
+    "title": "SpaceX completes first full recovery of Starship rocket",
+    "url": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
+    "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+    "source": "BBC Science",
+    "published": "2026-12-23T01:19:18+00:00",
+    "text_file": "state/sources/tadda2c27.txt"
+  },
+  {
+    "id": "te2ed5c8b",
+    "origin": "feed",
+    "title": "Law can be a strategic resource for business",
+    "url": "https://phys.org/news/2026-12-law-strategic-resource-business.html",
+    "summary": "A doctoral dissertation in business law at the University of Vaasa explores legal knowledge as a source of value creation in organizations. Robert Bird's doctoral research argues that law should also be viewed as a strategic resource that enables business development, innovation and value creation.",
+    "source": "Phys.org",
+    "published": "2026-12-23T01:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t6dab04b1",
+    "origin": "feed",
+    "title": "Sales training with AI creates efficient but introverted workplace",
+    "url": "https://phys.org/news/2026-12-sales-ai-efficient-introverted-workplace.html",
+    "summary": "An overseas medical equipment firm was spending a huge amount of money training its salespeople, only to see a significant percentage of them leave the company shortly after training.",
+    "source": "Phys.org",
+    "published": "2026-12-23T00:40:04+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t833b2ff8",
+    "origin": "feed",
+    "title": "Nanoparticles assemble inside tumor cells in new cancer immunotherapy approach",
+    "url": "https://phys.org/news/2026-12-nanoparticles-tumor-cells-cancer-immunotherapy.html",
+    "summary": "Scientists have recently developed a strategy to build functional nanoparticles directly inside tumor cell mitochondria, triggering pyroptosis and activating long-lasting antitumor immunity. The research, carried out by Professor Han Wei's team from the Hefei Institutes of Physical Science of the Chinese Academy of Sciences, in collaboration with Professor Yuan Yue from the University of Science a",
+    "source": "Phys.org",
+    "published": "2026-12-23T00:40:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t843c85b6",
+    "origin": "feed",
+    "title": "U.S. tornadoes could become 30% more frequent by midcentury under high emissions",
+    "url": "https://phys.org/news/2026-12-tornadoes-frequent-midcentury-high-emissions.html",
+    "summary": "A new climate simulation study found that tornado occurrence will increase by about 30% on average in the midcentury period of 2040–2059, with more storms popping up in the southeastern United States—away from the traditional focus of Tornado Alley. The study, led by University of Illinois Urbana-Champaign researchers Songning Wang and Robert Trapp, is published in the journal npj Natural Hazards.",
+    "source": "Phys.org",
+    "published": "2026-12-23T00:20:04+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t36c1c99a",
+    "origin": "feed",
+    "title": "Fossils help explain why cave bear bones piled up in Iberian caves",
+    "url": "https://phys.org/news/2026-12-fossils-cave-bones-piled-iberian.html",
+    "summary": "Cave bears inhabited much of Europe for hundreds of thousands of years, leaving abundant fossil remains in numerous caves. But why did so many of their skeletons accumulate in certain caves? Did the bears die during hibernation or become accidentally trapped, or were other carnivores responsible for these accumulations?",
+    "source": "Phys.org",
+    "published": "2026-12-23T00:20:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tc4f14a74",
+    "origin": "feed",
+    "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
+    "url": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
+    "summary": "Look back at some of the most striking photographs sent in by BBC Weather Watchers.",
+    "source": "BBC Science",
+    "published": "2026-12-23T00:10:34+00:00",
+    "text_file": "state/sources/tc4f14a74.txt"
+  },
+  {
+    "id": "t84ec00b7",
+    "origin": "feed",
+    "title": "Severe weather threatens busy US holiday travel",
+    "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+    "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+    "source": "BBC Science",
+    "published": "2026-12-23T00:07:08+00:00",
+    "text_file": "state/sources/t84ec00b7.txt"
+  },
+  {
+    "id": "t6f31ef80",
+    "origin": "feed",
+    "title": "How koalas are forcing us to rethink why some animals have cat-like pupils",
+    "url": "https://www.newscientist.com/article/2605923-vertical-pupils-arent-a-special-adaptation-for-predators-after-all/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "summary": "Vertical pupils were thought to have evolved to help with hunting at night, but a study of hundreds of mammalian species suggests we may need to think again",
+    "source": "New Scientist",
+    "published": "2026-12-23T00:01:00+00:00",
+    "text_file": "state/sources/t6f31ef80.txt"
+  },
+  {
+    "id": "t0751a228",
+    "origin": "feed",
+    "title": "The inside of the human womb may be as bright as moonlight",
+    "url": "https://www.newscientist.com/article/2605827-the-inside-of-the-human-womb-may-be-as-bright-as-moonlight/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "summary": "The human womb isn't a place of pitch-black darkness, new modelling suggests. Instead, the amount of light that travels through the skin to reach the fetus is equivalent to the brightness of moonlight",
+    "source": "New Scientist",
+    "published": "2026-12-23T00:01:00+00:00",
+    "text_file": "state/sources/t0751a228.txt"
+  },
+  {
+    "id": "t1664f753",
+    "origin": "feed",
+    "title": "To make cognition tractable, the brain compresses what it considers, study suggests",
+    "url": "https://phys.org/news/2026-12-cognition-tractable-brain-compresses.html",
+    "summary": "Executive control in the brain might rely on executive summaries, according to new research by scientists at The Picower Institute for Learning and Memory. Their new study shows that when animals needed to recognize and remember the appearance of objects to complete working memory tasks, the brain's executive control center, or prefrontal cortex (PFC), represented the objects in a highly compresse",
+    "source": "Phys.org",
+    "published": "2026-12-23T00:00:03+00:00"
+  },
+  {
+    "id": "tdbd48776",
+    "origin": "feed",
+    "title": "Falling for the bundle: Holiday gift sets may anchor shoppers' willingness to pay",
+    "url": "https://phys.org/news/2026-12-falling-bundle-holiday-gift-anchor.html",
+    "summary": "You're browsing holiday sales when a frying pan catches your eye. A few clicks later, you see the same pan advertised as part of a larger cookware collection. Suddenly, you're thinking less about replacing a single frying pan and more about upgrading your kitchen. The product hasn't changed, and neither has its price. But you might be more inclined to buy it.",
+    "source": "Phys.org",
+    "published": "2026-12-23T00:00:01+00:00"
+  },
+  {
+    "id": "t636a7876",
+    "origin": "feed",
+    "title": "Tujuh penemuan sains terbesar 2026, termasuk penemuan lukisan gua tertua di dunia di Indonesia",
+    "url": "https://www.bbc.com/indonesia/articles/c9n77yx43empo?at_medium=RSS&at_campaign=rss",
+    "summary": "Dari partikel berukuran sangat kecil hingga penemuan lukisan gua tertua di dunia di Indonesia, tahun 2026 diwarnai berbagai penemuan ilmiah yang patut dirayakan.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-22T23:48:09+00:00",
+    "text_file": "state/sources/t636a7876.txt"
+  },
+  {
+    "id": "t09022c1b",
+    "origin": "feed",
+    "title": "Giant galaxies may grow in popcorn-like bursts, radio images suggest",
+    "url": "https://phys.org/news/2026-12-giant-galaxies-popcorn-radio-images.html",
+    "summary": "An international team of astronomers, led by emeritus professor George Miley of Leiden Observatory, has discovered that large galaxies grow in bursts. In a paper published in Astronomy & Astrophysics, they compare these growth spurts to popcorn popping.",
+    "source": "Phys.org",
+    "published": "2026-12-22T23:40:04+00:00"
+  },
+  {
+    "id": "t83d39baf",
+    "origin": "feed",
+    "title": "Researchers propose new route to key nuclear parameters behind thorium-229 optical clocks",
+    "url": "https://phys.org/news/2026-12-route-key-nuclear-parameters-thorium.html",
+    "summary": "A research team led by Professor Tang Liyan from the Innovation Academy for Precision Measurement Science and Technology of the Chinese Academy of Sciences (CAS) has reported new progress in the precise determination of the nuclear structure properties of thorium-229. The team proposed a theoretical scheme for joint precision spectroscopy of two highly charged thorium ions to determine five key nu",
+    "source": "Phys.org",
+    "published": "2026-12-22T23:40:01+00:00"
+  },
+  {
+    "id": "te0a12eb8",
+    "origin": "feed",
+    "title": "SpaceX recovers Starship rocket, completing a 'double catch' for the first time – video",
+    "url": "https://www.theguardian.com/science/video/2026/dec/22/spacex-recovers-starship-rocket-completing-a-double-catch-for-the-first-time-video",
+    "summary": "SpaceX’s Starship returned from orbit on Tuesday and both parts of the rocket were caught in the grip of the steel launch pad arms simultaneously for the first time. The unprecedented double catch represents the first time that every major part of an orbital launch system has been recovered, a huge step in Musk’s quest to increase launches while lowering costs. Continue reading...",
+    "source": "The Guardian Science",
+    "published": "2026-12-22T23:26:03+00:00",
+    "text_file": "state/sources/te0a12eb8.txt"
+  },
+  {
+    "id": "t671b8773",
+    "origin": "feed",
+    "title": "Three time crystals on a chip lock into a shared rhythm",
+    "url": "https://phys.org/news/2026-12-crystals-chip-rhythm.html",
+    "summary": "A time crystal is matter that never comes to rest: It keeps oscillating in a steady rhythm, even though nothing drives it in that rhythm. In 2024, researchers at the Paul-Drude-Institut für Festkörperelektronik (PDI) and the Centro Atómico Bariloche and Instituto Balseiro (CAB-IB) created such a time crystal on a semiconductor chip. Now the same team has placed multiple time crystals close to one ",
+    "source": "Phys.org",
+    "published": "2026-12-22T23:20:06+00:00"
+  },
+  {
+    "id": "tba06ce0c",
+    "origin": "feed",
+    "title": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
+    "url": "https://news.mongabay.com/short-article/2026/12/landslide-kills-at-least-23-in-peru-as-el-nino-brings-heavy-rains/",
+    "summary": "LIMA, Peru (AP) — A landslide buried cars and buses on a remote stretch of highway in Peru, killing at least 23 people, including five children, authorities said Tuesday. The landslide struck in the municipality of San Gabán along the Interoceanic Highway, a winding, often narrow road linking Peru’s coast to cities in Brazil. “It’s […]",
+    "source": "Mongabay",
+    "published": "2026-12-22T22:56:18+00:00",
+    "text_file": "state/sources/tba06ce0c.txt"
+  },
+  {
+    "id": "t892ee1f7",
+    "origin": "feed",
+    "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+    "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+    "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile […]",
+    "source": "NASA",
+    "published": "2026-12-22T22:28:49+00:00",
+    "text_file": "state/sources/t892ee1f7.txt"
+  },
+  {
+    "id": "t7f39814c",
+    "origin": "feed",
+    "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+    "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+    "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown […]",
+    "source": "NASA",
+    "published": "2026-12-22T21:57:06+00:00",
+    "text_file": "state/sources/t7f39814c.txt"
+  },
+  {
     "id": "t88b04896",
     "origin": "feed",
-    "title": "AI claims another Millennium Prize Problem — the third this year",
+    "title": "AI claims another Millennium Prize Problem – the third this year",
     "url": "https://www.newscientist.com/article/2606029-ai-claims-another-millennium-prize-problem-the-third-this-year/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "With a proof almost 900 pages long, OpenAI’s team has confirmed the Birch and Swinnerton-Dyer conjecture, a revered maths problem related to elliptic curves",
     "source": "New Scientist",
     "published": "2026-12-22T21:40:31+00:00",
     "text_file": "state/sources/t88b04896.txt"
-  },
-  {
-    "id": "t9d4100a7",
-    "origin": "feed",
-    "title": "Samples suggest that meteorite IM1 was part of an interstellar object",
-    "url": "https://phys.org/news/2026-12-samples-meteorite-im1-interstellar.html",
-    "summary": "The Galileo Project, an international scientific initiative co-founded by Professor Avi Loeb and Frank H. Laukien in 2021, has announced new results from the study of meteorite CNEOS 2014-01-08 (IM1). In June 2023, an expedition (led by Loeb and coordinated by Rob McCallum of EYOS Expeditions) traveled to the South Pacific to retrieve samples of a meteorite that exploded off the coast of Papua New",
-    "source": "Phys.org",
-    "published": "2026-12-22T21:40:06+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "tbcc029b8",
-    "origin": "feed",
-    "title": "Record-breaking heat events can be predicted up to a year in advance, new study shows",
-    "url": "https://phys.org/news/2026-12-events-year-advance.html",
-    "summary": "Extreme heat can severely affect health, ecosystems, crops and infrastructure. When temperatures exceed historical records, the impacts can be particularly severe because they subject human and natural systems to conditions they did not previously experience, testing their capacity to adapt. Global warming is increasing the probability of these events, which reinforces the need to anticipate them ",
-    "source": "Phys.org",
-    "published": "2026-12-22T21:40:02+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
     "id": "t87642be1",
@@ -40,56 +245,6 @@
     "text_file": "state/sources/t87642be1.txt"
   },
   {
-    "id": "t978f96cb",
-    "origin": "feed",
-    "title": "Even the most accurate AI model misses nearly half of protein fragments in benchmark study",
-    "url": "https://phys.org/news/2026-12-accurate-ai-protein-fragments-benchmark.html",
-    "summary": "Proteins build, regulate and maintain almost all of the body's functions. When proteins are analyzed, they are broken down into short fragments called peptides. A mass spectrometer breaks the peptides down further, producing a signal pattern for each peptide called a fragmentation spectrum.",
-    "source": "Phys.org",
-    "published": "2026-12-22T21:30:03+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t360182ba",
-    "origin": "feed",
-    "title": "Nepal's deadly flood is a warning for Himalayan valleys below unstable slopes, scientists say",
-    "url": "https://phys.org/news/2026-12-nepal-deadly-himalayan-valleys-unstable.html",
-    "summary": "On the morning of Aug. 26, 2026, ice and rock broke away from a glacier on the northern side of the Langtang range in Nepal and fell into the Lhende Khola in China, about 20 km (12 miles) upstream of the Rasuwagadhi border point, setting off a flood that crossed back into Nepal and traveled almost 200 km (124 miles) down the Bhote Koshi–Trishuli–Narayani river system. As of Dec. 3, 2026, Nepal rep",
-    "source": "Phys.org",
-    "published": "2026-12-22T21:30:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t84ec00b7",
-    "origin": "feed",
-    "title": "Severe weather threatens busy US holiday travel",
-    "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-    "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
-    "source": "BBC Science",
-    "published": "2026-12-22T21:24:46+00:00",
-    "text_file": "state/sources/t84ec00b7.txt"
-  },
-  {
-    "id": "t64e134e2",
-    "origin": "feed",
-    "title": "Physicists predict 'magic angles' in new family of twisted materials",
-    "url": "https://phys.org/news/2026-12-physicists-magic-angles-family-materials.html",
-    "summary": "Loughborough University physicists have shown that a recently made class of ultrathin materials could share the remarkable \"magic angle\" properties of twisted graphene.",
-    "source": "Phys.org",
-    "published": "2026-12-22T21:20:03+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t7c95c823",
-    "origin": "feed",
-    "title": "SpaceX catches Starship booster, setting stage for a rocket milestone",
-    "url": "https://phys.org/news/2026-12-spacex-starship-booster-stage-rocket.html",
-    "summary": "With a dramatic launch-pad grab, SpaceX took the first step toward what it hopes will be the first double recovery of its Super Heavy booster and Starship upper stage.",
-    "source": "Phys.org",
-    "published": "2026-12-22T21:20:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
     "id": "t3ff48b42",
     "origin": "feed",
     "title": "Volunteer fire brigades face hurdles and funding gaps as Brazil’s Amazon burns",
@@ -98,25 +253,6 @@
     "source": "Mongabay",
     "published": "2026-12-22T21:15:13+00:00",
     "text_file": "state/sources/t3ff48b42.txt"
-  },
-  {
-    "id": "t87750063",
-    "origin": "feed",
-    "title": "The hidden work that keeps fashion rental in circulation",
-    "url": "https://phys.org/news/2026-12-hidden-fashion-rental-circulation.html",
-    "summary": "Renting out an unworn dress may sound simple. Its owner lists it online, sends it to a borrower and earns money when it is rented again. But new research from King's Business School finds that keeping clothes moving between renters requires far more. The research is published in the Journal of the Association for Consumer Research.",
-    "source": "Phys.org",
-    "published": "2026-12-22T21:10:03+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t294f0327",
-    "origin": "feed",
-    "title": "Laser light permanently changes diamond surfaces to tune tiny quantum defects",
-    "url": "https://phys.org/news/2026-12-laser-permanently-diamond-surfaces-tune.html",
-    "summary": "Researchers from the University of Basel have demonstrated that the chemical properties of diamond surfaces can be controlled and permanently altered using laser light. The study could pave the way for the development of powerful quantum technologies.",
-    "source": "Phys.org",
-    "published": "2026-12-22T21:10:01+00:00"
   },
   {
     "id": "tc4a2ae13",
@@ -139,24 +275,6 @@
     "text_file": "state/sources/tabb45cfb.txt"
   },
   {
-    "id": "t61401a74",
-    "origin": "feed",
-    "title": "Young men want to help end violence against women and girls—our research shows how to reach them",
-    "url": "https://phys.org/news/2026-12-young-men-violence-women-girls.html",
-    "summary": "From Russell Brand's conviction to Joanne Young's bold public statements about being drugged and raped by her husband, 2026 has seen multiple high-profile cases of sexual violence against women and girls, as well as men held accountable for these kinds of crimes.",
-    "source": "Phys.org",
-    "published": "2026-12-22T21:00:06+00:00"
-  },
-  {
-    "id": "t706b3333",
-    "origin": "feed",
-    "title": "What makes a cat keep purring—math may have the answer",
-    "url": "https://phys.org/news/2026-12-cat-purring-math.html",
-    "summary": "Researchers at the University of Sussex have developed a mathematical model that offers an explanation for why cats purr after you stop stroking them, combining neural and mechanical aspects of how the sound is produced.",
-    "source": "Phys.org",
-    "published": "2026-12-22T21:00:01+00:00"
-  },
-  {
     "id": "t6d10a99c",
     "origin": "feed",
     "title": "'Dune: Part Three' confirms it: Denis Villeneuve's trilogy really is the 'Star Wars' of our times",
@@ -165,24 +283,6 @@
     "source": "Space.com",
     "published": "2026-12-22T21:00:00+00:00",
     "text_file": "state/sources/t6d10a99c.txt"
-  },
-  {
-    "id": "teec4ab53",
-    "origin": "feed",
-    "title": "How bystander intervention training can make science more inclusive",
-    "url": "https://phys.org/news/2026-12-bystander-intervention-science-inclusive.html",
-    "summary": "The ADVANCEGeo Partnership is an initiative developed by Earth scientists to reduce bullying, harassment, discrimination and other types of exclusionary behaviors that contribute to talented scientists leaving their fields or feeling uncomfortable or unsafe in their work and research environments. These behaviors can range from overt sexual, racial or identity-based harassment to more subtle types",
-    "source": "Phys.org",
-    "published": "2026-12-22T20:50:04+00:00"
-  },
-  {
-    "id": "t217ed96f",
-    "origin": "feed",
-    "title": "First measurement of charm baryon flow offers clues to how quarks bind together as plasma cools",
-    "url": "https://phys.org/news/2026-12-charm-baryon-clues-quarks-plasma.html",
-    "summary": "When lead nuclei collide at the extremely high energies reached at CERN's Large Hadron Collider (LHC), they produce a hot, dense state of matter known as a quark–gluon plasma (QGP). Within the QGP, which also existed during the very earliest moments of the universe, quarks and gluons are not confined within hadrons, as they are normally. How these quarks become confined to form hadrons is not yet ",
-    "source": "Phys.org",
-    "published": "2026-12-22T20:50:01+00:00"
   },
   {
     "id": "t672bfcba",
@@ -541,8 +641,7 @@
     "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
     "summary": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness.",
     "source": "BBC Science",
-    "published": "2026-12-22T13:08:24+00:00",
-    "text_file": "state/sources/tc1aebdda.txt"
+    "published": "2026-12-22T13:08:24+00:00"
   },
   {
     "id": "t9cbfdf17",
@@ -589,8 +688,7 @@
     "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
     "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
     "source": "BBC Science",
-    "published": "2026-12-22T12:25:25+00:00",
-    "text_file": "state/sources/t09bf2b58.txt"
+    "published": "2026-12-22T12:25:25+00:00"
   },
   {
     "id": "tcbd35306",
@@ -640,15 +738,6 @@
     "source": "The Guardian Science",
     "published": "2026-12-22T11:19:18+00:00",
     "text_file": "state/sources/t11fdf113.txt"
-  },
-  {
-    "id": "tf7ae0ef5",
-    "origin": "feed",
-    "title": "'Extraordinary response' as charity raises £13m to save historic estate",
-    "url": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss",
-    "summary": "The Woodland Trust has vowed to 'protect and restore' historic Nannau estate, in Eryri, north Wales.",
-    "source": "BBC Science",
-    "published": "2026-12-22T11:04:36+00:00"
   },
   {
     "id": "tbe82086b",
@@ -744,8 +833,7 @@
     "url": "https://news.mongabay.com/2026/12/10-notable-books-on-conservation-and-the-environment-published-in-2026__trashed/",
     "summary": "Taking action to address the environmental challenges that face humanity requires deep understanding. The authors whose books are highlighted on Mongabay’s 2026 list often start by acknowledging what’s happening around us in rigorous detail — the declines in species across deserts and in the oceans, the effects of rising temperatures on farms and wetlands, the […]",
     "source": "Mongabay",
-    "published": "2026-12-22T09:00:20+00:00",
-    "text_file": "state/sources/t943da24c.txt"
+    "published": "2026-12-22T09:00:20+00:00"
   },
   {
     "id": "td20b31f0",
@@ -754,8 +842,7 @@
     "url": "https://www.newscientist.com/article/2605662-antibody-treatments-are-about-to-take-a-huge-leap-forward/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "Antibodies are incredibly powerful medicines but also hard to manufacture, greatly limiting their use. That's about to change, says columnist Michael Le Page, which could help save us from everything from another pandemic to antibiotic-resistant superbugs – and perhaps even HIV",
     "source": "New Scientist",
-    "published": "2026-12-22T09:00:00+00:00",
-    "text_file": "state/sources/td20b31f0.txt"
+    "published": "2026-12-22T09:00:00+00:00"
   },
   {
     "id": "t5f1bbfc9",
@@ -811,8 +898,7 @@
     "url": "https://www.newscientist.com/article/2605112-could-a-flurry-of-new-quantum-computer-designs-change-the-race-to-quantum-usefulness/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "There are a small number of established quantum computer designs, but it isn't too late for a completely fresh approach to usurp them all",
     "source": "New Scientist",
-    "published": "2026-12-22T06:00:00+00:00",
-    "text_file": "state/sources/t10eb8f31.txt"
+    "published": "2026-12-22T06:00:00+00:00"
   },
   {
     "id": "t622a8e41",
@@ -889,8 +975,7 @@
     "url": "https://www.bbc.com/indonesia/articles/c3ly7ynd4qdko?at_medium=RSS&at_campaign=rss",
     "summary": "Terpilihnya Amran Sulaiman dalam mendampingi kepemimpinan Presiden Prabowo Subianto memunculkan pertanyaan sejauh mana kebijakan-kebijakan dari Jakarta akan menyelesaikan berbagai persoalan di Papua.",
     "source": "BBC Indonesia",
-    "published": "2026-12-22T01:03:09+00:00",
-    "text_file": "state/sources/t00460fe6.txt"
+    "published": "2026-12-22T01:03:09+00:00"
   },
   {
     "id": "t14b50090",
@@ -1016,8 +1101,7 @@
     "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
     "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut […]",
     "source": "NASA",
-    "published": "2026-12-21T21:27:20+00:00",
-    "text_file": "state/sources/t90266676.txt"
+    "published": "2026-12-21T21:27:20+00:00"
   },
   {
     "id": "t358f7949",
@@ -1029,32 +1113,13 @@
     "published": "2026-12-21T21:19:08+00:00"
   },
   {
-    "id": "t379ef510",
-    "origin": "feed",
-    "title": "Darkness shouldn’t be something we have to journey to find",
-    "url": "https://www.newscientist.com/article/2605819-darkness-shouldnt-be-something-we-have-to-journey-to-find/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "Christmas lights can be charming, but our overly bright winter nights are taking a toll on us, says Richard Smyth",
-    "source": "New Scientist",
-    "published": "2026-12-21T21:07:50+00:00"
-  },
-  {
     "id": "t717fa506",
     "origin": "feed",
     "title": "NASA Looks Ahead to Moon Base Mission Control",
     "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
     "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
     "source": "NASA",
-    "published": "2026-12-21T21:05:16+00:00",
-    "text_file": "state/sources/t717fa506.txt"
-  },
-  {
-    "id": "tabb05f6f",
-    "origin": "feed",
-    "title": "Combatting trafficking: Giant African rats demonstrate scent detection skills at California zoo",
-    "url": "https://news.mongabay.com/short-article/2026/12/combatting-trafficking-giant-african-rats-demonstrate-scent-detection-skills-at-california-zoo/",
-    "summary": "Some rats are heroes. African giant pouched rats have an extraordinary sense of smell and can be trained to detect everything from landmines and tuberculosis to illegal wildlife products to help stop trafficking. APOPO, a nonprofit rat training organization based in the Sokoine University of Agriculture (SUA) in Tanzania is in the final stage of training giant […]",
-    "source": "Mongabay",
-    "published": "2026-12-21T21:03:42+00:00"
+    "published": "2026-12-21T21:05:16+00:00"
   },
   {
     "id": "t3139b811",
@@ -1064,15 +1129,6 @@
     "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
     "source": "NASA",
     "published": "2026-12-21T20:28:21+00:00"
-  },
-  {
-    "id": "t9c60b82d",
-    "origin": "feed",
-    "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-    "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
-    "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will support NASA’s […]",
-    "source": "NASA",
-    "published": "2026-12-21T19:56:24+00:00"
   },
   {
     "id": "t7d38c44b",
@@ -1103,15 +1159,6 @@
     "published": "2026-12-21T18:00:00+00:00"
   },
   {
-    "id": "ta0ef1d75",
-    "origin": "feed",
-    "title": "Mystery MERS cases in China prompt concern over how it is spreading",
-    "url": "https://www.newscientist.com/article/2605768-mystery-mers-cases-in-china-prompt-concern-over-how-it-is-spreading/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "China has revealed that three people have been infected with the camel coronavirus MERS-CoV, with one individual dying, but the source of the virus is unknown",
-    "source": "New Scientist",
-    "published": "2026-12-21T17:00:25+00:00"
-  },
-  {
     "id": "tc83572b9",
     "origin": "feed",
     "title": "Did you solve it? A right box of crackers",
@@ -1120,15 +1167,6 @@
     "source": "The Guardian Science",
     "published": "2026-12-21T16:52:34+00:00",
     "text_file": "state/sources/tc83572b9.txt"
-  },
-  {
-    "id": "tc2511438",
-    "origin": "feed",
-    "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-    "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
-    "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of […]",
-    "source": "NASA",
-    "published": "2026-12-21T16:36:57+00:00"
   },
   {
     "id": "t0f6e4ab7",
@@ -1216,8 +1254,7 @@
     "url": "https://www.theguardian.com/science/2026/dec/21/japan-scientists-make-recyclable-plastic-from-carbon-dioxide",
     "summary": "‘Truly exciting discovery’ by Japanese chemists tackles two critical environmental challenges in one go Scientists have found a way to make recyclable plastic using carbon dioxide as an ingredient, tackling two critical environmental problems in one go. Making plastic from CO 2 that can be reused has long been an industry goal and now chemists in Japan have found a way to produce it at room temper",
     "source": "The Guardian Science",
-    "published": "2026-12-21T13:00:36+00:00",
-    "text_file": "state/sources/t23292b39.txt"
+    "published": "2026-12-21T13:00:36+00:00"
   },
   {
     "id": "t1a485c75",
@@ -1281,8 +1318,7 @@
     "url": "https://www.bbc.com/indonesia/articles/cx21yxyey6eo?at_medium=RSS&at_campaign=rss",
     "summary": "Dalam satu cerita rakyat, tuak disebut berasal dari pohon aren, jelmaan perempuan muda yang berkorban pada orang tuanya. Cerita ini begitu melekat membuat sebagian orang Batak mempertahankan tuak sebagai bagian dari ritus budaya.",
     "source": "BBC Indonesia",
-    "published": "2026-12-21T09:16:17+00:00",
-    "text_file": "state/sources/t8476c31e.txt"
+    "published": "2026-12-21T09:16:17+00:00"
   },
   {
     "id": "t26bd14cd",
@@ -1378,15 +1414,6 @@
     "published": "2026-12-21T03:47:40+00:00"
   },
   {
-    "id": "t8dd4d14f",
-    "origin": "feed",
-    "title": "BI-Rate meningkat lima kali sepanjang 2026 – Cicilan KPR 'naik, naik, naik'",
-    "url": "https://www.bbc.com/indonesia/articles/cve877lz341jo?at_medium=RSS&at_campaign=rss",
-    "summary": "BI-Rate atau suku bunga acuan mengalami kenaikan lima kali sepanjang tahun 2026, dari 4,75% menjadi 6,25%. Apa itu BI-Rate dan mengapa kenaikannya berdampak pada kelompok kelas menengah dan pengusaha UMKM?",
-    "source": "BBC Indonesia",
-    "published": "2026-12-21T03:04:53+00:00"
-  },
-  {
     "id": "tfdcd5467",
     "origin": "feed",
     "title": "22 tahun Tsunami Aceh, warga masih tertatih di kampung relokasi",
@@ -1395,15 +1422,6 @@
     "source": "The Conversation Indonesia",
     "published": "2026-12-21T02:03:54+00:00",
     "text_file": "state/sources/tfdcd5467.txt"
-  },
-  {
-    "id": "tcccc6f99",
-    "origin": "feed",
-    "title": "Kematian pengusaha showroom mobil – Mengapa klaim korban menembak diri sendiri diragukan?",
-    "url": "https://www.bbc.com/indonesia/articles/cmqll35n0v0vo?at_medium=RSS&at_campaign=rss",
-    "summary": "Kematian pengusaha showroom mobil — Mengapa klaim korban menembak diri sendiri diragukan?",
-    "source": "BBC Indonesia",
-    "published": "2026-12-21T00:23:35+00:00"
   },
   {
     "id": "t6b27dea7",
@@ -1467,15 +1485,6 @@
     "summary": "Federal agency greenlights Xuewu Liu, a self-described ‘independent inventor’, using chlorine dioxide on 100 people The US Food and Drug Administration (FDA) has given the green light to a clinical trial in which highly concentrated industrial bleach solution will be injected directly into the tumors of up to 100 patients with advanced-stage cancer. The FDA issued a “study may proceed” letter last",
     "source": "The Guardian Science",
     "published": "2026-12-20T13:10:23+00:00"
-  },
-  {
-    "id": "t3a3ced6e",
-    "origin": "feed",
-    "title": "‘A closer moon, a brighter moon’: cold supermoon to usher in Christmas Eve",
-    "url": "https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve",
-    "summary": "The year’s last full moon will be the closest it has been to Earth in eight years leading up to 24 December One typically hears the phrase “do you see what I see” in the days leading up to Christmas since it’s a line from a classic holiday song – though for this festive season it may also be because the closest full moon in eight years is expected. The year’s last full moon is going to be at peak ",
-    "source": "The Guardian Science",
-    "published": "2026-12-19T09:00:32+00:00"
   },
   {
     "id": "teb5088ee",
@@ -1713,6 +1722,26 @@
     "published": "2026-12-16T06:05:27+00:00"
   },
   {
+    "id": "tb6261ece",
+    "origin": "feed",
+    "title": "Bagaimana Pohon Bisa Berubah Jadi Batu? Ini Penjelasan Ilmiahnya",
+    "url": "https://mongabay.co.id/2026/12/23/bagaimana-pohon-bisa-berubah-jadi-batu-ini-penjelasan-ilmiahnya/",
+    "summary": "Pernahkah Anda membayangkan sebuah pohon berubah menjadi batu, tetapi bentuk dan struktur kayunya masih terlihat jelas? Fenomena ini dikenal sebagai fosil kayu, salah satu peninggalan alam yang menyimpan informasi tentang kehidupan tumbuhan jutaan tahun lalu. Indonesia memiliki potensi fosil kayu yang besar. Namun, penelitian mengenai tumbuhan purba atau paleobotani dinilai masih kurang berkembang",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/tb6261ece.txt"
+  },
+  {
+    "id": "t769d1274",
+    "origin": "feed",
+    "title": "Rantau Dedap Dalam Bayang-Bayang Ekspansi Panas Bumi",
+    "url": "https://mongabay.co.id/2026/12/22/rantau-dedap-dalam-bayang-bayang-ekspansi-panas-bumi/",
+    "summary": "Kepulan uap Pembangkit Listrik Panas Bumi (PLTP) Rantau Dedap membumbung di ketinggian 2.600 mdpl, bercampur embun yang mulai turun menuju Danau Dedughuk. “Banyak perubahan setelah perusahaan masuk,” kata Ahmad Juraidi, penghujung Oktober lalu. Pria berusia 45 tahun ini mengajak kami berkeliling danau seluas 90 hektar itu menggunakan rakit. Dia lahir dan besar di Rantau Dedap, […] The post Rantau ",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t769d1274.txt"
+  },
+  {
     "id": "t716be248",
     "origin": "feed",
     "title": "Tambak Udang Ganggu Akses Nelayan Lombok",
@@ -1769,8 +1798,7 @@
     "url": "https://mongabay.co.id/2026/12/21/mengapa-kkp-segel-tambak-tak-beroperasi-di-karimunjawa/",
     "summary": "Warga Karimunjawa, mempertanyakan aksi Kementerian Kelautan dan Perikanan (KKP) menyegel tambak udang di Jepara, Jawa Tengah itu. Tindakan itu mereka nilai sia-sia karena tambak udang memang sudah lebih dua tahun tak beroperasi. Bambang Zakariya, Anggota Badan Permusyawaratan Desa Kemujan ini menyebut, yang Direktorat Pengawasan Sumber Daya Kelautan dan Perikanan (PSDKP) lakukan sebagai pahlawan k",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/td4a30615.txt"
+    "published": ""
   },
   {
     "id": "t8978518c",
@@ -1779,8 +1807,7 @@
     "url": "https://mongabay.co.id/2026/12/21/bagaimana-peluang-dana-loss-and-damage-untuk-kebakaran-hutan-dan-lahan/",
     "summary": "Pendanaan iklim kehilangan dan kerusakan (loss and damage) berpeluang untuk kebakaran hutan dan lahan (karhutla). Meski manusia jadi pemicunya, tetapi krisis iklim memiliki andil memperparah bencana itu. Riko Wahyudi, Peneliti Pusat Riset Perubahan Iklim Universitas Indonesia (RCCC-UI), menyebut, belum terbangunnya sistem nasional yang memadai mengidentifikasi, membuktikan, dan mengukur kerugian a",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t8978518c.txt"
+    "published": ""
   },
   {
     "id": "tb1eed18f",
@@ -1806,24 +1833,6 @@
     "title": "Peneliti Terkejut Saat Hiu Macan Muntahkan Echidna, Hewan Darat Berduri yang Masih Utuh",
     "url": "https://mongabay.co.id/2026/12/21/peneliti-terkejut-saat-hiu-macan-muntahkan-echidna-hewan-darat-berduri-yang-masih-utuh/",
     "summary": "Hiu macan (Galeocerdo cuvier) termasuk predator terbesar di lautan dan dikenal sebagai pemakan yang tidak pilih-pilih. Isi perutnya sudah berkali-kali mengejutkan peneliti, mulai dari ban bekas hingga pelat nomor kendaraan. Reputasi itu membuatnya dijuluki “tempat sampah lautan”. Meski begitu, masih ada temuan yang bisa membuat peneliti yang berpengalaman sekalipun terkejut dan terdiam sejenak.Tem",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "tf4fd3098",
-    "origin": "feed",
-    "title": "Bunga Kecil Berbintik Ungu, Spesies Baru dari Pegunungan Kalimantan",
-    "url": "https://mongabay.co.id/2026/12/21/bunga-kecil-berbintik-ungu-spesies-baru-dari-pegunungan-kalimantan/",
-    "summary": "Di tengah hutan pegunungan Kalimantan, pada ketinggian sekitar 1.400 meter di atas permukaan laut, para peneliti menemukan tumbuhan merambat yang selama ini belum dikenal dunia sains. Tumbuhan tersebut diperkenalkan sebagai spesies baru bernama Hoya bukitrayaensis. Penemuan ini berasal dari kawasan Gunung Bukit Raya, bagian dari lanskap Taman Nasional Bukit Baka Bukit Raya (TNBBBR) yang membentang",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t17561c8b",
-    "origin": "feed",
-    "title": "Ketika Ruang Hidup dan Budaya Masyarakat Adat di Merauke Terenggut PSN",
-    "url": "https://mongabay.co.id/2026/12/20/ketika-ruang-hidup-dan-budaya-masyarakat-adat-di-merauke-terenggut-psn/",
-    "summary": "Sejak 2024 hingga kini, perusahaan pengembang proyek strategis nasional (PSN) untuk pengembangan Kawasan Sentra Produksi Pangan dan Energi sudah lakukan pembukaan lahan, penggusuran hutan, dusun pangan, serta kawasan rawa yang menjadi bagian dari wilayah adat di Kampung Wanam, Distrik Ilwayab, dan Kampung Salamepe, Nakias, serta Tagaepe, Distrik Ngguti, Merauke. Upaya warga mempertahankan wilayah ",
     "source": "Mongabay Indonesia",
     "published": ""
   }
