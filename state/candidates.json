@@ -1,5 +1,45 @@
 [
   {
+    "id": "tbd52accf",
+    "origin": "feed",
+    "title": "This ancient plant is saving Mali’s herds",
+    "url": "https://news.mongabay.com/short-article/2026/12/this-ancient-plant-is-saving-malis-herds/",
+    "summary": "As climate change intensifies droughts across the Sahel, livestock herders in Mali are struggling to find enough pasture to feed their animals. In northern Mali, along the Niger River, local communities are cultivating bourgou, a native aquatic forage plant that thrives in wetlands and provides nutritious feed during the long dry season. Bourgou cultivation is […]",
+    "source": "Mongabay",
+    "published": "2026-12-23T10:47:32+00:00",
+    "text_file": "state/sources/tbd52accf.txt"
+  },
+  {
+    "id": "t285fc822",
+    "origin": "feed",
+    "title": "Dozens killed in second deadly mudslide in Peru in a week",
+    "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+    "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+    "source": "BBC Science",
+    "published": "2026-12-23T10:18:51+00:00",
+    "text_file": "state/sources/t285fc822.txt"
+  },
+  {
+    "id": "ta74ff327",
+    "origin": "feed",
+    "title": "Histone signals shift within minutes as genes switch on and off",
+    "url": "https://phys.org/news/2026-12-histone-shift-minutes-genes.html",
+    "summary": "Using mouse embryonic stem cells, a research team led by Kyushu University scientists has found that modification signals of histones, the proteins that package DNA, can change near a gene on the timescale of minutes, as the gene starts or stops making RNA. Histone modification signals are often studied over the course of hours or days as cells take on specialized roles, and these new findings sho",
+    "source": "Phys.org",
+    "published": "2026-12-23T10:00:03+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t344ab73d",
+    "origin": "feed",
+    "title": "Scientists discover precursor to building blocks of life on Saturn's giant moon Titan",
+    "url": "https://www.livescience.com/space/saturn/scientists-discover-precursor-to-building-blocks-of-life-on-saturns-giant-moon-titan",
+    "summary": "Scientists studying Saturn's largest moon, Titan, discovered evidence of a molecule that could lead to the building blocks of life.",
+    "source": "Live Science",
+    "published": "2026-12-23T10:00:00+00:00",
+    "text_file": "state/sources/t344ab73d.txt"
+  },
+  {
     "id": "tc1aebdda",
     "origin": "feed",
     "title": "Final supermoon of 2026 to brighten UK skies tonight",
@@ -8,16 +48,6 @@
     "source": "BBC Science",
     "published": "2026-12-23T09:18:38+00:00",
     "text_file": "state/sources/tc1aebdda.txt"
-  },
-  {
-    "id": "te26d7c7b",
-    "origin": "feed",
-    "title": "EU antideforestation law goes into effect — finally",
-    "url": "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally__trashed/",
-    "summary": "The European Union’s antideforestation law went into effect for large and medium-sized companies on Dec. 30. The law was delayed for two consecutive years and has been watered down from its original version, including a delay for small companies until June 2027. However, experts say the law’s positive effects can already be seen. The European […]",
-    "source": "Mongabay",
-    "published": "2026-12-23T08:59:07+00:00",
-    "text_file": "state/sources/te26d7c7b.txt"
   },
   {
     "id": "t2ff61b85",
@@ -186,8 +216,7 @@
     "url": "https://phys.org/news/2026-12-aluminum-catalyst-unusually-chains-recyclable.html",
     "summary": "Researchers at the University of Bayreuth and the Karlsruhe Institute of Technology (KIT) have discovered a way to produce sulfur-containing plastics with particularly long polymer chains using an aluminum catalyst. This makes these plastics better suited to industrially relevant processing methods. The researchers have published their findings in Angewandte Chemie.",
     "source": "Phys.org",
-    "published": "2026-12-23T03:20:02+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-23T03:20:02+00:00"
   },
   {
     "id": "t4dc686dd",
@@ -276,15 +305,6 @@
     "text_file": "state/sources/t575ce76e.txt"
   },
   {
-    "id": "t242d6c97",
-    "origin": "feed",
-    "title": "Revisits signal serious interest, but motives shape who buys online",
-    "url": "https://phys.org/news/2026-12-revisits-buys-online.html",
-    "summary": "When people shop online, they rarely move in a straight line. They click on one option, read a few details about the product or service, move to another option, and then almost inevitably return to something they already saw.",
-    "source": "Phys.org",
-    "published": "2026-12-23T01:40:02+00:00"
-  },
-  {
     "id": "t5e422f64",
     "origin": "feed",
     "title": "Satgas disinformasi mulai bekerja Januari 2027 – 'Ini seperti humas pemerintah dan rawan bungkam suara kritis'",
@@ -345,6 +365,16 @@
     "text_file": "state/sources/t10168f7d.txt"
   },
   {
+    "id": "t72098bee",
+    "origin": "feed",
+    "title": "PubPeer to pay moderators as numbers of comments climb",
+    "url": "https://www.nature.com/articles/d41586-026-04105-9",
+    "summary": "",
+    "source": "Nature",
+    "published": "2026-12-23T00:00:00+00:00",
+    "text_file": "state/sources/t72098bee.txt"
+  },
+  {
     "id": "t636a7876",
     "origin": "feed",
     "title": "Tujuh penemuan sains terbesar 2026, termasuk penemuan lukisan gua tertua di dunia di Indonesia",
@@ -353,16 +383,6 @@
     "source": "BBC Indonesia",
     "published": "2026-12-22T23:48:09+00:00",
     "text_file": "state/sources/t636a7876.txt"
-  },
-  {
-    "id": "te0a12eb8",
-    "origin": "feed",
-    "title": "SpaceX recovers Starship rocket, completing a 'double catch' for the first time – video",
-    "url": "https://www.theguardian.com/science/video/2026/dec/22/spacex-recovers-starship-rocket-completing-a-double-catch-for-the-first-time-video",
-    "summary": "SpaceX’s Starship returned from orbit on Tuesday and both parts of the rocket were caught in the grip of the steel launch pad arms simultaneously for the first time. The unprecedented double catch represents the first time that every major part of an orbital launch system has been recovered, a huge step in Musk’s quest to increase launches while lowering costs. Continue reading...",
-    "source": "The Guardian Science",
-    "published": "2026-12-22T23:26:03+00:00",
-    "text_file": "state/sources/te0a12eb8.txt"
   },
   {
     "id": "tba06ce0c",
@@ -470,8 +490,7 @@
     "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
     "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
     "source": "BBC Science",
-    "published": "2026-12-22T20:13:34+00:00",
-    "text_file": "state/sources/t7ea07264.txt"
+    "published": "2026-12-22T20:13:34+00:00"
   },
   {
     "id": "t4c0c12d0",
@@ -492,15 +511,6 @@
     "source": "Scientific American",
     "published": "2026-12-22T19:41:00+00:00",
     "text_file": "state/sources/t99b0b372.txt"
-  },
-  {
-    "id": "t24016426",
-    "origin": "feed",
-    "title": "Severe storm to cause major holiday disruption in the US",
-    "url": "https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo?at_medium=RSS&at_campaign=rss",
-    "summary": "Heavy rain, snowfall and flash flooding are all likely as the storm pushes east across the United States states during the Christmas travel period.",
-    "source": "BBC Science",
-    "published": "2026-12-22T19:30:55+00:00"
   },
   {
     "id": "t9ec596d5",
@@ -550,15 +560,6 @@
     "summary": "At least 140 youthful warriors-in-waiting turned up for the seventh edition of the Maasai Olympics, with a resolve to eschew the tradition of killing lions to mark their ascent to manhood — and to instead protect the threatened cats. The conservation tournament was held in Kimana, in the Greater Amboseli Ecosystem, a dramatic savannah-scape dotted […]",
     "source": "Mongabay",
     "published": "2026-12-22T18:34:59+00:00"
-  },
-  {
-    "id": "t285fc822",
-    "origin": "feed",
-    "title": "At least 23 killed in second deadly mudslide in Peru",
-    "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-    "summary": "It comes just five days after at least 25 people were killed in another landslide in the country.",
-    "source": "BBC Science",
-    "published": "2026-12-22T18:26:43+00:00"
   },
   {
     "id": "t129b4cf6",
@@ -901,8 +902,7 @@
     "url": "https://www.livescience.com/archaeology/romans/1-800-year-old-roman-dagger-found-in-portugal-was-the-same-type-used-to-kill-julius-caesar",
     "summary": "A rare 1,800-year-old dagger has been discovered at a site in Portugal that was likely a rural Roman farmstead.",
     "source": "Live Science",
-    "published": "2026-12-22T11:00:00+00:00",
-    "text_file": "state/sources/td440f817.txt"
+    "published": "2026-12-22T11:00:00+00:00"
   },
   {
     "id": "tef921653",
@@ -1032,7 +1032,8 @@
     "url": "https://www.theguardian.com/science/audio/2026/dec/22/best-of-2026-were-reading-less-and-its-making-us-stupid-podcast",
     "summary": "Books have never been trendier , but studies show that as more and more things compete for our frazzled attention spans, we’re reading less and less. This is a problem because reading has a wealth of cognitive benefits that we are in danger of missing out on. To find out why declining literacy could affect everything from memory to IQ, Madeleine Finlay speaks to the Guardian’s science editor, Ian ",
     "source": "The Guardian Science",
-    "published": "2026-12-22T05:00:55+00:00"
+    "published": "2026-12-22T05:00:55+00:00",
+    "text_file": "state/sources/t1ce126aa.txt"
   },
   {
     "id": "t089e7258",
@@ -1129,8 +1130,7 @@
     "url": "https://www.nature.com/articles/d41586-026-03980-6",
     "summary": "",
     "source": "Nature",
-    "published": "2026-12-22T00:00:00+00:00",
-    "text_file": "state/sources/t1eb7c3cc.txt"
+    "published": "2026-12-22T00:00:00+00:00"
   },
   {
     "id": "t4c1a0be0",
@@ -1223,15 +1223,6 @@
     "summary": "The moon on Thursday will be the closest it’s been to Earth on any December 24 in more than 200 years, which should make for an incredible sight",
     "source": "Scientific American",
     "published": "2026-12-21T18:00:00+00:00"
-  },
-  {
-    "id": "tc83572b9",
-    "origin": "feed",
-    "title": "Did you solve it? A right box of crackers",
-    "url": "https://www.theguardian.com/science/2026/dec/21/did-you-solve-it-a-right-box-of-crackers",
-    "summary": "The answers to today’s puzzles Earlier today I set you some puzzles. Here they are again with solutions. 1. A Christmas Cracker five 4s five 8s five 5s six 1s six 2s six 6s six 7s (4×4)+44/4 8+8+88/8 5×5+(5+5)/5 (1+1+1) (1+1+1) 2+2+22+2/2 6×(6−(6/(6+6)))−6 7 + 7 + 7 + 7 − 7/7 Continue reading...",
-    "source": "The Guardian Science",
-    "published": "2026-12-21T16:52:34+00:00"
   },
   {
     "id": "t0f6e4ab7",
@@ -1350,24 +1341,6 @@
     "published": "2026-12-21T11:10:21+00:00"
   },
   {
-    "id": "t1adbe4ee",
-    "origin": "feed",
-    "title": "Darwin’s ‘tree of life’ sketch evolves into a garden at Cambridge college",
-    "url": "https://www.theguardian.com/science/2026/dec/21/darwin-tree-of-life-sketch-evolves-garden-cambridge-college",
-    "summary": "Exclusive: Paths replicate lines of scientist’s drawing, with some ending abruptly to highlight extinction of species In 1837, shortly after he returned from his voyage onboard HMS Beagle, Charles Darwin sat down with a notebook to contemplate the answer to what one of his contemporaries, John Herschel, called “that mystery of mysteries”: the origin of new species. Darwin wrote “I think” at the to",
-    "source": "The Guardian Science",
-    "published": "2026-12-21T11:00:34+00:00"
-  },
-  {
-    "id": "t9fd7c5cf",
-    "origin": "feed",
-    "title": "Marriage ring with scenes from the life of Christ: A 1,300-year-old wedding ring featuring a 'prayer in pictures'",
-    "url": "https://www.livescience.com/archaeology/marriage-ring-with-scenes-from-the-life-of-christ-a-1-300-year-old-wedding-ring-featuring-a-prayer-in-pictures",
-    "summary": "This rare octagonal ring depicts scenes from the life of Christ and may have been worn as a wedding band in Byzantine times.",
-    "source": "Live Science",
-    "published": "2026-12-21T11:00:00+00:00"
-  },
-  {
     "id": "t018a55fb",
     "origin": "feed",
     "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
@@ -1433,6 +1406,15 @@
     "text_file": "state/sources/t43a7ab33.txt"
   },
   {
+    "id": "t43a78e0c",
+    "origin": "feed",
+    "title": "‘Disgraceful’: UK researchers condemn new residency rules as threat to science",
+    "url": "https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science",
+    "summary": "Doubling of waiting time before skilled foreign workers can apply for permanent residency causing upheaval, scientists warn Scientists who have worked in Britain for years have had their lives upended by what are described as “disgraceful” changes to immigration rules that determine when skilled workers from abroad can settle in the country. Dozens of Britain’s most senior researchers will write t",
+    "source": "The Guardian Science",
+    "published": "2026-12-21T05:00:26+00:00"
+  },
+  {
     "id": "t3e3effcd",
     "origin": "feed",
     "title": "Penjurusan di SMA jadi empat rumpun: Spesialisasi jangan menghambat kesetaraan",
@@ -1488,15 +1470,6 @@
     "published": "2026-12-21T00:00:00+00:00"
   },
   {
-    "id": "ta4a1d4f6",
-    "origin": "feed",
-    "title": "How to spot the career wins sitting in your inbox",
-    "url": "https://www.nature.com/articles/d41586-026-03968-2",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-21T00:00:00+00:00"
-  },
-  {
     "id": "t60a60874",
     "origin": "feed",
     "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
@@ -1504,6 +1477,24 @@
     "summary": "Ancient sediment buried beneath a former secret U.S. military base reveals that Greenland’s ice sheet experienced a dramatic retreat when summers were just 4.7°C (8.5°F) warmer than today. The discovery suggests that sustained warming could have profound consequences for the future of Greenland’s ice sheet.",
     "source": "ScienceDaily",
     "published": "2026-12-20T14:22:17+00:00"
+  },
+  {
+    "id": "t9e8a33be",
+    "origin": "feed",
+    "title": "FDA approves clinical trial that will inject cancer patients with bleach: ‘This is insane’",
+    "url": "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach",
+    "summary": "Federal agency greenlights Xuewu Liu, a self-described ‘independent inventor’, using chlorine dioxide on 100 people The US Food and Drug Administration (FDA) has given the green light to a clinical trial in which highly concentrated industrial bleach solution will be injected directly into the tumors of up to 100 patients with advanced-stage cancer. The FDA issued a “study may proceed” letter last",
+    "source": "The Guardian Science",
+    "published": "2026-12-20T13:10:23+00:00"
+  },
+  {
+    "id": "t3a3ced6e",
+    "origin": "feed",
+    "title": "‘A closer moon, a brighter moon’: cold supermoon to usher in Christmas Eve",
+    "url": "https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve",
+    "summary": "The year’s last full moon will be the closest it has been to Earth in eight years leading up to 24 December One typically hears the phrase “do you see what I see” in the days leading up to Christmas since it’s a line from a classic holiday song – though for this festive season it may also be because the closest full moon in eight years is expected. The year’s last full moon is going to be at peak ",
+    "source": "The Guardian Science",
+    "published": "2026-12-19T09:00:32+00:00"
   },
   {
     "id": "teb5088ee",
@@ -1713,13 +1704,14 @@
     "published": "2026-12-16T14:07:48+00:00"
   },
   {
-    "id": "t6a470dc1",
+    "id": "t32c1b7eb",
     "origin": "feed",
-    "title": "The progressive development of the secondary landslide from the 30 October 2026 GLOF at Sintaphu Lake in Bhutan",
-    "url": "https://eos.org/thelandslideblog/sintaphu-lake-glof-2",
-    "summary": "Successive epochs of Planet Labs imagery allow the progressive development of a landslide triggered by a GLOF in Bhutan to be analysed. The landslide enlarged considerably after the initial failure. Yesterday I highlighted a large secondary landslide that was triggered by the the 30 October 2026 GLOF at Sintaphu Lake in Bhutan. As I noted, […]",
-    "source": "Eos (AGU)",
-    "published": "2026-12-16T10:04:58+00:00"
+    "title": "Wacana Pemindahan Badak Jawa dari Ujung Kulon ke Alas Purwo Harus Ada Kajian Ilmiah",
+    "url": "https://mongabay.co.id/2026/12/23/wacana-pemindahan-badak-jawa-dari-ujung-kulon-ke-alas-purwo-harus-ada-kajian-ilmiah/",
+    "summary": "Badak jawa (Rhinoceros sondaicus) merupakan satwa kebanggaan Indonesia yang saat ini berstatus Kritis berdasarkan Daftar Merah International Union for Conservation of Nature (IUCN). Dulu, satwa bercula satu ini pernah menjelajahi hutan dataran rendah dari India timur laut, Bangladesh, Myanmar, Thailand, Laos, Kamboja dan Vietnam. Namun, perburuan liar serta penyusutan habitat membuat seluruh popul",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t32c1b7eb.txt"
   },
   {
     "id": "tdfe38dc4",
@@ -1788,8 +1780,7 @@
     "url": "https://mongabay.co.id/2026/12/22/apa-peran-jamur-dalam-ekosistem-hutan/",
     "summary": "Jamur melinjo tumbuh subur di lantai hutan Taman Kehati Sanggau, Kalimantan Barat. Tumbuhan kecil ini tampak mencolok di antara serasah Akhmad Rizaldi (31), volunteer di Taman Kehati Sanggau, mengatakan pendataan jamur di areal sekitar 25 hektar ini belum mendalam. Baru sebatas mendokumentasikan jenis-jenis yang ditemukan. “Beberapa petugas mengenali jamur yang bisa dikonsumsi maupun tidak, namun ",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/te566dcc2.txt"
+    "published": ""
   },
   {
     "id": "tbbbee0ae",
@@ -1824,15 +1815,6 @@
     "title": "Mengapa KKP Segel Tambak Tak Beroperasi di Karimunjawa?",
     "url": "https://mongabay.co.id/2026/12/21/mengapa-kkp-segel-tambak-tak-beroperasi-di-karimunjawa/",
     "summary": "Warga Karimunjawa, mempertanyakan aksi Kementerian Kelautan dan Perikanan (KKP) menyegel tambak udang di Jepara, Jawa Tengah itu. Tindakan itu mereka nilai sia-sia karena tambak udang memang sudah lebih dua tahun tak beroperasi. Bambang Zakariya, Anggota Badan Permusyawaratan Desa Kemujan ini menyebut, yang Direktorat Pengawasan Sumber Daya Kelautan dan Perikanan (PSDKP) lakukan sebagai pahlawan k",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t8978518c",
-    "origin": "feed",
-    "title": "Bagaimana Peluang Dana Loss and Damage untuk Kebakaran Hutan dan Lahan?",
-    "url": "https://mongabay.co.id/2026/12/21/bagaimana-peluang-dana-loss-and-damage-untuk-kebakaran-hutan-dan-lahan/",
-    "summary": "Pendanaan iklim kehilangan dan kerusakan (loss and damage) berpeluang untuk kebakaran hutan dan lahan (karhutla). Meski manusia jadi pemicunya, tetapi krisis iklim memiliki andil memperparah bencana itu. Riko Wahyudi, Peneliti Pusat Riset Perubahan Iklim Universitas Indonesia (RCCC-UI), menyebut, belum terbangunnya sistem nasional yang memadai mengidentifikasi, membuktikan, dan mengukur kerugian a",
     "source": "Mongabay Indonesia",
     "published": ""
   }
