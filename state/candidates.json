@@ -1,5 +1,35 @@
 [
   {
+    "id": "tdb455d79",
+    "origin": "feed",
+    "title": "Final supermoon of 2026 lights up sky across Scotland",
+    "url": "https://www.bbc.co.uk/news/articles/c3zxxrypp5j7o?at_medium=RSS&at_campaign=rss",
+    "summary": "BBC Weather Watchers caught a glimpse of the Cold Moon between the clouds on Wednesday.",
+    "source": "BBC Science",
+    "published": "2026-12-24T10:24:21+00:00",
+    "text_file": "state/sources/tdb455d79.txt"
+  },
+  {
+    "id": "t50453da0",
+    "origin": "feed",
+    "title": "An unlikely transformation: Turning plastic waste into food ingredients",
+    "url": "https://phys.org/news/2026-12-plastic-food-ingredients.html",
+    "summary": "Every year, the United States produces more than 40 million metric tons of plastic waste. A team of MIT engineers wants to turn some of that plastic into something that can be eaten.",
+    "source": "Phys.org",
+    "published": "2026-12-24T10:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t678f81bc",
+    "origin": "feed",
+    "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+    "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+    "source": "NASA",
+    "published": "2026-12-24T10:00:00+00:00",
+    "text_file": "state/sources/t678f81bc.txt"
+  },
+  {
     "id": "t24eb9008",
     "origin": "feed",
     "title": "Curb chemicals linked to infertility, cancer and brain damage, UN urges",
@@ -206,8 +236,7 @@
     "url": "https://phys.org/news/2026-12-physicists-atom-illuminating.html",
     "summary": "Imagine that shining a flashlight into a pitch-black room allowed you to \"see\" an object that was still in the dark, entirely outside of the light's beam. That's essentially what MIT physicists have managed to do at the quantum scale.",
     "source": "Phys.org",
-    "published": "2026-12-23T21:40:03+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-23T21:40:03+00:00"
   },
   {
     "id": "tebc04b45",
@@ -244,15 +273,6 @@
     "summary": "How and why do states, markets and other large-scale institutions emerge? This is a question that historians, anthropologists and social scientists have long debated.",
     "source": "Phys.org",
     "published": "2026-12-23T20:40:08+00:00"
-  },
-  {
-    "id": "t974c372f",
-    "origin": "feed",
-    "title": "Younger and older bilingual adults detect word boundaries equally well, Basque study suggests",
-    "url": "https://phys.org/news/2026-12-younger-older-bilingual-adults-word.html",
-    "summary": "You need only listen to an unfamiliar language to know how difficult it is to determine where a word begins and where it ends—what we hear is a continuous stream of sounds. \"However, if we are familiar with the language, we are able to separate the words effortlessly because we combine different cues: the meaning of the words, the grammar, and the sounds of the language, its rhythm and its intonat",
-    "source": "Phys.org",
-    "published": "2026-12-23T20:40:01+00:00"
   },
   {
     "id": "te033c2e2",
@@ -385,16 +405,6 @@
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "te2d27c72",
-    "origin": "feed",
-    "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
-    "url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
-    "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
-    "source": "Space.com",
-    "published": "2026-12-23T16:00:00+00:00",
-    "text_file": "state/sources/te2d27c72.txt"
-  },
-  {
     "id": "tc42e3851",
     "origin": "feed",
     "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
@@ -403,6 +413,16 @@
     "source": "Space.com",
     "published": "2026-12-23T16:00:00+00:00",
     "text_file": "state/sources/tc42e3851.txt"
+  },
+  {
+    "id": "te2d27c72",
+    "origin": "feed",
+    "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
+    "url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
+    "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
+    "source": "Space.com",
+    "published": "2026-12-23T16:00:00+00:00",
+    "text_file": "state/sources/te2d27c72.txt"
   },
   {
     "id": "t66d53762",
@@ -703,21 +723,21 @@
     "text_file": "state/sources/tae292bfe.txt"
   },
   {
-    "id": "t6ed059de",
-    "origin": "feed",
-    "title": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch",
-    "url": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
-    "summary": "Now that SpaceX has pulled off a full return of its giant Starship launch vehicle, attention is shifting to 2027 and Florida.",
-    "source": "Space.com",
-    "published": "2026-12-23T11:00:00+00:00",
-    "text_file": "state/sources/t6ed059de.txt"
-  },
-  {
     "id": "t5e67e1df",
     "origin": "feed",
     "title": "Christmas Eve supermoon: The closest full moon since 2018 rises tonight! Here's what to expect",
     "url": "https://www.space.com/stargazing/christmas-eve-supermoon-the-closest-full-moon-since-2018-rises-tonight-heres-what-to-expect",
     "summary": "The December full moon rises tonight as a spectacular supermoon — aka the ultimate Christmas bauble.",
+    "source": "Space.com",
+    "published": "2026-12-23T11:00:00+00:00",
+    "text_file": "state/sources/t5e67e1df.txt"
+  },
+  {
+    "id": "t6ed059de",
+    "origin": "feed",
+    "title": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch",
+    "url": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
+    "summary": "Now that SpaceX has pulled off a full return of its giant Starship launch vehicle, attention is shifting to 2027 and Florida.",
     "source": "Space.com",
     "published": "2026-12-23T11:00:00+00:00"
   },
@@ -775,8 +795,7 @@
     "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
     "summary": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness.",
     "source": "BBC Science",
-    "published": "2026-12-23T09:18:38+00:00",
-    "text_file": "state/sources/tc1aebdda.txt"
+    "published": "2026-12-23T09:18:38+00:00"
   },
   {
     "id": "t2adb4e9e",
@@ -836,15 +855,6 @@
     "source": "The Conversation Indonesia",
     "published": "2026-12-23T06:00:16+00:00",
     "text_file": "state/sources/t229b3a34.txt"
-  },
-  {
-    "id": "te1ff3033",
-    "origin": "feed",
-    "title": "Mistletoe claims world record for its super-sized genome",
-    "url": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
-    "summary": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order.",
-    "source": "BBC Science",
-    "published": "2026-12-23T06:00:05+00:00"
   },
   {
     "id": "t4133af70",
@@ -1083,8 +1093,7 @@
     "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
     "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile […]",
     "source": "NASA",
-    "published": "2026-12-22T22:28:49+00:00",
-    "text_file": "state/sources/t892ee1f7.txt"
+    "published": "2026-12-22T22:28:49+00:00"
   },
   {
     "id": "t7f39814c",
@@ -1223,15 +1232,6 @@
     "summary": "As the heroes of the Marvel Cinematic Universe have discovered, the multiverse is a fascinating but dangerous concept. Space.com takes you on a trip through the multiverse, exploring scientific concepts of other universes.",
     "source": "Space.com",
     "published": "2026-12-22T16:00:00+00:00"
-  },
-  {
-    "id": "ta63d4eb1",
-    "origin": "feed",
-    "title": "Space Out in the Large Magellanic Cloud",
-    "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
-    "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. […]",
-    "source": "NASA",
-    "published": "2026-12-22T15:57:10+00:00"
   },
   {
     "id": "t5b236d59",
