@@ -1,5 +1,25 @@
 [
   {
+    "id": "t73626647",
+    "origin": "feed",
+    "title": "Mengapa ayam goreng, kue stroberi, dan kencan menjadi tradisi Natal di Jepang?",
+    "url": "https://www.bbc.com/indonesia/articles/cqx228mr7md4o?at_medium=RSS&at_campaign=rss",
+    "summary": "Jepang punya cara tersendiri merayakan Natal, dengan gemerlap lampu, kue, dan tak jarang kencan romantis.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-24T02:58:52+00:00",
+    "text_file": "state/sources/t73626647.txt"
+  },
+  {
+    "id": "te0c53512",
+    "origin": "feed",
+    "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
+    "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
+    "summary": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
+    "source": "BBC Science",
+    "published": "2026-12-24T02:24:17+00:00",
+    "text_file": "state/sources/te0c53512.txt"
+  },
+  {
     "id": "t36e1d42f",
     "origin": "feed",
     "title": "Severe weather sweeps across US on busiest travel day before Christmas",
@@ -613,21 +633,21 @@
     "text_file": "state/sources/tae292bfe.txt"
   },
   {
-    "id": "t6ed059de",
-    "origin": "feed",
-    "title": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch",
-    "url": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
-    "summary": "Now that SpaceX has pulled off a full return of its giant Starship launch vehicle, attention is shifting to 2027 and Florida.",
-    "source": "Space.com",
-    "published": "2026-12-23T11:00:00+00:00",
-    "text_file": "state/sources/t6ed059de.txt"
-  },
-  {
     "id": "t5e67e1df",
     "origin": "feed",
     "title": "Christmas Eve supermoon: The closest full moon since 2018 rises tonight! Here's what to expect",
     "url": "https://www.space.com/stargazing/christmas-eve-supermoon-the-closest-full-moon-since-2018-rises-tonight-heres-what-to-expect",
     "summary": "The December full moon rises tonight as a spectacular supermoon — aka the ultimate Christmas bauble.",
+    "source": "Space.com",
+    "published": "2026-12-23T11:00:00+00:00",
+    "text_file": "state/sources/t5e67e1df.txt"
+  },
+  {
+    "id": "t6ed059de",
+    "origin": "feed",
+    "title": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch",
+    "url": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
+    "summary": "Now that SpaceX has pulled off a full return of its giant Starship launch vehicle, attention is shifting to 2027 and Florida.",
     "source": "Space.com",
     "published": "2026-12-23T11:00:00+00:00"
   },
@@ -756,8 +776,7 @@
     "url": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
     "summary": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order.",
     "source": "BBC Science",
-    "published": "2026-12-23T06:00:05+00:00",
-    "text_file": "state/sources/te1ff3033.txt"
+    "published": "2026-12-23T06:00:05+00:00"
   },
   {
     "id": "t4133af70",
@@ -843,15 +862,6 @@
     "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
     "source": "BBC Science",
     "published": "2026-12-23T01:19:18+00:00"
-  },
-  {
-    "id": "tc4f14a74",
-    "origin": "feed",
-    "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
-    "url": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
-    "summary": "Look back at some of the most striking photographs sent in by BBC Weather Watchers.",
-    "source": "BBC Science",
-    "published": "2026-12-23T00:10:34+00:00"
   },
   {
     "id": "t6f31ef80",
@@ -1025,7 +1035,7 @@
     "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown […]",
     "source": "NASA",
     "published": "2026-12-22T21:57:06+00:00",
-    "text_file": "state/sources/t7f39814c.txt"
+    "fetch_error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
     "id": "t88b04896",
@@ -1222,8 +1232,7 @@
     "url": "https://www.bbc.com/indonesia/articles/cmn55zy1leq1o?at_medium=RSS&at_campaign=rss",
     "summary": "Pelaku penganiayaan yang menewaskan murid SMAN 7 Malang menjalani persidangan. Para pelaku didakwa dengan pasal berlapis, termasuk pembunuhan berencana. Pihak keluarga memendam kecewa.",
     "source": "BBC Indonesia",
-    "published": "2026-12-22T14:03:17+00:00",
-    "text_file": "state/sources/t2c82c748.txt"
+    "published": "2026-12-22T14:03:17+00:00"
   },
   {
     "id": "te7963263",
@@ -1401,15 +1410,6 @@
     "source": "The Conversation Indonesia",
     "published": "2026-12-22T01:59:52+00:00",
     "text_file": "state/sources/tcf447f36.txt"
-  },
-  {
-    "id": "t00460fe6",
-    "origin": "feed",
-    "title": "Amran Sulaiman di antara Jhonlin, Prabowo, dan konflik berkepanjangan di Tanah Papua",
-    "url": "https://www.bbc.com/indonesia/articles/c3ly7ynd4qdko?at_medium=RSS&at_campaign=rss",
-    "summary": "Terpilihnya Amran Sulaiman dalam mendampingi kepemimpinan Presiden Prabowo Subianto memunculkan pertanyaan sejauh mana kebijakan-kebijakan dari Jakarta akan menyelesaikan berbagai persoalan di Papua.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-22T01:03:09+00:00"
   },
   {
     "id": "tdbbd23c9",
@@ -1695,13 +1695,14 @@
     "published": "2026-12-17T03:55:05+00:00"
   },
   {
-    "id": "tb423a838",
+    "id": "t443aff0c",
     "origin": "feed",
-    "title": "Siapa yang membentuk sains Indonesia? Menelusuri warisan kolonialisme dan kekuasaan dalam produksi pengetahuan",
-    "url": "https://theconversation.com/siapa-yang-membentuk-sains-indonesia-menelusuri-warisan-kolonialisme-dan-kekuasaan-dalam-produksi-pengetahuan-298640",
-    "summary": "Sejarah sains Indonesia menunjukkan bagaimana kolonialisme, kebijakan negara, dan relasi kekuasaan membentuk arah produksi pengetahuan hingga hari ini.",
-    "source": "The Conversation Indonesia",
-    "published": "2026-12-17T02:59:29+00:00"
+    "title": "Biawak di Permukiman, Ditakuti Warga tetapi Memangsa Ular dan Tikus",
+    "url": "https://mongabay.co.id/2026/12/24/biawak-di-permukiman-ditakuti-warga-tetapi-memangsa-ular-dan-tikus/",
+    "summary": "Permukiman di Indonesia kerap berbatasan langsung dengan habitat satwa liar. Sungai kecil, saluran air, kebun kosong, dan sisa rawa menyediakan tempat berlindung serta sumber makanan di sela-sela rumah warga. Sebagian satwa mampu bertahan di lingkungan seperti ini, termasuk biawak air (Varanus salvator) yang sesekali muncul di selokan, halaman, atau dekat kandang ayam. Kemunculan biawak sering […]",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t443aff0c.txt"
   },
   {
     "id": "t7a171a41",
@@ -1770,8 +1771,7 @@
     "url": "https://mongabay.co.id/2026/12/23/bagaimana-pohon-bisa-berubah-jadi-batu-ini-penjelasan-ilmiahnya/",
     "summary": "Pernahkah Anda membayangkan sebuah pohon berubah menjadi batu, tetapi bentuk dan struktur kayunya masih terlihat jelas? Fenomena ini dikenal sebagai fosil kayu, salah satu peninggalan alam yang menyimpan informasi tentang kehidupan tumbuhan jutaan tahun lalu. Indonesia memiliki potensi fosil kayu yang besar. Namun, penelitian mengenai tumbuhan purba atau paleobotani dinilai masih kurang berkembang",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/tb6261ece.txt"
+    "published": ""
   },
   {
     "id": "t769d1274",
@@ -1806,15 +1806,6 @@
     "title": "Gunung Lewotobi Laki-laki Lebih Aktif, Apa yang Membedakannya dengan Lewotobi Perempuan?",
     "url": "https://mongabay.co.id/2026/12/22/gunung-lewotobi-laki-laki-lebih-aktif-apa-yang-membedakannya-dengan-lewotobi-perempuan/",
     "summary": "Di Flores Timur, Nusa Tenggara Timur, terdapat dua gunung api yang berdiri berdampingan dan dikenal sebagai pasangan suami istri. Keduanya adalah Gunung Lewotobi Laki-laki dan Gunung Lewotobi Perempuan. Selain memiliki karakter vulkanik berbeda, gunung kembar ini menyimpan sejarah panjang, kepercayaan masyarakat, dan kekayaan ekosistem pegunungan. Lewotobi Laki-laki memiliki ketinggian sekitar 1.5",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "td3d2a6ac",
-    "origin": "feed",
-    "title": "Laut Kutub Selatan Nyaris Beku, Bagaimana Paus Seberat 150 Ton Bertahan Hidup?",
-    "url": "https://mongabay.co.id/2026/12/22/laut-kutub-selatan-nyaris-beku-bagaimana-paus-seberat-150-ton-bertahan-hidup/",
-    "summary": "Air menghantarkan panas jauh lebih cepat daripada udara, sekitar 25 kali lipat. Bagi mamalia yang suhu tubuhnya harus tetap hangat, berendam di laut yang dingin berarti terus berhadapan dengan risiko kehilangan panas. Manusia tanpa pelindung tidak akan mampu bertahan lama di perairan sekitar Kutub Selatan, tempat suhu air bisa mendekati titik beku. Paus besar justru […] The post Laut Kutub Selatan",
     "source": "Mongabay Indonesia",
     "published": ""
   }
