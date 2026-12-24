@@ -1,0 +1,173 @@
+{
+ "topic_id": "te2d27c72",
+ "source_url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
+ "risk": "low",
+ "post": {
+  "topic": "Robot Curiosity di Mars pecahkan rekor 5.253 hari bertugas",
+  "image_query": "Curiosity rover Mars",
+  "pillar": "Alam semesta dan fisika",
+  "hook_options": [
+   "Robot di Mars ini sudah kerja 5.253 hari tanpa pulang",
+   "Robot NASA di Mars pecahkan rekor 14 tahun kerja"
+  ],
+  "slides": [
+   {
+    "type": "hook",
+    "title": "Robot di Mars ini sudah kerja 5.253 hari tanpa pulang",
+    "body": "Curiosity adalah robot beroda enam milik NASA yang mendarat di Mars tahun 2012 untuk meneliti tanah dan batunya.",
+    "image_query": "Curiosity rover Mars",
+    "takeaway": "Rover Curiosity jadi penjelajah Mars paling lama bertugas.",
+    "icon": "rocket"
+   },
+   {
+    "type": "fact",
+    "title": "Siapa yang dikalahkan?",
+    "body": "Rover sebelumnya yang paling lama bertugas adalah **Opportunity**, yang berhenti bersuara pada 10 Juni 2018. Rekornya kini dilewati Curiosity.",
+    "image_query": "Opportunity rover Mars",
+    "takeaway": "Curiosity melewati total hari kerja Opportunity.",
+    "icon": "planet"
+   },
+   {
+    "type": "fact",
+    "title": "Hari di Mars lebih panjang",
+    "body": "Satu hari di Mars disebut sol, lamanya sekitar 24 jam 40 menit. Curiosity sudah lewat **5.112 sol** di sana.",
+    "viz": {
+     "kind": "stat",
+     "value": "5.112",
+     "label": "sol di Mars",
+     "note": "1 sol = sekitar 24 jam 40 menit"
+    },
+    "takeaway": "Satu sol sedikit lebih panjang dari hari di Bumi.",
+    "icon": "clock"
+   },
+   {
+    "type": "compare",
+    "title": "Kalau dihitung hari Bumi",
+    "body": "Itu setara **5.253 hari Bumi**. Kira-kira lebih dari 14 tahun, dan robotnya masih jalan.",
+    "viz": {
+     "kind": "compare",
+     "items": [
+      {
+       "label": "Sol Mars",
+       "value": 5112
+      },
+      {
+       "label": "Hari Bumi",
+       "value": 5253
+      }
+     ],
+     "unit": "hari",
+     "caption": "Jumlah hari kerja Curiosity di Mars"
+    },
+    "takeaway": "Hitungan hari Bumi lebih banyak karena sol lebih panjang.",
+    "icon": "clock"
+   },
+   {
+    "type": "fact",
+    "title": "Tempat kerjanya sebesar kota",
+    "body": "Curiosity bekerja di Kawah Gale, lubang raksasa selebar **154 kilometer**. Itu kira-kira jarak Jakarta ke Bandung.",
+    "image_query": "Gale Crater Mars",
+    "takeaway": "Kawah Gale selebar 154 km.",
+    "icon": "globe"
+   },
+   {
+    "type": "fact",
+    "title": "Jauh dari rencana awal",
+    "body": "Masa tugas dasarnya hanya **23 bulan**. Sekarang robot itu sudah bekerja jauh melewatinya.",
+    "viz": {
+     "kind": "stat",
+     "value": "23 bulan",
+     "label": "rencana awal",
+     "note": "dan sudah jauh terlampaui"
+    },
+    "takeaway": "Mesin yang dirawat baik bisa bertahan jauh lebih lama.",
+    "icon": "bulb"
+   },
+   {
+    "type": "fact",
+    "title": "Apa artinya buat kamu?",
+    "body": "Mesin yang dirancang dengan teliti bisa bekerja jauh melebihi rencana. Barang yang kamu rawat dengan baik pun bisa awet lebih lama.",
+    "takeaway": "Perawatan dan rancangan bagus bikin barang awet.",
+    "icon": "bulb"
+   },
+   {
+    "type": "cta",
+    "title": "Ikuti @alwaysfact_",
+    "body": "Follow @alwaysfact_ untuk fakta sains yang sering terlewat. Kirim ke temanmu yang suka luar angkasa!",
+    "icon": "heart"
+   }
+  ],
+  "caption": "Robot Curiosity milik NASA kini jadi penjelajah Mars paling lama bertugas. Ia sudah 5.112 sol di sana, setara 5.253 hari Bumi, jauh melewati rencana awal 23 bulan. Masih semangat juga!\n\nSumber: Space.com (23 Desember 2026)",
+  "hashtags": [
+   "sains",
+   "mars",
+   "nasa",
+   "curiosity",
+   "luarangkasa",
+   "faktasains",
+   "alwaysfact"
+  ],
+  "claims": [
+   {
+    "text": "Rover Curiosity milik NASA mencapai 5.112 hari Mars (sol) pada 23 Desember, melampaui total rover Opportunity.",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet"
+   },
+   {
+    "text": "Satu sol di Mars sekitar 24 jam 40 menit, jadi total Curiosity setara 5.253 hari Bumi.",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet"
+   },
+   {
+    "text": "Curiosity mendarat di Kawah Gale selebar 154 kilometer pada 5 Agustus 2012 dan terus menjelajah sejak itu.",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet"
+   },
+   {
+    "text": "Curiosity sudah jauh melampaui masa tugas dasarnya yang hanya 23 bulan.",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet"
+   }
+  ],
+  "music_suggestions": [
+   "tenang dan penuh rasa ingin tahu, tempo pelan",
+   "sinematik luar angkasa, tempo sedang",
+   "ceria ringan, tempo sedang"
+  ]
+ },
+ "verdicts": [
+  {
+   "claim": 1,
+   "verdict": "supported",
+   "evidence_url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
+   "quote": "The six-wheeled robot reached 5,112 Mars days , or sols, on the Red Planet today (Dec. 23), surpassing the total racked up by NASA's Opportunity rover, which fell silent on June 10, 2018.",
+   "note": "kutipan langsung dari artikel"
+  },
+  {
+   "claim": 2,
+   "verdict": "supported",
+   "evidence_url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
+   "quote": "A sol is a little bit longer than an Earth day, lasting about 24 hours and 40 minutes. So the rover's tally is even more impressive in Earth terms — 5,253 of our days.",
+   "note": "kutipan langsung dari artikel"
+  },
+  {
+   "claim": 3,
+   "verdict": "supported",
+   "evidence_url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
+   "quote": "Curiosity landed inside Mars ' 96-mile-wide (154 kilometers) Gale Crater on Aug. 5, 2012 and has been exploring ever since.",
+   "note": "kutipan langsung dari artikel"
+  },
+  {
+   "claim": 4,
+   "verdict": "supported",
+   "evidence_url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
+   "quote": "even though it has already far exceeded its baseline 23-month mission lifetime",
+   "note": "kutipan langsung dari artikel"
+  },
+  {
+   "claim": 0,
+   "verdict": "supported",
+   "note": "slides and caption say nothing stronger than the claims"
+  }
+ ]
+}
