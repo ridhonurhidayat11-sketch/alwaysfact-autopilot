@@ -1,5 +1,85 @@
 [
   {
+    "id": "t24eb9008",
+    "origin": "feed",
+    "title": "Curb chemicals linked to infertility, cancer and brain damage, UN urges",
+    "url": "https://www.theguardian.com/business/2026/dec/24/endocrine-disrupting-chemicals-infertility-cancer-brain-damage-children-un-report",
+    "summary": "Endocrine-disrupting chemicals are having disastrous impact on human health, says UN environment chief The UN environment chief has called for urgent action to curb the production of chemicals that are harming fertility, causing cancer and damaging children’s brains by disrupting the balance of our hormones. Inger Andersen, the director of the UN Environment Programme (Unep), said there was clear ",
+    "source": "The Guardian Science",
+    "published": "2026-12-24T08:00:55+00:00",
+    "text_file": "state/sources/t24eb9008.txt"
+  },
+  {
+    "id": "t538a13bb",
+    "origin": "feed",
+    "title": "We’ll soon find out if banning social media boosts children’s mental health",
+    "url": "https://www.newscientist.com/article/2602885-well-soon-find-out-if-banning-social-media-boosts-childrens-mental-health/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "summary": "Social media has been implicated in worsening mental health problems among young people. In 2027, the results of the first randomised trial into the issue will confirm whether these concerns are valid",
+    "source": "New Scientist",
+    "published": "2026-12-24T08:00:00+00:00",
+    "text_file": "state/sources/t538a13bb.txt"
+  },
+  {
+    "id": "t9bf58806",
+    "origin": "feed",
+    "title": "Arizona to host a rapid-response sterile fly facility to fight flesh-eating screwworm",
+    "url": "https://phys.org/news/2026-12-arizona-host-rapid-response-sterile.html",
+    "summary": "The U.S. Department of Agriculture said Wednesday that the next line of defense in the battle against the New World screwworm outbreak will be in Arizona, with a new sterile fly dispersal center filling a geographic gap as the agency works to eradicate the flesh-eating parasite.",
+    "source": "Phys.org",
+    "published": "2026-12-24T07:24:38+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tea4390b2",
+    "origin": "feed",
+    "title": "Beavers return to valley after 500-year absence",
+    "url": "https://www.bbc.co.uk/news/articles/cr1553welkl7o?at_medium=RSS&at_campaign=rss",
+    "summary": "The family of beavers is making their home on a 2,500-acre estate in West Yorkshire",
+    "source": "BBC Science",
+    "published": "2026-12-24T06:17:34+00:00",
+    "text_file": "state/sources/tea4390b2.txt"
+  },
+  {
+    "id": "t80bf05ec",
+    "origin": "feed",
+    "title": "These two traits spark demand for Australian reptiles in global pet trade, researchers find",
+    "url": "https://news.mongabay.com/2026/12/these-two-traits-spark-demand-for-australian-reptiles-in-global-pet-trade-researchers-find/",
+    "summary": "Reptiles are the second-most popular animals in the global pet trade, and Australia’s native species are in demand. In 2022, more than 100 of the country’s illegally exported reptiles were listed by CITES, the international treaty that regulates commercial trade in plants and animals to safeguard their survival. Despite the country’s near-total ban on commercial […]",
+    "source": "Mongabay",
+    "published": "2026-12-24T05:44:08+00:00",
+    "text_file": "state/sources/t80bf05ec.txt"
+  },
+  {
+    "id": "t6d938dfc",
+    "origin": "feed",
+    "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+    "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + […]",
+    "source": "NASA",
+    "published": "2026-12-24T05:05:00+00:00",
+    "text_file": "state/sources/t6d938dfc.txt"
+  },
+  {
+    "id": "td3600d98",
+    "origin": "feed",
+    "title": "Best of 2026: The incredible science of the sleeping brain – podcast",
+    "url": "https://www.theguardian.com/science/audio/2026/dec/24/best-of-2026-the-incredible-science-of-the-sleeping-brain-podcast",
+    "summary": "It remains a fascinating mystery: is sleep’s purpose rest and relaxation, memory consolidation or cognitive processing? In the past 15 years, scientists identified another possible function – waste disposal. In 2012, the neuroscientist Maiken Nedergaard’s lab discovered that the brain has its waste-clearance mechanism, the glymphatic system, which clears away potentially harmful proteins and metab",
+    "source": "The Guardian Science",
+    "published": "2026-12-24T05:00:53+00:00",
+    "text_file": "state/sources/td3600d98.txt"
+  },
+  {
+    "id": "te65b58c8",
+    "origin": "feed",
+    "title": "Suku yang tak pernah kontak dunia luar tiba-tiba muncul di hutan Amazon, apa yang sesungguhnya telah terjadi?",
+    "url": "https://www.bbc.com/indonesia/articles/ckgeey45nwxxo?at_medium=RSS&at_campaign=rss",
+    "summary": "Kemunculan suku terisolir di Brasil telah memicu pertanyaan tentang kebijakan negara.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-24T04:47:16+00:00",
+    "text_file": "state/sources/te65b58c8.txt"
+  },
+  {
     "id": "t73626647",
     "origin": "feed",
     "title": "Mengapa ayam goreng, kue stroberi, dan kencan menjadi tradisi Natal di Jepang?",
@@ -136,8 +216,7 @@
     "url": "https://phys.org/news/2026-12-zebra-finches-brain-clock-songs.html",
     "summary": "The distinctive song of a zebra finch—a reliable sequence of sounds that the bird sings again and again, never missing a beat—is the result of months of practice. Baby songbirds learn their tune from a parent, then fine-tune their own song until they get it right.",
     "source": "Phys.org",
-    "published": "2026-12-23T21:20:04+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-23T21:20:04+00:00"
   },
   {
     "id": "te5a02636",
@@ -174,15 +253,6 @@
     "summary": "You need only listen to an unfamiliar language to know how difficult it is to determine where a word begins and where it ends—what we hear is a continuous stream of sounds. \"However, if we are familiar with the language, we are able to separate the words effortlessly because we combine different cues: the meaning of the words, the grammar, and the sounds of the language, its rhythm and its intonat",
     "source": "Phys.org",
     "published": "2026-12-23T20:40:01+00:00"
-  },
-  {
-    "id": "taeff127f",
-    "origin": "feed",
-    "title": "MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole",
-    "url": "https://phys.org/news/2026-12-moonfall-drones-mission-scout-lunar.html",
-    "summary": "Inspired by the pioneering flights made across the Red Planet's skies by NASA's Ingenuity Mars Helicopter, a mission to send a group of flying drones to the moon's south pole region is moving forward at the agency's Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of phase 1 of Moon Base, humanity's first lunar outpost.",
-    "source": "Phys.org",
-    "published": "2026-12-23T20:20:08+00:00"
   },
   {
     "id": "te033c2e2",
@@ -633,21 +703,21 @@
     "text_file": "state/sources/tae292bfe.txt"
   },
   {
-    "id": "t5e67e1df",
-    "origin": "feed",
-    "title": "Christmas Eve supermoon: The closest full moon since 2018 rises tonight! Here's what to expect",
-    "url": "https://www.space.com/stargazing/christmas-eve-supermoon-the-closest-full-moon-since-2018-rises-tonight-heres-what-to-expect",
-    "summary": "The December full moon rises tonight as a spectacular supermoon — aka the ultimate Christmas bauble.",
-    "source": "Space.com",
-    "published": "2026-12-23T11:00:00+00:00",
-    "text_file": "state/sources/t5e67e1df.txt"
-  },
-  {
     "id": "t6ed059de",
     "origin": "feed",
     "title": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch",
     "url": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
     "summary": "Now that SpaceX has pulled off a full return of its giant Starship launch vehicle, attention is shifting to 2027 and Florida.",
+    "source": "Space.com",
+    "published": "2026-12-23T11:00:00+00:00",
+    "text_file": "state/sources/t6ed059de.txt"
+  },
+  {
+    "id": "t5e67e1df",
+    "origin": "feed",
+    "title": "Christmas Eve supermoon: The closest full moon since 2018 rises tonight! Here's what to expect",
+    "url": "https://www.space.com/stargazing/christmas-eve-supermoon-the-closest-full-moon-since-2018-rises-tonight-heres-what-to-expect",
+    "summary": "The December full moon rises tonight as a spectacular supermoon — aka the ultimate Christmas bauble.",
     "source": "Space.com",
     "published": "2026-12-23T11:00:00+00:00"
   },
@@ -676,8 +746,7 @@
     "url": "https://news.mongabay.com/short-article/2026/12/this-ancient-plant-is-saving-malis-herds/",
     "summary": "As climate change intensifies droughts across the Sahel, livestock herders in Mali are struggling to find enough pasture to feed their animals. In northern Mali, along the Niger River, local communities are cultivating bourgou, a native aquatic forage plant that thrives in wetlands and provides nutritious feed during the long dry season. Bourgou cultivation is […]",
     "source": "Mongabay",
-    "published": "2026-12-23T10:47:32+00:00",
-    "text_file": "state/sources/tbd52accf.txt"
+    "published": "2026-12-23T10:47:32+00:00"
   },
   {
     "id": "t285fc822",
@@ -736,8 +805,7 @@
     "url": "https://www.bbc.co.uk/news/videos/cw62pm50vpl6o?at_medium=RSS&at_campaign=rss",
     "summary": "December’s full Moon, known as the Cold Moon, will reach peak fullness at 01:28 in the morning in the UK on Christmas Eve.",
     "source": "BBC Science",
-    "published": "2026-12-23T06:06:07+00:00",
-    "text_file": "state/sources/t07738069.txt"
+    "published": "2026-12-23T06:06:07+00:00"
   },
   {
     "id": "tdd2e9f32",
@@ -853,15 +921,6 @@
     "source": "BBC Indonesia",
     "published": "2026-12-23T01:38:29+00:00",
     "text_file": "state/sources/t5e422f64.txt"
-  },
-  {
-    "id": "tadda2c27",
-    "origin": "feed",
-    "title": "SpaceX completes first full recovery of Starship rocket",
-    "url": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
-    "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-    "source": "BBC Science",
-    "published": "2026-12-23T01:19:18+00:00"
   },
   {
     "id": "t6f31ef80",
@@ -1005,17 +1064,17 @@
     "url": "https://www.bbc.com/indonesia/articles/c9n77yx43empo?at_medium=RSS&at_campaign=rss",
     "summary": "Dari partikel berukuran sangat kecil hingga penemuan lukisan gua tertua di dunia di Indonesia, tahun 2026 diwarnai berbagai penemuan ilmiah yang patut dirayakan.",
     "source": "BBC Indonesia",
-    "published": "2026-12-22T23:48:09+00:00",
-    "text_file": "state/sources/t636a7876.txt"
+    "published": "2026-12-22T23:48:09+00:00"
   },
   {
-    "id": "tba06ce0c",
+    "id": "te0a12eb8",
     "origin": "feed",
-    "title": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
-    "url": "https://news.mongabay.com/short-article/2026/12/landslide-kills-at-least-23-in-peru-as-el-nino-brings-heavy-rains/",
-    "summary": "LIMA, Peru (AP) — A landslide buried cars and buses on a remote stretch of highway in Peru, killing at least 23 people, including five children, authorities said Tuesday. The landslide struck in the municipality of San Gabán along the Interoceanic Highway, a winding, often narrow road linking Peru’s coast to cities in Brazil. “It’s […]",
-    "source": "Mongabay",
-    "published": "2026-12-22T22:56:18+00:00"
+    "title": "SpaceX recovers Starship rocket, completing a 'double catch' for the first time – video",
+    "url": "https://www.theguardian.com/science/video/2026/dec/22/spacex-recovers-starship-rocket-completing-a-double-catch-for-the-first-time-video",
+    "summary": "SpaceX’s Starship returned from orbit on Tuesday and completed the capture of both parts of the rocket in the grip of the steel launch pad arms for the first time. The unprecedented double catch represents the first time that every major part of an orbital launch system has been recovered, a huge step in Musk’s quest to increase launches while lowering costs. Continue reading...",
+    "source": "The Guardian Science",
+    "published": "2026-12-22T23:26:03+00:00",
+    "text_file": "state/sources/te0a12eb8.txt"
   },
   {
     "id": "t892ee1f7",
@@ -1034,8 +1093,7 @@
     "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
     "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown […]",
     "source": "NASA",
-    "published": "2026-12-22T21:57:06+00:00",
-    "fetch_error": "HTTPError: HTTP Error 429: Too Many Requests"
+    "published": "2026-12-22T21:57:06+00:00"
   },
   {
     "id": "t88b04896",
@@ -1044,8 +1102,7 @@
     "url": "https://www.newscientist.com/article/2606029-ai-claims-another-millennium-prize-problem-the-third-this-year/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "With a proof almost 900 pages long, OpenAI’s team has confirmed the Birch and Swinnerton-Dyer conjecture, a revered maths problem related to elliptic curves",
     "source": "New Scientist",
-    "published": "2026-12-22T21:40:31+00:00",
-    "text_file": "state/sources/t88b04896.txt"
+    "published": "2026-12-22T21:40:31+00:00"
   },
   {
     "id": "t87642be1",
@@ -1054,8 +1111,7 @@
     "url": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
     "summary": "Historic capture marks breakthrough in Elon Musk’s drive to make space launches cheaper via reusable spacecraft SpaceX ’s Starship returned from orbit on Tuesday and completed the capture of both parts of the rocket in the grip of the steel launch pad arms for the first time. As it was grabbed by the tower in Texas, it marked a breakthrough in owner Elon Musk ’s drive to make space launches cheape",
     "source": "The Guardian Science",
-    "published": "2026-12-22T21:31:11+00:00",
-    "text_file": "state/sources/t87642be1.txt"
+    "published": "2026-12-22T21:31:11+00:00"
   },
   {
     "id": "tc4a2ae13",
@@ -1282,16 +1338,6 @@
     "published": "2026-12-22T13:00:00+00:00"
   },
   {
-    "id": "t1438dafb",
-    "origin": "feed",
-    "title": "The space telescopes uncovering the secrets of dark matter and dark energy - video",
-    "url": "https://www.theguardian.com/science/video/2026/dec/22/the-space-telescopes-uncovering-the-secrets-of-dark-matter-and-dark-energy-video",
-    "summary": "If you’re interested in the secrets of the universe… there have been lots of treats recently. Two space telescopes - called Gaia and Nancy Grace Roman - have been making waves with their amazing snapshots of the cosmos…Uncovering fresh clues about black holes, dark matter, dark energy… and maybe even other habitable planets. So what have they found? Guardian Science editor joins co-host Madeleine ",
-    "source": "The Guardian Science",
-    "published": "2026-12-22T11:52:09+00:00",
-    "text_file": "state/sources/t1438dafb.txt"
-  },
-  {
     "id": "ta9d55101",
     "origin": "feed",
     "title": "Ancient forests swallowed by the ocean have become thriving underwater reefs",
@@ -1307,8 +1353,7 @@
     "url": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
     "summary": "Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era Archaeologists working at the royal gymnasium in northern Greece where Aristotle once taught Alexander the Great have unearthed a remarkable mosaic that officials have described as one of the finest surviving artworks of the classical era. Uncovered at Mieza near modern-day Naousa, ",
     "source": "The Guardian Science",
-    "published": "2026-12-22T11:19:18+00:00",
-    "text_file": "state/sources/t11fdf113.txt"
+    "published": "2026-12-22T11:19:18+00:00"
   },
   {
     "id": "tbe82086b",
@@ -1318,15 +1363,6 @@
     "summary": "The company’s plan to seek support for its models’ conjectures undermines what scientific research is and how we benefit from it AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases and other public sources, their AI models found",
     "source": "The Guardian Science",
     "published": "2026-12-22T11:00:02+00:00"
-  },
-  {
-    "id": "t608b1d9f",
-    "origin": "feed",
-    "title": "Organisms found in ancient charcoal appear to be like no other kind of life",
-    "url": "https://www.newscientist.com/article/2605436-organisms-found-in-ancient-charcoal-appear-to-be-like-no-other-kind-of-life/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "Within tiny fragments of the world's oldest charcoal, researchers have found evidence of mysterious life forms that were among the first colonists of the land",
-    "source": "New Scientist",
-    "published": "2026-12-22T11:00:00+00:00"
   },
   {
     "id": "t11c9982f",
@@ -1364,33 +1400,6 @@
     "source": "The Conversation Indonesia",
     "published": "2026-12-22T06:04:12+00:00",
     "text_file": "state/sources/t4477ec5c.txt"
-  },
-  {
-    "id": "t123c1d24",
-    "origin": "feed",
-    "title": "Serangan Israel di Gaza tewaskan tujuh orang, setelah Eisenkot bertemu dengan Board of Peace untuk bahas penghentian perang",
-    "url": "https://www.bbc.com/indonesia/articles/c68770gqj49wo?at_medium=RSS&at_campaign=rss",
-    "summary": "Militer Israel mengatakan mereka menargetkan pejuang Hamas dalam serangan tersebut, salah satunya menewaskan seorang anak yang berlindung di gedung kantor PBB yang tertutup.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-22T05:23:31+00:00"
-  },
-  {
-    "id": "t6c2d31b9",
-    "origin": "feed",
-    "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
-    "summary": "APODScienceAPODAPOD: 2026 December 22 –…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and Sing with Gaia Explanation: How do stars move across the sky? ES",
-    "source": "NASA",
-    "published": "2026-12-22T05:05:00+00:00"
-  },
-  {
-    "id": "t1ce126aa",
-    "origin": "feed",
-    "title": "Best of 2026: We’re reading less. And it’s making us stupid – podcast",
-    "url": "https://www.theguardian.com/science/audio/2026/dec/22/best-of-2026-were-reading-less-and-its-making-us-stupid-podcast",
-    "summary": "Books have never been trendier , but studies show that as more and more things compete for our frazzled attention spans, we’re reading less and less. This is a problem because reading has a wealth of cognitive benefits that we are in danger of missing out on. To find out why declining literacy could affect everything from memory to IQ, Madeleine Finlay speaks to the Guardian’s science editor, Ian ",
-    "source": "The Guardian Science",
-    "published": "2026-12-22T05:00:55+00:00"
   },
   {
     "id": "t089e7258",
@@ -1497,15 +1506,6 @@
     "summary": "Scientists have discovered a remarkable worm that systematically deletes around 61% of its DNA during early development, while preserving its full genome in just two cells. Understanding this mysterious biological process could pave the way for powerful new genome-editing technologies.",
     "source": "ScienceDaily",
     "published": "2026-12-21T13:00:53+00:00"
-  },
-  {
-    "id": "t23292b39",
-    "origin": "feed",
-    "title": "Scientists make recyclable plastic from carbon dioxide in double advance",
-    "url": "https://www.theguardian.com/science/2026/dec/21/japan-scientists-make-recyclable-plastic-from-carbon-dioxide",
-    "summary": "‘Truly exciting discovery’ by Japanese chemists tackles two critical environmental challenges in one go Scientists have found a way to make recyclable plastic using carbon dioxide as an ingredient, tackling two critical environmental problems in one go. Making plastic from CO 2 that can be reused has long been an industry goal and now chemists in Japan have found a way to produce it at room temper",
-    "source": "The Guardian Science",
-    "published": "2026-12-21T13:00:36+00:00"
   },
   {
     "id": "t1a485c75",
@@ -1668,31 +1668,24 @@
     "published": "2026-12-17T14:00:00+00:00"
   },
   {
-    "id": "t75eea847",
+    "id": "t32e5ed27",
     "origin": "feed",
-    "title": "A rockslide on I-64 in Virginia and an update on the Mount Maunganui landslide in New Zealand",
-    "url": "https://eos.org/thelandslideblog/mount-maunganui-and-i-64",
-    "summary": "The combination of a major rockslide on Interstate 64 in Virginia and a guilty plea from Tauranga City Council over the Mount Maunganui landslide in New Zealand raise interesting questions about the management of landslide risk. This morning, Worksafe (the health and safety regulator in New Zealand) filed three charges relating to the 22 January […]",
-    "source": "Eos (AGU)",
-    "published": "2026-12-17T08:21:06+00:00"
+    "title": "Warga Gunung Gede Kukuh Tolak Proyek Panas Bumi",
+    "url": "https://mongabay.co.id/2026/12/24/warga-gunung-gede-kukuh-tolak-proyek-panas-bumi/",
+    "summary": "Warga Cinjur tetap kukuh menolak Proyek Pembangkit Listrik Panas Bumi (PLTP) Gede Pangrango. Teranyar, warga Kampung Tumaritis, Cianjur, dua kali mengadang pekerja yang membawa alat bor untuk proyek pembangkit listrik panas bumi ke kawasan Gunung Gede Pangrango, pada Rabu (16/12/26) dan Jumat (18/12/26). Dua hari sebelumnya, pekerja dan aparat terlihat memantau kawasan itu. Menguatkan penolakan […",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t32e5ed27.txt"
   },
   {
-    "id": "t753b062d",
+    "id": "te6576e7a",
     "origin": "feed",
-    "title": "Gerobak kopi menyerbu jalanan: Sinyal buruk kualitas lapangan kerja Indonesia",
-    "url": "https://theconversation.com/gerobak-kopi-menyerbu-jalanan-sinyal-buruk-kualitas-lapangan-kerja-indonesia-298682",
-    "summary": "Bisnis swasta harus diberikan iklim berusaha yang baik untuk berkembang. Namun, pekerja yang terlibat juga harus mendapat hak yang layak.",
-    "source": "The Conversation Indonesia",
-    "published": "2026-12-17T06:14:26+00:00"
-  },
-  {
-    "id": "td6e7c8d1",
-    "origin": "feed",
-    "title": "Mengapa jurnal ilmiah semakin menyesuaikan diri dengan AI?",
-    "url": "https://theconversation.com/mengapa-jurnal-ilmiah-semakin-menyesuaikan-diri-dengan-ai-298611",
-    "summary": "AI tidak lagi sekadar alat bantu teknis, tapi ‘narasi besar’ yang mengubah arah riset global, dan juga infrastruktur kebijakan publikasi ilmiah.",
-    "source": "The Conversation Indonesia",
-    "published": "2026-12-17T03:55:05+00:00"
+    "title": "Catatan Akhir Tahun: Ikan Sapu-sapu Masih Bertahan di Sungai Ciliwung, Operasi Penangkapan Belum Efektif? [1]",
+    "url": "https://mongabay.co.id/2026/12/24/catatan-akhir-tahun-ikan-sapu-sapu-masih-bertahan-di-sungai-ciliwung-operasi-penangkapan-belum-efektif-1/",
+    "summary": "Upaya mengendalikan populasi ikan sapu-sapu (Pterygoplichthys pardalis) di Sungai Ciliwung dengan cara menangkap langsung, dinilai belum efektif. Cara ini sifatnya hanya menunda penambahan populasi, bukan mengendalikannya. Metode paling efektif untuk mengendalikan populasi ikan sapu-sapu dengan memulihkan kesehatan ekosistem Sungai Ciliwung. Namun, upaya tersebut memerlukan waktu panjang dan biaya",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/te6576e7a.txt"
   },
   {
     "id": "t443aff0c",
@@ -1751,8 +1744,7 @@
     "url": "https://mongabay.co.id/podcast/2026/12/pendakian-inklusif-para-difabel-pencinta-alam/",
     "summary": "Mendaki gunung sering digambarkan sebagai kegiatan yang menuntut kekuatan fisik, ketahanan mental, dan kemampuan melewati medan sulit. Gambaran tersebut membuat penyandang disabilitas kerap dianggap tidak mampu terlibat di dalamnya. Mereka dipandang harus selalu dibantu, dilindungi, atau bahkan dibatasi. Padahal, hambatan terbesar sering kali bukan kondisi tubuh, melainkan stigma dan minimnya kese",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t385a891b.txt"
+    "published": ""
   },
   {
     "id": "t0d787add",
@@ -1761,8 +1753,7 @@
     "url": "https://mongabay.co.id/2026/12/23/empat-tim-penanganan-konflik-satwa-terluka-gara-gara-bongkar-pagar-kawat-listrik/",
     "summary": "Di Bentang Alam Bukit Tigapuluh, Jambi, banyak pagar kawat listrik membatasi pergerakan gajah sumatera. Tak mudah mengatasi masalah itu di tengah tata kelola hutan dan lahan buruk, termasuk mendapatkan penolakan dari warga. Belum lama ini, empat petugas terluka ketika berupaya membongkar pagar kawat listrik yang menghalangi jalur pergerakan gajah sumatera di Desa Semambu, Kecamatan […] The post Em",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t0d787add.txt"
+    "published": ""
   },
   {
     "id": "tb6261ece",
@@ -1788,24 +1779,6 @@
     "title": "Tambak Udang Ganggu Akses Nelayan Lombok",
     "url": "https://mongabay.co.id/2026/12/22/tambak-udang-ganggu-akses-nelayan-lombok/",
     "summary": "Bau menyengat menusuk hidung saat melintasi jalan raya Desa Gumantar, Kecamatan Kayangan, Kabupaten Lombok Utara (KLU) Rabu, (11/11/26). Warga menyebut, aroma tak sedap itu berasal dari tambak udang yang banyak bertebaran di sekitar desa. Nawilah, pemilik warung di pinggir jalan sudah lama mengeluhkan keberadaan tambak-tambak itu. Terutama saat panen yang acapkali menimbulkan bau tak sedap. […] Th",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "te566dcc2",
-    "origin": "feed",
-    "title": "Apa Peran Jamur dalam Ekosistem Hutan?",
-    "url": "https://mongabay.co.id/2026/12/22/apa-peran-jamur-dalam-ekosistem-hutan/",
-    "summary": "Jamur melinjo tumbuh subur di lantai hutan Taman Kehati Sanggau, Kalimantan Barat. Tumbuhan kecil ini tampak mencolok di antara serasah Akhmad Rizaldi (31), volunteer di Taman Kehati Sanggau, mengatakan pendataan jamur di areal sekitar 25 hektar ini belum mendalam. Baru sebatas mendokumentasikan jenis-jenis yang ditemukan. “Beberapa petugas mengenali jamur yang bisa dikonsumsi maupun tidak, namun ",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "tbbbee0ae",
-    "origin": "feed",
-    "title": "Gunung Lewotobi Laki-laki Lebih Aktif, Apa yang Membedakannya dengan Lewotobi Perempuan?",
-    "url": "https://mongabay.co.id/2026/12/22/gunung-lewotobi-laki-laki-lebih-aktif-apa-yang-membedakannya-dengan-lewotobi-perempuan/",
-    "summary": "Di Flores Timur, Nusa Tenggara Timur, terdapat dua gunung api yang berdiri berdampingan dan dikenal sebagai pasangan suami istri. Keduanya adalah Gunung Lewotobi Laki-laki dan Gunung Lewotobi Perempuan. Selain memiliki karakter vulkanik berbeda, gunung kembar ini menyimpan sejarah panjang, kepercayaan masyarakat, dan kekayaan ekosistem pegunungan. Lewotobi Laki-laki memiliki ketinggian sekitar 1.5",
     "source": "Mongabay Indonesia",
     "published": ""
   }
