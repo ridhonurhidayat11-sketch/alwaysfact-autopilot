@@ -1,5 +1,55 @@
 [
   {
+    "id": "tfa157a80",
+    "origin": "feed",
+    "title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
+    "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
+    "summary": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says.",
+    "source": "BBC Science",
+    "published": "2026-12-24T21:34:42+00:00",
+    "text_file": "state/sources/tfa157a80.txt"
+  },
+  {
+    "id": "t853ba80b",
+    "origin": "feed",
+    "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+    "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+    "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+    "source": "BBC Science",
+    "published": "2026-12-24T21:22:33+00:00",
+    "text_file": "state/sources/t853ba80b.txt"
+  },
+  {
+    "id": "t6fe5f4d8",
+    "origin": "feed",
+    "title": "Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains",
+    "url": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
+    "summary": "Botanists have discovered a new species of orchid in Tanzania, with magenta flowers and a single broad leaf, growing within the spray zone of rushing water in just two valleys in the south of the Udzungwa Mountains. No other populations of the orchids, estimated to total around 1,000 individual plants growing in a few isolated […]",
+    "source": "Mongabay",
+    "published": "2026-12-24T21:12:24+00:00",
+    "text_file": "state/sources/t6fe5f4d8.txt"
+  },
+  {
+    "id": "t9f48ad60",
+    "origin": "feed",
+    "title": "BBC Inside Science",
+    "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa?at_medium=RSS&at_campaign=rss",
+    "summary": "We explore the science and near-global impacts of the extreme weather phenomenon El Nino",
+    "source": "BBC Science",
+    "published": "2026-12-24T21:00:00+00:00",
+    "text_file": "state/sources/t9f48ad60.txt"
+  },
+  {
+    "id": "t7051d7c7",
+    "origin": "feed",
+    "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+    "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+    "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+    "source": "BBC Science",
+    "published": "2026-12-24T20:54:43+00:00",
+    "text_file": "state/sources/t7051d7c7.txt"
+  },
+  {
     "id": "t9a2c4ab7",
     "origin": "feed",
     "title": "JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core",
@@ -265,16 +315,6 @@
     "text_file": "state/sources/t604800cb.txt"
   },
   {
-    "id": "t9b02457c",
-    "origin": "feed",
-    "title": "Can we mine Earth's hydrogen?",
-    "url": "https://www.livescience.com/planet-earth/energy/can-we-mine-earths-hydrogen",
-    "summary": "Reservoirs of hydrogen gas that form naturally in Earth's crust could help humans decarbonize. The challenges now are finding these accumulations and working out how best to mine them, experts say.",
-    "source": "Live Science",
-    "published": "2026-12-24T15:00:00+00:00",
-    "text_file": "state/sources/t9b02457c.txt"
-  },
-  {
     "id": "ta9c8d76d",
     "origin": "feed",
     "title": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?",
@@ -283,6 +323,16 @@
     "source": "Live Science",
     "published": "2026-12-24T15:00:00+00:00",
     "text_file": "state/sources/ta9c8d76d.txt"
+  },
+  {
+    "id": "t9b02457c",
+    "origin": "feed",
+    "title": "Can we mine Earth's hydrogen?",
+    "url": "https://www.livescience.com/planet-earth/energy/can-we-mine-earths-hydrogen",
+    "summary": "Reservoirs of hydrogen gas that form naturally in Earth's crust could help humans decarbonize. The challenges now are finding these accumulations and working out how best to mine them, experts say.",
+    "source": "Live Science",
+    "published": "2026-12-24T15:00:00+00:00",
+    "text_file": "state/sources/t9b02457c.txt"
   },
   {
     "id": "td71c540e",
@@ -430,8 +480,7 @@
     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
     "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
     "source": "BBC Science",
-    "published": "2026-12-24T12:52:12+00:00",
-    "text_file": "state/sources/tc585beca.txt"
+    "published": "2026-12-24T12:52:12+00:00"
   },
   {
     "id": "tc6e98752",
@@ -470,8 +519,7 @@
     "url": "https://news.mongabay.com/2026/12/human-made-noise-changes-80-of-species-studied-analysis-finds/",
     "summary": "Traffic, jets, ship propellers and construction now reach almost every corner of the planet. A new global analysis shows this noise is changing how wild animals grow, behave and survive, with effects that spread from individual animals through entire populations and food webs. In a study published in November in Science, researchers at Queen’s University […]",
     "source": "Mongabay",
-    "published": "2026-12-24T11:41:40+00:00",
-    "text_file": "state/sources/t2d556a59.txt"
+    "published": "2026-12-24T11:41:40+00:00"
   },
   {
     "id": "t61a034f6",
@@ -480,8 +528,7 @@
     "url": "https://www.bbc.co.uk/news/articles/cm5yy5k5ld4do?at_medium=RSS&at_campaign=rss",
     "summary": "December's supermoon, known as the Cold Moon, is the biggest of the year and the largest since 2018.",
     "source": "BBC Science",
-    "published": "2026-12-24T11:39:33+00:00",
-    "text_file": "state/sources/t61a034f6.txt"
+    "published": "2026-12-24T11:39:33+00:00"
   },
   {
     "id": "ta94e2d85",
@@ -503,16 +550,6 @@
     "text_file": "state/sources/t97a0e2d9.txt"
   },
   {
-    "id": "tdb3ef893",
-    "origin": "feed",
-    "title": "Biggest supermoon of 2026 lights up night sky",
-    "url": "https://www.bbc.co.uk/news/articles/c57448wrem4po?at_medium=RSS&at_campaign=rss",
-    "summary": "December's full moon, the year's biggest and brightest, peaked in the early hours of Christmas Eve.",
-    "source": "BBC Science",
-    "published": "2026-12-24T11:17:16+00:00",
-    "text_file": "state/sources/tdb3ef893.txt"
-  },
-  {
     "id": "tf3ffe535",
     "origin": "feed",
     "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
@@ -521,16 +558,6 @@
     "source": "ScienceDaily",
     "published": "2026-12-24T11:11:57+00:00",
     "text_file": "state/sources/tf3ffe535.txt"
-  },
-  {
-    "id": "tdb455d79",
-    "origin": "feed",
-    "title": "Final supermoon of 2026 lights up sky across Scotland",
-    "url": "https://www.bbc.co.uk/news/articles/c3zxxrypp5j7o?at_medium=RSS&at_campaign=rss",
-    "summary": "BBC Weather Watchers caught a glimpse of the Cold Moon between the clouds on Wednesday.",
-    "source": "BBC Science",
-    "published": "2026-12-24T11:02:29+00:00",
-    "text_file": "state/sources/tdb455d79.txt"
   },
   {
     "id": "tf2d46226",
@@ -592,15 +619,6 @@
     "text_file": "state/sources/t538a13bb.txt"
   },
   {
-    "id": "tea4390b2",
-    "origin": "feed",
-    "title": "Beavers return to valley after 500-year absence",
-    "url": "https://www.bbc.co.uk/news/articles/cr1553welkl7o?at_medium=RSS&at_campaign=rss",
-    "summary": "The family of beavers is making their home on a 2,500-acre estate in West Yorkshire",
-    "source": "BBC Science",
-    "published": "2026-12-24T06:17:34+00:00"
-  },
-  {
     "id": "t80bf05ec",
     "origin": "feed",
     "title": "These two traits spark demand for Australian reptiles in global pet trade, researchers find",
@@ -658,15 +676,6 @@
     "source": "BBC Indonesia",
     "published": "2026-12-24T02:58:52+00:00",
     "text_file": "state/sources/t73626647.txt"
-  },
-  {
-    "id": "te0c53512",
-    "origin": "feed",
-    "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
-    "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
-    "summary": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
-    "source": "BBC Science",
-    "published": "2026-12-24T02:24:17+00:00"
   },
   {
     "id": "tdd08fcb4",
@@ -880,15 +889,6 @@
     "text_file": "state/sources/t967a12bf.txt"
   },
   {
-    "id": "tbb5585a6",
-    "origin": "feed",
-    "title": "First ‘state of the Arctic’ report published without NOAA support paints grim picture",
-    "url": "https://news.mongabay.com/short-article/2026/12/first-state-of-the-arctic-report-published-without-noaa-support-paints-grim-picture/",
-    "summary": "For the first time in more than 20 years, an annual report on the state of the Arctic was published without support from the U.S. government’s National Oceanic and Atmospheric Administration (NOAA). Human-induced climate change is causing the Arctic to warm faster than any other region. Arctic meltwater in turn contributes to sea level rise […]",
-    "source": "Mongabay",
-    "published": "2026-12-23T15:14:20+00:00"
-  },
-  {
     "id": "t80c3ad5b",
     "origin": "feed",
     "title": "Gross alert! Can you sit through 10 minutes of flesh-eating superworms stripping a skeleton clean?",
@@ -982,15 +982,6 @@
     "summary": "A space plane and crew capsules, as well as a European space station and missions to the moon, are all on the table",
     "source": "Scientific American",
     "published": "2026-12-23T13:00:00+00:00"
-  },
-  {
-    "id": "t84ec00b7",
-    "origin": "feed",
-    "title": "Severe weather threatens busy US holiday travel",
-    "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-    "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
-    "source": "BBC Science",
-    "published": "2026-12-23T12:54:11+00:00"
   },
   {
     "id": "t978de137",
