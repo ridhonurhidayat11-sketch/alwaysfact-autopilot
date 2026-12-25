@@ -1,5 +1,195 @@
 [
   {
+    "id": "t8bd18a8d",
+    "origin": "feed",
+    "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+    "summary": "Rising ocean temperatures and disappearing sea ice have turned East Greenland into an unexpected feeding paradise for thousands of baleen whales. While these enormous newcomers are benefiting from a shifting abundance of fish, their arrival could dramatically reshape the Arctic food web.",
+    "source": "ScienceDaily",
+    "published": "2026-12-25T15:33:18+00:00",
+    "text_file": "state/sources/t8bd18a8d.txt"
+  },
+  {
+    "id": "tb5194407",
+    "origin": "feed",
+    "title": "This youthful amphibian never grows up!",
+    "url": "https://www.livescience.com/animals/amphibians/this-youthful-amphibian-never-grows-up",
+    "summary": "Meet the critically endangered salamander that scientists are studying to understand how its remarkable regenerative abilities work.",
+    "source": "Live Science",
+    "published": "2026-12-25T15:00:00+00:00",
+    "text_file": "state/sources/tb5194407.txt"
+  },
+  {
+    "id": "tff13da81",
+    "origin": "feed",
+    "title": "Australian state to phase out native forest logging by 2030 as market, ecological risks align",
+    "url": "https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align/",
+    "summary": "The state government of New South Wales in Australia has announced it will end logging in its public native hardwood forests by July 2030, and shift its timber production to softwood plantations. This transition is aimed at capping years of financial losses and mounting international scrutiny of Australia’s supply chains. In a statement released Dec. […]",
+    "source": "Mongabay",
+    "published": "2026-12-25T14:50:45+00:00",
+    "text_file": "state/sources/tff13da81.txt"
+  },
+  {
+    "id": "t7358792f",
+    "origin": "feed",
+    "title": "Latest mining waste spill in Zambia raises concerns over environmental oversight",
+    "url": "https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight/",
+    "summary": "Zambia’s Copperbelt province has recorded yet another incident of a facility holding mining waste, or tailings, raising fresh concerns about environmental oversight as the country pursues an ambitious expansion of copper production. The latest incident, at least the fourth in two years, which released mining waste into local waterways, comes as Zambia seeks to more […]",
+    "source": "Mongabay",
+    "published": "2026-12-25T14:43:02+00:00",
+    "text_file": "state/sources/t7358792f.txt"
+  },
+  {
+    "id": "t6e1ff5cf",
+    "origin": "feed",
+    "title": "Two intensely star-forming galaxies confirmed in the universe's first billion years",
+    "url": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html",
+    "summary": "In a new study led by Shuowen Jin of the Institut d'Astrophysique Spatiale—Université Paris-Saclay, astronomers have confirmed two exceptionally luminous, dust-obscured galaxies from when the universe was less than a billion years old. The two galaxies, AzTECC63 and S2COS-84, are forming stars at exceptional rates of around 1,000 and 2,300 times the sun's mass every year, respectively. Their paper",
+    "source": "Phys.org",
+    "published": "2026-12-25T14:30:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t6f08524d",
+    "origin": "feed",
+    "title": "What does 'Brownian motion' mean?",
+    "url": "https://www.livescience.com/physics-mathematics/science-word-of-the-day-brownian-motion",
+    "summary": "Pronunciation: BROW'-nee-an MOH'-shuhn",
+    "source": "Live Science",
+    "published": "2026-12-25T14:00:00+00:00",
+    "text_file": "state/sources/t6f08524d.txt"
+  },
+  {
+    "id": "t63fd8ac6",
+    "origin": "feed",
+    "title": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
+    "summary": "A seemingly ordinary spiral galaxy photographed by Hubble hides a remarkable secret: its inner stars and gas rotate perpendicular to the rest of the galaxy. Scientists suspect that an ancient galactic merger may be responsible for this bizarre cosmic arrangement.",
+    "source": "ScienceDaily",
+    "published": "2026-12-25T13:46:57+00:00",
+    "text_file": "state/sources/t63fd8ac6.txt"
+  },
+  {
+    "id": "t95a6ef93",
+    "origin": "feed",
+    "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+    "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+    "summary": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
+    "source": "BBC Science",
+    "published": "2026-12-25T13:26:26+00:00",
+    "text_file": "state/sources/t95a6ef93.txt"
+  },
+  {
+    "id": "t091ddbf2",
+    "origin": "feed",
+    "title": "Problematic capsules to next-gen moon landers: Nasa looks to bigger horizons in 2027",
+    "url": "https://www.theguardian.com/science/2026/dec/25/nasa-2027-plans",
+    "summary": "Next month could see un-crewed return of Boeing’s Starliner as timeline looms over Trump’s directive to land Americans on the moon A problematic crew capsule back from the dead, a new home for the world’s most powerful rocket and an ambitious orbital rendezvous featuring next-generation moon landers: these are biggest highlights – and challenges – for Nasa and its private partners in 2027 during w",
+    "source": "The Guardian Science",
+    "published": "2026-12-25T13:00:53+00:00",
+    "text_file": "state/sources/t091ddbf2.txt"
+  },
+  {
+    "id": "tde8abce4",
+    "origin": "feed",
+    "title": "7 things the James Webb telescope taught us since its Christmas Day launch 5 years ago",
+    "url": "https://www.livescience.com/space/5-years-since-launch-the-james-webb-telescope-has-revolutionized-our-view-of-the-universe",
+    "summary": "After more than a decade of delays, the $10 billion James Webb Space Telescope finally launched on Christmas Day 2021. Five years on, anxiety has given way to awe.",
+    "source": "Live Science",
+    "published": "2026-12-25T13:00:00+00:00",
+    "text_file": "state/sources/tde8abce4.txt"
+  },
+  {
+    "id": "t58b3cf3a",
+    "origin": "feed",
+    "title": "5 years of the James Webb Space Telescope! See 5 cosmic gifts NASA's flagship space telescope has given astronomers",
+    "url": "https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers",
+    "summary": "The James Webb Space Telescope launched five years ago on Christmas Day 2021; since then, it has given scientists some incredible gifts, some of which were complete surprises.",
+    "source": "Space.com",
+    "published": "2026-12-25T13:00:00+00:00",
+    "text_file": "state/sources/t58b3cf3a.txt"
+  },
+  {
+    "id": "t3481bea6",
+    "origin": "feed",
+    "title": "Behold! The top 10 space images of 2026",
+    "url": "https://www.scientificamerican.com/article/behold-the-top-10-space-images-of-2026/",
+    "summary": "From astronauts watching an eclipse behind the moon to a brand-new telescope’s first look at the Milky Way’s heart, here are some of our favorite views of the cosmos",
+    "source": "Scientific American",
+    "published": "2026-12-25T13:00:00+00:00",
+    "text_file": "state/sources/t3481bea6.txt"
+  },
+  {
+    "id": "t3d3234ba",
+    "origin": "feed",
+    "title": "Hate compulsory cheer at Christmas? Here’s why science is on your side | Helen Pilcher",
+    "url": "https://www.theguardian.com/commentisfree/2026/dec/25/christmas-compulsory-cheer-science-forced-smile-festive-spirit",
+    "summary": "A forced smile might lift a flagging festive spirit, but research tells us it can eventually bring out your inner Scrooge IT’S CHRISTMAS! The season of compulsory cheer, when even the most determined grinch is expected to crack a smile. For me, that means saying “cheese” for the 14th family photo and squealing “Oh, you shouldn’t have!” at the gifts people genuinely shouldn’t have. For my daughter,",
+    "source": "The Guardian Science",
+    "published": "2026-12-25T12:00:52+00:00",
+    "text_file": "state/sources/t3d3234ba.txt"
+  },
+  {
+    "id": "ta54db739",
+    "origin": "feed",
+    "title": "Which molecular properties allow us to detect smells? It depends on the smell",
+    "url": "https://phys.org/news/2026-12-molecular-properties.html",
+    "summary": "Smells are registered in the brain when airborne molecules activate receptors in the nose and the brain interprets the resulting pattern of signals. But scientists have long debated which molecular properties translate into odor signals. According to a new study, published in Physical Review E, different categories of smells rely on different properties for detection—and some rely on a distinct co",
+    "source": "Phys.org",
+    "published": "2026-12-25T12:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t5ed0ccff",
+    "origin": "feed",
+    "title": "The Roman Space Telescope’s Orion Nebula image is a gift that keeps on giving",
+    "url": "https://www.scientificamerican.com/article/the-roman-space-telescopes-orion-nebula-image-is-a-gift-that-keeps-on-giving/",
+    "summary": "Just in time for the holidays, NASA’s Roman observatory has delivered a new image of this iconic star-formation factory that’s worth exploring—and celebrating",
+    "source": "Scientific American",
+    "published": "2026-12-25T11:45:00+00:00",
+    "text_file": "state/sources/t5ed0ccff.txt"
+  },
+  {
+    "id": "tb01b3423",
+    "origin": "feed",
+    "title": "Expert study says Venezuela's twin quakes may have killed almost 35,000",
+    "url": "https://phys.org/news/2026-12-expert-venezuela-twin-quakes.html",
+    "summary": "The twin earthquakes that struck Venezuela in June may have killed nearly 35,000 people, about five times the official toll, consulting firm Anova, which examined 1,000 stricken buildings, told AFP on Thursday.",
+    "source": "Phys.org",
+    "published": "2026-12-25T11:40:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t0a3d64bd",
+    "origin": "feed",
+    "title": "In 2026, tigers grab headlines among big cats in Nepal",
+    "url": "https://news.mongabay.com/2026/12/in-2026-tigers-grab-headlines-among-big-cats-in-nepal/",
+    "summary": "KATHMANDU – In 2026, Mongabay continued its coverage related to the three big cats found in Nepal: tigers, leopards and snow leopards. The main story of 2026 was the announcement of fresh estimates for the country’s tiger population. In July, officials announced that Nepal is now home to an estimated 429 wild tigers (Panthera tigris), […]",
+    "source": "Mongabay",
+    "published": "2026-12-25T11:25:47+00:00",
+    "text_file": "state/sources/t0a3d64bd.txt"
+  },
+  {
+    "id": "t95fdcac7",
+    "origin": "feed",
+    "title": "Australia's Sydney shivers through coldest Christmas in years",
+    "url": "https://phys.org/news/2026-12-australia-sydney-coldest-christmas-years.html",
+    "summary": "Residents of Australia's largest city, Sydney, shivered through their coldest Christmas in years on Friday, with warnings in place for dangerous winds and heavy rain.",
+    "source": "Phys.org",
+    "published": "2026-12-25T11:20:35+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t7c9c1e56",
+    "origin": "feed",
+    "title": "Wretched US weather prompts holiday travel chaos",
+    "url": "https://phys.org/news/2026-12-wretched-weather-prompts-holiday-chaos.html",
+    "summary": "A powerful winter storm threatened to disrupt holiday celebrations in the United States on Friday after heavy rain, snow and winds caused flight disruptions across the country.",
+    "source": "Phys.org",
+    "published": "2026-12-25T11:19:41+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
     "id": "t79cd8439",
     "origin": "feed",
     "title": "China completes first piloted test of all-electric passenger plane",
@@ -18,6 +208,16 @@
     "source": "Scientific American",
     "published": "2026-12-25T11:00:00+00:00",
     "text_file": "state/sources/ta24b6918.txt"
+  },
+  {
+    "id": "t57cbe2cf",
+    "origin": "feed",
+    "title": "Congo’s endangered gorillas get a ray of hope",
+    "url": "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope/",
+    "summary": "Lulingu was just 18 months old when she was taken from her family and sold into the illegal wildlife trade. After being rescued and rehabilitated, she was finally released into a small population of Grauer’s gorillas in Virunga National Park in Democratic Republic of Congo. Now successfully integrated into the group, Lulingu has given birth […]",
+    "source": "Mongabay",
+    "published": "2026-12-25T09:22:07+00:00",
+    "text_file": "state/sources/t57cbe2cf.txt"
   },
   {
     "id": "t341ecc98",
@@ -120,6 +320,15 @@
     "text_file": "state/sources/t79083118.txt"
   },
   {
+    "id": "tfb2e054d",
+    "origin": "feed",
+    "title": "Giant dung beetles help chimpanzees regenerate rainforests",
+    "url": "https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests/",
+    "summary": "In Taï National Park, southwestern Côte d’Ivoire, chimpanzees eat the fruits of numerous dominant trees, then excrete the seeds on the forest floor. However, to germinate, those seeds need a helping hand from tiny crawlers: tunnelling dung beetles known as paracoprids, a recent study reveals. Paracoprids, including the giant dung beetle (Heliocopris dianae), carry dung, […]",
+    "source": "Mongabay",
+    "published": "2026-12-25T04:26:48+00:00"
+  },
+  {
     "id": "tc8dbb079",
     "origin": "feed",
     "title": "Mengapa Natal dirayakan pada 25 Desember?",
@@ -176,8 +385,7 @@
     "url": "https://news.mongabay.com/2026/12/what-wildlife-rangers-know-about-hungry-elephants-could-reshape-coexistence-in-sri-lanka/",
     "summary": "COLOMBO — Across Sri Lanka, fences rarely stop a hungry elephant. Yet the people who patrol those boundaries often know what the elephant will eat next. Treating ranger logs as rigorous ecological evidence provides wildlife agencies with a cheaper way to spot flashpoints before a village loses a season’s income. For those tracking human-elephant coexistence […]",
     "source": "Mongabay",
-    "published": "2026-12-24T22:55:12+00:00",
-    "text_file": "state/sources/te2e21cfd.txt"
+    "published": "2026-12-24T22:55:12+00:00"
   },
   {
     "id": "t87706ecd",
@@ -206,8 +414,7 @@
     "url": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
     "summary": "Botanists have discovered a new species of orchid in Tanzania, with magenta flowers and a single broad leaf, growing within the spray zone of rushing water in just two valleys in the south of the Udzungwa Mountains. No other populations of the orchids, estimated to total around 1,000 individual plants growing in a few isolated […]",
     "source": "Mongabay",
-    "published": "2026-12-24T21:12:24+00:00",
-    "text_file": "state/sources/t6fe5f4d8.txt"
+    "published": "2026-12-24T21:12:24+00:00"
   },
   {
     "id": "t8c3af1b5",
@@ -216,8 +423,7 @@
     "url": "https://www.bbc.co.uk/sounds/play/w3ct978s?at_medium=RSS&at_campaign=rss",
     "summary": "We explore the science and near-global impacts of the extreme weather phenomenon El Nino",
     "source": "BBC Science",
-    "published": "2026-12-24T21:00:00+00:00",
-    "text_file": "state/sources/t8c3af1b5.txt"
+    "published": "2026-12-24T21:00:00+00:00"
   },
   {
     "id": "t7051d7c7",
@@ -285,8 +491,7 @@
     "url": "https://news.mongabay.com/2026/12/from-shark-meat-to-turtle-eggs-stories-that-helped-make-a-difference/",
     "summary": "It has been a difficult year for much of the news industry. Media outlets have shed staff, cut back on original reporting, and in some cases ceased publishing altogether. The erosion of reporting capacity is particularly worrying for those of us who cover the environment, where decisions that may have repercussions for generations are often […]",
     "source": "Mongabay",
-    "published": "2026-12-24T18:03:33+00:00",
-    "text_file": "state/sources/t65419aea.txt"
+    "published": "2026-12-24T18:03:33+00:00"
   },
   {
     "id": "t9195376a",
@@ -295,8 +500,7 @@
     "url": "https://phys.org/news/2026-12-europe-lovehate-relationship-foie-gras.html",
     "summary": "Most French people eat foie gras, but for many, the once-revered delicacy comes with a side of doubt. Our research, published in the European Management Review, shows that the controversy is not just about the product itself but also about how the industry represents it.",
     "source": "Phys.org",
-    "published": "2026-12-24T18:00:04+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-24T18:00:04+00:00"
   },
   {
     "id": "tf0c87c8b",
@@ -305,8 +509,7 @@
     "url": "https://phys.org/news/2026-12-parasite-rewrites-protein-production.html",
     "summary": "The molecular machinery that cells use to make proteins is remarkably similar across living organisms. Yet researchers at Whitehead Institute have found that a single-celled parasite regulates protein production quite differently from human cells, revealing a previously unrecognized way organisms control gene expression.",
     "source": "Phys.org",
-    "published": "2026-12-24T18:00:02+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-24T18:00:02+00:00"
   },
   {
     "id": "t146c8047",
@@ -345,8 +548,7 @@
     "url": "https://phys.org/news/2026-12-mammals-vertical-pupils-species-explanations.html",
     "summary": "We may have to rethink our ideas about why some mammals have vertical pupils. For decades, scientists have suggested that they help protect the sensitive retinas of nocturnal animals from bright light. Some have also proposed that vertical pupils help ambush predators, such as domestic cats, judge the distance to their prey. However, a new study of more than 700 mammal species found little evidenc",
     "source": "Phys.org",
-    "published": "2026-12-24T17:40:04+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-24T17:40:04+00:00"
   },
   {
     "id": "td8bd60a0",
@@ -355,18 +557,16 @@
     "url": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html",
     "summary": "Researchers led by Hirofumi Yanagisawa at Shizuoka University have found a way to control where electrons escape from a single molecule using the color of light. The team included Hirotaka Kitoh-Nishioka of Kindai University and Neill Lambert of the RIKEN Center for Quantum Computing. The team kept the laser focused on the same spot. Yet a slight change in wavelength switched the pattern of electr",
     "source": "Phys.org",
-    "published": "2026-12-24T17:20:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-24T17:20:01+00:00"
   },
   {
     "id": "t898fd5c9",
     "origin": "feed",
-    "title": "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
+    "title": "Astronauts take Christmas Eve spacewalk to replace ISS cooling pump",
     "url": "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html",
-    "summary": "Two astronauts aboard the International Space Station (ISS) were making a Christmas Eve spacewalk on Thursday to replace a failed cooling pump on the orbiting laboratory.",
+    "summary": "Two astronauts aboard the International Space Station made a more than six-hour Christmas Eve spacewalk on Thursday to begin the replacement of a failed cooling pump on the orbiting laboratory.",
     "source": "Phys.org",
-    "published": "2026-12-24T17:12:28+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-24T17:12:28+00:00"
   },
   {
     "id": "ta5389621",
@@ -377,51 +577,6 @@
     "source": "The Guardian Science",
     "published": "2026-12-24T17:00:28+00:00",
     "text_file": "state/sources/ta5389621.txt"
-  },
-  {
-    "id": "tb78ff5f2",
-    "origin": "feed",
-    "title": "Molecular shape helps sensor tell similar gas molecules apart",
-    "url": "https://phys.org/news/2026-12-molecular-sensor-similar-gas-molecules.html",
-    "summary": "Distinguishing chemically similar molecules is important for applications such as monitoring environmental pollutants and detecting disease. Yet subtle differences in molecular structure are difficult to detect because similar molecules often interact with sensing materials in similar ways. Sensors that detect these small differences could open new possibilities for chemical identification.",
-    "source": "Phys.org",
-    "published": "2026-12-24T17:00:08+00:00"
-  },
-  {
-    "id": "tc46b4126",
-    "origin": "feed",
-    "title": "Wider pay gaps within unions can weaken their ability to collectively bargain",
-    "url": "https://phys.org/news/2026-12-wider-pay-gaps-unions-weaken.html",
-    "summary": "Labor unions operate on challenging terrain in the U.S., trying to earn pay-and-benefits increases in settings where management is often focused on limiting compensation and public support is not guaranteed. A new study co-authored by MIT economists illuminates another challenge: Greater wage inequality within unions further limits their scope for collective action.",
-    "source": "Phys.org",
-    "published": "2026-12-24T16:40:01+00:00"
-  },
-  {
-    "id": "t977611e8",
-    "origin": "feed",
-    "title": "Ultrastrong fields reveal a fractional magnetization plateau in a kagome quantum magnet",
-    "url": "https://phys.org/news/2026-12-ultrastrong-fields-reveal-fractional-magnetization.html",
-    "summary": "An international research team has observed a 5/9 fractional magnetization plateau in a kagome quantum magnet for the first time. Using ultrahigh magnetic fields of up to 120 teslas (T) at the Institute for Solid State Physics (ISSP) of the University of Tokyo, the researchers identified this exotic quantum state, providing new insights into the quantum behavior of geometrically frustrated magnets",
-    "source": "Phys.org",
-    "published": "2026-12-24T16:20:06+00:00"
-  },
-  {
-    "id": "t2859af77",
-    "origin": "feed",
-    "title": "Model screens CO₂ storage scenarios faster than full-physics simulations",
-    "url": "https://phys.org/news/2026-12-screens-storage-scenarios-faster-full.html",
-    "summary": "Long-term geological CO₂ storage depends on knowing how much injected carbon remains mobile and how much becomes dissolved, residually trapped or mineralized. Full-physics reservoir simulations can provide this information, but they are computationally expensive and difficult to use for rapid screening across many scenarios.",
-    "source": "Phys.org",
-    "published": "2026-12-24T16:20:04+00:00"
-  },
-  {
-    "id": "t08ba113c",
-    "origin": "feed",
-    "title": "Bacteria can share defenses against viruses, a potential hurdle for phage therapy",
-    "url": "https://phys.org/news/2026-12-bacteria-defenses-viruses-potential-hurdle.html",
-    "summary": "If you have a sore throat or an infection has set in from a cut, you can go to the doctor, get a prescription for penicillin, take a few tablets, and pretty quickly you're well again. The infection has been knocked out of your cells and body, and the bacteria have vanished. But what if it weren't like that?",
-    "source": "Phys.org",
-    "published": "2026-12-24T16:00:06+00:00"
   },
   {
     "id": "t7c437509",
@@ -470,27 +625,7 @@
     "url": "https://news.mongabay.com/short-article/2026/12/five-extreme-weather-events-in-2026-where-climate-change-played-a-central-role/",
     "summary": "Throughout 2026, scientists at the World Weather Attribution collective found that human-induced climate change helped amplify extreme weather events across the globe. Here’s a look back at five major extreme weather events that Mongabay reported on this year, in which climate change played a defining role, and one where it didn’t. South Asia’s deadly pre-monsoon […]",
     "source": "Mongabay",
-    "published": "2026-12-24T15:14:29+00:00",
-    "text_file": "state/sources/tded15602.txt"
-  },
-  {
-    "id": "t604800cb",
-    "origin": "feed",
-    "title": "Sri Lanka seizure highlights growing trade in unprotected insects and invertebrates",
-    "url": "https://news.mongabay.com/short-article/2026/12/sri-lanka-seizure-highlights-growing-trade-in-unprotected-insects-and-invertebrates/",
-    "summary": "A recent attempt at trafficking hundreds of animals and plants from Sri Lanka’s Sinharaja Forest Reserve highlights a global surge in the unregulated trade in exotic insects and invertebrates, according to wildlife trade expert Chris Shepherd with the U.S.-based Center for Biological Diversity. wildlife officers from the Panahaduwa range office of Udawalawe National Park in […]",
-    "source": "Mongabay",
-    "published": "2026-12-24T15:10:09+00:00"
-  },
-  {
-    "id": "t9b02457c",
-    "origin": "feed",
-    "title": "Can we mine Earth's hydrogen?",
-    "url": "https://www.livescience.com/planet-earth/energy/can-we-mine-earths-hydrogen",
-    "summary": "Reservoirs of hydrogen gas that form naturally in Earth's crust could help humans decarbonize. The challenges now are finding these accumulations and working out how best to mine them, experts say.",
-    "source": "Live Science",
-    "published": "2026-12-24T15:00:00+00:00",
-    "text_file": "state/sources/t9b02457c.txt"
+    "published": "2026-12-24T15:14:29+00:00"
   },
   {
     "id": "ta9c8d76d",
@@ -503,31 +638,13 @@
     "text_file": "state/sources/ta9c8d76d.txt"
   },
   {
-    "id": "td71c540e",
+    "id": "t9b02457c",
     "origin": "feed",
-    "title": "New spider species in Thailand camouflages itself with a thick coat of soil",
-    "url": "https://news.mongabay.com/short-article/2026/12/new-spider-species-in-thailand-camouflages-itself-with-a-thick-coat-of-soil/",
-    "summary": "Researchers have described a new species of walking mud spider in Thailand for the first time, notable for covering itself in a thick layer of soil camouflage, according to a recent study. “Presumably, they do this throughout their lives, since we found adults and juveniles at different instars [life stage between molts] that are wearing […]",
-    "source": "Mongabay",
-    "published": "2026-12-24T14:59:44+00:00"
-  },
-  {
-    "id": "t860c1820",
-    "origin": "feed",
-    "title": "Botanists discover a new tree species and reclassify another in China",
-    "url": "https://news.mongabay.com/short-article/2026/12/botanists-discover-a-new-tree-species-and-reclassify-another-in-china/",
-    "summary": "Botanists in southwestern China have identified a new-to-science species of small tree in the ravine rainforests of Yunnan province, according to a recent study. Named Orophea wuana, the plant reaches heights of 3-5 meters (10-16 feet) and has leathery leaves alongside distinct flowers, according to the study authors. The species name wuana pays tribute to […]",
-    "source": "Mongabay",
-    "published": "2026-12-24T14:47:29+00:00"
-  },
-  {
-    "id": "t76bff684",
-    "origin": "feed",
-    "title": "Columbia River headwaters offer connected lands for wildlife, even as climate warms",
-    "url": "https://news.mongabay.com/2026/12/columbia-river-headwaters-offer-connected-lands-for-wildlife-even-as-climate-warms/",
-    "summary": "On a crisp May morning, the tranquil waters of the Columbia Wetlands near Brisco, British Columbia, pulse with the fervor of spring fever. Bank and barn swallows skim the water’s surface while sora, Virginia rails and yellow-headed blackbirds busy themselves in the dense cattails. Columbia spotted frogs call from the marshes and an American beaver […]",
-    "source": "Mongabay",
-    "published": "2026-12-24T14:13:48+00:00"
+    "title": "Can we mine Earth's hydrogen?",
+    "url": "https://www.livescience.com/planet-earth/energy/can-we-mine-earths-hydrogen",
+    "summary": "Reservoirs of hydrogen gas that form naturally in Earth's crust could help humans decarbonize. The challenges now are finding these accumulations and working out how best to mine them, experts say.",
+    "source": "Live Science",
+    "published": "2026-12-24T15:00:00+00:00"
   },
   {
     "id": "t215fc1d5",
@@ -546,8 +663,7 @@
     "url": "https://www.livescience.com/planet-earth/science-word-of-the-day-yellowstone",
     "summary": "Pronunciation: YEH'-loh-STOHN",
     "source": "Live Science",
-    "published": "2026-12-24T14:00:00+00:00",
-    "text_file": "state/sources/t7c46a0f6.txt"
+    "published": "2026-12-24T14:00:00+00:00"
   },
   {
     "id": "t167b84f5",
@@ -560,24 +676,13 @@
     "text_file": "state/sources/t167b84f5.txt"
   },
   {
-    "id": "t3fbbd38d",
-    "origin": "feed",
-    "title": "Stunning supermoon lights up Christmas Eve sky",
-    "url": "https://www.theguardian.com/science/2026/dec/24/supermoon-cold-moon-christmas-eve-sky-largest-since-2018",
-    "summary": "Met Office says December’s ‘cold moon’, which was at its fullest at 1.28am, was the closest to the Earth of 2026 Those up early – or possibly up late from the night before – were treated to a glowing supermoon in the sky on Christmas Eve . In the early hours, the night sky was lit up by what forecasters said was likely to have been the largest supermoon since 2018. Continue reading...",
-    "source": "The Guardian Science",
-    "published": "2026-12-24T13:51:01+00:00",
-    "text_file": "state/sources/t3fbbd38d.txt"
-  },
-  {
     "id": "t462bb6ba",
     "origin": "feed",
     "title": "Why are cancer rates rising in women but not in men?",
     "url": "https://www.livescience.com/health/cancer/why-are-cancer-rates-rising-in-women-but-not-in-men",
     "summary": "Cancer rates are rising in women for a variety of reasons, but the trend is most stark in younger women and adolescents.",
     "source": "Live Science",
-    "published": "2026-12-24T13:46:13+00:00",
-    "text_file": "state/sources/t462bb6ba.txt"
+    "published": "2026-12-24T13:46:13+00:00"
   },
   {
     "id": "t1e0f8ff8",
@@ -586,8 +691,7 @@
     "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-24-2026",
     "summary": "On Dec. 24, 1978, the Soviet Union's Venera 11 probe landed on Venus. Here's why it mattered.",
     "source": "Space.com",
-    "published": "2026-12-24T13:21:05+00:00",
-    "text_file": "state/sources/t1e0f8ff8.txt"
+    "published": "2026-12-24T13:21:05+00:00"
   },
   {
     "id": "t11e67c3b",
@@ -646,15 +750,6 @@
     "source": "Scientific American",
     "published": "2026-12-24T11:45:00+00:00",
     "text_file": "state/sources/tf3e44653.txt"
-  },
-  {
-    "id": "t2d556a59",
-    "origin": "feed",
-    "title": "Human-made noise changes 80% of species studied, analysis finds",
-    "url": "https://news.mongabay.com/2026/12/human-made-noise-changes-80-of-species-studied-analysis-finds/",
-    "summary": "Traffic, jets, ship propellers and construction now reach almost every corner of the planet. A new global analysis shows this noise is changing how wild animals grow, behave and survive, with effects that spread from individual animals through entire populations and food webs. In a study published in November in Science, researchers at Queen’s University […]",
-    "source": "Mongabay",
-    "published": "2026-12-24T11:41:40+00:00"
   },
   {
     "id": "ta94e2d85",
@@ -731,8 +826,7 @@
     "url": "https://www.theguardian.com/business/2026/dec/24/endocrine-disrupting-chemicals-infertility-cancer-brain-damage-children-un-report",
     "summary": "Endocrine-disrupting chemicals are having disastrous impact on human health, says UN environment chief The UN environment chief has called for urgent action to curb the production of chemicals that are harming fertility, causing cancer and damaging children’s brains by disrupting the balance of our hormones. Inger Andersen, the director of the UN Environment Programme (Unep), said there was clear ",
     "source": "The Guardian Science",
-    "published": "2026-12-24T08:00:55+00:00",
-    "text_file": "state/sources/t24eb9008.txt"
+    "published": "2026-12-24T08:00:55+00:00"
   },
   {
     "id": "t538a13bb",
@@ -813,15 +907,6 @@
     "text_file": "state/sources/t904a9c6a.txt"
   },
   {
-    "id": "te033c2e2",
-    "origin": "feed",
-    "title": "'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
-    "url": "https://www.livescience.com/archaeology/ancient-egyptians/absolutely-spectacular-3-200-year-old-tomb-of-ramesses-iis-son-found-in-egypt",
-    "summary": "The 3,200-year-old tomb of an Egyptian prince has been discovered in Egypt. He is regarded by some as the world's \"first archaeologist\" for his interest in restoring historical remains.",
-    "source": "Live Science",
-    "published": "2026-12-23T19:17:32+00:00"
-  },
-  {
     "id": "t623e9dc1",
     "origin": "feed",
     "title": "'Avengers: Doomsday' mid-credits and post-credits scenes explained",
@@ -856,8 +941,7 @@
     "url": "https://www.scientificamerican.com/article/ai-comes-for-math/",
     "summary": "Eight mathematicians talk about the potential (and peril) of AI systems that have stormed through some of the field’s most famous open problems in 2026",
     "source": "Scientific American",
-    "published": "2026-12-23T17:30:00+00:00",
-    "text_file": "state/sources/tb72d19df.txt"
+    "published": "2026-12-23T17:30:00+00:00"
   },
   {
     "id": "t56a29d05",
@@ -868,15 +952,6 @@
     "source": "ScienceDaily",
     "published": "2026-12-23T17:27:40+00:00",
     "text_file": "state/sources/t56a29d05.txt"
-  },
-  {
-    "id": "t5efcd438",
-    "origin": "feed",
-    "title": "'The universe is littered': How the James Webb telescope's view of the most gigantic ancient black holes is rewriting cosmology",
-    "url": "https://www.livescience.com/space/black-holes/the-universe-is-littered-how-the-james-webb-telescopes-view-of-the-most-gigantic-ancient-black-holes-is-rewriting-cosmology",
-    "summary": "Since its launch in December 2021, the James Webb Space Telescope has been spotting enormous black holes in the early universe that defy all expectations. Now, astronomers are finally deciphering the origins of these cosmic behemoths.",
-    "source": "Live Science",
-    "published": "2026-12-23T17:02:26+00:00"
   },
   {
     "id": "t3697408a",
@@ -895,8 +970,7 @@
     "url": "https://www.scientificamerican.com/article/why-scientists-are-pushing-back-against-anthropics-claude-ai-restrictions/",
     "summary": "New safeguards from Anthropic and OpenAI are frustrating scientists who rely on AI for research, raising questions about who gets to use the most powerful tools for scientific discovery",
     "source": "Scientific American",
-    "published": "2026-12-23T16:30:00+00:00",
-    "text_file": "state/sources/t8f022071.txt"
+    "published": "2026-12-23T16:30:00+00:00"
   },
   {
     "id": "t7870224d",
@@ -926,15 +1000,6 @@
     "source": "Science News",
     "published": "2026-12-23T16:00:00+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "te2d27c72",
-    "origin": "feed",
-    "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
-    "url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
-    "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
-    "source": "Space.com",
-    "published": "2026-12-23T16:00:00+00:00"
   },
   {
     "id": "t66d53762",
@@ -974,15 +1039,6 @@
     "source": "Quanta Magazine",
     "published": "2026-12-23T15:18:59+00:00",
     "text_file": "state/sources/t967a12bf.txt"
-  },
-  {
-    "id": "t80c3ad5b",
-    "origin": "feed",
-    "title": "Gross alert! Can you sit through 10 minutes of flesh-eating superworms stripping a skeleton clean?",
-    "url": "https://www.livescience.com/animals/insects/gross-alert-can-sit-through-10-minutes-of-flesh-eating-superworms-stripping-a-skeleton-clean",
-    "summary": "Darkling beetle larvae, also known as superworms, can remove soft tissue from museum specimens that might otherwise be too delicate to clean with other methods.",
-    "source": "Live Science",
-    "published": "2026-12-23T15:00:00+00:00"
   },
   {
     "id": "t15e0abc1",
@@ -1067,8 +1123,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
     "summary": "The James Webb Space Telescope has uncovered the most distant Little Red Dot ever discovered, dating back to just 400 to 500 million years after the Big Bang. These mysterious cosmic objects may represent an early stage in the formation of supermassive black holes. The discovery offers a rare glimpse into the infant universe and could help explain how enormous black holes grew so astonishingly qui",
     "source": "ScienceDaily",
-    "published": "2026-12-23T12:41:56+00:00",
-    "text_file": "state/sources/t978de137.txt"
+    "published": "2026-12-23T12:41:56+00:00"
   },
   {
     "id": "td0ede57d",
@@ -1077,8 +1132,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/12/261212075410.htm",
     "summary": "The dramatic rescue and reunion of an orphaned elephant calf reveals the remarkable intelligence, communication skills, and lifelong family bonds of African elephants. Scientists are uncovering the secrets of these complex societies to help protect elephants in a rapidly changing world.",
     "source": "ScienceDaily",
-    "published": "2026-12-23T12:20:43+00:00",
-    "text_file": "state/sources/td0ede57d.txt"
+    "published": "2026-12-23T12:20:43+00:00"
   },
   {
     "id": "t8e56983e",
@@ -1089,24 +1143,6 @@
     "source": "New Scientist",
     "published": "2026-12-23T12:00:00+00:00",
     "text_file": "state/sources/t8e56983e.txt"
-  },
-  {
-    "id": "t0fa89fe4",
-    "origin": "feed",
-    "title": "Scientists have chased a better tuberculosis vaccine for decades. Two new shots offer promise",
-    "url": "https://www.scientificamerican.com/article/scientists-have-chased-a-better-tuberculosis-vaccine-for-decades-two-new-shots-offer-promise/",
-    "summary": "More than a century after the first vaccine for TB was introduced, two promising candidates could offer better protection against the disease",
-    "source": "Scientific American",
-    "published": "2026-12-23T12:00:00+00:00"
-  },
-  {
-    "id": "tc3f9e3c7",
-    "origin": "feed",
-    "title": "10 brain discoveries that blew our minds in 2026",
-    "url": "https://www.scientificamerican.com/article/10-brain-discoveries-that-blew-our-minds-in-2026/",
-    "summary": "This year we learned about psychedelic consciousness, Alzheimer’s disease, the underpinnings of language, and more",
-    "source": "Scientific American",
-    "published": "2026-12-23T12:00:00+00:00"
   },
   {
     "id": "t8115b7e1",
@@ -1143,15 +1179,6 @@
     "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
     "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
     "summary": "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts form Ancient continental plates are the most stable places on the planet, but now one of them appears to be cracking open. The discovery has been a surprise to geologists and is challenging assumptions about how plate tectonics works. In April 2017, a magnitude 6.5 earthquake shook the 3.7bn",
-    "source": "The Guardian Science",
-    "published": "2026-12-23T06:00:25+00:00"
-  },
-  {
-    "id": "t2e7765dc",
-    "origin": "feed",
-    "title": "Demand for medical cannabis is soaring – could it soon be available on NHS?",
-    "url": "https://www.theguardian.com/society/2026/dec/23/gps-prescribe-medical-cannabis-oils-gummies-nhs",
-    "summary": "Amid warnings over booming private market, report calling for urgent clinical trials could pave way for GP prescriptions It was during a trip to Amsterdam for his 40th birthday that Andrew* smoked a pre-rolled joint for the first time in his life and unexpectedly found relief from the physical and mental pain that had plagued him for years. “My wife said I looked like 10 years had come off me,” sa",
     "source": "The Guardian Science",
     "published": "2026-12-23T06:00:25+00:00"
   },
@@ -1325,24 +1352,6 @@
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "t518b52d1",
-    "origin": "feed",
-    "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
-    "summary": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it.",
-    "source": "ScienceDaily",
-    "published": "2026-12-22T13:59:40+00:00"
-  },
-  {
-    "id": "t9cbfdf17",
-    "origin": "feed",
-    "title": "Supermassive black holes may be hurtling through galaxies at millions of miles an hour",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261213035426.htm",
-    "summary": "Astronomers analyzing nearly 100,000 quasars have uncovered compelling evidence that supermassive black holes can be violently kicked out of the centers of their galaxies following powerful cosmic collisions. When two black holes merge, unevenly emitted gravitational waves can propel the resulting black hole at speeds of several million kilometers per hour, potentially sending it swinging through ",
-    "source": "ScienceDaily",
-    "published": "2026-12-22T13:00:35+00:00"
-  },
-  {
     "id": "t4477ec5c",
     "origin": "feed",
     "title": "Warga lokal tahu trenggiling dilindungi, kenapa perburuannya masih marak?",
@@ -1488,41 +1497,24 @@
     "published": "2026-12-18T16:00:00+00:00"
   },
   {
-    "id": "t232ade5a",
+    "id": "td5a062d8",
     "origin": "feed",
-    "title": "The 16 December 2026 landslide at Potocchi in Peru",
-    "url": "https://eos.org/thelandslideblog/potocchi-landslide-1",
-    "summary": "A large landslide has destroyed or damaged about 60 houses, killing over 30 people. On 16 December 2026 a major landslide struck a suburb of the town of Pottochi in Ascensión district, Huancavelica province in Peru. It has now been confirmed that 19 people were killed, about 15 people are missing and nine people were […]",
-    "source": "Eos (AGU)",
-    "published": "2026-12-18T15:09:34+00:00"
+    "title": "Kemitraan Masyarakat dengan PT Arara Abadi, Tepatkah jadi Solusi Konflik Lahan di Siak?",
+    "url": "https://mongabay.co.id/2026/12/25/kemitraan-masyarakat-dengan-pt-arara-abadi-tepatkah-jadi-solusi-konflik-lahan-di-siak/",
+    "summary": "Kementerian Lingkungan Hidup dan Kehutanan (KLHK) menerbitkan Surat Keputusan 3153/2023, tentang persetujuan kemitraan kehutanan antara PT Arara Abadi dengan Gabungan Kelompok Tani Hutan (Gapoktanhut) Kampung Dosan. Meski begitu, masyarakat tak kunjung terima manfaat. “Kami cuma menunggu waktu kapan itu direalisasikan. Nikmatnya belum kami rasakan. Kami bukan berpikir hari ini tapi untuk besok. Bu",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/td5a062d8.txt"
   },
   {
-    "id": "t22386466",
+    "id": "taa941483",
     "origin": "feed",
-    "title": "Why Does Nature Rhyme?",
-    "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
-    "summary": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature. The post Why Does Nature Rhyme? first appeared on Quanta Magazine",
-    "source": "Quanta Magazine",
-    "published": "2026-12-18T14:37:27+00:00",
-    "text_file": "state/sources/t22386466.txt"
-  },
-  {
-    "id": "t75d0f8d3",
-    "origin": "feed",
-    "title": "Coastal Erosion Could Drastically Increase After Cascadia Quake",
-    "url": "https://eos.org/articles/coastal-erosion-could-drastically-increase-after-cascadia-quake",
-    "summary": "New models show subsidence, combined with projected sea level rise, could shift waves farther inland and increase their intensity.",
-    "source": "Eos (AGU)",
-    "published": "2026-12-18T14:15:48+00:00"
-  },
-  {
-    "id": "tce806934",
-    "origin": "feed",
-    "title": "Energy drinks may raise kids’ blood pressure. What would a sales ban change?",
-    "url": "https://www.sciencenews.org/article/energy-drinks-kids-sales-ban-caffeine",
-    "summary": "A liter at England’s proposed cutoff could put most 10- to 14-year-olds over Europe’s weight-based caffeine benchmark, a review finds.",
-    "source": "Science News",
-    "published": "2026-12-18T14:00:00+00:00"
+    "title": "Dua Paus Mati di Perairan Aru, Sinyal Ekosistem Bermasalah?",
+    "url": "https://mongabay.co.id/2026/12/25/dua-paus-mati-di-perairan-aru-sinyal-ekosistem-bermasalah/",
+    "summary": "Tubuh raksasa itu tergeletak di hamparan pesisir berlumpur. Sebagian kulitnya yang berwarna kehitaman telah mengelupas, memperlihatkan jaringan tubuh berwarna kuning kecokelatan. Di sekelilingnya, pepohonan mangrove tumbuh di antara genangan air laut. Sejumlah warga mendekati bangkai mamalia laut itu. Ukuran tubuhnya yang mencapai puluhan meter membuat manusia yang berdiri di dekatnya tampak begit",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/taa941483.txt"
   },
   {
     "id": "ta4406663",
@@ -1581,8 +1573,7 @@
     "url": "https://mongabay.co.id/2026/12/24/catatan-akhir-tahun-ikan-sapu-sapu-masih-bertahan-di-sungai-ciliwung-operasi-penangkapan-belum-efektif-1/",
     "summary": "Upaya mengendalikan populasi ikan sapu-sapu (Pterygoplichthys pardalis) di Sungai Ciliwung dengan cara menangkap langsung, dinilai belum efektif. Cara ini sifatnya hanya menunda penambahan populasi, bukan mengendalikannya. Metode paling efektif untuk mengendalikan populasi ikan sapu-sapu dengan memulihkan kesehatan ekosistem Sungai Ciliwung. Namun, upaya tersebut memerlukan waktu panjang dan biaya",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/te6576e7a.txt"
+    "published": ""
   },
   {
     "id": "t443aff0c",
@@ -1591,8 +1582,7 @@
     "url": "https://mongabay.co.id/2026/12/24/biawak-di-permukiman-ditakuti-warga-tetapi-memangsa-ular-dan-tikus/",
     "summary": "Permukiman di Indonesia kerap berbatasan langsung dengan habitat satwa liar. Sungai kecil, saluran air, kebun kosong, dan sisa rawa menyediakan tempat berlindung serta sumber makanan di sela-sela rumah warga. Sebagian satwa mampu bertahan di lingkungan seperti ini, termasuk biawak air (Varanus salvator) yang sesekali muncul di selokan, halaman, atau dekat kandang ayam. Kemunculan biawak sering […]",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t443aff0c.txt"
+    "published": ""
   },
   {
     "id": "t7a171a41",
@@ -1618,24 +1608,6 @@
     "title": "Wacana Pemindahan Badak Jawa dari Ujung Kulon ke Alas Purwo Harus Ada Kajian Ilmiah",
     "url": "https://mongabay.co.id/2026/12/23/wacana-pemindahan-badak-jawa-dari-ujung-kulon-ke-alas-purwo-harus-ada-kajian-ilmiah/",
     "summary": "Badak jawa (Rhinoceros sondaicus) merupakan satwa kebanggaan Indonesia yang saat ini berstatus Kritis berdasarkan Daftar Merah International Union for Conservation of Nature (IUCN). Dulu, satwa bercula satu ini pernah menjelajahi hutan dataran rendah dari India timur laut, Bangladesh, Myanmar, Thailand, Laos, Kamboja dan Vietnam. Namun, perburuan liar serta penyusutan habitat membuat seluruh popul",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "tdfe38dc4",
-    "origin": "feed",
-    "title": "Jalan Terjal Muhajir Menjaga Orangutan Sumatera di Hutan Jantho",
-    "url": "https://mongabay.co.id/2026/12/23/jalan-terjal-muhajir-menjaga-orangutan-sumatera-di-hutan-jantho/",
-    "summary": "Stasiun Reintroduksi Orangutan Jantho, Kabupaten Aceh Besar, Provinsi Aceh, merupakan rumah orangutan sumatera (Pongo abelii) yang kehilangan habitat atau pernah menjadi peliharaan. Di sini, mereka dipersiapkan hidup mandiri sebelum dilepasliarkan ke hutan. Muhajir Ansari adalah sosok yang bertanggung jawab memantau perilaku orangutan di sini. Dia juga memastikan keamanan kawasan dan menjaga orang",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t385a891b",
-    "origin": "feed",
-    "title": "Pendakian Inklusif Para Difabel Pencinta Alam",
-    "url": "https://mongabay.co.id/podcast/2026/12/pendakian-inklusif-para-difabel-pencinta-alam/",
-    "summary": "Mendaki gunung sering digambarkan sebagai kegiatan yang menuntut kekuatan fisik, ketahanan mental, dan kemampuan melewati medan sulit. Gambaran tersebut membuat penyandang disabilitas kerap dianggap tidak mampu terlibat di dalamnya. Mereka dipandang harus selalu dibantu, dilindungi, atau bahkan dibatasi. Padahal, hambatan terbesar sering kali bukan kondisi tubuh, melainkan stigma dan minimnya kese",
     "source": "Mongabay Indonesia",
     "published": ""
   }
