@@ -1,5 +1,25 @@
 [
   {
+    "id": "t79cd8439",
+    "origin": "feed",
+    "title": "China completes first piloted test of all-electric passenger plane",
+    "url": "https://www.livescience.com/technology/engineering/china-completes-first-piloted-test-of-all-electric-passenger-plane",
+    "summary": "The China-built COMAC CE-25A operated for just under an hour running entirely on battery power.",
+    "source": "Live Science",
+    "published": "2026-12-25T11:00:00+00:00",
+    "text_file": "state/sources/t79cd8439.txt"
+  },
+  {
+    "id": "ta24b6918",
+    "origin": "feed",
+    "title": "A tiny solar panel in the eye can restore sight after vision loss",
+    "url": "https://www.scientificamerican.com/article/a-tiny-solar-panel-in-the-eye-can-restore-sight-after-vision-loss/",
+    "summary": "The PRIMA implant is approved for use in Europe and could soon be available in the U.S.",
+    "source": "Scientific American",
+    "published": "2026-12-25T11:00:00+00:00",
+    "text_file": "state/sources/ta24b6918.txt"
+  },
+  {
     "id": "t341ecc98",
     "origin": "feed",
     "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
@@ -190,14 +210,14 @@
     "text_file": "state/sources/t6fe5f4d8.txt"
   },
   {
-    "id": "t71212526",
+    "id": "t8c3af1b5",
     "origin": "feed",
     "title": "BBC Inside Science",
-    "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service?at_medium=RSS&at_campaign=rss",
+    "url": "https://www.bbc.co.uk/sounds/play/w3ct978s?at_medium=RSS&at_campaign=rss",
     "summary": "We explore the science and near-global impacts of the extreme weather phenomenon El Nino",
     "source": "BBC Science",
     "published": "2026-12-24T21:00:00+00:00",
-    "text_file": "state/sources/t71212526.txt"
+    "text_file": "state/sources/t8c3af1b5.txt"
   },
   {
     "id": "t7051d7c7",
@@ -586,8 +606,7 @@
     "url": "https://www.livescience.com/health/reproductive-health/tiny-bubbles-in-breast-milk-may-pass-on-benefits-of-exercise-to-babies-early-study-hints",
     "summary": "Moderate exercise boosts the number of tiny molecular messengers in breast milk, but more research is needed to determine whether these changes benefit babies' health.",
     "source": "Live Science",
-    "published": "2026-12-24T13:00:00+00:00",
-    "text_file": "state/sources/t4bb85019.txt"
+    "published": "2026-12-24T13:00:00+00:00"
   },
   {
     "id": "t6829130d",
@@ -909,11 +928,11 @@
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "tc42e3851",
+    "id": "te2d27c72",
     "origin": "feed",
-    "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
-    "url": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
-    "summary": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
+    "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
+    "url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
+    "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
     "source": "Space.com",
     "published": "2026-12-23T16:00:00+00:00"
   },
@@ -924,8 +943,7 @@
     "url": "https://www.scientificamerican.com/article/nearly-70-years-ago-we-shelved-a-powerful-antibiotic-its-time-may-have-finally-come/",
     "summary": "Bottromycin breaks bacteria’s protein delivery system like no other antibiotic does",
     "source": "Scientific American",
-    "published": "2026-12-23T16:00:00+00:00",
-    "text_file": "state/sources/t66d53762.txt"
+    "published": "2026-12-23T16:00:00+00:00"
   },
   {
     "id": "t9a7fbc32",
@@ -1016,15 +1034,6 @@
     "text_file": "state/sources/t57540c5c.txt"
   },
   {
-    "id": "ta27c0237",
-    "origin": "feed",
-    "title": "What does 'absolute zero' mean?",
-    "url": "https://www.livescience.com/physics-mathematics/science-word-of-the-day-absolute-zero",
-    "summary": "Pronunciation: ab-suh-LOOT' ZEER'-o",
-    "source": "Live Science",
-    "published": "2026-12-23T14:00:00+00:00"
-  },
-  {
     "id": "tab61ac16",
     "origin": "feed",
     "title": "Mistletoe claims world record for largest genome ever assembled",
@@ -1098,15 +1107,6 @@
     "summary": "This year we learned about psychedelic consciousness, Alzheimer’s disease, the underpinnings of language, and more",
     "source": "Scientific American",
     "published": "2026-12-23T12:00:00+00:00"
-  },
-  {
-    "id": "tda12911e",
-    "origin": "feed",
-    "title": "AI solves the Beal conjecture, a difficult generalization of Fermat’s last theorem",
-    "url": "https://www.scientificamerican.com/article/ai-solves-the-beal-conjecture-a-difficult-generalization-of-fermats-last-theorem/",
-    "summary": "The latest AI math achievement topples a problem that stood unsolved for more than 30 years",
-    "source": "Scientific American",
-    "published": "2026-12-23T11:30:00+00:00"
   },
   {
     "id": "t8115b7e1",
@@ -1525,6 +1525,16 @@
     "published": "2026-12-18T14:00:00+00:00"
   },
   {
+    "id": "ta4406663",
+    "origin": "feed",
+    "title": "Catatan Akhir Tahun: Amankah Memanfaatkan Ikan Sapu-sapu Hasil Tangkapan di Sungai Ciliwung? [2]",
+    "url": "https://mongabay.co.id/2026/12/25/catatan-akhir-tahun-amankah-memanfaatkan-ikan-sapu-sapu-hasil-tangkapan-di-sungai-ciliwung-2/",
+    "summary": "Penangkapan ikan sapu-sapu (Pterygoplichthys spp.) di Sungai Ciliwung segmen hilir yang dilakukan Pemerintah Provinsi DKI Jakarta, dinilai menjadi angin segar untuk pengendalian populasi jenis tersebut. Ikan yang ditangkap tak mesti semuanya langsung dikubur di tanah. Ada potensi pemanfaatan yang bisa dilakukan pada ikan invasif itu, terutama dari sisi nonpangan. Namun, ikan harus diuji di laborat",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/ta4406663.txt"
+  },
+  {
     "id": "tcaf20745",
     "origin": "feed",
     "title": "Tumpeng Serakat, Tradisi Masyarakat Osing Menjaga Kedaulatan Pangan",
@@ -1591,8 +1601,7 @@
     "url": "https://mongabay.co.id/2026/12/24/laika-anjing-yang-mengubah-sejarah-antariksa-dan-memunculkan-perdebatan-etika/",
     "summary": "Jauh sebelum manusia berhasil menjelajahi luar angkasa, seekor anjing jalanan dari Moskow telah lebih dahulu mengukir sejarah. Namanya Laika, hewan pertama yang berhasil mengorbit Bumi, tetapi tidak pernah memiliki kesempatan untuk kembali. Pada 3 November 1957, Uni Soviet meluncurkan Laika menggunakan pesawat ruang angkasa Sputnik 2. Misi ini bertujuan mempelajari bagaimana tubuh makhluk hidup me",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t7a171a41.txt"
+    "published": ""
   },
   {
     "id": "t1cbee86e",
@@ -1627,15 +1636,6 @@
     "title": "Pendakian Inklusif Para Difabel Pencinta Alam",
     "url": "https://mongabay.co.id/podcast/2026/12/pendakian-inklusif-para-difabel-pencinta-alam/",
     "summary": "Mendaki gunung sering digambarkan sebagai kegiatan yang menuntut kekuatan fisik, ketahanan mental, dan kemampuan melewati medan sulit. Gambaran tersebut membuat penyandang disabilitas kerap dianggap tidak mampu terlibat di dalamnya. Mereka dipandang harus selalu dibantu, dilindungi, atau bahkan dibatasi. Padahal, hambatan terbesar sering kali bukan kondisi tubuh, melainkan stigma dan minimnya kese",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t0d787add",
-    "origin": "feed",
-    "title": "Empat Tim Penanganan Konflik Satwa Terluka Gara-gara Bongkar Pagar Kawat Listrik",
-    "url": "https://mongabay.co.id/2026/12/23/empat-tim-penanganan-konflik-satwa-terluka-gara-gara-bongkar-pagar-kawat-listrik/",
-    "summary": "Di Bentang Alam Bukit Tigapuluh, Jambi, banyak pagar kawat listrik membatasi pergerakan gajah sumatera. Tak mudah mengatasi masalah itu di tengah tata kelola hutan dan lahan buruk, termasuk mendapatkan penolakan dari warga. Belum lama ini, empat petugas terluka ketika berupaya membongkar pagar kawat listrik yang menghalangi jalur pergerakan gajah sumatera di Desa Semambu, Kecamatan […] The post Em",
     "source": "Mongabay Indonesia",
     "published": ""
   }
