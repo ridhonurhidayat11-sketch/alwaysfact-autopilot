@@ -365,16 +365,6 @@
     "text_file": "state/sources/t604800cb.txt"
   },
   {
-    "id": "t9b02457c",
-    "origin": "feed",
-    "title": "Can we mine Earth's hydrogen?",
-    "url": "https://www.livescience.com/planet-earth/energy/can-we-mine-earths-hydrogen",
-    "summary": "Reservoirs of hydrogen gas that form naturally in Earth's crust could help humans decarbonize. The challenges now are finding these accumulations and working out how best to mine them, experts say.",
-    "source": "Live Science",
-    "published": "2026-12-24T15:00:00+00:00",
-    "text_file": "state/sources/t9b02457c.txt"
-  },
-  {
     "id": "ta9c8d76d",
     "origin": "feed",
     "title": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?",
@@ -383,6 +373,16 @@
     "source": "Live Science",
     "published": "2026-12-24T15:00:00+00:00",
     "text_file": "state/sources/ta9c8d76d.txt"
+  },
+  {
+    "id": "t9b02457c",
+    "origin": "feed",
+    "title": "Can we mine Earth's hydrogen?",
+    "url": "https://www.livescience.com/planet-earth/energy/can-we-mine-earths-hydrogen",
+    "summary": "Reservoirs of hydrogen gas that form naturally in Earth's crust could help humans decarbonize. The challenges now are finding these accumulations and working out how best to mine them, experts say.",
+    "source": "Live Science",
+    "published": "2026-12-24T15:00:00+00:00",
+    "text_file": "state/sources/t9b02457c.txt"
   },
   {
     "id": "td71c540e",
@@ -860,11 +860,11 @@
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "te2d27c72",
+    "id": "tc42e3851",
     "origin": "feed",
-    "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
-    "url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
-    "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
+    "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
+    "url": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
+    "summary": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
     "source": "Space.com",
     "published": "2026-12-23T16:00:00+00:00"
   },
@@ -1640,13 +1640,24 @@
     "published": "2026-12-18T14:00:00+00:00"
   },
   {
-    "id": "tfdad0078",
+    "id": "t622820ad",
     "origin": "feed",
-    "title": "Alam Indonesia begitu kaya, tapi orangnya berjarak dengan lingkungan",
-    "url": "https://theconversation.com/alam-indonesia-begitu-kaya-tapi-orangnya-berjarak-dengan-lingkungan-299095",
-    "summary": "Indeks baru dari PBB menunjukkan Indonesia masih tertinggal soal ketersediaan ruang publik terbuka, konservasi habitat, dan koeksistensi manusia dengan alam.",
-    "source": "The Conversation Indonesia",
-    "published": "2026-12-18T02:03:28+00:00"
+    "title": "100 Kali Lebih Mematikan dari Kobra? Fakta Sebenarnya Ular Laut Belcher",
+    "url": "https://mongabay.co.id/2026/12/25/100-kali-lebih-mematikan-dari-kobra-fakta-sebenarnya-ular-laut-belcher/",
+    "summary": "Ular berbisa sering dinilai dari satu ukuran, yaitu seberapa kuat racunnya. Daftar hewan paling mematikan pun banyak disusun dengan cara itu, lalu beredar luas lewat artikel populer dan video pendek. Padahal, kekuatan bisa di laboratorium hanyalah salah satu unsur yang menentukan bahaya seekor ular bagi manusia. Seberapa sering ular itu bertemu orang, bagaimana perilakunya, dan […] The post 100 Ka",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t622820ad.txt"
+  },
+  {
+    "id": "t45eda82c",
+    "origin": "feed",
+    "title": "Benarkah Serigala Melolong karena Bulan Purnama?",
+    "url": "https://mongabay.co.id/2026/12/25/benarkah-serigala-melolong-karena-bulan-purnama/",
+    "summary": "Bayangan seekor serigala melolong di bawah cahaya bulan purnama sering muncul dalam film horor, cerita rakyat, dan berbagai karya seni. Suaranya yang panjang dan menggema seolah memperkuat kesan misterius. Namun, benarkah serigala melolong karena pengaruh bulan purnama? Ternyata, tidak ada bukti ilmiah yang kuat bahwa bulan purnama secara langsung memicu lolongan serigala. Suara khas tersebut […] ",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t45eda82c.txt"
   },
   {
     "id": "t32e5ed27",
@@ -1705,8 +1716,7 @@
     "url": "https://mongabay.co.id/2026/12/23/wacana-pemindahan-badak-jawa-dari-ujung-kulon-ke-alas-purwo-harus-ada-kajian-ilmiah/",
     "summary": "Badak jawa (Rhinoceros sondaicus) merupakan satwa kebanggaan Indonesia yang saat ini berstatus Kritis berdasarkan Daftar Merah International Union for Conservation of Nature (IUCN). Dulu, satwa bercula satu ini pernah menjelajahi hutan dataran rendah dari India timur laut, Bangladesh, Myanmar, Thailand, Laos, Kamboja dan Vietnam. Namun, perburuan liar serta penyusutan habitat membuat seluruh popul",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t32c1b7eb.txt"
+    "published": ""
   },
   {
     "id": "tdfe38dc4",
@@ -1715,8 +1725,7 @@
     "url": "https://mongabay.co.id/2026/12/23/jalan-terjal-muhajir-menjaga-orangutan-sumatera-di-hutan-jantho/",
     "summary": "Stasiun Reintroduksi Orangutan Jantho, Kabupaten Aceh Besar, Provinsi Aceh, merupakan rumah orangutan sumatera (Pongo abelii) yang kehilangan habitat atau pernah menjadi peliharaan. Di sini, mereka dipersiapkan hidup mandiri sebelum dilepasliarkan ke hutan. Muhajir Ansari adalah sosok yang bertanggung jawab memantau perilaku orangutan di sini. Dia juga memastikan keamanan kawasan dan menjaga orang",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/tdfe38dc4.txt"
+    "published": ""
   },
   {
     "id": "t385a891b",
@@ -1742,24 +1751,6 @@
     "title": "Bagaimana Pohon Bisa Berubah Jadi Batu? Ini Penjelasan Ilmiahnya",
     "url": "https://mongabay.co.id/2026/12/23/bagaimana-pohon-bisa-berubah-jadi-batu-ini-penjelasan-ilmiahnya/",
     "summary": "Pernahkah Anda membayangkan sebuah pohon berubah menjadi batu, tetapi bentuk dan struktur kayunya masih terlihat jelas? Fenomena ini dikenal sebagai fosil kayu, salah satu peninggalan alam yang menyimpan informasi tentang kehidupan tumbuhan jutaan tahun lalu. Indonesia memiliki potensi fosil kayu yang besar. Namun, penelitian mengenai tumbuhan purba atau paleobotani dinilai masih kurang berkembang",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t769d1274",
-    "origin": "feed",
-    "title": "Rantau Dedap Dalam Bayang-Bayang Ekspansi Panas Bumi",
-    "url": "https://mongabay.co.id/2026/12/22/rantau-dedap-dalam-bayang-bayang-ekspansi-panas-bumi/",
-    "summary": "Kepulan uap Pembangkit Listrik Panas Bumi (PLTP) Rantau Dedap membumbung di ketinggian 2.600 mdpl, bercampur embun yang mulai turun menuju Danau Dedughuk. “Banyak perubahan setelah perusahaan masuk,” kata Ahmad Juraidi, penghujung Oktober lalu. Pria berusia 45 tahun ini mengajak kami berkeliling danau seluas 90 hektar itu menggunakan rakit. Dia lahir dan besar di Rantau Dedap, […] The post Rantau ",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t716be248",
-    "origin": "feed",
-    "title": "Tambak Udang Ganggu Akses Nelayan Lombok",
-    "url": "https://mongabay.co.id/2026/12/22/tambak-udang-ganggu-akses-nelayan-lombok/",
-    "summary": "Bau menyengat menusuk hidung saat melintasi jalan raya Desa Gumantar, Kecamatan Kayangan, Kabupaten Lombok Utara (KLU) Rabu, (11/11/26). Warga menyebut, aroma tak sedap itu berasal dari tambak udang yang banyak bertebaran di sekitar desa. Nawilah, pemilik warung di pinggir jalan sudah lama mengeluhkan keberadaan tambak-tambak itu. Terutama saat panen yang acapkali menimbulkan bau tak sedap. […] Th",
     "source": "Mongabay Indonesia",
     "published": ""
   }
