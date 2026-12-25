@@ -1,5 +1,115 @@
 [
   {
+    "id": "t66805771",
+    "origin": "feed",
+    "title": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
+    "url": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html",
+    "summary": "Deer, pigs, cattle and various other hoofed animals belong to a group of mammals called artiodactyls. While most living artiodactyls are medium-sized or large animals, some of their extinct relatives were exceptionally small.",
+    "source": "Phys.org",
+    "published": "2026-12-25T20:20:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t568fe71a",
+    "origin": "feed",
+    "title": "An experimental hair-loss treatment reawakens sleeping follicles — what to know",
+    "url": "https://www.livescience.com/health/medicine-drugs/an-experimental-hair-loss-treatment-reawakens-sleeping-follicles-what-to-know",
+    "summary": "A new treatment promises to awaken dormant hair follicles and reverse hair loss. However, \"the publicity is substantially ahead of the clinical evidence,\" an expert told Live Science.",
+    "source": "Live Science",
+    "published": "2026-12-25T19:00:00+00:00",
+    "text_file": "state/sources/t568fe71a.txt"
+  },
+  {
+    "id": "t95a6ef93",
+    "origin": "feed",
+    "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+    "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+    "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
+    "source": "BBC Science",
+    "published": "2026-12-25T17:30:13+00:00",
+    "text_file": "state/sources/t95a6ef93.txt"
+  },
+  {
+    "id": "t244d6c11",
+    "origin": "feed",
+    "title": "Ancient bones suggest Neanderthals may not have been the cannibals we thought they were",
+    "url": "https://phys.org/news/2026-12-ancient-bones-neanderthals-cannibals-thought.html",
+    "summary": "Our Neanderthal cousins have a somewhat grim reputation for eating their own kind. While they may well have done so in some instances, the view of them as occasional cannibals could be due for a rethink following the findings of a new study published in the journal Science Advances.",
+    "source": "Phys.org",
+    "published": "2026-12-25T17:20:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "te85d543e",
+    "origin": "feed",
+    "title": "'The kidneys can be 100 times the normal size': What happens when tiny 'antenna' on cells malfunction",
+    "url": "https://www.livescience.com/health/the-kidneys-can-be-100-times-the-normal-size-what-happens-when-tiny-antenna-on-cells-malfunction",
+    "summary": "The tiny thread-like structures do key jobs in kidneys, lungs, heart valves and more — and are implicated in a growing number of disorders.",
+    "source": "Live Science",
+    "published": "2026-12-25T17:00:00+00:00",
+    "text_file": "state/sources/te85d543e.txt"
+  },
+  {
+    "id": "t1445ad7d",
+    "origin": "feed",
+    "title": "Scientists make Dune sandworms a reality for underground and undersea exploration",
+    "url": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
+    "summary": "A self-burrowing probe inspired by the movement of sandworms from “Dune” could offer a new way to investigate what lies beneath Earth's surface.",
+    "source": "Space.com",
+    "published": "2026-12-25T17:00:00+00:00",
+    "text_file": "state/sources/t1445ad7d.txt"
+  },
+  {
+    "id": "te05dec10",
+    "origin": "feed",
+    "title": "High-flying holiday portrait | Space photo of the day for Dec. 25, 2026",
+    "url": "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026",
+    "summary": "Four Expedition 75 flight engineers pose for a festive holiday portrait inside the Unity node aboard the International Space Station.",
+    "source": "Space.com",
+    "published": "2026-12-25T16:57:39+00:00",
+    "text_file": "state/sources/te05dec10.txt"
+  },
+  {
+    "id": "t27a1ae9a",
+    "origin": "feed",
+    "title": "On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan",
+    "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026",
+    "summary": "On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan, Saturn's largest moon. Here's why it mattered.",
+    "source": "Space.com",
+    "published": "2026-12-25T16:02:17+00:00",
+    "text_file": "state/sources/t27a1ae9a.txt"
+  },
+  {
+    "id": "td3a32364",
+    "origin": "feed",
+    "title": "New mouse brain map offers a clearer picture of how mammalian brains are wired",
+    "url": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html",
+    "summary": "Scientists have spent decades working to understand how billions of interconnected brain cells produce everything from movement and memory to thought and behavior. Now, an international team that includes George Mason University researchers in a leading role has taken a major step toward that goal.",
+    "source": "Phys.org",
+    "published": "2026-12-25T16:00:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t7b6cb8c9",
+    "origin": "feed",
+    "title": "Explore the Christmas night sky: From a celestial cross to a heavenly manger",
+    "url": "https://www.space.com/stargazing/explore-the-christmas-night-sky-from-a-celestial-cross-to-a-heavenly-manger",
+    "summary": "From Orion's festive Christmas package to the Three Kings and the Shepherd's Star, the December sky is brimming with seasonal celestial treasures.",
+    "source": "Space.com",
+    "published": "2026-12-25T15:56:46+00:00",
+    "text_file": "state/sources/t7b6cb8c9.txt"
+  },
+  {
+    "id": "t4333a93e",
+    "origin": "feed",
+    "title": "Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot before, but never away from the planet' (video)",
+    "url": "https://www.space.com/space-exploration/international-space-station/astronauts-beam-christmas-cheer-to-the-people-of-earth-ive-spent-christmas-away-a-lot-before-but-never-away-from-the-planet-video",
+    "summary": "Astronauts on the International Space Station may not be home for Christmas, but they are spreading the cheer high above Earth.",
+    "source": "Space.com",
+    "published": "2026-12-25T15:53:27+00:00",
+    "text_file": "state/sources/t4333a93e.txt"
+  },
+  {
     "id": "t8bd18a8d",
     "origin": "feed",
     "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
@@ -68,16 +178,6 @@
     "source": "ScienceDaily",
     "published": "2026-12-25T13:46:57+00:00",
     "text_file": "state/sources/t63fd8ac6.txt"
-  },
-  {
-    "id": "t95a6ef93",
-    "origin": "feed",
-    "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-    "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-    "summary": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
-    "source": "BBC Science",
-    "published": "2026-12-25T13:26:26+00:00",
-    "text_file": "state/sources/t95a6ef93.txt"
   },
   {
     "id": "t091ddbf2",
@@ -186,8 +286,7 @@
     "url": "https://phys.org/news/2026-12-wretched-weather-prompts-holiday-chaos.html",
     "summary": "A powerful winter storm threatened to disrupt holiday celebrations in the United States on Friday after heavy rain, snow and winds caused flight disruptions across the country.",
     "source": "Phys.org",
-    "published": "2026-12-25T11:19:41+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-25T11:19:41+00:00"
   },
   {
     "id": "t79cd8439",
@@ -441,8 +540,7 @@
     "url": "https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html",
     "summary": "Astronomers have found a compact group of five galaxies at redshift 3.74, nicknamed \"The Bazaar.\" Just 1.7 billion years after the Big Bang, this group appears to be assembling into a brightest cluster galaxy (BCG). Observed with the James Webb Space Telescope (JWST), the system contains a massive central galaxy and several close companions, including a gas-rich merging galaxy hosting an active bl",
     "source": "Phys.org",
-    "published": "2026-12-24T20:20:05+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-24T20:20:05+00:00"
   },
   {
     "id": "t55413367",
@@ -471,8 +569,7 @@
     "url": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
     "summary": "Researchers at the UW Medicine Institute for Protein Design have taken a major step toward programming the assembly of inorganic materials: They've created proteins that can guide the growth of minerals and do so with atomic-level precision.",
     "source": "Phys.org",
-    "published": "2026-12-24T19:00:05+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-24T19:00:05+00:00"
   },
   {
     "id": "tf4005988",
@@ -481,8 +578,7 @@
     "url": "https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us",
     "summary": "Growing geopolitical tensions, Russia's invasion of Ukraine and doubts about America's reliability have convinced Europe that it needs greater autonomy in space.",
     "source": "Space.com",
-    "published": "2026-12-24T19:00:00+00:00",
-    "text_file": "state/sources/tf4005988.txt"
+    "published": "2026-12-24T19:00:00+00:00"
   },
   {
     "id": "t65419aea",
@@ -528,8 +624,7 @@
     "url": "https://www.space.com/space-exploration/satellites/what-were-doing-is-truly-revolutionary-air-breathing-low-orbiting-satellites-could-help-solve-spaces-sustainability-crisis",
     "summary": "Forget orbital petrol stations: Future satellites could simply dip into the atmosphere to replenish their gas tank.",
     "source": "Space.com",
-    "published": "2026-12-24T18:00:00+00:00",
-    "text_file": "state/sources/te6a78677.txt"
+    "published": "2026-12-24T18:00:00+00:00"
   },
   {
     "id": "t6123bb61",
@@ -540,33 +635,6 @@
     "source": "ScienceDaily",
     "published": "2026-12-24T17:40:53+00:00",
     "text_file": "state/sources/t6123bb61.txt"
-  },
-  {
-    "id": "t11298c56",
-    "origin": "feed",
-    "title": "Why do some mammals have vertical pupils? A study of over 700 species challenges old explanations",
-    "url": "https://phys.org/news/2026-12-mammals-vertical-pupils-species-explanations.html",
-    "summary": "We may have to rethink our ideas about why some mammals have vertical pupils. For decades, scientists have suggested that they help protect the sensitive retinas of nocturnal animals from bright light. Some have also proposed that vertical pupils help ambush predators, such as domestic cats, judge the distance to their prey. However, a new study of more than 700 mammal species found little evidenc",
-    "source": "Phys.org",
-    "published": "2026-12-24T17:40:04+00:00"
-  },
-  {
-    "id": "td8bd60a0",
-    "origin": "feed",
-    "title": "Changing laser color redirects electrons from a single molecule without moving the beam",
-    "url": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html",
-    "summary": "Researchers led by Hirofumi Yanagisawa at Shizuoka University have found a way to control where electrons escape from a single molecule using the color of light. The team included Hirotaka Kitoh-Nishioka of Kindai University and Neill Lambert of the RIKEN Center for Quantum Computing. The team kept the laser focused on the same spot. Yet a slight change in wavelength switched the pattern of electr",
-    "source": "Phys.org",
-    "published": "2026-12-24T17:20:01+00:00"
-  },
-  {
-    "id": "t898fd5c9",
-    "origin": "feed",
-    "title": "Astronauts take Christmas Eve spacewalk to replace ISS cooling pump",
-    "url": "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html",
-    "summary": "Two astronauts aboard the International Space Station made a more than six-hour Christmas Eve spacewalk on Thursday to begin the replacement of a failed cooling pump on the orbiting laboratory.",
-    "source": "Phys.org",
-    "published": "2026-12-24T17:12:28+00:00"
   },
   {
     "id": "ta5389621",
@@ -595,8 +663,7 @@
     "url": "https://www.livescience.com/archaeology/neanderthals/9-biggest-neanderthal-findings-of-2026-from-an-ancient-stabbing-victim-to-interior-decorating-with-animal-skulls",
     "summary": "Findings about our extinct relatives, the Neanderthals, continue to surprise us, especially those from 2026.",
     "source": "Live Science",
-    "published": "2026-12-24T16:00:00+00:00",
-    "text_file": "state/sources/t24ee7385.txt"
+    "published": "2026-12-24T16:00:00+00:00"
   },
   {
     "id": "tabe35c3c",
@@ -605,8 +672,7 @@
     "url": "https://www.space.com/stargazing/my-favorite-christmas-star-is-back-but-why-is-it-flashing-red-and-blue",
     "summary": "Sirius, the brightest star in the night sky, puts on a scintillating show at this time of year. Here's why.",
     "source": "Space.com",
-    "published": "2026-12-24T16:00:00+00:00",
-    "text_file": "state/sources/tabe35c3c.txt"
+    "published": "2026-12-24T16:00:00+00:00"
   },
   {
     "id": "t93e9e850",
@@ -615,8 +681,7 @@
     "url": "https://www.space.com/astronomy/earth/earth-glows-like-christmas-lights-space-photo-of-the-day-for-dec-24-2026",
     "summary": "NASA astronaut Luke Delaney on the International Space Station captured this long exposure shot of the colorful lights from fishing boats and cities across Southeast Asia on Nov. 28, 2026.",
     "source": "Space.com",
-    "published": "2026-12-24T15:24:19+00:00",
-    "text_file": "state/sources/t93e9e850.txt"
+    "published": "2026-12-24T15:24:19+00:00"
   },
   {
     "id": "tded15602",
@@ -634,8 +699,7 @@
     "url": "https://www.livescience.com/products/optics/swarovski-nl-pure-10x52-review-can-they-master-both-birdwatching-and-stargazing",
     "summary": "We already know Swarovski produces some outstanding optics — so could the NL Pure 10x52s be the perfect happy medium for both stargazing and birdwatching in one?",
     "source": "Live Science",
-    "published": "2026-12-24T15:00:00+00:00",
-    "text_file": "state/sources/ta9c8d76d.txt"
+    "published": "2026-12-24T15:00:00+00:00"
   },
   {
     "id": "t9b02457c",
@@ -672,8 +736,7 @@
     "url": "https://www.space.com/entertainment/space-movies-shows/emmy-winning-puppeteer-john-tartaglia-on-filming-at-the-kennedy-space-center-for-fraggle-rock-a-holiday-gift-video",
     "summary": "\"From the very beginning, it's always been a show made with the utmost detail and respect and creativity.\"",
     "source": "Space.com",
-    "published": "2026-12-24T14:00:00+00:00",
-    "text_file": "state/sources/t167b84f5.txt"
+    "published": "2026-12-24T14:00:00+00:00"
   },
   {
     "id": "t462bb6ba",
@@ -685,15 +748,6 @@
     "published": "2026-12-24T13:46:13+00:00"
   },
   {
-    "id": "t1e0f8ff8",
-    "origin": "feed",
-    "title": "On this day in space! Dec. 24, 1978: The Soviet Union's Venera 11 lands on Venus but took no pictures",
-    "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-24-2026",
-    "summary": "On Dec. 24, 1978, the Soviet Union's Venera 11 probe landed on Venus. Here's why it mattered.",
-    "source": "Space.com",
-    "published": "2026-12-24T13:21:05+00:00"
-  },
-  {
     "id": "t11e67c3b",
     "origin": "feed",
     "title": "We finally know which neurons trigger the release of breast milk",
@@ -702,24 +756,6 @@
     "source": "New Scientist",
     "published": "2026-12-24T13:00:00+00:00",
     "text_file": "state/sources/t11e67c3b.txt"
-  },
-  {
-    "id": "t4bb85019",
-    "origin": "feed",
-    "title": "Tiny 'bubbles' in breast milk may pass on benefits of exercise to babies, early study hints",
-    "url": "https://www.livescience.com/health/reproductive-health/tiny-bubbles-in-breast-milk-may-pass-on-benefits-of-exercise-to-babies-early-study-hints",
-    "summary": "Moderate exercise boosts the number of tiny molecular messengers in breast milk, but more research is needed to determine whether these changes benefit babies' health.",
-    "source": "Live Science",
-    "published": "2026-12-24T13:00:00+00:00"
-  },
-  {
-    "id": "t6829130d",
-    "origin": "feed",
-    "title": "6 skywatching highlights that made 2026 unforgettable",
-    "url": "https://www.space.com/stargazing/6-skywatching-highlights-that-made-2026-unforgettable",
-    "summary": "Here are our six favorite skywatching memories of 2026.",
-    "source": "Space.com",
-    "published": "2026-12-24T13:00:00+00:00"
   },
   {
     "id": "tc6e98752",
@@ -752,15 +788,6 @@
     "text_file": "state/sources/tf3e44653.txt"
   },
   {
-    "id": "ta94e2d85",
-    "origin": "feed",
-    "title": "Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up the night (photos)",
-    "url": "https://www.space.com/stargazing/biggest-supermoon-of-2026-dazzles-skywatchers-as-decembers-full-cold-moon-lights-up-the-night-photos",
-    "summary": "See gorgeous photos of the December full moon captured from around the world.",
-    "source": "Space.com",
-    "published": "2026-12-24T11:30:37+00:00"
-  },
-  {
     "id": "t97a0e2d9",
     "origin": "feed",
     "title": "The 9 wildest animal discoveries of 2026",
@@ -779,15 +806,6 @@
     "source": "ScienceDaily",
     "published": "2026-12-24T11:11:57+00:00",
     "text_file": "state/sources/tf3ffe535.txt"
-  },
-  {
-    "id": "tf2d46226",
-    "origin": "feed",
-    "title": "New 'living' robotic muscle could lead to more lifelike androids in the future",
-    "url": "https://www.livescience.com/technology/robotics/new-living-robotic-muscle-could-lead-to-more-lifelike-androids-in-the-future",
-    "summary": "Researchers have developed a weird-looking robotic muscle that could lead to more lifelike robots in the future.",
-    "source": "Live Science",
-    "published": "2026-12-24T11:00:00+00:00"
   },
   {
     "id": "t74a25a17",
@@ -907,15 +925,6 @@
     "text_file": "state/sources/t904a9c6a.txt"
   },
   {
-    "id": "t623e9dc1",
-    "origin": "feed",
-    "title": "'Avengers: Doomsday' mid-credits and post-credits scenes explained",
-    "url": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-mid-credits-and-post-credits-scenes-explained",
-    "summary": "A tribute to a legendary actor and a big red dinosaur fulfill the film’s obligatory bonus content.",
-    "source": "Space.com",
-    "published": "2026-12-23T19:00:00+00:00"
-  },
-  {
     "id": "t4b220425",
     "origin": "feed",
     "title": "The Guardian view on the star of Bethlehem: modern humanity needs its guiding lights too. | Editorial",
@@ -971,15 +980,6 @@
     "summary": "New safeguards from Anthropic and OpenAI are frustrating scientists who rely on AI for research, raising questions about who gets to use the most powerful tools for scientific discovery",
     "source": "Scientific American",
     "published": "2026-12-23T16:30:00+00:00"
-  },
-  {
-    "id": "t7870224d",
-    "origin": "feed",
-    "title": "NASA's X-59 jet makes its 50th flight | Space photo of the day for Dec. 23, 2026",
-    "url": "https://www.space.com/astronomy/earth/nasas-x-59-jet-makes-its-50th-flight-space-photo-of-the-day-for-dec-23-2026",
-    "summary": "NASA’s X-59 quiet supersonic research aircraft took to the air for the 50th time on Dec. 15, 2026, lifting off from NASA’s Armstrong Flight Research Center in Edwards, California.",
-    "source": "Space.com",
-    "published": "2026-12-23T16:25:26+00:00"
   },
   {
     "id": "t8599d398",
@@ -1478,23 +1478,14 @@
     "published": "2026-12-21T02:03:54+00:00"
   },
   {
-    "id": "teb5088ee",
+    "id": "t4bbd491d",
     "origin": "feed",
-    "title": "White-tailed deer could help Rudolph pull Santa’s sleigh",
-    "url": "https://www.sciencenews.org/article/white-tailed-deer-rudolph-santa-uv",
-    "summary": "Like Rudolph’s red nose, the tails and some glands of white-tailed deer glow. But only under ultraviolet light.",
-    "source": "Science News",
-    "published": "2026-12-18T17:15:03+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t496fab18",
-    "origin": "feed",
-    "title": "We could really use Carl Sagan today",
-    "url": "https://www.sciencenews.org/article/astronomer-carl-sagan-champion-science",
-    "summary": "The astronomer, gone 30 years, championed science as a way of thinking.",
-    "source": "Science News",
-    "published": "2026-12-18T16:00:00+00:00"
+    "title": "Nasib Bojonegoro di Tengah Senjakala Eksploitasi Migas",
+    "url": "https://mongabay.co.id/2026/12/25/nasib-bojonegoro-di-tengah-senjakala-ekstraktivisme-migas/",
+    "summary": "Selama belasan tahun, Kabupaten Bojonegoro, Jawa Timur (Jatim) mengandalkan sektor minyak dan gas bumi (migas) sebagai sandaran ekonominya. Beroperasinya empat perusahaan migas turut mengangkat kapasitas fiskal daerah yang dulu tercatat sebagai daerah termiskin di Pulau Jawa ini. Meski begitu, penurunan produksi belakangan ini tidak hanya membuat bayang-bayang berakhirnya kejayaan migas makin nyat",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t4bbd491d.txt"
   },
   {
     "id": "td5a062d8",
@@ -1563,8 +1554,7 @@
     "url": "https://mongabay.co.id/2026/12/24/warga-gunung-gede-kukuh-tolak-proyek-panas-bumi/",
     "summary": "Warga Cinjur tetap kukuh menolak Proyek Pembangkit Listrik Panas Bumi (PLTP) Gede Pangrango. Teranyar, warga Kampung Tumaritis, Cianjur, dua kali mengadang pekerja yang membawa alat bor untuk proyek pembangkit listrik panas bumi ke kawasan Gunung Gede Pangrango, pada Rabu (16/12/26) dan Jumat (18/12/26). Dua hari sebelumnya, pekerja dan aparat terlihat memantau kawasan itu. Menguatkan penolakan […",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t32e5ed27.txt"
+    "published": ""
   },
   {
     "id": "te6576e7a",
@@ -1599,15 +1589,6 @@
     "title": "Nasib Warga di Sekitar PLTP Sorik Marapi",
     "url": "https://mongabay.co.id/2026/12/23/nasib-warga-di-sekitar-pltp-sorik-marapi/",
     "summary": "Pagi di Desa Sibanggor Julu, Kecamatan Puncak Sorik Marapi, Kabupaten Mandailing Natal (Madina), Sumatera Utara (Sumut) tidak pernah lagi sama sejak Januari 2021. Kabut yang turun dari puncak bukan lagi kabut biasa. Ia membawa bau busuk menusuk hidung, membuat mata perih dan napas sesak. Di desa yang hanya berjarak ratusan meter dari sumur-sumur Pembangkit Listrik […] The post Nasib Warga di Sekit",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t32c1b7eb",
-    "origin": "feed",
-    "title": "Wacana Pemindahan Badak Jawa dari Ujung Kulon ke Alas Purwo Harus Ada Kajian Ilmiah",
-    "url": "https://mongabay.co.id/2026/12/23/wacana-pemindahan-badak-jawa-dari-ujung-kulon-ke-alas-purwo-harus-ada-kajian-ilmiah/",
-    "summary": "Badak jawa (Rhinoceros sondaicus) merupakan satwa kebanggaan Indonesia yang saat ini berstatus Kritis berdasarkan Daftar Merah International Union for Conservation of Nature (IUCN). Dulu, satwa bercula satu ini pernah menjelajahi hutan dataran rendah dari India timur laut, Bangladesh, Myanmar, Thailand, Laos, Kamboja dan Vietnam. Namun, perburuan liar serta penyusutan habitat membuat seluruh popul",
     "source": "Mongabay Indonesia",
     "published": ""
   }
