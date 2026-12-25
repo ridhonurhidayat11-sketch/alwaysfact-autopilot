@@ -1,5 +1,15 @@
 [
   {
+    "id": "t95a6ef93",
+    "origin": "feed",
+    "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+    "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+    "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+    "source": "BBC Science",
+    "published": "2026-12-25T21:15:05+00:00",
+    "text_file": "state/sources/t95a6ef93.txt"
+  },
+  {
     "id": "t66805771",
     "origin": "feed",
     "title": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
@@ -18,16 +28,6 @@
     "source": "Live Science",
     "published": "2026-12-25T19:00:00+00:00",
     "text_file": "state/sources/t568fe71a.txt"
-  },
-  {
-    "id": "t95a6ef93",
-    "origin": "feed",
-    "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-    "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-    "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
-    "source": "BBC Science",
-    "published": "2026-12-25T17:30:13+00:00",
-    "text_file": "state/sources/t95a6ef93.txt"
   },
   {
     "id": "t244d6c11",
