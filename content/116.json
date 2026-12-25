@@ -1,0 +1,201 @@
+{
+  "topic": "16.000 paus pindah ke Greenland karena lautnya makin hangat",
+  "image_query": "Humpback whale",
+  "pillar": "Hewan dan alam",
+  "hook_options": [
+    "16.000 paus tiba-tiba datang ke laut es Greenland",
+    "Paus-paus pindah ke Kutub Utara demi makan"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "title": "16.000 paus tiba-tiba datang ke laut es Greenland",
+      "body": "Greenland adalah pulau es raksasa dekat Kutub Utara, dan lautnya kini jadi tempat makan baru bagi ribuan paus.",
+      "image_query": "Humpback whale",
+      "takeaway": "Lautan dingin itu kini ramai paus.",
+      "icon": "fish"
+    },
+    {
+      "type": "fact",
+      "title": "Dulu laut itu jarang dikunjungi paus",
+      "body": "Tiga jenis paus, yaitu paus bungkuk, paus sirip, dan paus minke, **dulu jarang terlihat** di pantai timur Greenland. Sekarang mereka datang tiap musim panas.",
+      "image_query": "Fin whale",
+      "takeaway": "Tiga jenis paus kini jadi tamu tetap.",
+      "icon": "globe"
+    },
+    {
+      "type": "chart",
+      "title": "Jumlahnya sekitar 16.000 ekor",
+      "body": "Peneliti memperkirakan ada 4.000 paus bungkuk, 6.000 paus sirip, dan 6.000 paus minke di sana pada musim panas 2024.",
+      "takeaway": "Total sekitar 16.000 paus dalam satu musim panas.",
+      "icon": "fish",
+      "viz": {
+        "kind": "compare",
+        "items": [
+          {
+            "label": "Paus bungkuk",
+            "value": 4000
+          },
+          {
+            "label": "Paus sirip",
+            "value": 6000
+          },
+          {
+            "label": "Paus minke",
+            "value": 6000
+          }
+        ],
+        "unit": "ekor",
+        "caption": "Perkiraan jumlah paus, musim panas 2024"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Paus bungkuk: dari nol jadi 150 lebih",
+      "body": "Catatan kapal tidak menemukan satu pun paus bungkuk sampai 2006. Lalu tujuh kali terlihat tahun 2007, 26 tahun 2015, dan **lebih dari 150** tahun 2024.",
+      "takeaway": "Dari nol sampai lebih dari 150 pertemuan.",
+      "icon": "clock",
+      "viz": {
+        "kind": "compare",
+        "items": [
+          {
+            "label": "2015",
+            "value": 26
+          },
+          {
+            "label": "2024",
+            "value": 150
+          }
+        ],
+        "unit": "penampakan",
+        "caption": "Paus bungkuk terlihat dari kapal (2024: lebih dari 150)"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Pemicunya: laut hangat dan ikan kecil",
+      "body": "Sejak 1990-an, suhu air laut di sana naik sekitar 2°C. Ikan kecil bernama capelin, makanan favorit paus, ikut pindah ke sana.",
+      "image_query": "Capelin Mallotus villosus",
+      "takeaway": "Paus mengikuti makanannya.",
+      "icon": "droplet",
+      "viz": {
+        "kind": "stat",
+        "value": "2°C",
+        "label": "kenaikan suhu laut",
+        "note": "sejak 1990-an"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Kaitannya denganmu",
+      "body": "Laut yang memanas mengubah siapa tinggal di mana. Narwhal, paus bergading yang suka es, kini harus berbagi tempat atau **tergeser** oleh paus-paus baru itu.",
+      "image_query": "Narwhal",
+      "takeaway": "Perubahan suhu laut mengubah peta hewan.",
+      "icon": "globe"
+    },
+    {
+      "type": "cta",
+      "title": "Ikuti @alwaysfact_ dan kirim ke temanmu",
+      "body": "Masih banyak fakta sains yang sering terlewat. Ikuti @alwaysfact_ dan kirim post ini ke temanmu yang suka hewan laut.",
+      "takeaway": "Follow dan kirim ke teman.",
+      "icon": "heart"
+    }
+  ],
+  "caption": "16.000 paus berkumpul di laut es Greenland, tempat yang dulu jarang dikunjungi mereka. Peneliti menemukan bahwa laut yang menghangat dan ikan capelin yang pindah membuat paus bungkuk, paus sirip, dan paus minke datang tiap musim panas. Kirim ke temanmu yang suka hewan laut dan ikuti @alwaysfact_ untuk fakta sains lainnya.\n\nSumber: ScienceDaily (Frontiers in Marine Science, 2026)",
+  "hashtags": [
+    "sains",
+    "faktasains",
+    "paus",
+    "lautan",
+    "arktik",
+    "greenland",
+    "perubahaniklim",
+    "hewan",
+    "alwaysfact"
+  ],
+  "claims": [
+    {
+      "text": "Peneliti memperkirakan sedikitnya 4.000 paus bungkuk, 6.000 paus sirip, dan 6.000 paus minke mengunjungi Laut Greenland pada musim panas 2024, total sekitar 16.000 paus.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm"
+    },
+    {
+      "text": "Survei kapal tidak mencatat paus bungkuk sampai 2006, lalu tujuh penampakan pada 2007, 26 pada 2015, dan lebih dari 150 pada 2024.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm"
+    },
+    {
+      "text": "Sejak 1990-an, suhu permukaan laut di timur Greenland naik sekitar 2°C.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm"
+    },
+    {
+      "text": "Capelin, ikan kecil yang suka air dingin, sudah lama jadi makanan penting ketiga jenis paus itu, dan paus tampaknya mengikuti ikan ini ke Laut Greenland.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm"
+    },
+    {
+      "text": "Hewan penghuni es seperti narwhal makin sering berbagi habitat dengan, atau tergeser oleh, paus baleen dari wilayah lebih hangat yang biasanya menghindari perairan tertutup es.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm"
+    }
+  ],
+  "music_suggestions": [
+    "Tenang dan megah, tempo lambat",
+    "Penasaran, tempo sedang",
+    "Atmosfer laut dalam, tempo lambat"
+  ],
+  "id": "116",
+  "status": "queued",
+  "verification": [
+    {
+      "claim": 1,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+      "quote": "The researchers estimate that at least 4,000 humpback whales, 6,000 fin whales, and 6,000 minke whales visited the Greenland Sea during the summer of 2024, bringing the combined total to approximately 16,000 whales.",
+      "note": "Perkiraan peneliti.",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 2,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+      "quote": "Vessel surveys recorded no humpback whale sightings until 2006. Seven sightings were documented in 2007, followed by 26 in 2015 and more than 150 in 2024.",
+      "note": "Catatan survei kapal.",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 3,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+      "quote": "Since the 1990s, sea surface temperatures east of Greenland have increased by approximately 2°C.",
+      "note": "Kenaikan suhu laut.",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 4,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+      "quote": "The answer appears to be capelin, a small fish that thrives in cold water and has long been an important food source for all three whale species farther south.",
+      "note": "Capelin sebagai pemicu.",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 5,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+      "quote": "Ice-associated species such as narwhals are increasingly sharing their habitat with, or being displaced by, temperate baleen whales that generally avoid ice-covered waters",
+      "note": "Kutipan peneliti.",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 0,
+      "verdict": "supported",
+      "note": "slides and caption say nothing stronger than the claims"
+    }
+  ],
+  "origin": "routine",
+  "source_url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+  "topic_id": "t8bd18a8d",
+  "image_credits": []
+}
