@@ -1,5 +1,115 @@
 [
   {
+    "id": "t95a6ef93",
+    "origin": "feed",
+    "title": "US storm continues to disrupt holiday travel",
+    "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+    "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+    "source": "BBC Science",
+    "published": "2026-12-26T15:12:08+00:00",
+    "text_file": "state/sources/t95a6ef93.txt"
+  },
+  {
+    "id": "t75186a84",
+    "origin": "feed",
+    "title": "Computer simulations challenge the idea that the womb is completely dark",
+    "url": "https://phys.org/news/2026-12-simulations-idea-womb-dark.html",
+    "summary": "The human womb may not be the completely dark environment we once assumed it to be. Given the layers of skin, fat and muscle that light must pass through to reach the womb, it was thought that very little, if any, would make it that far.",
+    "source": "Phys.org",
+    "published": "2026-12-26T15:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tefea4f46",
+    "origin": "feed",
+    "title": "Have you ever seen a funnier set of animal videos than this?",
+    "url": "https://www.livescience.com/animals/have-you-ever-seen-a-funnier-set-of-animal-videos-than-this",
+    "summary": "Nikon's Comedy Wildlife Awards had us cracking up this year — check out the finalists from the video category.",
+    "source": "Live Science",
+    "published": "2026-12-26T15:00:00+00:00",
+    "text_file": "state/sources/tefea4f46.txt"
+  },
+  {
+    "id": "t53952ab6",
+    "origin": "feed",
+    "title": "What does 'coelacanth' mean?",
+    "url": "https://www.livescience.com/animals/fish/science-word-of-the-day-coelacanth",
+    "summary": "Pronunciation: SEE'-luh-kanth",
+    "source": "Live Science",
+    "published": "2026-12-26T14:00:00+00:00",
+    "text_file": "state/sources/t53952ab6.txt"
+  },
+  {
+    "id": "t1bb639ab",
+    "origin": "feed",
+    "title": "Honeybees maintain cooling behavior even when some workers are impaired",
+    "url": "https://phys.org/news/2026-12-honeybees-cooling-behavior-workers-impaired.html",
+    "summary": "Honeybees are social, highly organized insects that work together to complete shared tasks. Like other social animals, they need to rapidly adapt to unexpected changes to ensure that the collective needs of their colony are met.",
+    "source": "Phys.org",
+    "published": "2026-12-26T13:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t23e96f35",
+    "origin": "feed",
+    "title": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart",
+    "url": "https://www.livescience.com/space/astronomy/the-best-space-photos-of-2026-from-artemis-ii-to-our-galaxys-glowing-heart",
+    "summary": "2026 was one of the best years for space in human history, from Artemis II to the launch of the Nancy Grace Roman telescope. Relive the biggest discoveries with our top 10 space photos of the year.",
+    "source": "Live Science",
+    "published": "2026-12-26T12:00:00+00:00",
+    "text_file": "state/sources/t23e96f35.txt"
+  },
+  {
+    "id": "t6b5f8df0",
+    "origin": "feed",
+    "title": "5 things you need to know before buying a smart telescope",
+    "url": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope",
+    "summary": "Smart telescopes promise best-ever urban observing and effortless astrophotography, but it pays to choose wisely.",
+    "source": "Live Science",
+    "published": "2026-12-26T12:00:00+00:00",
+    "text_file": "state/sources/t6b5f8df0.txt"
+  },
+  {
+    "id": "tfc3a221b",
+    "origin": "feed",
+    "title": "Inside the troubled mind behind modern anthropology",
+    "url": "https://www.scientificamerican.com/article/inside-the-troubled-mind-behind-modern-anthropology/",
+    "summary": "Living among Kiriwinians in the 1910s, Bronislaw Malinowski abandoned his faith in “pure fact” while battling loneliness, anxiety and his own contradictions",
+    "source": "Scientific American",
+    "published": "2026-12-26T12:00:00+00:00",
+    "text_file": "state/sources/tfc3a221b.txt"
+  },
+  {
+    "id": "t075d0e83",
+    "origin": "feed",
+    "title": "'The research positions I would have sought were not even on the table': How being locked out of the most prestigious science jobs led one woman to the top of a US spy agency",
+    "url": "https://www.livescience.com/physics-mathematics/how-being-locked-out-of-the-most-prestigious-science-jobs-led-one-woman-to-the-top-of-a-us-spy-agency",
+    "summary": "In this excerpt from \"Queens of Code,\" former NSA scientist Eileen Buckholtz speaks to Nancy K. Welker, a physicist and expert in superconducting electronics, who outlines how her 50-plus-year career at the NSA began in a world where opportunities given to women were limited.",
+    "source": "Live Science",
+    "published": "2026-12-26T11:00:00+00:00",
+    "text_file": "state/sources/t075d0e83.txt"
+  },
+  {
+    "id": "t18ad8df6",
+    "origin": "feed",
+    "title": "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight",
+    "url": "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27",
+    "summary": "The gas giant Jupiter and the waning moon will meet for a gorgeous rendezvous overnight on Dec. 26-27. Here's how to see it.",
+    "source": "Space.com",
+    "published": "2026-12-26T11:00:00+00:00",
+    "text_file": "state/sources/t18ad8df6.txt"
+  },
+  {
+    "id": "t68e55aa8",
+    "origin": "feed",
+    "title": "This geothermal power plant generated electricity a mile underwater",
+    "url": "https://www.scientificamerican.com/article/this-geothermal-power-plant-generated-electricity-a-mile-underwater/",
+    "summary": "For nearly nine seconds, a deep-sea geothermal plant yielded more power than it consumed—and a tantalizing glimpse of a new energy source",
+    "source": "Scientific American",
+    "published": "2026-12-26T11:00:00+00:00",
+    "text_file": "state/sources/t68e55aa8.txt"
+  },
+  {
     "id": "t6f9bd6c8",
     "origin": "feed",
     "title": "‘Darkest accessible skies in Europe’: astronomers back reserve in Scottish Highlands",
@@ -70,16 +180,6 @@
     "text_file": "state/sources/t71a7bb4e.txt"
   },
   {
-    "id": "t95a6ef93",
-    "origin": "feed",
-    "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-    "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-    "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-    "source": "BBC Science",
-    "published": "2026-12-25T21:15:05+00:00",
-    "text_file": "state/sources/t95a6ef93.txt"
-  },
-  {
     "id": "t66805771",
     "origin": "feed",
     "title": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
@@ -116,8 +216,7 @@
     "url": "https://www.livescience.com/health/the-kidneys-can-be-100-times-the-normal-size-what-happens-when-tiny-antenna-on-cells-malfunction",
     "summary": "The tiny thread-like structures do key jobs in kidneys, lungs, heart valves and more — and are implicated in a growing number of disorders.",
     "source": "Live Science",
-    "published": "2026-12-25T17:00:00+00:00",
-    "text_file": "state/sources/te85d543e.txt"
+    "published": "2026-12-25T17:00:00+00:00"
   },
   {
     "id": "t1445ad7d",
@@ -196,8 +295,7 @@
     "url": "https://www.livescience.com/animals/amphibians/this-youthful-amphibian-never-grows-up",
     "summary": "Meet the critically endangered salamander that scientists are studying to understand how its remarkable regenerative abilities work.",
     "source": "Live Science",
-    "published": "2026-12-25T15:00:00+00:00",
-    "text_file": "state/sources/tb5194407.txt"
+    "published": "2026-12-25T15:00:00+00:00"
   },
   {
     "id": "tff13da81",
@@ -236,8 +334,7 @@
     "url": "https://www.livescience.com/physics-mathematics/science-word-of-the-day-brownian-motion",
     "summary": "Pronunciation: BROW'-nee-an MOH'-shuhn",
     "source": "Live Science",
-    "published": "2026-12-25T14:00:00+00:00",
-    "text_file": "state/sources/t6f08524d.txt"
+    "published": "2026-12-25T14:00:00+00:00"
   },
   {
     "id": "t63fd8ac6",
@@ -256,8 +353,7 @@
     "url": "https://www.livescience.com/space/5-years-since-launch-the-james-webb-telescope-has-revolutionized-our-view-of-the-universe",
     "summary": "After more than a decade of delays, the $10 billion James Webb Space Telescope finally launched on Christmas Day 2021. Five years on, anxiety has given way to awe.",
     "source": "Live Science",
-    "published": "2026-12-25T13:00:00+00:00",
-    "text_file": "state/sources/tde8abce4.txt"
+    "published": "2026-12-25T13:00:00+00:00"
   },
   {
     "id": "t58b3cf3a",
@@ -316,8 +412,7 @@
     "url": "https://phys.org/news/2026-12-expert-venezuela-twin-quakes.html",
     "summary": "The twin earthquakes that struck Venezuela in June may have killed nearly 35,000 people, about five times the official toll, consulting firm Anova, which examined 1,000 stricken buildings, told AFP on Thursday.",
     "source": "Phys.org",
-    "published": "2026-12-25T11:40:02+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-25T11:40:02+00:00"
   },
   {
     "id": "t0a3d64bd",
@@ -336,8 +431,7 @@
     "url": "https://phys.org/news/2026-12-australia-sydney-coldest-christmas-years.html",
     "summary": "Residents of Australia's largest city, Sydney, shivered through their coldest Christmas in years on Friday, with warnings in place for dangerous winds and heavy rain.",
     "source": "Phys.org",
-    "published": "2026-12-25T11:20:35+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-25T11:20:35+00:00"
   },
   {
     "id": "t7c9c1e56",
@@ -355,8 +449,7 @@
     "url": "https://www.livescience.com/technology/engineering/china-completes-first-piloted-test-of-all-electric-passenger-plane",
     "summary": "The China-built COMAC CE-25A operated for just under an hour running entirely on battery power.",
     "source": "Live Science",
-    "published": "2026-12-25T11:00:00+00:00",
-    "text_file": "state/sources/t79cd8439.txt"
+    "published": "2026-12-25T11:00:00+00:00"
   },
   {
     "id": "ta24b6918",
@@ -609,8 +702,7 @@
     "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
     "summary": "NASA astronaut Anil Menon and Joshua Kutryk with the Canadian Space Agency performed a Christmas Eve spacewalk outside the International Space Station to begin replacing a failed coolant pump.",
     "source": "Space.com",
-    "published": "2026-12-24T19:08:06+00:00",
-    "text_file": "state/sources/t55413367.txt"
+    "published": "2026-12-24T19:08:06+00:00"
   },
   {
     "id": "t0ba152fc",
@@ -648,33 +740,6 @@
     "summary": "It has been a difficult year for much of the news industry. Media outlets have shed staff, cut back on original reporting, and in some cases ceased publishing altogether. The erosion of reporting capacity is particularly worrying for those of us who cover the environment, where decisions that may have repercussions for generations are often […]",
     "source": "Mongabay",
     "published": "2026-12-24T18:03:33+00:00"
-  },
-  {
-    "id": "t9195376a",
-    "origin": "feed",
-    "title": "Europe's love‑hate relationship with foie gras and why it's still on the Christmas menu",
-    "url": "https://phys.org/news/2026-12-europe-lovehate-relationship-foie-gras.html",
-    "summary": "Most French people eat foie gras, but for many, the once-revered delicacy comes with a side of doubt. Our research, published in the European Management Review, shows that the controversy is not just about the product itself but also about how the industry represents it.",
-    "source": "Phys.org",
-    "published": "2026-12-24T18:00:04+00:00"
-  },
-  {
-    "id": "tf0c87c8b",
-    "origin": "feed",
-    "title": "How a parasite rewrites the rules of protein production",
-    "url": "https://phys.org/news/2026-12-parasite-rewrites-protein-production.html",
-    "summary": "The molecular machinery that cells use to make proteins is remarkably similar across living organisms. Yet researchers at Whitehead Institute have found that a single-celled parasite regulates protein production quite differently from human cells, revealing a previously unrecognized way organisms control gene expression.",
-    "source": "Phys.org",
-    "published": "2026-12-24T18:00:02+00:00"
-  },
-  {
-    "id": "t146c8047",
-    "origin": "feed",
-    "title": "Scientists have invented batteries you can eat, and they're shaped like noodles",
-    "url": "https://www.livescience.com/health/scientists-have-invented-batteries-you-can-eat-and-theyre-shaped-like-noodles",
-    "summary": "A new noodle-shape battery can be safely consumed, early animal tests suggest. Scientists hope to use the battery to power implanted medical devices.",
-    "source": "Live Science",
-    "published": "2026-12-24T18:00:00+00:00"
   },
   {
     "id": "te6a78677",
@@ -716,15 +781,6 @@
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "t24ee7385",
-    "origin": "feed",
-    "title": "9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to interior decorating with animal skulls",
-    "url": "https://www.livescience.com/archaeology/neanderthals/9-biggest-neanderthal-findings-of-2026-from-an-ancient-stabbing-victim-to-interior-decorating-with-animal-skulls",
-    "summary": "Findings about our extinct relatives, the Neanderthals, continue to surprise us, especially those from 2026.",
-    "source": "Live Science",
-    "published": "2026-12-24T16:00:00+00:00"
-  },
-  {
     "id": "tabe35c3c",
     "origin": "feed",
     "title": "My favorite 'Christmas Star' is back, but why is it flashing red and blue?",
@@ -752,24 +808,6 @@
     "published": "2026-12-24T15:14:29+00:00"
   },
   {
-    "id": "ta9c8d76d",
-    "origin": "feed",
-    "title": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?",
-    "url": "https://www.livescience.com/products/optics/swarovski-nl-pure-10x52-review-can-they-master-both-birdwatching-and-stargazing",
-    "summary": "We already know Swarovski produces some outstanding optics — so could the NL Pure 10x52s be the perfect happy medium for both stargazing and birdwatching in one?",
-    "source": "Live Science",
-    "published": "2026-12-24T15:00:00+00:00"
-  },
-  {
-    "id": "t9b02457c",
-    "origin": "feed",
-    "title": "Can we mine Earth's hydrogen?",
-    "url": "https://www.livescience.com/planet-earth/energy/can-we-mine-earths-hydrogen",
-    "summary": "Reservoirs of hydrogen gas that form naturally in Earth's crust could help humans decarbonize. The challenges now are finding these accumulations and working out how best to mine them, experts say.",
-    "source": "Live Science",
-    "published": "2026-12-24T15:00:00+00:00"
-  },
-  {
     "id": "t215fc1d5",
     "origin": "feed",
     "title": "Time travel is possible. Here’s how – podcast",
@@ -778,24 +816,6 @@
     "source": "The Guardian Science",
     "published": "2026-12-24T14:00:25+00:00",
     "text_file": "state/sources/t215fc1d5.txt"
-  },
-  {
-    "id": "t7c46a0f6",
-    "origin": "feed",
-    "title": "What does 'Yellowstone' mean?",
-    "url": "https://www.livescience.com/planet-earth/science-word-of-the-day-yellowstone",
-    "summary": "Pronunciation: YEH'-loh-STOHN",
-    "source": "Live Science",
-    "published": "2026-12-24T14:00:00+00:00"
-  },
-  {
-    "id": "t167b84f5",
-    "origin": "feed",
-    "title": "Emmy-winning puppeteer John Tartaglia on filming at the Kennedy Space Center for 'Fraggle Rock: A Holiday Gift' (video)",
-    "url": "https://www.space.com/entertainment/space-movies-shows/emmy-winning-puppeteer-john-tartaglia-on-filming-at-the-kennedy-space-center-for-fraggle-rock-a-holiday-gift-video",
-    "summary": "\"From the very beginning, it's always been a show made with the utmost detail and respect and creativity.\"",
-    "source": "Space.com",
-    "published": "2026-12-24T14:00:00+00:00"
   },
   {
     "id": "t11e67c3b",
@@ -863,8 +883,7 @@
     "url": "https://www.scientificamerican.com/article/in-2026-scientists-came-the-closest-yet-to-creating-artificial-life/",
     "summary": "A new synthetic cell marked a breakthrough in the quest to build life from scratch",
     "source": "Scientific American",
-    "published": "2026-12-24T11:00:00+00:00",
-    "text_file": "state/sources/t74a25a17.txt"
+    "published": "2026-12-24T11:00:00+00:00"
   },
   {
     "id": "tcc8142a3",
@@ -978,8 +997,7 @@
     "url": "https://www.scientificamerican.com/article/anthropic-turns-cryptography-on-its-head-with-more-than-200-new-results/",
     "summary": "The 222 papers span all areas of theoretical cryptography",
     "source": "Scientific American",
-    "published": "2026-12-23T17:45:00+00:00",
-    "text_file": "state/sources/t9db1b988.txt"
+    "published": "2026-12-23T17:45:00+00:00"
   },
   {
     "id": "tb72d19df",
@@ -1134,24 +1152,6 @@
     "summary": "Scientists reconstruct 94bn DNA base pairs of parasitic plant, about 30 times bigger than the human genome A distracting thought for those dragged under the mistletoe this Christmas: the hemiparasitic shrub has taken the world record for the largest genome of any organism to be sequenced and assembled. The festive entry to the Guinness World Records reflects the plant’s extraordinary 94bn-letter g",
     "source": "The Guardian Science",
     "published": "2026-12-23T13:20:10+00:00"
-  },
-  {
-    "id": "t50b69940",
-    "origin": "feed",
-    "title": "Grace Meng explains how a Democratic Congress plans to renew faith in American science",
-    "url": "https://www.scientificamerican.com/article/grace-meng-explains-how-a-democratic-congress-plans-to-renew-faith-in-american-science/",
-    "summary": "Representative Grace Meng of New York, who will likely lead the House subcommittee overseeing the budgets of the National Science Foundation and NASA, says she plans to investigate cuts to funding and more affecting U.S. science",
-    "source": "Scientific American",
-    "published": "2026-12-23T13:00:00+00:00"
-  },
-  {
-    "id": "tfe4c45ff",
-    "origin": "feed",
-    "title": "Europe seeks its own human spaceflight program by 2036",
-    "url": "https://www.scientificamerican.com/article/europe-seeks-its-own-human-spaceflight-program-by-2036/",
-    "summary": "A space plane and crew capsules, as well as a European space station and missions to the moon, are all on the table",
-    "source": "Scientific American",
-    "published": "2026-12-23T13:00:00+00:00"
   },
   {
     "id": "t978de137",
@@ -1485,120 +1485,5 @@
     "summary": "22 tahun pascatsunami Aceh membuktikan bahwa pemulihan tidak cukup hanya dengan memberi rumah. Tanpa jalan yang layak, rencana usaha, dan tempat mencari nafkah, warga tetap hidup susah.",
     "source": "The Conversation Indonesia",
     "published": "2026-12-21T02:03:54+00:00"
-  },
-  {
-    "id": "t3feb56c3",
-    "origin": "feed",
-    "title": "Catatan Akhir Tahun: Badak Jawa Bertahan di Ujung Ancaman Kepunahan",
-    "url": "https://mongabay.co.id/2026/12/26/catatan-akhir-tahun-badak-jawa-bertahan-di-ujung-ancaman-kepunahan/",
-    "summary": "Di tengah hutan hujan Semenanjung Ujung Kulon, seekor induk badak jawa (Rhinoceros sondaicus) berjalan bersama anaknya. Gerak keduanya tertangkap kamera jebak malam hari. Untuk beberapa saat, anak badak berhenti sambil mengarahkan kepalanya ke kamera. Begitupun dengan sang induk. Sejurus kemudian anak badak mengikuti langkah induknya menembus vegetasi hutan. Rekaman tersebut diperoleh pada 29 Janu",
-    "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t3feb56c3.txt"
-  },
-  {
-    "id": "tae1655a5",
-    "origin": "feed",
-    "title": "Lamprey, Ikan Prasejarah Tanpa Rahang yang Muncul Lagi",
-    "url": "https://mongabay.co.id/2026/12/26/lamprey-ikan-prasejarah-tanpa-rahang-yang-muncul-lagi/",
-    "summary": "Sekilas, lamprey terlihat seperti belut dengan bentuk tubuh memanjang dan mulut bundar yang dipenuhi gigi-gigi kecil. Namun, di balik penampilannya yang tidak biasa, ikan ini menyimpan petunjuk penting tentang sejarah evolusi hewan bertulang belakang, termasuk manusia. Lamprey merupakan kelompok ikan tanpa rahang yang garis keturunannya telah ada sejak lebih dari 400 juta tahun lalu. Bersama […] T",
-    "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/tae1655a5.txt"
-  },
-  {
-    "id": "t2725640c",
-    "origin": "feed",
-    "title": "Apakah Ikan Juga Tidur Seperti Manusia?",
-    "url": "https://mongabay.co.id/2026/12/26/apakah-ikan-juga-tidur-seperti-manusia/",
-    "summary": "Pernahkah Anda memperhatikan ikan yang diam di dasar akuarium atau bersembunyi di antara terumbu karang? Sekilas, ikan tersebut tampak sedang beristirahat. Namun, apakah ikan benar-benar tidur seperti manusia, meskipun matanya tetap terbuka? Jawabannya, ya. Banyak spesies ikan mengalami keadaan tidur, meskipun cara dan pola istirahatnya berbeda dari manusia. Sebagian besar ikan tidak memiliki kelo",
-    "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t2725640c.txt"
-  },
-  {
-    "id": "t13935d78",
-    "origin": "feed",
-    "title": "Hidup dengan Berat Hanya 1,5 Gram, Celurut Ini Harus Makan Nyaris Tanpa Henti",
-    "url": "https://mongabay.co.id/2026/12/26/hidup-dengan-berat-hanya-15-gram-celurut-ini-harus-makan-nyaris-tanpa-henti/",
-    "summary": "Mamalia sering dibayangkan sebagai hewan yang cukup besar untuk mudah terlihat, seperti gajah, harimau, sapi, atau manusia. Padahal, kelompok ini juga mencakup hewan yang sangat kecil, yang bisa bersembunyi di balik serasah hutan dan luput dari perhatian selama bertahun-tahun. Sebagian di antaranya bahkan belum memiliki nama ilmiah, termasuk di negara yang penelitian satwanya sudah berlangsung […]",
-    "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t13935d78.txt"
-  },
-  {
-    "id": "tf30ed198",
-    "origin": "feed",
-    "title": "Menghitung Mundur Kepunahan Bilou di Pulau Sipora, Mentawai",
-    "url": "https://mongabay.co.id/video/2026/12/menghitung-mundur-kepunahan-bilou-di-pulau-sipora-mentawai/",
-    "summary": "Kepulauan Mentawai merupakan rumah bagi enam jenis primata endemik. Salah satunya bilou (Hylobates klossii), owa berambut hitam yang hidup di Pulau Siberut, Sipora, Pagai Utara, dan Pagai Selatan. Bilou termasuk satwa yang dilindungi di Indonesia. Daftar Merah IUCN menempatkannya dalam kategori Genting (Endangered), karena populasinya terus turun akibat perburuan dan hilangnya habitat. Survei Swar",
-    "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/tf30ed198.txt"
-  },
-  {
-    "id": "t4bbd491d",
-    "origin": "feed",
-    "title": "Nasib Bojonegoro di Tengah Senjakala Eksploitasi Migas",
-    "url": "https://mongabay.co.id/2026/12/25/nasib-bojonegoro-di-tengah-senjakala-ekstraktivisme-migas/",
-    "summary": "Selama belasan tahun, Kabupaten Bojonegoro, Jawa Timur (Jatim) mengandalkan sektor minyak dan gas bumi (migas) sebagai sandaran ekonominya. Beroperasinya empat perusahaan migas turut mengangkat kapasitas fiskal daerah yang dulu tercatat sebagai daerah termiskin di Pulau Jawa ini. Meski begitu, penurunan produksi belakangan ini tidak hanya membuat bayang-bayang berakhirnya kejayaan migas makin nyat",
-    "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t4bbd491d.txt"
-  },
-  {
-    "id": "td5a062d8",
-    "origin": "feed",
-    "title": "Kemitraan Masyarakat dengan PT Arara Abadi, Tepatkah jadi Solusi Konflik Lahan di Siak?",
-    "url": "https://mongabay.co.id/2026/12/25/kemitraan-masyarakat-dengan-pt-arara-abadi-tepatkah-jadi-solusi-konflik-lahan-di-siak/",
-    "summary": "Kementerian Lingkungan Hidup dan Kehutanan (KLHK) menerbitkan Surat Keputusan 3153/2023, tentang persetujuan kemitraan kehutanan antara PT Arara Abadi dengan Gabungan Kelompok Tani Hutan (Gapoktanhut) Kampung Dosan. Meski begitu, masyarakat tak kunjung terima manfaat. “Kami cuma menunggu waktu kapan itu direalisasikan. Nikmatnya belum kami rasakan. Kami bukan berpikir hari ini tapi untuk besok. Bu",
-    "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/td5a062d8.txt"
-  },
-  {
-    "id": "taa941483",
-    "origin": "feed",
-    "title": "Dua Paus Mati di Perairan Aru, Sinyal Ekosistem Bermasalah?",
-    "url": "https://mongabay.co.id/2026/12/25/dua-paus-mati-di-perairan-aru-sinyal-ekosistem-bermasalah/",
-    "summary": "Tubuh raksasa itu tergeletak di hamparan pesisir berlumpur. Sebagian kulitnya yang berwarna kehitaman telah mengelupas, memperlihatkan jaringan tubuh berwarna kuning kecokelatan. Di sekelilingnya, pepohonan mangrove tumbuh di antara genangan air laut. Sejumlah warga mendekati bangkai mamalia laut itu. Ukuran tubuhnya yang mencapai puluhan meter membuat manusia yang berdiri di dekatnya tampak begit",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "ta4406663",
-    "origin": "feed",
-    "title": "Catatan Akhir Tahun: Amankah Memanfaatkan Ikan Sapu-sapu Hasil Tangkapan di Sungai Ciliwung? [2]",
-    "url": "https://mongabay.co.id/2026/12/25/catatan-akhir-tahun-amankah-memanfaatkan-ikan-sapu-sapu-hasil-tangkapan-di-sungai-ciliwung-2/",
-    "summary": "Penangkapan ikan sapu-sapu (Pterygoplichthys spp.) di Sungai Ciliwung segmen hilir yang dilakukan Pemerintah Provinsi DKI Jakarta, dinilai menjadi angin segar untuk pengendalian populasi jenis tersebut. Ikan yang ditangkap tak mesti semuanya langsung dikubur di tanah. Ada potensi pemanfaatan yang bisa dilakukan pada ikan invasif itu, terutama dari sisi nonpangan. Namun, ikan harus diuji di laborat",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "tcaf20745",
-    "origin": "feed",
-    "title": "Tumpeng Serakat, Tradisi Masyarakat Osing Menjaga Kedaulatan Pangan",
-    "url": "https://mongabay.co.id/2026/12/25/tumpeng-serakat-tradisi-masyarakat-osing-menjaga-kedaulatan-pangan/",
-    "summary": "Alunan gamelan dan angklung pagelak terdengar dari Rumah Budaya Osing di Desa Kemiren, Kecamatan Glagah, Banyuwangi, Jawa Timur. Sejumlah pemuda menyiapkan makanan tradisional beralaskan daun pisang. Aneka sayuran, nasi, dan lauk pauk disajikan untuk disantap bersama sebagai ungkapan syukur. Bagi masyarakat adat Osing, makanan bukan sekadar kebutuhan sehari-hari. Di balik setiap hidangan tersimpan",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t622820ad",
-    "origin": "feed",
-    "title": "100 Kali Lebih Mematikan dari Kobra? Fakta Sebenarnya Ular Laut Belcher",
-    "url": "https://mongabay.co.id/2026/12/25/100-kali-lebih-mematikan-dari-kobra-fakta-sebenarnya-ular-laut-belcher/",
-    "summary": "Ular berbisa sering dinilai dari satu ukuran, yaitu seberapa kuat racunnya. Daftar hewan paling mematikan pun banyak disusun dengan cara itu, lalu beredar luas lewat artikel populer dan video pendek. Padahal, kekuatan bisa di laboratorium hanyalah salah satu unsur yang menentukan bahaya seekor ular bagi manusia. Seberapa sering ular itu bertemu orang, bagaimana perilakunya, dan […] The post 100 Ka",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t45eda82c",
-    "origin": "feed",
-    "title": "Benarkah Serigala Melolong karena Bulan Purnama?",
-    "url": "https://mongabay.co.id/2026/12/25/benarkah-serigala-melolong-karena-bulan-purnama/",
-    "summary": "Bayangan seekor serigala melolong di bawah cahaya bulan purnama sering muncul dalam film horor, cerita rakyat, dan berbagai karya seni. Suaranya yang panjang dan menggema seolah memperkuat kesan misterius. Namun, benarkah serigala melolong karena pengaruh bulan purnama? Ternyata, tidak ada bukti ilmiah yang kuat bahwa bulan purnama secara langsung memicu lolongan serigala. Suara khas tersebut […] ",
-    "source": "Mongabay Indonesia",
-    "published": ""
   }
 ]
