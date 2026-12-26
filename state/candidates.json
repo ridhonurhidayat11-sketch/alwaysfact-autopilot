@@ -1,5 +1,15 @@
 [
   {
+    "id": "t71a7bb4e",
+    "origin": "feed",
+    "title": "Suasana Natal 2026 di Indonesia dan dunia – 'Budaya kekuasaan makin liar cermin ambisi manusia ingin seperti Tuhan'",
+    "url": "https://www.bbc.com/indonesia/articles/ck1wwq724wxqo?at_medium=RSS&at_campaign=rss",
+    "summary": "Perayaan Natal acap kali menjadi momen perenungan dari gejolak yang ada di dunia dan berbagai negara, termasuk Indonesia.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-26T02:03:17+00:00",
+    "text_file": "state/sources/t71a7bb4e.txt"
+  },
+  {
     "id": "t95a6ef93",
     "origin": "feed",
     "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
@@ -693,20 +703,20 @@
     "published": "2026-12-24T15:14:29+00:00"
   },
   {
-    "id": "ta9c8d76d",
-    "origin": "feed",
-    "title": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?",
-    "url": "https://www.livescience.com/products/optics/swarovski-nl-pure-10x52-review-can-they-master-both-birdwatching-and-stargazing",
-    "summary": "We already know Swarovski produces some outstanding optics — so could the NL Pure 10x52s be the perfect happy medium for both stargazing and birdwatching in one?",
-    "source": "Live Science",
-    "published": "2026-12-24T15:00:00+00:00"
-  },
-  {
     "id": "t9b02457c",
     "origin": "feed",
     "title": "Can we mine Earth's hydrogen?",
     "url": "https://www.livescience.com/planet-earth/energy/can-we-mine-earths-hydrogen",
     "summary": "Reservoirs of hydrogen gas that form naturally in Earth's crust could help humans decarbonize. The challenges now are finding these accumulations and working out how best to mine them, experts say.",
+    "source": "Live Science",
+    "published": "2026-12-24T15:00:00+00:00"
+  },
+  {
+    "id": "ta9c8d76d",
+    "origin": "feed",
+    "title": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?",
+    "url": "https://www.livescience.com/products/optics/swarovski-nl-pure-10x52-review-can-they-master-both-birdwatching-and-stargazing",
+    "summary": "We already know Swarovski produces some outstanding optics — so could the NL Pure 10x52s be the perfect happy medium for both stargazing and birdwatching in one?",
     "source": "Live Science",
     "published": "2026-12-24T15:00:00+00:00"
   },
@@ -902,8 +912,7 @@
     "url": "https://www.bbc.com/indonesia/articles/cqx228mr7md4o?at_medium=RSS&at_campaign=rss",
     "summary": "Jepang punya cara tersendiri merayakan Natal, dengan gemerlap lampu, kue, dan tak jarang kencan romantis.",
     "source": "BBC Indonesia",
-    "published": "2026-12-24T02:58:52+00:00",
-    "text_file": "state/sources/t73626647.txt"
+    "published": "2026-12-24T02:58:52+00:00"
   },
   {
     "id": "tf9fdacf6",
@@ -1221,15 +1230,6 @@
     "text_file": "state/sources/t5376333c.txt"
   },
   {
-    "id": "t5e422f64",
-    "origin": "feed",
-    "title": "Satgas disinformasi mulai bekerja Januari 2027 – 'Ini seperti humas pemerintah dan rawan bungkam suara kritis'",
-    "url": "https://www.bbc.com/indonesia/articles/cqm22nr4xnk4o?at_medium=RSS&at_campaign=rss",
-    "summary": "Pembentukan Satgas Tim Penatar Pemerintah (TPP) untuk melawan disinformasi dinilai akademisi dan masyarakat sipil tidak tepat sasaran dan cenderung berfungsi sebagai humas pemerintah. Bahkan keberadaannya rawan membungkam suara kritis yang selama ini muncul.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-23T01:38:29+00:00"
-  },
-  {
     "id": "t6f31ef80",
     "origin": "feed",
     "title": "How koalas are forcing us to rethink why some animals have cat-like pupils",
@@ -1478,6 +1478,16 @@
     "published": "2026-12-21T02:03:54+00:00"
   },
   {
+    "id": "tae1655a5",
+    "origin": "feed",
+    "title": "Lamprey, Ikan Prasejarah Tanpa Rahang yang Muncul Lagi",
+    "url": "https://mongabay.co.id/2026/12/26/lamprey-ikan-prasejarah-tanpa-rahang-yang-muncul-lagi/",
+    "summary": "Sekilas, lamprey terlihat seperti belut dengan bentuk tubuh memanjang dan mulut bundar yang dipenuhi gigi-gigi kecil. Namun, di balik penampilannya yang tidak biasa, ikan ini menyimpan petunjuk penting tentang sejarah evolusi hewan bertulang belakang, termasuk manusia. Lamprey merupakan kelompok ikan tanpa rahang yang garis keturunannya telah ada sejak lebih dari 400 juta tahun lalu. Bersama […] T",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/tae1655a5.txt"
+  },
+  {
     "id": "t2725640c",
     "origin": "feed",
     "title": "Apakah Ikan Juga Tidur Seperti Manusia?",
@@ -1544,8 +1554,7 @@
     "url": "https://mongabay.co.id/2026/12/25/catatan-akhir-tahun-amankah-memanfaatkan-ikan-sapu-sapu-hasil-tangkapan-di-sungai-ciliwung-2/",
     "summary": "Penangkapan ikan sapu-sapu (Pterygoplichthys spp.) di Sungai Ciliwung segmen hilir yang dilakukan Pemerintah Provinsi DKI Jakarta, dinilai menjadi angin segar untuk pengendalian populasi jenis tersebut. Ikan yang ditangkap tak mesti semuanya langsung dikubur di tanah. Ada potensi pemanfaatan yang bisa dilakukan pada ikan invasif itu, terutama dari sisi nonpangan. Namun, ikan harus diuji di laborat",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/ta4406663.txt"
+    "published": ""
   },
   {
     "id": "tcaf20745",
@@ -1580,15 +1589,6 @@
     "title": "Warga Gunung Gede Kukuh Tolak Proyek Panas Bumi",
     "url": "https://mongabay.co.id/2026/12/24/warga-gunung-gede-kukuh-tolak-proyek-panas-bumi/",
     "summary": "Warga Cinjur tetap kukuh menolak Proyek Pembangkit Listrik Panas Bumi (PLTP) Gede Pangrango. Teranyar, warga Kampung Tumaritis, Cianjur, dua kali mengadang pekerja yang membawa alat bor untuk proyek pembangkit listrik panas bumi ke kawasan Gunung Gede Pangrango, pada Rabu (16/12/26) dan Jumat (18/12/26). Dua hari sebelumnya, pekerja dan aparat terlihat memantau kawasan itu. Menguatkan penolakan […",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "te6576e7a",
-    "origin": "feed",
-    "title": "Catatan Akhir Tahun: Ikan Sapu-sapu Masih Bertahan di Sungai Ciliwung, Operasi Penangkapan Belum Efektif? [1]",
-    "url": "https://mongabay.co.id/2026/12/24/catatan-akhir-tahun-ikan-sapu-sapu-masih-bertahan-di-sungai-ciliwung-operasi-penangkapan-belum-efektif-1/",
-    "summary": "Upaya mengendalikan populasi ikan sapu-sapu (Pterygoplichthys pardalis) di Sungai Ciliwung dengan cara menangkap langsung, dinilai belum efektif. Cara ini sifatnya hanya menunda penambahan populasi, bukan mengendalikannya. Metode paling efektif untuk mengendalikan populasi ikan sapu-sapu dengan memulihkan kesehatan ekosistem Sungai Ciliwung. Namun, upaya tersebut memerlukan waktu panjang dan biaya",
     "source": "Mongabay Indonesia",
     "published": ""
   }
