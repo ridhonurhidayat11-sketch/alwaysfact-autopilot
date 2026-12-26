@@ -1,0 +1,222 @@
+{
+  "topic": "Pembangkit listrik di dasar laut menyala di atas gunung berapi bawah air",
+  "image_query": "hydrothermal vent",
+  "pillar": "Alam semesta dan fisika",
+  "hook_options": [
+    "Listrik dari gunung berapi di dasar laut, benar-benar menyala",
+    "Pembangkit listrik ini bekerja di dasar laut"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "title": "Listrik dari gunung berapi di dasar laut, benar-benar menyala",
+      "body": "Perusahaan Endurance Energy menurunkan pembangkit listrik ke gunung berapi di dasar laut lepas pantai Amerika Serikat.",
+      "image_query": "hydrothermal vent",
+      "icon": "bolt"
+    },
+    {
+      "type": "fact",
+      "title": "Panas dari dalam Bumi jadi listrik",
+      "body": "Di darat, panas dari dalam Bumi menguapkan cairan yang memutar kincir, lalu kincir memutar generator listrik. Prinsip yang sama dipakai di dasar laut.",
+      "takeaway": "Panas bumi bisa jadi listrik, di darat maupun di laut.",
+      "icon": "flame",
+      "viz": {
+        "kind": "steps",
+        "items": [
+          "Panas Bumi",
+          "Cairan menguap",
+          "Kincir berputar",
+          "Listrik"
+        ],
+        "caption": "Cara kerja pembangkit panas bumi"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Diturunkan ke gunung berapi bawah air",
+      "body": "September lalu, sekitar 300 mil dari pantai Oregon, pembangkit seberat tiga ton itu diturunkan ke gunung berapi di dasar laut.",
+      "takeaway": "Pembangkit seberat tiga ton diturunkan ke dasar laut.",
+      "icon": "globe",
+      "image_query": "underwater volcano"
+    },
+    {
+      "type": "fact",
+      "title": "Bahan bakarnya: air panas dari retakan",
+      "body": "Pembangkit ini dibuat untuk memakai cairan panas yang menyembur dari retakan kerak Bumi, jadi tidak perlu bahan bakar dari luar.",
+      "takeaway": "Air panas dari retakan Bumi jadi sumber tenaganya.",
+      "icon": "droplet"
+    },
+    {
+      "type": "fact",
+      "title": "Hampir sembilan detik, tapi berhasil",
+      "body": "Pada 27 September, selama hampir sembilan detik, listrik yang dihasilkan lebih besar dari yang dipakai. Puncaknya 16,5 kilowatt, menurut perusahaannya.",
+      "takeaway": "Singkat sekali, tapi untuk pertama kalinya listriknya bersisa.",
+      "icon": "clock",
+      "viz": {
+        "kind": "stat",
+        "value": "16,5 kW",
+        "label": "puncak listrik bersisa",
+        "note": "menurut klaim perusahaan"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Kenapa repot-repot di laut?",
+      "body": "Air laut dingin melimpah untuk mendinginkan mesin, dan cairan panas mudah dijangkau tanpa mengebor terlalu dalam.",
+      "takeaway": "Laut menyediakan pendingin dan panas sekaligus.",
+      "icon": "bulb"
+    },
+    {
+      "type": "fact",
+      "title": "Kaitannya denganmu",
+      "body": "Rencananya, pembangkit komersial pertama dipasang sebelum akhir 2027 di Tonga, negara pulau kecil. Tapi ahli mengingatkan, dari sembilan detik ke listrik tanpa henti masih jauh.",
+      "takeaway": "Listrik dari laut baru awal, belum pasti berhasil.",
+      "icon": "globe"
+    },
+    {
+      "type": "cta",
+      "title": "Ikuti @alwaysfact_",
+      "body": "Ikuti @alwaysfact_ untuk fakta sains yang sering terlewat, dan kirim ke temanmu yang suka hal-hal aneh di dasar laut."
+    }
+  ],
+  "caption": "Listrik dari gunung berapi di dasar laut, benar-benar menyala. Perusahaan Endurance Energy menurunkan pembangkit listrik seberat tiga ton ke gunung berapi bawah air dan menghasilkan listrik bersisa selama hampir sembilan detik. Masih awal, tapi menarik.\n\nSumber: Scientific American, https://www.scientificamerican.com/article/this-geothermal-power-plant-generated-electricity-a-mile-underwater/",
+  "hashtags": [
+    "sains",
+    "faktasains",
+    "energi",
+    "listrik",
+    "lautdalam",
+    "teknologi",
+    "alwaysfact"
+  ],
+  "claims": [
+    {
+      "text": "Sekitar 300 mil dari pantai Oregon, sebuah perusahaan rintisan menurunkan pembangkit listrik ke gunung berapi di dasar laut.",
+      "source_name": "Scientific American",
+      "source_url": "https://www.scientificamerican.com/article/this-geothermal-power-plant-generated-electricity-a-mile-underwater/"
+    },
+    {
+      "text": "Pembangkit seberat tiga ton itu dibuat untuk memakai cairan panas yang naik lewat retakan kerak Bumi.",
+      "source_name": "Scientific American",
+      "source_url": "https://www.scientificamerican.com/article/this-geothermal-power-plant-generated-electricity-a-mile-underwater/"
+    },
+    {
+      "text": "Lonjakan listrik bersisanya mencapai puncak 16,5 kilowatt, menurut perusahaan.",
+      "source_name": "Scientific American",
+      "source_url": "https://www.scientificamerican.com/article/this-geothermal-power-plant-generated-electricity-a-mile-underwater/"
+    },
+    {
+      "text": "Pada 27 September, selama hampir sembilan detik, pembangkit itu menghasilkan listrik lebih banyak dari yang dipakainya.",
+      "source_name": "Scientific American",
+      "source_url": "https://www.scientificamerican.com/article/this-geothermal-power-plant-generated-electricity-a-mile-underwater/"
+    },
+    {
+      "text": "Laut menyediakan air dingin melimpah untuk mendinginkan mesin dan kondisi geologi yang membuat cairan panas mudah dijangkau tanpa mengebor sangat dalam.",
+      "source_name": "Scientific American",
+      "source_url": "https://www.scientificamerican.com/article/this-geothermal-power-plant-generated-electricity-a-mile-underwater/"
+    },
+    {
+      "text": "Perusahaan menargetkan pembangkit komersial pertama berkapasitas dua megawatt di Tonga sebelum akhir 2027.",
+      "source_name": "Scientific American",
+      "source_url": "https://www.scientificamerican.com/article/this-geothermal-power-plant-generated-electricity-a-mile-underwater/"
+    },
+    {
+      "text": "Seorang ahli memperkirakan butuh banyak pengembangan untuk beralih dari sembilan detik ke operasi terus-menerus di laut dalam yang korosif.",
+      "source_name": "Scientific American",
+      "source_url": "https://www.scientificamerican.com/article/this-geothermal-power-plant-generated-electricity-a-mile-underwater/"
+    },
+    {
+      "text": "Seperti pembangkit panas bumi di darat, panas dari dalam planet menguapkan cairan yang memutar kincir yang tersambung ke generator.",
+      "source_name": "Scientific American",
+      "source_url": "https://www.scientificamerican.com/article/this-geothermal-power-plant-generated-electricity-a-mile-underwater/"
+    }
+  ],
+  "music_suggestions": [
+    "Elektronik tenang, tempo sedang, penuh rasa ingin tahu",
+    "Ambient dalam laut, tempo lambat",
+    "Beat ringan optimis, tempo sedang"
+  ],
+  "id": "118",
+  "status": "queued",
+  "verification": [
+    {
+      "claim": 1,
+      "verdict": "supported",
+      "evidence_url": "https://www.scientificamerican.com/article/this-geothermal-power-plant-generated-electricity-a-mile-underwater/",
+      "quote": "In September, some 300 miles off the Oregon coast, a start-up lowered a power plant onto an underwater volcano",
+      "note": "verbatim",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 2,
+      "verdict": "supported",
+      "evidence_url": "https://www.scientificamerican.com/article/this-geothermal-power-plant-generated-electricity-a-mile-underwater/",
+      "quote": "was built to run on the scalding hydrothermal fluid rising through fissures in Earth’s crust",
+      "note": "verbatim",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 3,
+      "verdict": "supported",
+      "evidence_url": "https://www.scientificamerican.com/article/this-geothermal-power-plant-generated-electricity-a-mile-underwater/",
+      "quote": "But the plant’s surplus power peaked at 16.5 kilowatts, according to Endurance.",
+      "note": "verbatim",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 4,
+      "verdict": "supported",
+      "evidence_url": "https://www.scientificamerican.com/article/this-geothermal-power-plant-generated-electricity-a-mile-underwater/",
+      "quote": "On September 27, for almost nine seconds, it did.",
+      "note": "verbatim",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 5,
+      "verdict": "supported",
+      "evidence_url": "https://www.scientificamerican.com/article/this-geothermal-power-plant-generated-electricity-a-mile-underwater/",
+      "quote": "it offers abundant cold seawater to keep the equipment cool and geological conditions that make hot fluid accessible without drilling very deep",
+      "note": "verbatim",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 6,
+      "verdict": "supported",
+      "evidence_url": "https://www.scientificamerican.com/article/this-geothermal-power-plant-generated-electricity-a-mile-underwater/",
+      "quote": "Endurance aims to install its first commercial plant by the end of 2027: a two-megawatt generator off Tonga",
+      "note": "verbatim",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 7,
+      "verdict": "supported",
+      "evidence_url": "https://www.scientificamerican.com/article/this-geothermal-power-plant-generated-electricity-a-mile-underwater/",
+      "quote": "to get from nine seconds to continuous operation in a corrosive deep-sea environment",
+      "note": "verbatim",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 8,
+      "verdict": "supported",
+      "evidence_url": "https://www.scientificamerican.com/article/this-geothermal-power-plant-generated-electricity-a-mile-underwater/",
+      "quote": "heat from the planet’s interior vaporizes a fluid that spins a turbine connected to a generator",
+      "note": "verbatim",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 0,
+      "verdict": "supported",
+      "note": "slides and caption say nothing stronger than the claims"
+    }
+  ],
+  "origin": "routine",
+  "source_url": "https://www.scientificamerican.com/article/this-geothermal-power-plant-generated-electricity-a-mile-underwater/",
+  "topic_id": "t68e55aa8",
+  "image_credits": [
+    "NASA/JPL-Caltech / NASA media (public domain unless noted) (NASA)",
+    "NASA/JPL-Caltech / NASA media (public domain unless noted) (NASA)",
+    "NASA/JPL-Caltech/Southwest Research Institute / NASA media (public domain unless noted) (NASA)",
+    "NASA/JPL-Caltech / NASA media (public domain unless noted) (NASA)",
+    "NASA / Kayla Barron / Public domain (Wikimedia Commons)"
+  ]
+}
