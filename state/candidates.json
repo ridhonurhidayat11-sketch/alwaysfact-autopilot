@@ -1,5 +1,65 @@
 [
   {
+    "id": "tc8e93c1f",
+    "origin": "feed",
+    "title": "Antelope skull found by villager 30 years ago suggests two extinct species were actually one",
+    "url": "https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html",
+    "summary": "In the summer of 1996, local villager Zhang Yongsheng was digging for sand near his home in Dazhai village in northern China to build his house when he came across a chunk of sand. When he broke it open, he discovered the remains of an extinct antelope known for its straight, corkscrew-like horns: Spirocerus kiakhtensis.",
+    "source": "Phys.org",
+    "published": "2026-12-26T19:40:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "taa0000a1",
+    "origin": "feed",
+    "title": "10 of the most lavish treasures archaeologists and amateurs found in 2026",
+    "url": "https://www.livescience.com/archaeology/10-of-the-most-lavish-treasures-archaeologists-and-amateurs-found-in-2026",
+    "summary": "Archaeological treasures discovered in 2026 include the largest Viking Age hoards in Denmark, Norway and Finland.",
+    "source": "Live Science",
+    "published": "2026-12-26T18:00:00+00:00",
+    "text_file": "state/sources/taa0000a1.txt"
+  },
+  {
+    "id": "t2cecd07f",
+    "origin": "feed",
+    "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+    "summary": "After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis, publishing it as more than 17 million lines of code. Experts believe the proof is highly likely to be correct, but no human fully understands it yet. The achievement could usher in a ne",
+    "source": "ScienceDaily",
+    "published": "2026-12-26T17:47:54+00:00",
+    "text_file": "state/sources/t2cecd07f.txt"
+  },
+  {
+    "id": "t19510365",
+    "origin": "feed",
+    "title": "People give up money for a chance at feedback that challenges their self-image, study finds",
+    "url": "https://phys.org/news/2026-12-people-money-chance-feedback-image.html",
+    "summary": "What people believe about themselves, also referred to as their self-image or self-concept, can greatly influence decisions and behavior. A rigid or unhelpful self-image has also been linked to various psychiatric and personality disorders, including depression, borderline personality disorder, narcissistic personality disorder and avoidant personality disorder.",
+    "source": "Phys.org",
+    "published": "2026-12-26T17:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t8a48335e",
+    "origin": "feed",
+    "title": "On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit",
+    "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026",
+    "summary": "On Dec. 26, 1974, Salyut 4, a Soviet space station, launched into orbit around Earth. Here's why it mattered.",
+    "source": "Space.com",
+    "published": "2026-12-26T16:26:51+00:00",
+    "text_file": "state/sources/t8a48335e.txt"
+  },
+  {
+    "id": "t14f37091",
+    "origin": "feed",
+    "title": "January full moon 2027: When, where and how to see the Wolf Moon",
+    "url": "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon",
+    "summary": "Your guide to January's full Wolf Moon, from peak times to skywatching highlights.",
+    "source": "Space.com",
+    "published": "2026-12-26T16:00:00+00:00",
+    "text_file": "state/sources/t14f37091.txt"
+  },
+  {
     "id": "t95a6ef93",
     "origin": "feed",
     "title": "US storm continues to disrupt holiday travel",
@@ -40,6 +100,16 @@
     "text_file": "state/sources/t53952ab6.txt"
   },
   {
+    "id": "tc17a4914",
+    "origin": "feed",
+    "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+    "summary": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.",
+    "source": "ScienceDaily",
+    "published": "2026-12-26T13:54:53+00:00",
+    "text_file": "state/sources/tc17a4914.txt"
+  },
+  {
     "id": "t1bb639ab",
     "origin": "feed",
     "title": "Honeybees maintain cooling behavior even when some workers are impaired",
@@ -50,14 +120,14 @@
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "t23e96f35",
+    "id": "t9061e6ea",
     "origin": "feed",
-    "title": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart",
-    "url": "https://www.livescience.com/space/astronomy/the-best-space-photos-of-2026-from-artemis-ii-to-our-galaxys-glowing-heart",
-    "summary": "2026 was one of the best years for space in human history, from Artemis II to the launch of the Nancy Grace Roman telescope. Relive the biggest discoveries with our top 10 space photos of the year.",
-    "source": "Live Science",
-    "published": "2026-12-26T12:00:00+00:00",
-    "text_file": "state/sources/t23e96f35.txt"
+    "title": "Scientists discover a surprising reason why your heart can’t heal itself",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
+    "summary": "Scientists have discovered that the machinery responsible for keeping the heart beating also actively prevents its muscle cells from regenerating. Unlocking this suppressed ability could eventually lead to new ways of repairing damaged hearts.",
+    "source": "ScienceDaily",
+    "published": "2026-12-26T12:50:01+00:00",
+    "text_file": "state/sources/t9061e6ea.txt"
   },
   {
     "id": "t6b5f8df0",
@@ -68,6 +138,16 @@
     "source": "Live Science",
     "published": "2026-12-26T12:00:00+00:00",
     "text_file": "state/sources/t6b5f8df0.txt"
+  },
+  {
+    "id": "t23e96f35",
+    "origin": "feed",
+    "title": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart",
+    "url": "https://www.livescience.com/space/astronomy/the-best-space-photos-of-2026-from-artemis-ii-to-our-galaxys-glowing-heart",
+    "summary": "2026 was one of the best years for space in human history, from Artemis II to the launch of the Nancy Grace Roman telescope. Relive the biggest discoveries with our top 10 space photos of the year.",
+    "source": "Live Science",
+    "published": "2026-12-26T12:00:00+00:00",
+    "text_file": "state/sources/t23e96f35.txt"
   },
   {
     "id": "tfc3a221b",
@@ -110,6 +190,16 @@
     "text_file": "state/sources/t68e55aa8.txt"
   },
   {
+    "id": "t023c9c00",
+    "origin": "feed",
+    "title": "James Webb spots a monster black hole from the dawn of time",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
+    "summary": "Astronomers have discovered the most distant quasar ever seen, shining just 630 million years after the Big Bang. Confirmed by the James Webb Space Telescope, it contains a supermassive black hole hundreds of millions of times heavier than the Sun. Its enormous size suggests that early black holes may have grown at astonishing speeds or started life much larger than expected.",
+    "source": "ScienceDaily",
+    "published": "2026-12-26T10:08:27+00:00",
+    "text_file": "state/sources/t023c9c00.txt"
+  },
+  {
     "id": "t6f9bd6c8",
     "origin": "feed",
     "title": "‘Darkest accessible skies in Europe’: astronomers back reserve in Scottish Highlands",
@@ -140,6 +230,16 @@
     "text_file": "state/sources/tf493da2f.txt"
   },
   {
+    "id": "t6a5bbe46",
+    "origin": "feed",
+    "title": "Arctic sea ice is hiding far more life than scientists expected",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+    "summary": "The seemingly lifeless Arctic sea ice conceals a bustling ecosystem of tiny marine animals that survive months of darkness and near-starvation. Scientists discovered that the ice provides a vital winter refuge, feeding ground, and nursery, revealing its previously underestimated importance to ocean life.",
+    "source": "ScienceDaily",
+    "published": "2026-12-26T06:29:17+00:00",
+    "text_file": "state/sources/t6a5bbe46.txt"
+  },
+  {
     "id": "tacfaf643",
     "origin": "feed",
     "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
@@ -158,6 +258,16 @@
     "source": "BBC Indonesia",
     "published": "2026-12-26T04:32:27+00:00",
     "text_file": "state/sources/tf9fdacf6.txt"
+  },
+  {
+    "id": "t4252d73c",
+    "origin": "feed",
+    "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+    "summary": "A tiny flower that bloomed during the age of the dinosaurs has been discovered hiding inside a museum rock specimen collected more than 130 years ago. Using advanced X-ray scanning technology, scientists accidentally uncovered the remarkably preserved 100-million-year-old fossil, officially named Tomlinsoniella pedicellata.",
+    "source": "ScienceDaily",
+    "published": "2026-12-26T04:28:36+00:00",
+    "text_file": "state/sources/t4252d73c.txt"
   },
   {
     "id": "t92ae3cd4",
@@ -196,8 +306,7 @@
     "url": "https://www.livescience.com/health/medicine-drugs/an-experimental-hair-loss-treatment-reawakens-sleeping-follicles-what-to-know",
     "summary": "A new treatment promises to awaken dormant hair follicles and reverse hair loss. However, \"the publicity is substantially ahead of the clinical evidence,\" an expert told Live Science.",
     "source": "Live Science",
-    "published": "2026-12-25T19:00:00+00:00",
-    "text_file": "state/sources/t568fe71a.txt"
+    "published": "2026-12-25T19:00:00+00:00"
   },
   {
     "id": "t244d6c11",
@@ -275,8 +384,7 @@
     "url": "https://www.space.com/space-exploration/international-space-station/astronauts-beam-christmas-cheer-to-the-people-of-earth-ive-spent-christmas-away-a-lot-before-but-never-away-from-the-planet-video",
     "summary": "Astronauts on the International Space Station may not be home for Christmas, but they are spreading the cheer high above Earth.",
     "source": "Space.com",
-    "published": "2026-12-25T15:53:27+00:00",
-    "text_file": "state/sources/t4333a93e.txt"
+    "published": "2026-12-25T15:53:27+00:00"
   },
   {
     "id": "t8bd18a8d",
@@ -324,8 +432,7 @@
     "url": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html",
     "summary": "In a new study led by Shuowen Jin of the Institut d'Astrophysique Spatiale—Université Paris-Saclay, astronomers have confirmed two exceptionally luminous, dust-obscured galaxies from when the universe was less than a billion years old. The two galaxies, AzTECC63 and S2COS-84, are forming stars at exceptional rates of around 1,000 and 2,300 times the sun's mass every year, respectively. Their paper",
     "source": "Phys.org",
-    "published": "2026-12-25T14:30:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-25T14:30:01+00:00"
   },
   {
     "id": "t6f08524d",
@@ -343,8 +450,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
     "summary": "A seemingly ordinary spiral galaxy photographed by Hubble hides a remarkable secret: its inner stars and gas rotate perpendicular to the rest of the galaxy. Scientists suspect that an ancient galactic merger may be responsible for this bizarre cosmic arrangement.",
     "source": "ScienceDaily",
-    "published": "2026-12-25T13:46:57+00:00",
-    "text_file": "state/sources/t63fd8ac6.txt"
+    "published": "2026-12-25T13:46:57+00:00"
   },
   {
     "id": "tde8abce4",
@@ -362,8 +468,7 @@
     "url": "https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers",
     "summary": "The James Webb Space Telescope launched five years ago on Christmas Day 2021; since then, it has given scientists some incredible gifts, some of which were complete surprises.",
     "source": "Space.com",
-    "published": "2026-12-25T13:00:00+00:00",
-    "text_file": "state/sources/t58b3cf3a.txt"
+    "published": "2026-12-25T13:00:00+00:00"
   },
   {
     "id": "t3481bea6",
@@ -392,8 +497,7 @@
     "url": "https://phys.org/news/2026-12-molecular-properties.html",
     "summary": "Smells are registered in the brain when airborne molecules activate receptors in the nose and the brain interprets the resulting pattern of signals. But scientists have long debated which molecular properties translate into odor signals. According to a new study, published in Physical Review E, different categories of smells rely on different properties for detection—and some rely on a distinct co",
     "source": "Phys.org",
-    "published": "2026-12-25T12:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-25T12:00:01+00:00"
   },
   {
     "id": "t5ed0ccff",
@@ -441,15 +545,6 @@
     "summary": "A powerful winter storm threatened to disrupt holiday celebrations in the United States on Friday after heavy rain, snow and winds caused flight disruptions across the country.",
     "source": "Phys.org",
     "published": "2026-12-25T11:19:41+00:00"
-  },
-  {
-    "id": "t79cd8439",
-    "origin": "feed",
-    "title": "China completes first piloted test of all-electric passenger plane",
-    "url": "https://www.livescience.com/technology/engineering/china-completes-first-piloted-test-of-all-electric-passenger-plane",
-    "summary": "The China-built COMAC CE-25A operated for just under an hour running entirely on battery power.",
-    "source": "Live Science",
-    "published": "2026-12-25T11:00:00+00:00"
   },
   {
     "id": "ta24b6918",
@@ -687,15 +782,6 @@
     "published": "2026-12-24T20:54:43+00:00"
   },
   {
-    "id": "t9a2c4ab7",
-    "origin": "feed",
-    "title": "JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core",
-    "url": "https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html",
-    "summary": "Astronomers have found a compact group of five galaxies at redshift 3.74, nicknamed \"The Bazaar.\" Just 1.7 billion years after the Big Bang, this group appears to be assembling into a brightest cluster galaxy (BCG). Observed with the James Webb Space Telescope (JWST), the system contains a massive central galaxy and several close companions, including a gas-rich merging galaxy hosting an active bl",
-    "source": "Phys.org",
-    "published": "2026-12-24T20:20:05+00:00"
-  },
-  {
     "id": "t55413367",
     "origin": "feed",
     "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
@@ -713,15 +799,6 @@
     "source": "The Guardian Science",
     "published": "2026-12-24T19:00:31+00:00",
     "text_file": "state/sources/t0ba152fc.txt"
-  },
-  {
-    "id": "tf31ac22d",
-    "origin": "feed",
-    "title": "Custom protein scaffolds guide crystal growth with atomic precision",
-    "url": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
-    "summary": "Researchers at the UW Medicine Institute for Protein Design have taken a major step toward programming the assembly of inorganic materials: They've created proteins that can guide the growth of minerals and do so with atomic-level precision.",
-    "source": "Phys.org",
-    "published": "2026-12-24T19:00:05+00:00"
   },
   {
     "id": "tf4005988",
@@ -757,8 +834,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
     "summary": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of reaching shore in less than 10 minutes, European coastal communities are taking major steps to prepare for a potentially devastating disaster.",
     "source": "ScienceDaily",
-    "published": "2026-12-24T17:40:53+00:00",
-    "text_file": "state/sources/t6123bb61.txt"
+    "published": "2026-12-24T17:40:53+00:00"
   },
   {
     "id": "ta5389621",
@@ -779,24 +855,6 @@
     "source": "Science News",
     "published": "2026-12-24T16:00:00+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "tabe35c3c",
-    "origin": "feed",
-    "title": "My favorite 'Christmas Star' is back, but why is it flashing red and blue?",
-    "url": "https://www.space.com/stargazing/my-favorite-christmas-star-is-back-but-why-is-it-flashing-red-and-blue",
-    "summary": "Sirius, the brightest star in the night sky, puts on a scintillating show at this time of year. Here's why.",
-    "source": "Space.com",
-    "published": "2026-12-24T16:00:00+00:00"
-  },
-  {
-    "id": "t93e9e850",
-    "origin": "feed",
-    "title": "Earth glows like Christmas lights | Space photo of the day for Dec. 24, 2026",
-    "url": "https://www.space.com/astronomy/earth/earth-glows-like-christmas-lights-space-photo-of-the-day-for-dec-24-2026",
-    "summary": "NASA astronaut Luke Delaney on the International Space Station captured this long exposure shot of the colorful lights from fishing boats and cities across Southeast Asia on Nov. 28, 2026.",
-    "source": "Space.com",
-    "published": "2026-12-24T15:24:19+00:00"
   },
   {
     "id": "tded15602",
@@ -873,8 +931,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
     "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
     "source": "ScienceDaily",
-    "published": "2026-12-24T11:11:57+00:00",
-    "text_file": "state/sources/tf3ffe535.txt"
+    "published": "2026-12-24T11:11:57+00:00"
   },
   {
     "id": "t74a25a17",
@@ -892,8 +949,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
     "summary": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
     "source": "ScienceDaily",
-    "published": "2026-12-24T10:24:55+00:00",
-    "text_file": "state/sources/tcc8142a3.txt"
+    "published": "2026-12-24T10:24:55+00:00"
   },
   {
     "id": "t678f81bc",
@@ -931,8 +987,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
     "summary": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.",
     "source": "ScienceDaily",
-    "published": "2026-12-24T05:33:48+00:00",
-    "text_file": "state/sources/t552ab63d.txt"
+    "published": "2026-12-24T05:33:48+00:00"
   },
   {
     "id": "t6d938dfc",
@@ -1007,16 +1062,6 @@
     "summary": "Eight mathematicians talk about the potential (and peril) of AI systems that have stormed through some of the field’s most famous open problems in 2026",
     "source": "Scientific American",
     "published": "2026-12-23T17:30:00+00:00"
-  },
-  {
-    "id": "t56a29d05",
-    "origin": "feed",
-    "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
-    "summary": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum. The breakthrough could unlock a new generation of sustainable materials capable of replacing certain conventional plastics.",
-    "source": "ScienceDaily",
-    "published": "2026-12-23T17:27:40+00:00",
-    "text_file": "state/sources/t56a29d05.txt"
   },
   {
     "id": "t3697408a",
@@ -1154,24 +1199,6 @@
     "published": "2026-12-23T13:20:10+00:00"
   },
   {
-    "id": "t978de137",
-    "origin": "feed",
-    "title": "James Webb spots a tiny red dot that could solve a giant black hole mystery",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
-    "summary": "The James Webb Space Telescope has uncovered the most distant Little Red Dot ever discovered, dating back to just 400 to 500 million years after the Big Bang. These mysterious cosmic objects may represent an early stage in the formation of supermassive black holes. The discovery offers a rare glimpse into the infant universe and could help explain how enormous black holes grew so astonishingly qui",
-    "source": "ScienceDaily",
-    "published": "2026-12-23T12:41:56+00:00"
-  },
-  {
-    "id": "td0ede57d",
-    "origin": "feed",
-    "title": "Scientists returned an orphaned baby elephant to her family. What happened next was extraordinary",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261212075410.htm",
-    "summary": "The dramatic rescue and reunion of an orphaned elephant calf reveals the remarkable intelligence, communication skills, and lifelong family bonds of African elephants. Scientists are uncovering the secrets of these complex societies to help protect elephants in a rapidly changing world.",
-    "source": "ScienceDaily",
-    "published": "2026-12-23T12:20:43+00:00"
-  },
-  {
     "id": "t8e56983e",
     "origin": "feed",
     "title": "A long-standing myth about giant planets may finally be proved wrong",
@@ -1286,24 +1313,6 @@
     "published": "2026-12-22T21:40:31+00:00"
   },
   {
-    "id": "tfce454b5",
-    "origin": "feed",
-    "title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
-    "summary": "A newly discovered star hurtling around the Milky Way’s supermassive black hole could push Einstein’s theory of gravity to its limits. Its extreme orbit may help scientists uncover subtle flaws in our understanding of gravity and bring them closer to solving one of the biggest mysteries in physics.",
-    "source": "ScienceDaily",
-    "published": "2026-12-22T19:08:51+00:00"
-  },
-  {
-    "id": "tff33cbc4",
-    "origin": "feed",
-    "title": "A bizarre contagious cancer is spreading from fish to fish",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
-    "summary": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought.",
-    "source": "ScienceDaily",
-    "published": "2026-12-22T18:40:30+00:00"
-  },
-  {
     "id": "teb4e155d",
     "origin": "feed",
     "title": "Biological clocks can give very different results at different times of the day",
@@ -1321,15 +1330,6 @@
     "source": "Science News",
     "published": "2026-12-22T16:00:00+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t5b236d59",
-    "origin": "feed",
-    "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
-    "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
-    "source": "ScienceDaily",
-    "published": "2026-12-22T15:37:12+00:00"
   },
   {
     "id": "ta5c792d6",
