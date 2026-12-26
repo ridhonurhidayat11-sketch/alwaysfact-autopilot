@@ -1,5 +1,35 @@
 [
   {
+    "id": "td1d35dd2",
+    "origin": "feed",
+    "title": "Brazil swelters under intense Christmas Day heat wave",
+    "url": "https://phys.org/news/2026-12-brazil-swelters-intense-christmas-day.html",
+    "summary": "Residents of Brazil's major cities celebrated Christmas on Friday by visiting beaches and seeking to cool off amid a heat wave that has prompted authorities to issue public health warnings.",
+    "source": "Phys.org",
+    "published": "2026-12-26T21:10:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tb566d8a9",
+    "origin": "feed",
+    "title": "El Niño–linked flooding, landslides kill 17 in Ecuador",
+    "url": "https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html",
+    "summary": "Powerful floods and landslides have killed at least 17 people in Ecuador, government officials said Friday, after torrential rains linked to the El Niño weather phenomenon.",
+    "source": "Phys.org",
+    "published": "2026-12-26T20:52:43+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t66f96bdd",
+    "origin": "feed",
+    "title": "Astronauts to take second spacewalk to replace ISS cooling pump",
+    "url": "https://phys.org/news/2026-12-astronauts-spacewalk-iss-cooling.html",
+    "summary": "Two astronauts aboard the International Space Station will take a second spacewalk on Sunday to continue the replacement of a failed cooling pump on the orbiting laboratory.",
+    "source": "Phys.org",
+    "published": "2026-12-26T20:52:03+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
     "id": "tc8e93c1f",
     "origin": "feed",
     "title": "Antelope skull found by villager 30 years ago suggests two extinct species were actually one",
@@ -130,16 +160,6 @@
     "text_file": "state/sources/t9061e6ea.txt"
   },
   {
-    "id": "t6b5f8df0",
-    "origin": "feed",
-    "title": "5 things you need to know before buying a smart telescope",
-    "url": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope",
-    "summary": "Smart telescopes promise best-ever urban observing and effortless astrophotography, but it pays to choose wisely.",
-    "source": "Live Science",
-    "published": "2026-12-26T12:00:00+00:00",
-    "text_file": "state/sources/t6b5f8df0.txt"
-  },
-  {
     "id": "t23e96f35",
     "origin": "feed",
     "title": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart",
@@ -148,6 +168,16 @@
     "source": "Live Science",
     "published": "2026-12-26T12:00:00+00:00",
     "text_file": "state/sources/t23e96f35.txt"
+  },
+  {
+    "id": "t6b5f8df0",
+    "origin": "feed",
+    "title": "5 things you need to know before buying a smart telescope",
+    "url": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope",
+    "summary": "Smart telescopes promise best-ever urban observing and effortless astrophotography, but it pays to choose wisely.",
+    "source": "Live Science",
+    "published": "2026-12-26T12:00:00+00:00",
+    "text_file": "state/sources/t6b5f8df0.txt"
   },
   {
     "id": "tfc3a221b",
@@ -296,8 +326,7 @@
     "url": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html",
     "summary": "Deer, pigs, cattle and various other hoofed animals belong to a group of mammals called artiodactyls. While most living artiodactyls are medium-sized or large animals, some of their extinct relatives were exceptionally small.",
     "source": "Phys.org",
-    "published": "2026-12-25T20:20:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-25T20:20:01+00:00"
   },
   {
     "id": "t568fe71a",
@@ -315,8 +344,7 @@
     "url": "https://phys.org/news/2026-12-ancient-bones-neanderthals-cannibals-thought.html",
     "summary": "Our Neanderthal cousins have a somewhat grim reputation for eating their own kind. While they may well have done so in some instances, the view of them as occasional cannibals could be due for a rethink following the findings of a new study published in the journal Science Advances.",
     "source": "Phys.org",
-    "published": "2026-12-25T17:20:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-25T17:20:01+00:00"
   },
   {
     "id": "te85d543e",
@@ -364,8 +392,7 @@
     "url": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html",
     "summary": "Scientists have spent decades working to understand how billions of interconnected brain cells produce everything from movement and memory to thought and behavior. Now, an international team that includes George Mason University researchers in a leading role has taken a major step toward that goal.",
     "source": "Phys.org",
-    "published": "2026-12-25T16:00:02+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-25T16:00:02+00:00"
   },
   {
     "id": "t7b6cb8c9",
@@ -510,15 +537,6 @@
     "text_file": "state/sources/t5ed0ccff.txt"
   },
   {
-    "id": "tb01b3423",
-    "origin": "feed",
-    "title": "Expert study says Venezuela's twin quakes may have killed almost 35,000",
-    "url": "https://phys.org/news/2026-12-expert-venezuela-twin-quakes.html",
-    "summary": "The twin earthquakes that struck Venezuela in June may have killed nearly 35,000 people, about five times the official toll, consulting firm Anova, which examined 1,000 stricken buildings, told AFP on Thursday.",
-    "source": "Phys.org",
-    "published": "2026-12-25T11:40:02+00:00"
-  },
-  {
     "id": "t0a3d64bd",
     "origin": "feed",
     "title": "In 2026, tigers grab headlines among big cats in Nepal",
@@ -527,24 +545,6 @@
     "source": "Mongabay",
     "published": "2026-12-25T11:25:47+00:00",
     "text_file": "state/sources/t0a3d64bd.txt"
-  },
-  {
-    "id": "t95fdcac7",
-    "origin": "feed",
-    "title": "Australia's Sydney shivers through coldest Christmas in years",
-    "url": "https://phys.org/news/2026-12-australia-sydney-coldest-christmas-years.html",
-    "summary": "Residents of Australia's largest city, Sydney, shivered through their coldest Christmas in years on Friday, with warnings in place for dangerous winds and heavy rain.",
-    "source": "Phys.org",
-    "published": "2026-12-25T11:20:35+00:00"
-  },
-  {
-    "id": "t7c9c1e56",
-    "origin": "feed",
-    "title": "Wretched US weather prompts holiday travel chaos",
-    "url": "https://phys.org/news/2026-12-wretched-weather-prompts-holiday-chaos.html",
-    "summary": "A powerful winter storm threatened to disrupt holiday celebrations in the United States on Friday after heavy rain, snow and winds caused flight disruptions across the country.",
-    "source": "Phys.org",
-    "published": "2026-12-25T11:19:41+00:00"
   },
   {
     "id": "ta24b6918",
