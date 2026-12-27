@@ -1,0 +1,182 @@
+{
+  "topic": "Es Kutub Utara tampak mati, tapi di bawahnya hidup hewan mungil",
+  "image_query": "Arctic sea ice underwater",
+  "pillar": "Hewan dan alam",
+  "hook_options": [
+    "Es Kutub Utara tampak mati, tapi di bawahnya ada kehidupan",
+    "Di bawah es beku, ada hewan yang bertahan berbulan-bulan dalam gelap"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "title": "Es Kutub Utara tampak mati, tapi di bawahnya ada kehidupan",
+      "body": "Kutub Utara adalah lautan beku di ujung Bumi yang gelap berbulan-bulan, tapi hewan mungil ternyata hidup tepat di bawah esnya.",
+      "image_query": "Arctic sea ice underwater",
+      "takeaway": "Es yang tampak sepi ternyata ramai di bawahnya.",
+      "icon": "droplet"
+    },
+    {
+      "type": "fact",
+      "title": "Siapa penghuninya?",
+      "body": "Peneliti menyebutnya zooplankton, yaitu hewan kecil yang melayang di laut. Isinya udang-udangan kecil, krill, dan ubur-ubur.",
+      "image_query": "Antarctic krill",
+      "takeaway": "Hewan mungil, bukan ikan besar.",
+      "icon": "fish"
+    },
+    {
+      "type": "fact",
+      "title": "Selalu ada, sepanjang tahun",
+      "body": "Di lapisan sedalam **50 meter** di bawah es, banyak jenis hewan mungil hidup sepanjang tahun. Itu kira-kira setinggi gedung 15 lantai.",
+      "takeaway": "Kehidupan itu tidak libur saat musim dingin.",
+      "icon": "globe",
+      "viz": {
+        "kind": "stat",
+        "value": "50 m",
+        "label": "kedalaman hunian hewan mungil",
+        "note": "tepat di bawah es"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Gelap berbulan-bulan, jumlahnya tetap",
+      "body": "Saat musim dingin yang gelap, makanan dari ganggang nyaris hilang. Tapi jumlah hewan mungil itu tetap **hampir sama** dengan musim gugur.",
+      "takeaway": "Padahal makanannya hampir habis.",
+      "icon": "clock"
+    },
+    {
+      "type": "fact",
+      "title": "Rahasia bertahan: pelan-pelan saja",
+      "body": "Banyak yang memperlambat metabolisme, yaitu cara tubuh membakar tenaga. Mereka hidup dari cadangan makanan yang ditabung sebelumnya.",
+      "takeaway": "Hemat tenaga, seperti mode hemat baterai.",
+      "icon": "bolt"
+    },
+    {
+      "type": "fact",
+      "title": "Tamu dari laut dalam ikut naik",
+      "body": "Di musim dingin, hewan dari laut yang lebih dalam naik ke dekat es. Makanan lebih banyak, dan risiko dimangsa lebih kecil.",
+      "takeaway": "Es jadi tempat berlindung musim dingin.",
+      "icon": "fish"
+    },
+    {
+      "type": "fact",
+      "title": "Kaitannya denganmu",
+      "body": "Hewan mungil ini jadi makanan ikan, anjing laut, dan paus. Kalau mereka terganggu, rantai makanan di laut ikut terganggu.",
+      "takeaway": "Yang kecil menopang yang besar.",
+      "icon": "heart"
+    },
+    {
+      "type": "cta",
+      "title": "Ikuti @alwaysfact_",
+      "body": "Kirim ke temanmu yang mengira es kutub itu kosong, dan ikuti @alwaysfact_ untuk fakta sains lainnya.",
+      "icon": "bulb"
+    }
+  ],
+  "caption": "Es Kutub Utara tampak mati, tapi di bawahnya ada kehidupan.\n\nPeneliti menemukan hewan-hewan mungil yang hidup tepat di bawah es sepanjang tahun, termasuk saat gelap berbulan-bulan. Banyak yang bertahan dengan memperlambat tubuhnya dan memakai cadangan makanan. Kirim ke temanmu, dan ikuti @alwaysfact_!\n\nSumber: ScienceDaily (Alfred Wegener Institute)",
+  "hashtags": [
+    "sains",
+    "faktasains",
+    "kutubutara",
+    "laut",
+    "hewan",
+    "alam",
+    "alwaysfact"
+  ],
+  "claims": [
+    {
+      "text": "Tepat di bawah es Kutub Utara, sampai kedalaman 50 meter, hidup banyak jenis hewan mungil sepanjang tahun.",
+      "source_name": "ScienceDaily (Alfred Wegener Institute)",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm"
+    },
+    {
+      "text": "Hewan mungil yang melayang di laut ini meliputi udang-udangan kecil, krill, dan ubur-ubur.",
+      "source_name": "ScienceDaily (Alfred Wegener Institute)",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm"
+    },
+    {
+      "text": "Selama musim dingin yang gelap, jumlah hewan mungil itu tetap hampir sama dengan jumlah di musim gugur.",
+      "source_name": "ScienceDaily (Alfred Wegener Institute)",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm"
+    },
+    {
+      "text": "Banyak dari hewan mungil itu bertahan dengan memperlambat metabolisme dan memakai cadangan makanan dari bulan-bulan yang lebih subur.",
+      "source_name": "ScienceDaily (Alfred Wegener Institute)",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm"
+    },
+    {
+      "text": "Saat musim dingin, hewan dari laut yang lebih dalam naik ke dekat es karena makanan lebih banyak dan risiko dimangsa lebih kecil.",
+      "source_name": "ScienceDaily (Alfred Wegener Institute)",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm"
+    },
+    {
+      "text": "Hewan mungil ini penting karena menopang rantai makanan yang memberi makan ikan, anjing laut, dan paus.",
+      "source_name": "ScienceDaily (Alfred Wegener Institute)",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm"
+    }
+  ],
+  "music_suggestions": [
+    "tenang dan misterius, tempo lambat",
+    "lembut penuh rasa ingin tahu, tempo sedang",
+    "ambient dingin, tempo lambat"
+  ],
+  "id": "120",
+  "status": "queued",
+  "verification": [
+    {
+      "claim": 1,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+      "quote": "The zone beneath the ice, at depths of up to 50 meters, supports a species-rich zooplankton community throughout the year,",
+      "note": "kalimat tertulis di teks sumber",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 2,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+      "quote": "Zooplankton are small aquatic animals that drift through the ocean, including crustaceans, krill, and jellyfish.",
+      "note": "kalimat tertulis di teks sumber",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 3,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+      "quote": "Although ice algae became extremely scarce and phytoplankton were almost entirely absent, zooplankton numbers remained close to the levels recorded in the fall.",
+      "note": "kalimat tertulis di teks sumber",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 4,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+      "quote": "Many survive by dramatically slowing their metabolism and drawing on reserves accumulated during the more productive months.",
+      "note": "kalimat tertulis di teks sumber",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 5,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+      "quote": "This allows animals from deeper waters to migrate upward, where food is relatively more plentiful, without facing the same risk of predation that they would encounter during the brighter months.",
+      "note": "kalimat tertulis di teks sumber",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 6,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+      "quote": "Although easily overlooked, these organisms form a vital part of marine food webs that sustain fish, seals, and whales.",
+      "note": "kalimat tertulis di teks sumber",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 0,
+      "verdict": "supported",
+      "note": "slides and caption say nothing stronger than the claims"
+    }
+  ],
+  "origin": "routine",
+  "source_url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+  "topic_id": "t6a5bbe46",
+  "image_credits": []
+}
