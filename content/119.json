@@ -1,0 +1,238 @@
+{
+  "topic": "Bunga berumur 100 juta tahun tersembunyi di dalam batu museum",
+  "image_query": "Tomlinsoniella pedicellata fossil flower",
+  "pillar": "Hewan dan alam",
+  "hook_options": [
+    "Bunga dinosaurus ini lebih kecil dari sebutir beras",
+    "Ada bunga 100 juta tahun tersembunyi di dalam batu"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "title": "Bunga dinosaurus ini lebih kecil dari sebutir beras",
+      "body": "Para peneliti menemukan bunga berumur 100 juta tahun yang tersembunyi di dalam sebongkah batu museum."
+    },
+    {
+      "type": "fact",
+      "title": "Batu itu disimpan lebih dari 130 tahun",
+      "body": "Batu itu dikumpulkan lebih dari 130 tahun lalu dan disimpan di museum. Tak ada yang tahu isinya.",
+      "takeaway": "Rahasianya diam di rak museum puluhan tahun.",
+      "icon": "clock"
+    },
+    {
+      "type": "fact",
+      "title": "Penemuannya murni kebetulan",
+      "body": "Seorang peneliti memindai batu itu dengan sinar-X untuk mencari fosil lain. Ia malah melihat bentuk bunga.",
+      "takeaway": "Mencari hal lain, malah dapat bunga.",
+      "icon": "magnifier"
+    },
+    {
+      "type": "compare",
+      "title": "Lebih kecil dari sebutir beras",
+      "body": "Tingginya tak sampai **1,5 milimeter** dan lebarnya hanya **1,2 milimeter**.",
+      "takeaway": "Bunga sekecil itu bertahan 100 juta tahun.",
+      "icon": "bulb",
+      "viz": {
+        "kind": "compare",
+        "items": [
+          {
+            "label": "Tinggi",
+            "value": 1.5
+          },
+          {
+            "label": "Lebar",
+            "value": 1.2
+          }
+        ],
+        "unit": "mm",
+        "caption": "Ukuran bunga fosil"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Yang tersisa hanya rongganya",
+      "body": "Bunganya sendiri sudah membusuk. Yang tertinggal rongga di batu, seperti cetakan bunga.",
+      "takeaway": "Rongga itu merekam bentuk bunga dengan detail.",
+      "icon": "flask"
+    },
+    {
+      "type": "fact",
+      "title": "Bentuknya mirip bunga zaman sekarang",
+      "body": "Susunan bagian bunganya sama seperti lily, tulip, dan narsis yang ada di toko bunga.",
+      "takeaway": "Bunga sekarang ternyata sudah setua dinosaurus.",
+      "icon": "leaf",
+      "image_query": "tulip flower"
+    },
+    {
+      "type": "fact",
+      "title": "Kaitannya denganmu",
+      "body": "Kelompok bunga ini mencakup **20%** tanaman berbunga, termasuk pisang dan serealia (biji-bijian) yang kamu makan.",
+      "takeaway": "Kerabat bunga mini ini ada di dapurmu.",
+      "icon": "leaf",
+      "viz": {
+        "kind": "stat",
+        "value": "20%",
+        "label": "dari semua tanaman berbunga",
+        "note": "termasuk pisang dan serealia"
+      }
+    },
+    {
+      "type": "cta",
+      "title": "Kirim ke temanmu, lalu follow",
+      "body": "Follow @alwaysfact_ untuk fakta sains yang sering terlewat, dan kirim post ini ke temanmu."
+    }
+  ],
+  "caption": "Bunga sekecil itu bisa bertahan 100 juta tahun di dalam batu. Peneliti menemukannya tanpa sengaja saat memindai batu museum yang sudah disimpan lebih dari 130 tahun.\n\nFollow @alwaysfact_ dan kirim ke temanmu!\n\nSumber: ScienceDaily (Royal Botanic Gardens, Kew), American Journal of Botany",
+  "hashtags": [
+    "fakta",
+    "sains",
+    "fosil",
+    "dinosaurus",
+    "bunga",
+    "alwaysfact",
+    "tahukahkamu"
+  ],
+  "claims": [
+    {
+      "text": "Bunga fosil itu tersimpan di dalam batu yang dikumpulkan lebih dari 130 tahun lalu.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm"
+    },
+    {
+      "text": "Bunga itu berasal dari sekitar 100 juta tahun lalu, zaman dinosaurus.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm"
+    },
+    {
+      "text": "Bunga bernama Tomlinsoniella pedicellata itu lebih kecil dari sebutir beras.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm"
+    },
+    {
+      "text": "Tinggi bunga tidak sampai 1,5 milimeter dan lebarnya hanya 1,2 milimeter.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm"
+    },
+    {
+      "text": "Penemuannya terjadi murni kebetulan, saat batu dipindai dengan sinar-X.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm"
+    },
+    {
+      "text": "Fosil itu tidak berisi jaringan bunga asli, hanya rongga bekas bunga.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm"
+    },
+    {
+      "text": "Bunga purba itu punya susunan bagian bunga yang sama dengan lily, tulip, dan narsis.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm"
+    },
+    {
+      "text": "Kelompok bunga ini mencakup sekitar 20% dari semua tanaman berbunga yang dikenal.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm"
+    },
+    {
+      "text": "Kelompok ini juga mencakup serealia, pisang, dan ubi yams.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm"
+    }
+  ],
+  "music_suggestions": [
+    "tenang penasaran, tempo pelan",
+    "ceria ringan, tempo sedang",
+    "misterius lembut, tempo pelan"
+  ],
+  "id": "119",
+  "status": "queued",
+  "verification": [
+    {
+      "claim": 1,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+      "quote": "A remarkably preserved flower that bloomed when dinosaurs roamed Earth has been discovered hidden inside a rock collected more than 130 years ago.",
+      "note": "Kutipan langsung dari artikel",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 2,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+      "quote": "which dates to the mid-Cretaceous period (around 100 million years ago)",
+      "note": "Kutipan langsung dari artikel",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 3,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+      "quote": "Named Tomlinsoniella pedicellata , the flower is smaller than a grain of rice.",
+      "note": "Kutipan langsung dari artikel",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 4,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+      "quote": "the entire flower measured no more than 1.5 millimeters tall and just 1.2 millimeters across.",
+      "note": "Kutipan langsung dari artikel",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 5,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+      "quote": "The discovery occurred entirely by chance.",
+      "note": "Kutipan langsung dari artikel",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 6,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+      "quote": "Remarkably, the fossil contained no actual flower tissue.",
+      "note": "Kutipan langsung dari artikel",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 7,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+      "quote": "Familiar flowers such as lilies, tulips, and daffodils all share this characteristic monocot arrangement.",
+      "note": "Kutipan langsung dari artikel",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 8,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+      "quote": "Monocots make up approximately 20% of all known flowering plants.",
+      "note": "Kutipan langsung dari artikel",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 9,
+      "verdict": "supported",
+      "evidence_url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+      "quote": "This diverse group includes many plants that are essential to human life, such as cereal crops, bananas, and yams",
+      "note": "Kutipan langsung dari artikel",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 0,
+      "verdict": "supported",
+      "note": "slides and caption say nothing stronger than the claims"
+    }
+  ],
+  "origin": "routine",
+  "source_url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+  "topic_id": "t4252d73c",
+  "image_credits": [
+    "Christine Matthews / CC BY-SA 2.0 (Wikimedia Commons)",
+    "DavidZsilinszky / CC BY-SA 4.0 (Wikimedia Commons)",
+    "Ghedoghedo / CC BY-SA 4.0 (Wikimedia Commons)",
+    "Slade Winstone (Sladew) / CC BY-SA 4.0 (Wikimedia Commons)",
+    "akhenatenator / CC0 (Wikimedia Commons)"
+  ]
+}
