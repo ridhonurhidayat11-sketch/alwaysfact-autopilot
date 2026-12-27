@@ -1,5 +1,15 @@
 [
   {
+    "id": "t7fa5650a",
+    "origin": "feed",
+    "title": "Sex change could protect anemonefish populations against extinction risk, study finds",
+    "url": "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html",
+    "summary": "Anemonefish, also known as clownfish, are small, brightly colored fish that inhabit coral reefs in the Indo-Pacific. These fish live in organized social hierarchies, where only the two highest-ranking individuals breed.",
+    "source": "Phys.org",
+    "published": "2026-12-27T20:20:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
     "id": "t823179e7",
     "origin": "feed",
     "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
@@ -453,8 +463,7 @@
     "url": "https://phys.org/news/2026-12-simulations-idea-womb-dark.html",
     "summary": "The human womb may not be the completely dark environment we once assumed it to be. Given the layers of skin, fat and muscle that light must pass through to reach the womb, it was thought that very little, if any, would make it that far.",
     "source": "Phys.org",
-    "published": "2026-12-26T15:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-26T15:00:01+00:00"
   },
   {
     "id": "tefea4f46",
@@ -503,20 +512,20 @@
     "published": "2026-12-26T12:50:01+00:00"
   },
   {
-    "id": "t23e96f35",
-    "origin": "feed",
-    "title": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart",
-    "url": "https://www.livescience.com/space/astronomy/the-best-space-photos-of-2026-from-artemis-ii-to-our-galaxys-glowing-heart",
-    "summary": "2026 was one of the best years for space in human history, from Artemis II to the launch of the Nancy Grace Roman telescope. Relive the biggest discoveries with our top 10 space photos of the year.",
-    "source": "Live Science",
-    "published": "2026-12-26T12:00:00+00:00"
-  },
-  {
     "id": "t6b5f8df0",
     "origin": "feed",
     "title": "5 things you need to know before buying a smart telescope",
     "url": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope",
     "summary": "Smart telescopes promise best-ever urban observing and effortless astrophotography, but it pays to choose wisely.",
+    "source": "Live Science",
+    "published": "2026-12-26T12:00:00+00:00"
+  },
+  {
+    "id": "t23e96f35",
+    "origin": "feed",
+    "title": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart",
+    "url": "https://www.livescience.com/space/astronomy/the-best-space-photos-of-2026-from-artemis-ii-to-our-galaxys-glowing-heart",
+    "summary": "2026 was one of the best years for space in human history, from Artemis II to the launch of the Nancy Grace Roman telescope. Relive the biggest discoveries with our top 10 space photos of the year.",
     "source": "Live Science",
     "published": "2026-12-26T12:00:00+00:00"
   },
@@ -748,15 +757,6 @@
     "source": "Mongabay",
     "published": "2026-12-25T14:43:02+00:00",
     "text_file": "state/sources/t7358792f.txt"
-  },
-  {
-    "id": "t6e1ff5cf",
-    "origin": "feed",
-    "title": "Two intensely star-forming galaxies confirmed in the universe's first billion years",
-    "url": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html",
-    "summary": "In a new study led by Shuowen Jin of the Institut d'Astrophysique Spatiale—Université Paris-Saclay, astronomers have confirmed two exceptionally luminous, dust-obscured galaxies from when the universe was less than a billion years old. The two galaxies, AzTECC63 and S2COS-84, are forming stars at exceptional rates of around 1,000 and 2,300 times the sun's mass every year, respectively. Their paper",
-    "source": "Phys.org",
-    "published": "2026-12-25T14:30:01+00:00"
   },
   {
     "id": "t58b3cf3a",
