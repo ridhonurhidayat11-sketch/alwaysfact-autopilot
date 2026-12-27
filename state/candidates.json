@@ -1,5 +1,105 @@
 [
   {
+    "id": "tf9301212",
+    "origin": "feed",
+    "title": "Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian",
+    "url": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html",
+    "summary": "Around 4,200 years ago, a climate event known as the 4.2 ka event reshaped landscapes and cultures across Eurasia. It may also help explain the early spread of the ancestral Uralic languages that would give rise to Finnish, Hungarian and dozens of other languages.",
+    "source": "Phys.org",
+    "published": "2026-12-27T15:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t24ac0e91",
+    "origin": "feed",
+    "title": "Is this our earliest known human relative?",
+    "url": "https://www.livescience.com/archaeology/human-evolution/is-this-our-earliest-known-human-relative",
+    "summary": "The way Sahelanthropus tchadensis moved has long been debated. The discovery of a small bump on the front of the thigh bone is \"beyond convincing\" evidence this ape was bipedal.",
+    "source": "Live Science",
+    "published": "2026-12-27T15:00:00+00:00",
+    "text_file": "state/sources/t24ac0e91.txt"
+  },
+  {
+    "id": "t7191e854",
+    "origin": "feed",
+    "title": "What does 'Wallace Line' mean?",
+    "url": "https://www.livescience.com/planet-earth/science-word-of-the-day-wallace-line",
+    "summary": "Pronunciation: WAH'-liss line",
+    "source": "Live Science",
+    "published": "2026-12-27T14:00:00+00:00",
+    "text_file": "state/sources/t7191e854.txt"
+  },
+  {
+    "id": "t592a876d",
+    "origin": "feed",
+    "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+    "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+    "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+    "source": "BBC Science",
+    "published": "2026-12-27T13:34:38+00:00",
+    "text_file": "state/sources/t592a876d.txt"
+  },
+  {
+    "id": "tcadc1ac0",
+    "origin": "feed",
+    "title": "Our 6 favorite astrophotos of 2026, captured by you",
+    "url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
+    "summary": "From northern lights dancing above a Boeing Dreamliner to totality over Greenland, we celebrate some of the most spectacular images shared by our readers and contributors this year.",
+    "source": "Space.com",
+    "published": "2026-12-27T13:00:00+00:00",
+    "text_file": "state/sources/tcadc1ac0.txt"
+  },
+  {
+    "id": "tc392012b",
+    "origin": "feed",
+    "title": "20 tokoh paling trending di Google Year in Search 2026",
+    "url": "https://www.antaranews.com/berita/5938949/20-tokoh-paling-trending-di-google-year-in-search-2026",
+    "summary": "Google kembali merilis laporan tahunan Year in Search 2026 yang merangkum berbagai topik, peristiwa, hingga sosok yang ...",
+    "source": "Antara Tekno",
+    "published": "2026-12-27T12:29:27+00:00",
+    "text_file": "state/sources/tc392012b.txt"
+  },
+  {
+    "id": "t30a7cf27",
+    "origin": "feed",
+    "title": "'We're trying to understand what we can anticipate in tubes on another planet': Meet the volcanologist studying lava tubes on Earth for the moon's future base",
+    "url": "https://www.livescience.com/planet-earth/geology/were-trying-to-understand-what-we-can-anticipate-in-tubes-on-another-planet-meet-the-volcanologist-studying-lava-tubes-on-earth-for-the-moons-future-base",
+    "summary": "Brent Garry, a volcanologist at NASA who creates 3D scans of lava tubes on Earth, tells Live Science how the same process can be done on the moon for future lunar missions.",
+    "source": "Live Science",
+    "published": "2026-12-27T12:00:00+00:00",
+    "text_file": "state/sources/t30a7cf27.txt"
+  },
+  {
+    "id": "tfe37e45b",
+    "origin": "feed",
+    "title": "NASA's Roman telescope captures 10 million stars sparkling in the biggest galaxy bound to the Milky Way — Space photo of the week",
+    "url": "https://www.livescience.com/space/nasas-roman-telescope-captures-10-million-stars-sparkling-in-the-biggest-galaxy-bound-to-the-milky-way-space-photo-of-the-week",
+    "summary": "The Roman Space Telescope imaged the Large Magellanic Cloud, a satellite galaxy of the Milky Way.",
+    "source": "Live Science",
+    "published": "2026-12-27T11:00:00+00:00",
+    "text_file": "state/sources/tfe37e45b.txt"
+  },
+  {
+    "id": "t61114ea6",
+    "origin": "feed",
+    "title": "Watch 2 astronauts take a year-end spacewalk to repair vital ISS cooling system today",
+    "url": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today",
+    "summary": "Two astronauts will continue to work on restoring the International Space Station's cooling system during a spacewalk on Sunday, Dec. 27, 2026.",
+    "source": "Space.com",
+    "published": "2026-12-27T11:00:00+00:00",
+    "text_file": "state/sources/t61114ea6.txt"
+  },
+  {
+    "id": "td3ac6ba1",
+    "origin": "feed",
+    "title": "How Anthropic’s Project Glasswing used AI to uncover security flaws",
+    "url": "https://www.scientificamerican.com/article/how-anthropic-project-glasswing-used-ai-to-uncover-security-flaws/",
+    "summary": "With Project Glasswing, Anthropic turned AI’s newfound prowess at hacking into a powerful tool for cybersecurity",
+    "source": "Scientific American",
+    "published": "2026-12-27T11:00:00+00:00",
+    "text_file": "state/sources/td3ac6ba1.txt"
+  },
+  {
     "id": "t12fabc24",
     "origin": "feed",
     "title": "What sort of contacts did ancient Rome and China have?",
@@ -276,8 +376,7 @@
     "url": "https://www.livescience.com/animals/fish/science-word-of-the-day-coelacanth",
     "summary": "Pronunciation: SEE'-luh-kanth",
     "source": "Live Science",
-    "published": "2026-12-26T14:00:00+00:00",
-    "text_file": "state/sources/t53952ab6.txt"
+    "published": "2026-12-26T14:00:00+00:00"
   },
   {
     "id": "tc17a4914",
@@ -296,8 +395,7 @@
     "url": "https://phys.org/news/2026-12-honeybees-cooling-behavior-workers-impaired.html",
     "summary": "Honeybees are social, highly organized insects that work together to complete shared tasks. Like other social animals, they need to rapidly adapt to unexpected changes to ensure that the collective needs of their colony are met.",
     "source": "Phys.org",
-    "published": "2026-12-26T13:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-26T13:00:01+00:00"
   },
   {
     "id": "t9061e6ea",
@@ -316,8 +414,7 @@
     "url": "https://www.livescience.com/space/astronomy/the-best-space-photos-of-2026-from-artemis-ii-to-our-galaxys-glowing-heart",
     "summary": "2026 was one of the best years for space in human history, from Artemis II to the launch of the Nancy Grace Roman telescope. Relive the biggest discoveries with our top 10 space photos of the year.",
     "source": "Live Science",
-    "published": "2026-12-26T12:00:00+00:00",
-    "text_file": "state/sources/t23e96f35.txt"
+    "published": "2026-12-26T12:00:00+00:00"
   },
   {
     "id": "t6b5f8df0",
@@ -326,8 +423,7 @@
     "url": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope",
     "summary": "Smart telescopes promise best-ever urban observing and effortless astrophotography, but it pays to choose wisely.",
     "source": "Live Science",
-    "published": "2026-12-26T12:00:00+00:00",
-    "text_file": "state/sources/t6b5f8df0.txt"
+    "published": "2026-12-26T12:00:00+00:00"
   },
   {
     "id": "tfc3a221b",
@@ -346,8 +442,7 @@
     "url": "https://www.livescience.com/physics-mathematics/how-being-locked-out-of-the-most-prestigious-science-jobs-led-one-woman-to-the-top-of-a-us-spy-agency",
     "summary": "In this excerpt from \"Queens of Code,\" former NSA scientist Eileen Buckholtz speaks to Nancy K. Welker, a physicist and expert in superconducting electronics, who outlines how her 50-plus-year career at the NSA began in a world where opportunities given to women were limited.",
     "source": "Live Science",
-    "published": "2026-12-26T11:00:00+00:00",
-    "text_file": "state/sources/t075d0e83.txt"
+    "published": "2026-12-26T11:00:00+00:00"
   },
   {
     "id": "t18ad8df6",
@@ -488,15 +583,6 @@
     "published": "2026-12-25T20:20:01+00:00"
   },
   {
-    "id": "t568fe71a",
-    "origin": "feed",
-    "title": "An experimental hair-loss treatment reawakens sleeping follicles — what to know",
-    "url": "https://www.livescience.com/health/medicine-drugs/an-experimental-hair-loss-treatment-reawakens-sleeping-follicles-what-to-know",
-    "summary": "A new treatment promises to awaken dormant hair follicles and reverse hair loss. However, \"the publicity is substantially ahead of the clinical evidence,\" an expert told Live Science.",
-    "source": "Live Science",
-    "published": "2026-12-25T19:00:00+00:00"
-  },
-  {
     "id": "t244d6c11",
     "origin": "feed",
     "title": "Ancient bones suggest Neanderthals may not have been the cannibals we thought they were",
@@ -504,15 +590,6 @@
     "summary": "Our Neanderthal cousins have a somewhat grim reputation for eating their own kind. While they may well have done so in some instances, the view of them as occasional cannibals could be due for a rethink following the findings of a new study published in the journal Science Advances.",
     "source": "Phys.org",
     "published": "2026-12-25T17:20:01+00:00"
-  },
-  {
-    "id": "te85d543e",
-    "origin": "feed",
-    "title": "'The kidneys can be 100 times the normal size': What happens when tiny 'antenna' on cells malfunction",
-    "url": "https://www.livescience.com/health/the-kidneys-can-be-100-times-the-normal-size-what-happens-when-tiny-antenna-on-cells-malfunction",
-    "summary": "The tiny thread-like structures do key jobs in kidneys, lungs, heart valves and more — and are implicated in a growing number of disorders.",
-    "source": "Live Science",
-    "published": "2026-12-25T17:00:00+00:00"
   },
   {
     "id": "t1445ad7d",
@@ -541,8 +618,7 @@
     "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026",
     "summary": "On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan, Saturn's largest moon. Here's why it mattered.",
     "source": "Space.com",
-    "published": "2026-12-25T16:02:17+00:00",
-    "text_file": "state/sources/t27a1ae9a.txt"
+    "published": "2026-12-25T16:02:17+00:00"
   },
   {
     "id": "td3a32364",
@@ -560,8 +636,7 @@
     "url": "https://www.space.com/stargazing/explore-the-christmas-night-sky-from-a-celestial-cross-to-a-heavenly-manger",
     "summary": "From Orion's festive Christmas package to the Three Kings and the Shepherd's Star, the December sky is brimming with seasonal celestial treasures.",
     "source": "Space.com",
-    "published": "2026-12-25T15:56:46+00:00",
-    "text_file": "state/sources/t7b6cb8c9.txt"
+    "published": "2026-12-25T15:56:46+00:00"
   },
   {
     "id": "t4333a93e",
@@ -581,15 +656,6 @@
     "source": "ScienceDaily",
     "published": "2026-12-25T15:33:18+00:00",
     "text_file": "state/sources/t8bd18a8d.txt"
-  },
-  {
-    "id": "tb5194407",
-    "origin": "feed",
-    "title": "This youthful amphibian never grows up!",
-    "url": "https://www.livescience.com/animals/amphibians/this-youthful-amphibian-never-grows-up",
-    "summary": "Meet the critically endangered salamander that scientists are studying to understand how its remarkable regenerative abilities work.",
-    "source": "Live Science",
-    "published": "2026-12-25T15:00:00+00:00"
   },
   {
     "id": "tff13da81",
@@ -619,15 +685,6 @@
     "summary": "In a new study led by Shuowen Jin of the Institut d'Astrophysique Spatiale—Université Paris-Saclay, astronomers have confirmed two exceptionally luminous, dust-obscured galaxies from when the universe was less than a billion years old. The two galaxies, AzTECC63 and S2COS-84, are forming stars at exceptional rates of around 1,000 and 2,300 times the sun's mass every year, respectively. Their paper",
     "source": "Phys.org",
     "published": "2026-12-25T14:30:01+00:00"
-  },
-  {
-    "id": "t6f08524d",
-    "origin": "feed",
-    "title": "What does 'Brownian motion' mean?",
-    "url": "https://www.livescience.com/physics-mathematics/science-word-of-the-day-brownian-motion",
-    "summary": "Pronunciation: BROW'-nee-an MOH'-shuhn",
-    "source": "Live Science",
-    "published": "2026-12-25T14:00:00+00:00"
   },
   {
     "id": "t63fd8ac6",
@@ -666,15 +723,6 @@
     "source": "The Guardian Science",
     "published": "2026-12-25T12:00:52+00:00",
     "text_file": "state/sources/t3d3234ba.txt"
-  },
-  {
-    "id": "ta54db739",
-    "origin": "feed",
-    "title": "Which molecular properties allow us to detect smells? It depends on the smell",
-    "url": "https://phys.org/news/2026-12-molecular-properties.html",
-    "summary": "Smells are registered in the brain when airborne molecules activate receptors in the nose and the brain interprets the resulting pattern of signals. But scientists have long debated which molecular properties translate into odor signals. According to a new study, published in Physical Review E, different categories of smells rely on different properties for detection—and some rely on a distinct co",
-    "source": "Phys.org",
-    "published": "2026-12-25T12:00:01+00:00"
   },
   {
     "id": "t5ed0ccff",
@@ -723,8 +771,7 @@
     "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
     "summary": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
     "source": "BBC Science",
-    "published": "2026-12-25T09:14:22+00:00",
-    "text_file": "state/sources/t341ecc98.txt"
+    "published": "2026-12-25T09:14:22+00:00"
   },
   {
     "id": "t17f126cd",
@@ -878,15 +925,6 @@
     "published": "2026-12-24T22:55:12+00:00"
   },
   {
-    "id": "t87706ecd",
-    "origin": "feed",
-    "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-    "url": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss",
-    "summary": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island.",
-    "source": "BBC Science",
-    "published": "2026-12-24T22:02:12+00:00"
-  },
-  {
     "id": "t6fe5f4d8",
     "origin": "feed",
     "title": "Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains",
@@ -915,15 +953,6 @@
     "text_file": "state/sources/t0ba152fc.txt"
   },
   {
-    "id": "tf4005988",
-    "origin": "feed",
-    "title": "'A historic decision': Europe pushing for greater autonomy in space, less reliance on the US",
-    "url": "https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us",
-    "summary": "Growing geopolitical tensions, Russia's invasion of Ukraine and doubts about America's reliability have convinced Europe that it needs greater autonomy in space.",
-    "source": "Space.com",
-    "published": "2026-12-24T19:00:00+00:00"
-  },
-  {
     "id": "t65419aea",
     "origin": "feed",
     "title": "From shark meat to turtle eggs, stories that helped make a difference",
@@ -931,15 +960,6 @@
     "summary": "It has been a difficult year for much of the news industry. Media outlets have shed staff, cut back on original reporting, and in some cases ceased publishing altogether. The erosion of reporting capacity is particularly worrying for those of us who cover the environment, where decisions that may have repercussions for generations are often […]",
     "source": "Mongabay",
     "published": "2026-12-24T18:03:33+00:00"
-  },
-  {
-    "id": "te6a78677",
-    "origin": "feed",
-    "title": "'What we're doing is truly revolutionary': Air-breathing, low-orbiting satellites could help solve space's sustainability crisis",
-    "url": "https://www.space.com/space-exploration/satellites/what-were-doing-is-truly-revolutionary-air-breathing-low-orbiting-satellites-could-help-solve-spaces-sustainability-crisis",
-    "summary": "Forget orbital petrol stations: Future satellites could simply dip into the atmosphere to replenish their gas tank.",
-    "source": "Space.com",
-    "published": "2026-12-24T18:00:00+00:00"
   },
   {
     "id": "t6123bb61",
@@ -1025,8 +1045,7 @@
     "url": "https://www.scientificamerican.com/article/chimps-give-their-friends-special-treatment/",
     "summary": "Chimps don’t steal from their friends—and they get mad when friends don’t return the favor",
     "source": "Scientific American",
-    "published": "2026-12-24T11:45:00+00:00",
-    "text_file": "state/sources/tf3e44653.txt"
+    "published": "2026-12-24T11:45:00+00:00"
   },
   {
     "id": "t97a0e2d9",
@@ -1167,15 +1186,6 @@
     "source": "NASA",
     "published": "2026-12-23T17:00:09+00:00",
     "text_file": "state/sources/t3697408a.txt"
-  },
-  {
-    "id": "t8f022071",
-    "origin": "feed",
-    "title": "Why scientists are pushing back against Anthropic’s Claude AI restrictions",
-    "url": "https://www.scientificamerican.com/article/why-scientists-are-pushing-back-against-anthropics-claude-ai-restrictions/",
-    "summary": "New safeguards from Anthropic and OpenAI are frustrating scientists who rely on AI for research, raising questions about who gets to use the most powerful tools for scientific discovery",
-    "source": "Scientific American",
-    "published": "2026-12-23T16:30:00+00:00"
   },
   {
     "id": "t8599d398",
