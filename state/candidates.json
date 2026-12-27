@@ -160,16 +160,6 @@
     "text_file": "state/sources/t9061e6ea.txt"
   },
   {
-    "id": "t23e96f35",
-    "origin": "feed",
-    "title": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart",
-    "url": "https://www.livescience.com/space/astronomy/the-best-space-photos-of-2026-from-artemis-ii-to-our-galaxys-glowing-heart",
-    "summary": "2026 was one of the best years for space in human history, from Artemis II to the launch of the Nancy Grace Roman telescope. Relive the biggest discoveries with our top 10 space photos of the year.",
-    "source": "Live Science",
-    "published": "2026-12-26T12:00:00+00:00",
-    "text_file": "state/sources/t23e96f35.txt"
-  },
-  {
     "id": "t6b5f8df0",
     "origin": "feed",
     "title": "5 things you need to know before buying a smart telescope",
@@ -178,6 +168,16 @@
     "source": "Live Science",
     "published": "2026-12-26T12:00:00+00:00",
     "text_file": "state/sources/t6b5f8df0.txt"
+  },
+  {
+    "id": "t23e96f35",
+    "origin": "feed",
+    "title": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart",
+    "url": "https://www.livescience.com/space/astronomy/the-best-space-photos-of-2026-from-artemis-ii-to-our-galaxys-glowing-heart",
+    "summary": "2026 was one of the best years for space in human history, from Artemis II to the launch of the Nancy Grace Roman telescope. Relive the biggest discoveries with our top 10 space photos of the year.",
+    "source": "Live Science",
+    "published": "2026-12-26T12:00:00+00:00",
+    "text_file": "state/sources/t23e96f35.txt"
   },
   {
     "id": "tfc3a221b",
