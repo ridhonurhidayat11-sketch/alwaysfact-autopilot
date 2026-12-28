@@ -1,5 +1,25 @@
 [
   {
+    "id": "t11fa38d0",
+    "origin": "feed",
+    "title": "Generasi terakhir pembuat arak Buton – 'Ini air kehidupan bagi saya'",
+    "url": "https://www.bbc.com/indonesia/articles/c05y703vg3eo?at_medium=RSS&at_campaign=rss",
+    "summary": "Bagaimana tradisi arak di Pulau Buton mengalami pergeseran?",
+    "source": "BBC Indonesia",
+    "published": "2026-12-28T03:26:41+00:00",
+    "text_file": "state/sources/t11fa38d0.txt"
+  },
+  {
+    "id": "t951a6dcb",
+    "origin": "feed",
+    "title": "Mencegah banjir di Kalimantan Utara bisa dimulai dari negara tetangga",
+    "url": "https://theconversation.com/mencegah-banjir-di-kalimantan-utara-bisa-dimulai-dari-negara-tetangga-298742",
+    "summary": "Sungai Sembakung melintasi Sabah dan Kalimantan Utara, sehingga banjir dari luapan sungai ini menuntut kerja sama pencegahan bencana Indonesia dan Malaysia.",
+    "source": "The Conversation Indonesia",
+    "published": "2026-12-28T02:20:34+00:00",
+    "text_file": "state/sources/t951a6dcb.txt"
+  },
+  {
     "id": "taee24144",
     "origin": "feed",
     "title": "Ratusan gugatan masuk ke meja MK terkait undang-undang di era Presiden Prabowo – 'Bukti kalau dibuat ugal-ugalan'",
@@ -550,20 +570,20 @@
     "published": "2026-12-26T12:50:01+00:00"
   },
   {
-    "id": "t6b5f8df0",
-    "origin": "feed",
-    "title": "5 things you need to know before buying a smart telescope",
-    "url": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope",
-    "summary": "Smart telescopes promise best-ever urban observing and effortless astrophotography, but it pays to choose wisely.",
-    "source": "Live Science",
-    "published": "2026-12-26T12:00:00+00:00"
-  },
-  {
     "id": "t23e96f35",
     "origin": "feed",
     "title": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart",
     "url": "https://www.livescience.com/space/astronomy/the-best-space-photos-of-2026-from-artemis-ii-to-our-galaxys-glowing-heart",
     "summary": "2026 was one of the best years for space in human history, from Artemis II to the launch of the Nancy Grace Roman telescope. Relive the biggest discoveries with our top 10 space photos of the year.",
+    "source": "Live Science",
+    "published": "2026-12-26T12:00:00+00:00"
+  },
+  {
+    "id": "t6b5f8df0",
+    "origin": "feed",
+    "title": "5 things you need to know before buying a smart telescope",
+    "url": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope",
+    "summary": "Smart telescopes promise best-ever urban observing and effortless astrophotography, but it pays to choose wisely.",
     "source": "Live Science",
     "published": "2026-12-26T12:00:00+00:00"
   },
@@ -662,8 +682,7 @@
     "url": "https://www.bbc.com/indonesia/articles/cqm22zvkd21vo?at_medium=RSS&at_campaign=rss",
     "summary": "Hanya selang beberapa jam usai gencatan senjata selama dua hari perayaan Natal, Rusia kembali serang Ukraina.",
     "source": "BBC Indonesia",
-    "published": "2026-12-26T04:32:27+00:00",
-    "text_file": "state/sources/tf9fdacf6.txt"
+    "published": "2026-12-26T04:32:27+00:00"
   },
   {
     "id": "t4252d73c",
@@ -959,15 +978,6 @@
     "source": "The Conversation Indonesia",
     "published": "2026-12-25T04:04:31+00:00",
     "text_file": "state/sources/tc8dbb079.txt"
-  },
-  {
-    "id": "tf34d0991",
-    "origin": "feed",
-    "title": "Pohon Natal karhutla hingga dekorasi sawit di sejumlah gereja – 'Keprihatinan atas kegelapan di sekitar kita'",
-    "url": "https://www.bbc.com/indonesia/articles/cmrlln95x4yjo?at_medium=RSS&at_campaign=rss",
-    "summary": "Sejumlah gereja di Indonesia memasang ornamen khas Natal bertema bencana ekologi hingga persoalan sosial. Ini sesuai tema nasional Natal 2026 yaitu 'cahaya terang dalam gelap'. Pimpinan umat Kristen menyebutnya sebagai bentuk ungkapan keprihatinan agar pemerintah Indonesia menyadari krisis saat ini.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-25T01:31:14+00:00"
   },
   {
     "id": "t3188b4f6",
@@ -1358,8 +1368,7 @@
     "url": "https://theconversation.com/para-ilmuwan-sedang-membuat-vaksin-jerawat-bagaimana-cara-kerjanya-297171",
     "summary": "Vaksin jerawat belum selesai diuji klinis pada manusia, tetapi mungkin bisa menjadi alternatif perawatan jerawat yang menjanjikan di masa depan.",
     "source": "The Conversation Indonesia",
-    "published": "2026-12-23T02:30:45+00:00",
-    "text_file": "state/sources/t5376333c.txt"
+    "published": "2026-12-23T02:30:45+00:00"
   },
   {
     "id": "t6f31ef80",
@@ -1525,13 +1534,14 @@
     "published": "2026-12-21T06:07:14+00:00"
   },
   {
-    "id": "t3e3effcd",
+    "id": "t97362141",
     "origin": "feed",
-    "title": "Penjurusan di SMA jadi empat rumpun: Spesialisasi jangan menghambat kesetaraan",
-    "url": "https://theconversation.com/penjurusan-di-sma-jadi-empat-rumpun-spesialisasi-jangan-menghambat-kesetaraan-298605",
-    "summary": "Penjurusan mengasumsikan pilihan siswa berdasarkan minat dan bakat, padahal pilihan itu juga dibentuk oleh kondisi keluarga, lingkungan sosial, fasilitas sekolah, dan lokasi tempat tinggal.",
-    "source": "The Conversation Indonesia",
-    "published": "2026-12-21T04:39:41+00:00"
+    "title": "Bagaimana Planet Bumi Mendapatkan Air? Ilmuwan Menelusurinya hingga Awal Tata Surya",
+    "url": "https://mongabay.co.id/2026/12/28/bagaimana-planet-bumi-mendapatkan-air-ilmuwan-menelusurinya-hingga-awal-tata-surya/",
+    "summary": "Air menutupi sekitar 70 persen permukaan Bumi, sehingga planet ini kerap dijuluki Planet Biru. Laut, sungai, danau, es di kutub, dan uap di udara menjadi bagian dari siklus yang menopang kehidupan. keberadaannya terasa begitu biasa dalam keseharian, apalagi bagi masyarakat di negara kepulauan seperti Indonesia. Meski demikian, bagaimana planet Bumi mendapatkan air sebanyak itu masih […] The post B",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t97362141.txt"
   },
   {
     "id": "t043fe0ec",
@@ -1600,8 +1610,7 @@
     "url": "https://mongabay.co.id/2026/12/27/kejadian-karhutla-yang-terus-berulang-bagaimana-negara-bertanggung-jawab/",
     "summary": "Yuk, ikuti WhatsApp Channel Mongabay Indonesia dan dapatkan artikel terbaru setiap harinya. Kebakaran hutan dan lahan (karhutla) kembali menjadi ancaman serius di tahun 2026. Fenomena El Niño meningkatkan resiko kebakaran serta kekeringan di berbagai wilayah. Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) telah mengingatkan potensi kemarau yang datang lebih awal, berlangsung lebih lama, dan ",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t9a7c5cf4.txt"
+    "published": ""
   },
   {
     "id": "t90408824",
@@ -1636,15 +1645,6 @@
     "title": "Apakah Ikan Juga Tidur Seperti Manusia?",
     "url": "https://mongabay.co.id/2026/12/26/apakah-ikan-juga-tidur-seperti-manusia/",
     "summary": "Pernahkah Anda memperhatikan ikan yang diam di dasar akuarium atau bersembunyi di antara terumbu karang? Sekilas, ikan tersebut tampak sedang beristirahat. Namun, apakah ikan benar-benar tidur seperti manusia, meskipun matanya tetap terbuka? Jawabannya, ya. Banyak spesies ikan mengalami keadaan tidur, meskipun cara dan pola istirahatnya berbeda dari manusia. Sebagian besar ikan tidak memiliki kelo",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t13935d78",
-    "origin": "feed",
-    "title": "Hidup dengan Berat Hanya 1,5 Gram, Celurut Ini Harus Makan Nyaris Tanpa Henti",
-    "url": "https://mongabay.co.id/2026/12/26/hidup-dengan-berat-hanya-15-gram-celurut-ini-harus-makan-nyaris-tanpa-henti/",
-    "summary": "Mamalia sering dibayangkan sebagai hewan yang cukup besar untuk mudah terlihat, seperti gajah, harimau, sapi, atau manusia. Padahal, kelompok ini juga mencakup hewan yang sangat kecil, yang bisa bersembunyi di balik serasah hutan dan luput dari perhatian selama bertahun-tahun. Sebagian di antaranya bahkan belum memiliki nama ilmiah, termasuk di negara yang penelitian satwanya sudah berlangsung […]",
     "source": "Mongabay Indonesia",
     "published": ""
   }
