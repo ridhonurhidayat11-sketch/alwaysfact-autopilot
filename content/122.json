@@ -1,0 +1,192 @@
+{
+  "topic": "Serangga yang menempel di plat nomor jadi cara menghitung nasib serangga",
+  "image_query": "Bugs Matter number plate insect splats",
+  "pillar": "Hewan dan alam",
+  "hook_options": [
+    "Plat nomor kendaraan yang kotor ternyata jadi alat ukur sains",
+    "Bangkai serangga di plat motor ternyata dihitung ilmuwan"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "title": "Plat nomor kendaraan yang kotor ternyata jadi alat ukur sains",
+      "body": "Di Inggris, ribuan pengemudi menghitung serangga yang tertabrak dan menempel di plat nomor, untuk memantau jumlah serangga terbang.",
+      "image_query": "Bugs Matter number plate insect splats",
+      "icon": "magnifier"
+    },
+    {
+      "type": "fact",
+      "title": "Orang lama sudah merasa ada yang aneh",
+      "body": "Dulu kaca depan mobil cepat penuh serangga yang tertabrak. Sekarang jauh lebih bersih. Ilmuwan mengubah **kesan** itu jadi data.",
+      "takeaway": "Kesan orang tentang kaca mobil diubah jadi data ilmiah.",
+      "icon": "bulb"
+    },
+    {
+      "type": "fact",
+      "title": "Kenapa plat nomor, bukan kaca depan?",
+      "body": "Plat nomor bentuk, ukuran, sudut dan posisinya sama di tiap kendaraan. Jadi hitungannya adil dan bisa dibandingkan.",
+      "takeaway": "Plat nomor itu seragam, kaca depan tidak.",
+      "icon": "magnifier"
+    },
+    {
+      "type": "fact",
+      "title": "Yang menghitung ribuan orang biasa",
+      "body": "Tahun ini pengemudi melakukan 25,000 perjalanan, sekitar 1,5 juta mil, dari April sampai September. Sesudah itu mereka melapor.",
+      "takeaway": "Sains besar bisa dikerjakan warga biasa.",
+      "icon": "globe",
+      "viz": {
+        "kind": "stat",
+        "value": "25,000",
+        "label": "perjalanan",
+        "note": "dari April sampai September"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Hasilnya: serangga terbang makin sedikit",
+      "body": "Selama enam tahun, jumlah serangga terbang di Inggris turun sekitar **18% setiap tahun**. Penyebabnya habitat hilang, polusi dan iklim yang berubah.",
+      "takeaway": "Serangga terbang turun sekitar 18% per tahun.",
+      "icon": "leaf",
+      "viz": {
+        "kind": "stat",
+        "value": "18%",
+        "label": "turun tiap tahun",
+        "note": "selama enam tahun"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Kaitannya denganmu",
+      "body": "Serangga ikut membantu menghasilkan makanan dan membersihkan sungai. Kalau jumlahnya anjlok, kita ikut kena dampaknya.",
+      "takeaway": "Serangga ikut menopang makanan dan sungai kita.",
+      "icon": "heart"
+    },
+    {
+      "type": "cta",
+      "title": "Ikuti @alwaysfact_",
+      "body": "Kirim ke temanmu yang sering bersihkan serangga dari motornya, lalu ikuti @alwaysfact_ untuk fakta sains lainnya.",
+      "icon": "bulb"
+    }
+  ],
+  "caption": "Plat nomor kotor ternyata bisa jadi data sains. Di Inggris, ribuan pengemudi menghitung serangga yang menempel di plat nomor kendaraan, dan hasilnya menunjukkan serangga terbang makin sedikit. Kirim ke temanmu, lalu ikuti @alwaysfact_.\n\nSumber: Mongabay, 'Bug splats show large-scale insect decline in the UK' (28 Des 2026).",
+  "hashtags": [
+    "sains",
+    "fakta",
+    "serangga",
+    "alam",
+    "lingkungan",
+    "alwaysfact",
+    "faktaunik"
+  ],
+  "claims": [
+    {
+      "text": "Survei Bugs Matter menunjukkan serangga terbang di Inggris turun 18% setiap tahun selama enam tahun terakhir.",
+      "source_name": "Mongabay",
+      "source_url": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/"
+    },
+    {
+      "text": "Setiap tahun ribuan warga mengemudi lalu menghitung serangga yang menempel di plat nomor kendaraan mereka.",
+      "source_name": "Mongabay",
+      "source_url": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/"
+    },
+    {
+      "text": "Plat nomor dipakai karena bentuk, ukuran, sudut dan posisinya sama di tiap kendaraan, sedangkan kaca depan lebih beragam.",
+      "source_name": "Mongabay",
+      "source_url": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/"
+    },
+    {
+      "text": "Tahun ini pengemudi melakukan 25,000 perjalanan sejauh lebih dari 1,5 juta mil dari April sampai September.",
+      "source_name": "Mongabay",
+      "source_url": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/"
+    },
+    {
+      "text": "Orang cenderung menemukan lebih sedikit serangga di kaca depan mobil dibanding beberapa dekade lalu.",
+      "source_name": "Mongabay",
+      "source_url": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/"
+    },
+    {
+      "text": "Penurunan serangga di Inggris disebabkan hilangnya habitat, polusi, perubahan iklim, spesies invasif dan polusi cahaya.",
+      "source_name": "Mongabay",
+      "source_url": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/"
+    },
+    {
+      "text": "Serangga penting bagi ekosistem sehat, mulai dari menghasilkan makanan sampai menjaga sungai tetap bersih.",
+      "source_name": "Mongabay",
+      "source_url": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/"
+    }
+  ],
+  "music_suggestions": [
+    "tenang rasa ingin tahu tempo sedang",
+    "ambient lembut tempo lambat",
+    "ceria ringan tempo sedang"
+  ],
+  "id": "122",
+  "status": "queued",
+  "verification": [
+    {
+      "claim": 1,
+      "verdict": "supported",
+      "evidence_url": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/",
+      "quote": "shows that flying insects have declined by 18% every year over the past six years across the U.K.",
+      "note": "angka 18% dan enam tahun ada di kutipan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 2,
+      "verdict": "supported",
+      "evidence_url": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/",
+      "quote": "Every year, thousands of citizen scientists drive around the U.K. and then stop and count the number of splats on their vehicle plates.",
+      "note": "sesuai",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 3,
+      "verdict": "supported",
+      "evidence_url": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/",
+      "quote": "The vehicle licence plates are all of a standard shape and size, angle and position on vehicles",
+      "note": "sesuai",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 4,
+      "verdict": "supported",
+      "evidence_url": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/",
+      "quote": "This year, citizen scientist drivers took 25,000 trips covering over 1.5 million miles from April through September.",
+      "note": "sesuai",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 5,
+      "verdict": "supported",
+      "evidence_url": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/",
+      "quote": "people tend to find fewer insects squashed on the windscreens of their cars compared to several decades ago",
+      "note": "sesuai",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 6,
+      "verdict": "supported",
+      "evidence_url": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/",
+      "quote": "Whitehouse said insects are declining so catastrophically across the U.K. because of habitat loss, pollution, climate change, invasive species and light pollution.",
+      "note": "sesuai",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 7,
+      "verdict": "supported",
+      "evidence_url": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/",
+      "quote": "insects are essential to healthy ecosystems support everything from producing food to recycling nutrients and keeping our rivers clean.",
+      "note": "sesuai",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 0,
+      "verdict": "supported",
+      "note": "slides and caption say nothing stronger than the claims"
+    }
+  ],
+  "origin": "routine",
+  "source_url": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/",
+  "topic_id": "t6051d2ba",
+  "image_credits": []
+}
