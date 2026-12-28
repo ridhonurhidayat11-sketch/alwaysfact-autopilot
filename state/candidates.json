@@ -1,13 +1,202 @@
 [
   {
+    "id": "tb1c276f5",
+    "origin": "feed",
+    "title": "A guessing game hints at when children's pattern predictions become more adultlike",
+    "url": "https://phys.org/news/2026-12-game-hints-children-pattern-adultlike.html",
+    "summary": "In a guessing game, a smiling star on a screen hops three steps to the right, three down and three to the left. Where will it go next?",
+    "source": "Phys.org",
+    "published": "2026-12-28T15:40:03+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t97d3194b",
+    "origin": "feed",
+    "title": "Researchers propose a new method for detecting quantum coherence",
+    "url": "https://phys.org/news/2026-12-method-quantum-coherence.html",
+    "summary": "Quantum computers and sensors rely on a fundamental property known as quantum coherence, which is the ability of a system to exist in a superposition of several distinct classical states simultaneously. Verifying that a device actually generates and maintains this coherence is essential to validating its operation, but in practice, the process can be extremely resource-intensive.",
+    "source": "Phys.org",
+    "published": "2026-12-28T15:40:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t591d1873",
+    "origin": "feed",
+    "title": "More than 70% of the rare earth elements in aluminum refinery waste may be recoverable",
+    "url": "https://phys.org/news/2026-12-rare-earth-elements-aluminum-refinery.html",
+    "summary": "Rare earth elements (REEs) are a group of valuable chemical elements used in modern electronics, magnets, clean-energy equipment and defense systems. Imports meet much of the United States' demand for REEs. Yet the waste material from U.S. aluminum refineries is brimming with REEs. Researchers simply hadn't found a cost-effective way to extract them. But now, a new study published in Science repor",
+    "source": "Phys.org",
+    "published": "2026-12-28T15:20:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tbece170f",
+    "origin": "feed",
+    "title": "Webb Telescope Brings Hidden Stars to Light",
+    "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+    "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million […]",
+    "source": "NASA",
+    "published": "2026-12-28T15:13:01+00:00",
+    "text_file": "state/sources/tbece170f.txt"
+  },
+  {
+    "id": "t3bb3daea",
+    "origin": "feed",
+    "title": "Scientists predict magnetic structure of materials for spintronics",
+    "url": "https://phys.org/news/2026-12-scientists-magnetic-materials-spintronics.html",
+    "summary": "Researchers from Tokyo Metropolitan University and their collaborators have created a computational approach applying a new theoretical framework to predict the direction of spins in magnetic materials. Using \"spin space groups,\" the team proposed a two-step method to efficiently predict spins for electrons on complex crystalline lattices. Across a wide range of materials, their method predicted t",
+    "source": "Phys.org",
+    "published": "2026-12-28T15:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t3bda9f62",
+    "origin": "feed",
+    "title": "These are some of the world's best wildlife photos from 2026",
+    "url": "https://www.livescience.com/animals/these-are-some-of-the-worlds-best-wildlife-photos-from-2026",
+    "summary": "The Wildlife Photographer of Year 2026 showcased amazing photos this year — and Live Science got a first look at all the finalists.",
+    "source": "Live Science",
+    "published": "2026-12-28T15:00:00+00:00",
+    "text_file": "state/sources/t3bda9f62.txt"
+  },
+  {
+    "id": "t55663b4c",
+    "origin": "feed",
+    "title": "Red Eyes: Two faint little red dots may be hiding in an ordinary early galaxy",
+    "url": "https://phys.org/news/2026-12-red-eyes-faint-dots-ordinary.html",
+    "summary": "In a new study led by Hiroto Yanagisawa of the University of Tokyo, astronomers spotted two faint little red dots just 150 parsecs (about 490 light-years) apart. Nicknamed \"Red Eyes,\" the pair is located in a galaxy seen roughly 700 million years after the Big Bang. This was revealed through James Webb Space Telescope (JWST) observations of the pair's host galaxy, which was strongly magnified by a",
+    "source": "Phys.org",
+    "published": "2026-12-28T14:32:59+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "ta5cd2ba4",
+    "origin": "feed",
+    "title": "'Short stack' of giant SLS rocket rolls out | Space photo of the day for Dec. 28, 2026",
+    "url": "https://www.space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026",
+    "summary": "NASA's Artemis III Space Launch System \"short stack\" is rolled out to Kennedy Space Center's Launch Pad 39B for a tanking test on Dec. 28, 2026.",
+    "source": "Space.com",
+    "published": "2026-12-28T14:22:49+00:00",
+    "text_file": "state/sources/ta5cd2ba4.txt"
+  },
+  {
+    "id": "tc51a9e4c",
+    "origin": "feed",
+    "title": "'Fireball' meteor shower to end the year and start 2027",
+    "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
+    "summary": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
+    "source": "BBC Science",
+    "published": "2026-12-28T14:16:14+00:00",
+    "text_file": "state/sources/tc51a9e4c.txt"
+  },
+  {
+    "id": "t11570bf4",
+    "origin": "feed",
+    "title": "What does 'Sagittarius A*' mean?",
+    "url": "https://www.livescience.com/space/science-word-of-the-day-sagittarius-a",
+    "summary": "Pronunciation: saj-uh-TEHR'-ee-uhs AY'-star",
+    "source": "Live Science",
+    "published": "2026-12-28T14:00:00+00:00",
+    "text_file": "state/sources/t11570bf4.txt"
+  },
+  {
+    "id": "t32a03509",
+    "origin": "feed",
+    "title": "The 10 best sci-fi movies of 2026: From 'Dune' to 'Project Hail Mary'",
+    "url": "https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-movies-of-2026-from-dune-to-project-hail-mary",
+    "summary": "Our favorite sci-fi cinematic offerings of the last 12 months.",
+    "source": "Space.com",
+    "published": "2026-12-28T14:00:00+00:00",
+    "text_file": "state/sources/t32a03509.txt"
+  },
+  {
+    "id": "t5bda16c5",
+    "origin": "feed",
+    "title": "AS lancarkan serangan ke Kuba – Apa yang diketahui sejauh ini?",
+    "url": "https://www.bbc.com/indonesia/articles/c689973z1dd5o?at_medium=RSS&at_campaign=rss",
+    "summary": "Presiden AS, Donald Trump mengklaim \"serangan presisi\" itu telah menghancurkan fasilitas militer dan galangan kapal angkatan laut di Pelabuhan Havana.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-28T13:56:04+00:00",
+    "text_file": "state/sources/t5bda16c5.txt"
+  },
+  {
+    "id": "tdcf6298e",
+    "origin": "feed",
+    "title": "Women farmers in India revive threatened Himalayan medicinal plants",
+    "url": "https://news.mongabay.com/short-article/2026/12/women-farmers-in-india-revive-threatened-himalayan-medicinal-plants/",
+    "summary": "In the Indian Himalayas, some women farmers are cultivating rare and threatened medicinal herbs to restore high-elevation species that are declining in the wild, reports contributor Swati Thapa for Mongabay. In the northern state of Uttarakhand, herbs like kutki (Picrorhiza kurroa) grow in alpine meadows (bugyals) at elevations of 2,000 meters (about 6,600 feet) or […]",
+    "source": "Mongabay",
+    "published": "2026-12-28T13:51:10+00:00",
+    "text_file": "state/sources/tdcf6298e.txt"
+  },
+  {
+    "id": "t8365dbce",
+    "origin": "feed",
+    "title": "Adidas, Zara and other major fashion brands linked to Indonesian deforestation through popular textile fabric",
+    "url": "https://news.mongabay.com/2026/12/adidas-zara-and-other-major-fashion-brands-linked-to-indonesian-deforestation-through-popular-textile-fabric/",
+    "summary": "Environmental groups have criticized Royal Golden Eagle (RGE) Pte. Ltd., one of the world’s largest manufacturers of the popular plant-based textile viscose rayon, after one of its subsidiaries was found working with suppliers who deforested parts of Indonesia. A Mongabay review of import records, company websites and corporate sustainability documents shows major brands including Old […]",
+    "source": "Mongabay",
+    "published": "2026-12-28T13:30:36+00:00",
+    "text_file": "state/sources/t8365dbce.txt"
+  },
+  {
+    "id": "t5424f2a2",
+    "origin": "feed",
+    "title": "Anglo American avoids class action over alleged lead poisoning at Zambian mine",
+    "url": "https://news.mongabay.com/short-article/2026/12/anglo-american-avoids-class-action-over-alleged-lead-poisoning-at-zambian-mine/",
+    "summary": "A South African court has rejected a bid to bring a class action lawsuit against mining giant Anglo American over allegations that its operations in Zambia led to widespread lead poisoning in nearby communities. Anglo American’s South African arm, AASA, was a shareholder in the Broken Hill lead and zinc mine in the town of […]",
+    "source": "Mongabay",
+    "published": "2026-12-28T13:20:28+00:00",
+    "text_file": "state/sources/t5424f2a2.txt"
+  },
+  {
+    "id": "t04965880",
+    "origin": "feed",
+    "title": "Bits of straw reveal when China's Library Cave was sealed",
+    "url": "https://phys.org/news/2026-12-bits-straw-reveal-china-library.html",
+    "summary": "Whoever hid more than 60,000 manuscripts and artworks in a Buddhist cave in northwestern China took considerable trouble to make the doorway disappear. They walled it up, plastered over it and repainted the corridor outside.",
+    "source": "Phys.org",
+    "published": "2026-12-28T13:20:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t7fffa192",
+    "origin": "feed",
+    "title": "The initial stages of seafloor spreading are not necessarily hot",
+    "url": "https://phys.org/news/2026-12-stages-seafloor-necessarily-hot.html",
+    "summary": "A multi-institutional team that included researchers at AIST conducted high-precision reflection seismic surveys and measured crustal heat flow in the southern part of the Okinawa Trough, demonstrating that seafloor spreading can proceed even when magmatic activity is limited. Details of these findings are published in the journal Progress in Earth and Planetary Science.",
+    "source": "Phys.org",
+    "published": "2026-12-28T13:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t10cf783b",
+    "origin": "feed",
+    "title": "AI agents helped researchers beat human competitors in top cosmology contest",
+    "url": "https://www.space.com/technology/ai-agents-helped-researchers-beat-human-competitors-in-top-cosmology-contest",
+    "summary": "With human help, AI agents built a machine learning model that can analyze deep-space images so well that it won in a competition.",
+    "source": "Space.com",
+    "published": "2026-12-28T13:00:00+00:00",
+    "text_file": "state/sources/t10cf783b.txt"
+  },
+  {
+    "id": "t4afc4ee8",
+    "origin": "feed",
+    "title": "Was 2026 the year we finally found dark matter?",
+    "url": "https://www.scientificamerican.com/article/was-2026-the-year-we-finally-found-dark-matter/",
+    "summary": "A mysterious lone signal could be the first-ever direct detection of dark matter, but physicists are still searching for the truth",
+    "source": "Scientific American",
+    "published": "2026-12-28T13:00:00+00:00",
+    "text_file": "state/sources/t4afc4ee8.txt"
+  },
+  {
     "id": "t4acd31f3",
     "origin": "feed",
     "title": "'The Last of Us' fungus: Zombie-ant corpses really do last",
     "url": "https://phys.org/news/2026-12-fungus-zombie-ant-corpses.html",
     "summary": "Ahead of the 2027 return of HBO's popular post-apocalyptic drama, a study of the real-world fungus that inspired the show's zombifying infection has revealed that it causes ant corpses to \"hang on\"—both literally and figuratively—far longer than was previously expected.",
     "source": "Phys.org",
-    "published": "2026-12-28T12:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-28T12:00:01+00:00"
   },
   {
     "id": "t3a684677",
@@ -40,24 +229,13 @@
     "text_file": "state/sources/tb784d2ae.txt"
   },
   {
-    "id": "t5bda16c5",
-    "origin": "feed",
-    "title": "AS lancarkan serangan ke Kuba – Apa yang diketahui sejauh ini?",
-    "url": "https://www.bbc.com/indonesia/articles/c689973z1dd5o?at_medium=RSS&at_campaign=rss",
-    "summary": "Presiden AS, Donald Trump mengklaim \"serangan presisi\" itu telah menghancurkan fasilitas militer dan galangan kapal angkatan laut di Pelabuhan Havana.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-28T11:56:13+00:00",
-    "text_file": "state/sources/t5bda16c5.txt"
-  },
-  {
     "id": "t93477d68",
     "origin": "feed",
     "title": "Lens-inspired approach could prepare giant quantum states with over 10,000 photons",
     "url": "https://phys.org/news/2026-12-lens-approach-giant-quantum-states.html",
     "summary": "Methods for precisely controlling the quantum states of light could open new possibilities for the development of highly sensitive measurement tools and quantum information processing systems. These states include so-called Fock states, which involve a definite number of photons (i.e., light particles).",
     "source": "Phys.org",
-    "published": "2026-12-28T11:40:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-28T11:40:01+00:00"
   },
   {
     "id": "t42145b34",
@@ -166,8 +344,7 @@
     "url": "https://phys.org/news/2026-12-iss-astronauts-partially-cooling-spacewalk.html",
     "summary": "Two astronauts undertook a second spacewalk Sunday to repair a broken cooling system aboard the International Space Station (ISS), but a further excursion will be required, NASA said.",
     "source": "Phys.org",
-    "published": "2026-12-28T10:50:10+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-28T10:50:10+00:00"
   },
   {
     "id": "t33a665de",
@@ -176,8 +353,7 @@
     "url": "https://phys.org/news/2026-12-saltwater-gambia-crops.html",
     "summary": "Mollifa Sanneh pointed to a patch of salt in the dirt while walking between his worn-out peanut field and his neighbors' mostly failed rice paddies, a crusty symbol of hardship in his rural Gambian village.",
     "source": "Phys.org",
-    "published": "2026-12-28T10:48:45+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-28T10:48:45+00:00"
   },
   {
     "id": "tc3c7e522",
@@ -282,7 +458,7 @@
   {
     "id": "t11fa38d0",
     "origin": "feed",
-    "title": "Generasi terakhir pembuat arak Buton – 'Ini air kehidupan bagi saya'",
+    "title": "'Anakku, jangan seperti bapak' – Dilema generasi terakhir pembuat arak Buton",
     "url": "https://www.bbc.com/indonesia/articles/c05y703vg3eo?at_medium=RSS&at_campaign=rss",
     "summary": "Bagaimana tradisi arak di Pulau Buton mengalami pergeseran?",
     "source": "BBC Indonesia",
@@ -336,8 +512,7 @@
     "url": "https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html",
     "summary": "Research from the \"Joyful by Nature\" project compares expressions of joy in three distantly related, socially complex species. The study, published in the Proceedings of the National Academy of Sciences, is led by researchers from the University of California, Santa Barbara; the University of South Alabama; the University of Canterbury; Indiana University Bloomington; the University of St Andrews;",
     "source": "Phys.org",
-    "published": "2026-12-27T22:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-27T22:00:01+00:00"
   },
   {
     "id": "t9defaf17",
@@ -348,16 +523,6 @@
     "source": "BBC Science",
     "published": "2026-12-27T21:44:10+00:00",
     "text_file": "state/sources/t9defaf17.txt"
-  },
-  {
-    "id": "t7fa5650a",
-    "origin": "feed",
-    "title": "Sex change could protect anemonefish populations against extinction risk, study finds",
-    "url": "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html",
-    "summary": "Anemonefish, also known as clownfish, are small, brightly colored fish that inhabit coral reefs in the Indo-Pacific. These fish live in organized social hierarchies, where only the two highest-ranking individuals breed.",
-    "source": "Phys.org",
-    "published": "2026-12-27T20:20:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
     "id": "t823179e7",
@@ -440,24 +605,13 @@
     "text_file": "state/sources/t113b7943.txt"
   },
   {
-    "id": "tf9301212",
-    "origin": "feed",
-    "title": "Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian",
-    "url": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html",
-    "summary": "Around 4,200 years ago, a climate event known as the 4.2 ka event reshaped landscapes and cultures across Eurasia. It may also help explain the early spread of the ancestral Uralic languages that would give rise to Finnish, Hungarian and dozens of other languages.",
-    "source": "Phys.org",
-    "published": "2026-12-27T15:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
     "id": "t24ac0e91",
     "origin": "feed",
     "title": "Is this our earliest known human relative?",
     "url": "https://www.livescience.com/archaeology/human-evolution/is-this-our-earliest-known-human-relative",
     "summary": "The way Sahelanthropus tchadensis moved has long been debated. The discovery of a small bump on the front of the thigh bone is \"beyond convincing\" evidence this ape was bipedal.",
     "source": "Live Science",
-    "published": "2026-12-27T15:00:00+00:00",
-    "text_file": "state/sources/t24ac0e91.txt"
+    "published": "2026-12-27T15:00:00+00:00"
   },
   {
     "id": "t7191e854",
@@ -466,8 +620,7 @@
     "url": "https://www.livescience.com/planet-earth/science-word-of-the-day-wallace-line",
     "summary": "Pronunciation: WAH'-liss line",
     "source": "Live Science",
-    "published": "2026-12-27T14:00:00+00:00",
-    "text_file": "state/sources/t7191e854.txt"
+    "published": "2026-12-27T14:00:00+00:00"
   },
   {
     "id": "t592a876d",
@@ -534,8 +687,7 @@
     "url": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today",
     "summary": "Two astronauts continued their work restoring the International Space Station's cooling system during a spacewalk on Sunday, Dec. 27, 2026.",
     "source": "Space.com",
-    "published": "2026-12-27T11:00:00+00:00",
-    "text_file": "state/sources/t61114ea6.txt"
+    "published": "2026-12-27T11:00:00+00:00"
   },
   {
     "id": "td3ac6ba1",
@@ -623,8 +775,7 @@
     "url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss",
     "summary": "It is hoped the family of beavers will protect the area, in Lincolnshire, from floods and drought.",
     "source": "BBC Science",
-    "published": "2026-12-27T07:14:48+00:00",
-    "text_file": "state/sources/t543e7287.txt"
+    "published": "2026-12-27T07:14:48+00:00"
   },
   {
     "id": "t9120a4bf",
@@ -693,51 +844,6 @@
     "published": "2026-12-27T01:29:05+00:00"
   },
   {
-    "id": "td1d35dd2",
-    "origin": "feed",
-    "title": "Brazil swelters under intense Christmas Day heat wave",
-    "url": "https://phys.org/news/2026-12-brazil-swelters-intense-christmas-day.html",
-    "summary": "Residents of Brazil's major cities celebrated Christmas on Friday by visiting beaches and seeking to cool off amid a heat wave that has prompted authorities to issue public health warnings.",
-    "source": "Phys.org",
-    "published": "2026-12-26T21:10:01+00:00"
-  },
-  {
-    "id": "tb566d8a9",
-    "origin": "feed",
-    "title": "El Niño–linked flooding, landslides kill 17 in Ecuador",
-    "url": "https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html",
-    "summary": "Powerful floods and landslides have killed at least 17 people in Ecuador, government officials said Friday, after torrential rains linked to the El Niño weather phenomenon.",
-    "source": "Phys.org",
-    "published": "2026-12-26T20:52:43+00:00"
-  },
-  {
-    "id": "t66f96bdd",
-    "origin": "feed",
-    "title": "Astronauts to take second spacewalk to replace ISS cooling pump",
-    "url": "https://phys.org/news/2026-12-astronauts-spacewalk-iss-cooling.html",
-    "summary": "Two astronauts aboard the International Space Station will take a second spacewalk on Sunday to continue the replacement of a failed cooling pump on the orbiting laboratory.",
-    "source": "Phys.org",
-    "published": "2026-12-26T20:52:03+00:00"
-  },
-  {
-    "id": "tc8e93c1f",
-    "origin": "feed",
-    "title": "Antelope skull found by villager 30 years ago suggests two extinct species were actually one",
-    "url": "https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html",
-    "summary": "In the summer of 1996, local villager Zhang Yongsheng was digging for sand near his home in Dazhai village in northern China to build his house when he came across a chunk of sand. When he broke it open, he discovered the remains of an extinct antelope known for its straight, corkscrew-like horns: Spirocerus kiakhtensis.",
-    "source": "Phys.org",
-    "published": "2026-12-26T19:40:01+00:00"
-  },
-  {
-    "id": "taa0000a1",
-    "origin": "feed",
-    "title": "10 of the most lavish treasures archaeologists and amateurs found in 2026",
-    "url": "https://www.livescience.com/archaeology/10-of-the-most-lavish-treasures-archaeologists-and-amateurs-found-in-2026",
-    "summary": "Archaeological treasures discovered in 2026 include the largest Viking Age hoards in Denmark, Norway and Finland.",
-    "source": "Live Science",
-    "published": "2026-12-26T18:00:00+00:00"
-  },
-  {
     "id": "t2cecd07f",
     "origin": "feed",
     "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
@@ -748,23 +854,13 @@
     "text_file": "state/sources/t2cecd07f.txt"
   },
   {
-    "id": "t19510365",
-    "origin": "feed",
-    "title": "People give up money for a chance at feedback that challenges their self-image, study finds",
-    "url": "https://phys.org/news/2026-12-people-money-chance-feedback-image.html",
-    "summary": "What people believe about themselves, also referred to as their self-image or self-concept, can greatly influence decisions and behavior. A rigid or unhelpful self-image has also been linked to various psychiatric and personality disorders, including depression, borderline personality disorder, narcissistic personality disorder and avoidant personality disorder.",
-    "source": "Phys.org",
-    "published": "2026-12-26T17:00:01+00:00"
-  },
-  {
     "id": "t8a48335e",
     "origin": "feed",
     "title": "On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit",
     "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026",
     "summary": "On Dec. 26, 1974, Salyut 4, a Soviet space station, launched into orbit around Earth. Here's why it mattered.",
     "source": "Space.com",
-    "published": "2026-12-26T16:26:51+00:00",
-    "text_file": "state/sources/t8a48335e.txt"
+    "published": "2026-12-26T16:26:51+00:00"
   },
   {
     "id": "t14f37091",
@@ -773,8 +869,7 @@
     "url": "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon",
     "summary": "Your guide to January's full Wolf Moon, from peak times to skywatching highlights.",
     "source": "Space.com",
-    "published": "2026-12-26T16:00:00+00:00",
-    "text_file": "state/sources/t14f37091.txt"
+    "published": "2026-12-26T16:00:00+00:00"
   },
   {
     "id": "t95a6ef93",
@@ -784,15 +879,6 @@
     "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
     "source": "BBC Science",
     "published": "2026-12-26T15:12:08+00:00"
-  },
-  {
-    "id": "tefea4f46",
-    "origin": "feed",
-    "title": "Have you ever seen a funnier set of animal videos than this?",
-    "url": "https://www.livescience.com/animals/have-you-ever-seen-a-funnier-set-of-animal-videos-than-this",
-    "summary": "Nikon's Comedy Wildlife Awards had us cracking up this year — check out the finalists from the video category.",
-    "source": "Live Science",
-    "published": "2026-12-26T15:00:00+00:00"
   },
   {
     "id": "tc17a4914",
@@ -820,8 +906,7 @@
     "url": "https://www.scientificamerican.com/article/inside-the-troubled-mind-behind-modern-anthropology/",
     "summary": "Living among Kiriwinians in the 1910s, Bronislaw Malinowski abandoned his faith in “pure fact” while battling loneliness, anxiety and his own contradictions",
     "source": "Scientific American",
-    "published": "2026-12-26T12:00:00+00:00",
-    "text_file": "state/sources/tfc3a221b.txt"
+    "published": "2026-12-26T12:00:00+00:00"
   },
   {
     "id": "t18ad8df6",
@@ -944,33 +1029,6 @@
     "published": "2026-12-25T17:00:00+00:00"
   },
   {
-    "id": "te05dec10",
-    "origin": "feed",
-    "title": "High-flying holiday portrait | Space photo of the day for Dec. 25, 2026",
-    "url": "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026",
-    "summary": "Four Expedition 75 flight engineers pose for a festive holiday portrait inside the Unity node aboard the International Space Station.",
-    "source": "Space.com",
-    "published": "2026-12-25T16:57:39+00:00"
-  },
-  {
-    "id": "t27a1ae9a",
-    "origin": "feed",
-    "title": "On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan",
-    "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026",
-    "summary": "On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan, Saturn's largest moon. Here's why it mattered.",
-    "source": "Space.com",
-    "published": "2026-12-25T16:02:17+00:00"
-  },
-  {
-    "id": "t7b6cb8c9",
-    "origin": "feed",
-    "title": "Explore the Christmas night sky: From a celestial cross to a heavenly manger",
-    "url": "https://www.space.com/stargazing/explore-the-christmas-night-sky-from-a-celestial-cross-to-a-heavenly-manger",
-    "summary": "From Orion's festive Christmas package to the Three Kings and the Shepherd's Star, the December sky is brimming with seasonal celestial treasures.",
-    "source": "Space.com",
-    "published": "2026-12-25T15:56:46+00:00"
-  },
-  {
     "id": "t8bd18a8d",
     "origin": "feed",
     "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
@@ -986,8 +1044,7 @@
     "url": "https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align/",
     "summary": "The state government of New South Wales in Australia has announced it will end logging in its public native hardwood forests by July 2030, and shift its timber production to softwood plantations. This transition is aimed at capping years of financial losses and mounting international scrutiny of Australia’s supply chains. In a statement released Dec. […]",
     "source": "Mongabay",
-    "published": "2026-12-25T14:50:45+00:00",
-    "text_file": "state/sources/tff13da81.txt"
+    "published": "2026-12-25T14:50:45+00:00"
   },
   {
     "id": "t7358792f",
@@ -996,8 +1053,7 @@
     "url": "https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight/",
     "summary": "Zambia’s Copperbelt province has recorded yet another incident of a facility holding mining waste, or tailings, raising fresh concerns about environmental oversight as the country pursues an ambitious expansion of copper production. The latest incident, at least the fourth in two years, which released mining waste into local waterways, comes as Zambia seeks to more […]",
     "source": "Mongabay",
-    "published": "2026-12-25T14:43:02+00:00",
-    "text_file": "state/sources/t7358792f.txt"
+    "published": "2026-12-25T14:43:02+00:00"
   },
   {
     "id": "t091ddbf2",
@@ -1044,17 +1100,7 @@
     "url": "https://news.mongabay.com/2026/12/in-2026-tigers-grab-headlines-among-big-cats-in-nepal/",
     "summary": "KATHMANDU – In 2026, Mongabay continued its coverage related to the three big cats found in Nepal: tigers, leopards and snow leopards. The main story of 2026 was the announcement of fresh estimates for the country’s tiger population. In July, officials announced that Nepal is now home to an estimated 429 wild tigers (Panthera tigris), […]",
     "source": "Mongabay",
-    "published": "2026-12-25T11:25:47+00:00",
-    "text_file": "state/sources/t0a3d64bd.txt"
-  },
-  {
-    "id": "ta24b6918",
-    "origin": "feed",
-    "title": "A tiny solar panel in the eye can restore sight after vision loss",
-    "url": "https://www.scientificamerican.com/article/a-tiny-solar-panel-in-the-eye-can-restore-sight-after-vision-loss/",
-    "summary": "The PRIMA implant is approved for use in Europe and could soon be available in the U.S.",
-    "source": "Scientific American",
-    "published": "2026-12-25T11:00:00+00:00"
+    "published": "2026-12-25T11:25:47+00:00"
   },
   {
     "id": "t57cbe2cf",
@@ -1084,15 +1130,6 @@
     "published": "2026-12-25T07:04:29+00:00"
   },
   {
-    "id": "t17028cbe",
-    "origin": "feed",
-    "title": "As manatees reappear across the Caribbean, conservationists push for regional cooperation",
-    "url": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation/",
-    "summary": "SAN JUAN and BAYAMÓN, Puerto Rico — On July 3, 2025, a manatee surfaced in the fishing harbor of Le Moule, on the eastern coast of France’s Caribbean department of Guadeloupe. She was the first free-ranging manatee confirmed in Guadeloupe’s waters in about 100 years. She came with a history. She still wore a tracking […]",
-    "source": "Mongabay",
-    "published": "2026-12-25T07:00:39+00:00"
-  },
-  {
     "id": "t73ca723b",
     "origin": "feed",
     "title": "The best year: In 1986, my lab made a discovery that would change our understanding of life | Paul Nurse",
@@ -1111,24 +1148,6 @@
     "source": "NASA",
     "published": "2026-12-25T05:05:00+00:00",
     "text_file": "state/sources/tc10c0223.txt"
-  },
-  {
-    "id": "t79083118",
-    "origin": "feed",
-    "title": "Indigenous hunters in Canada help scientists detect caribou disease, likely worsened by climate change",
-    "url": "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change/",
-    "summary": "On Sept. 11, 2023, five Inuit hunters from Kugluktuk, a community in Nunavut in Canada’s north where some 1,300 people live, knocked on the doors of the local wildlife conservation office in panic. Their primary food source, the barren-ground caribou, seemed to be in danger. In the two weeks prior, they had hunted nine caribou […]",
-    "source": "Mongabay",
-    "published": "2026-12-25T04:37:44+00:00"
-  },
-  {
-    "id": "tfb2e054d",
-    "origin": "feed",
-    "title": "Giant dung beetles help chimpanzees regenerate rainforests",
-    "url": "https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests/",
-    "summary": "In Taï National Park, southwestern Côte d’Ivoire, chimpanzees eat the fruits of numerous dominant trees, then excrete the seeds on the forest floor. However, to germinate, those seeds need a helping hand from tiny crawlers: tunnelling dung beetles known as paracoprids, a recent study reveals. Paracoprids, including the giant dung beetle (Heliocopris dianae), carry dung, […]",
-    "source": "Mongabay",
-    "published": "2026-12-25T04:26:48+00:00"
   },
   {
     "id": "tc8dbb079",
@@ -1243,8 +1262,7 @@
     "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
     "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + […]",
     "source": "NASA",
-    "published": "2026-12-24T05:05:00+00:00",
-    "text_file": "state/sources/t6d938dfc.txt"
+    "published": "2026-12-24T05:05:00+00:00"
   },
   {
     "id": "td3600d98",
@@ -1272,15 +1290,6 @@
     "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s […]",
     "source": "NASA",
     "published": "2026-12-23T17:00:09+00:00"
-  },
-  {
-    "id": "t8599d398",
-    "origin": "feed",
-    "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-    "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-    "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more […]",
-    "source": "NASA",
-    "published": "2026-12-23T16:02:41+00:00"
   },
   {
     "id": "t62cf9ad6",
@@ -1497,23 +1506,14 @@
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "t46ecc40a",
+    "id": "tc55e8ff1",
     "origin": "feed",
-    "title": "“Galileo” briefly brought science to Broadway",
-    "url": "https://www.sciencenews.org/article/galileo-musical-science-broadway-review",
-    "summary": "The rock musical fails to hit all the right notes but succeeds where it counts.",
-    "source": "Science News",
-    "published": "2026-12-21T14:20:49+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "ta41e9f69",
-    "origin": "feed",
-    "title": "The Salty Depths of Ice Shelves May Creep a Bit Faster Than We Thought",
-    "url": "https://eos.org/research-spotlights/the-salty-depths-of-ice-shelves-may-creep-a-bit-faster-than-we-thought",
-    "summary": "Deformation experiments on marine ice show it’s slightly softer than ice without impurities.",
-    "source": "Eos (AGU)",
-    "published": "2026-12-21T13:59:34+00:00"
+    "title": "Catatan Akhir Tahun: Dua Ancaman Nyata Kucing Kuwuk, Perdagangan Liar dan Perkawinan Silang",
+    "url": "https://mongabay.co.id/2026/12/28/catatan-akhir-tahun-dua-ancaman-nyata-kucing-kuwuk-perdagangan-liar-dan-perkawinan-silang/",
+    "summary": "Sepanjang 2026, kucing kuwuk atau yang dikenal juga kucing hutan, sering muncul dalam laporan penyelamatan, penyerahan masyarakat, hingga pelepasliaran. Disaat bersamaan, perdagangan melalui media sosial dan tren memelihara Prionailurus javanensis membuka ancaman baru bagi keberlangsungan spesies ini. Persoalan lain yang mulai mendapat perhatian adalah perkawinan silang antara kucing kuwuk dengan ",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/tc55e8ff1.txt"
   },
   {
     "id": "t52c43b4a",
@@ -1582,8 +1582,7 @@
     "url": "https://mongabay.co.id/2026/12/27/catatan-akhir-tahun-kuskus-dan-kisah-sedih-satwa-liar-terusir-dari-rumahnya/",
     "summary": "Tahun 2026 masih menyisakan persoalan bagi upaya perlindungan keanekaragaman hayati Indonesia. Nasib satwa endemik dari Papua hingga Sulawesi menjadi bukti bagaimana krisis satwa liar terjadi lewat berbagai bentuk: menyusutnya habitat alami, adanya perburuan dan persekusi berbasis mitos, hingga degradasi ekosistem yang kian meluas. Ketiganya bukan sekadar insiden terpisah, melainkan gejala dari te",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t726c8fe3.txt"
+    "published": ""
   },
   {
     "id": "t87d03ea0",
@@ -1618,15 +1617,6 @@
     "title": "Kejadian Karhutla yang Terus Berulang, Bagaimana Negara Bertanggung Jawab?",
     "url": "https://mongabay.co.id/2026/12/27/kejadian-karhutla-yang-terus-berulang-bagaimana-negara-bertanggung-jawab/",
     "summary": "Yuk, ikuti WhatsApp Channel Mongabay Indonesia dan dapatkan artikel terbaru setiap harinya. Kebakaran hutan dan lahan (karhutla) kembali menjadi ancaman serius di tahun 2026. Fenomena El Niño meningkatkan resiko kebakaran serta kekeringan di berbagai wilayah. Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) telah mengingatkan potensi kemarau yang datang lebih awal, berlangsung lebih lama, dan ",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t90408824",
-    "origin": "feed",
-    "title": "Mengapa Bencana di Sumatera Barat Terus Berulang?",
-    "url": "https://mongabay.co.id/2026/12/26/mengapa-bencana-di-sumatera-barat-terus-berulang/",
-    "summary": "Tiga orang meninggal dunia dan ribuan keluarga terdampak banjir yang melanda 10 kabupaten/kota di Sumatera Barat (Sumbar) pada 17-18 Desember. Dua korban berasal dari Kabupaten Limapuluh Kota, Hafiza Fauzia Safitri dan Devan Anugraha Putra. Sedang satu korban lain asal Kabupaten Pesisir Selatan, Musliana. Ilham Wahab, Sekretaris Badan Penanggulangan Bencana Daerah (BPBD) Sumbar, katakan, sebanyak ",
     "source": "Mongabay Indonesia",
     "published": ""
   }
