@@ -1,13 +1,203 @@
 [
   {
+    "id": "t4acd31f3",
+    "origin": "feed",
+    "title": "'The Last of Us' fungus: Zombie-ant corpses really do last",
+    "url": "https://phys.org/news/2026-12-fungus-zombie-ant-corpses.html",
+    "summary": "Ahead of the 2027 return of HBO's popular post-apocalyptic drama, a study of the real-world fungus that inspired the show's zombifying infection has revealed that it causes ant corpses to \"hang on\"—both literally and figuratively—far longer than was previously expected.",
+    "source": "Phys.org",
+    "published": "2026-12-28T12:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t3a684677",
+    "origin": "feed",
+    "title": "The ambitious plan to catalogue all life on Earth through DNA barcoding",
+    "url": "https://www.newscientist.com/article/2604455-the-ambitious-plan-to-catalogue-all-life-on-earth-through-dna-barcoding/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "summary": "Almost 1.7 million animal species have had their DNA \"barcodes\" recorded in a digital registry – an initiative some researchers argue is vital for monitoring the loss of biodiversity due to climate change and human activity",
+    "source": "New Scientist",
+    "published": "2026-12-28T12:00:00+00:00",
+    "text_file": "state/sources/t3a684677.txt"
+  },
+  {
+    "id": "te379a388",
+    "origin": "feed",
+    "title": "The Arctic's 'Ice Silk Road' promises shorter global shipping routes — but at what cost to the planet?",
+    "url": "https://www.livescience.com/planet-earth/arctic/the-arctics-ice-silk-road-promises-shorter-global-shipping-routes-but-at-what-cost-to-the-planet",
+    "summary": "The Arctic's Northern Sea Route may cut down on greenhouse gas emissions and speed up cargo transport between the East and the West. But black carbon, underwater noise and the risk of oil spills could threaten the wildlife that live there.",
+    "source": "Live Science",
+    "published": "2026-12-28T12:00:00+00:00",
+    "text_file": "state/sources/te379a388.txt"
+  },
+  {
+    "id": "tb784d2ae",
+    "origin": "feed",
+    "title": "Plankton have feelings, evidence suggests",
+    "url": "https://www.scientificamerican.com/article/plankton-have-feelings-evidence-suggests/",
+    "summary": "Marine copepods seem to have an internal, subjective experience",
+    "source": "Scientific American",
+    "published": "2026-12-28T12:00:00+00:00",
+    "text_file": "state/sources/tb784d2ae.txt"
+  },
+  {
     "id": "t5bda16c5",
     "origin": "feed",
     "title": "AS lancarkan serangan ke Kuba – Apa yang diketahui sejauh ini?",
     "url": "https://www.bbc.com/indonesia/articles/c689973z1dd5o?at_medium=RSS&at_campaign=rss",
     "summary": "Presiden AS, Donald Trump mengklaim \"serangan presisi\" itu telah menghancurkan fasilitas militer dan galangan kapal angkatan laut di Pelabuhan Havana.",
     "source": "BBC Indonesia",
-    "published": "2026-12-28T09:10:01+00:00",
+    "published": "2026-12-28T11:56:13+00:00",
     "text_file": "state/sources/t5bda16c5.txt"
+  },
+  {
+    "id": "t93477d68",
+    "origin": "feed",
+    "title": "Lens-inspired approach could prepare giant quantum states with over 10,000 photons",
+    "url": "https://phys.org/news/2026-12-lens-approach-giant-quantum-states.html",
+    "summary": "Methods for precisely controlling the quantum states of light could open new possibilities for the development of highly sensitive measurement tools and quantum information processing systems. These states include so-called Fock states, which involve a definite number of photons (i.e., light particles).",
+    "source": "Phys.org",
+    "published": "2026-12-28T11:40:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t42145b34",
+    "origin": "feed",
+    "title": "Bolivia’s lithium gamble faces fresh questions over technology and community consent",
+    "url": "https://news.mongabay.com/2026/12/bolivias-lithium-gamble-faces-fresh-questions-over-technology-and-community-consent/",
+    "summary": "UYUNI, Bolivia — At daybreak, a blinding sun reflects off Bolivia’s Salar de Uyuni, throwing the sparse life of this vast, empty basin into sharp relief against the salt crust’s pale polygons. At sunset, the blinding white landscape turns pastel pink and orange. Such extraterrestrial beauty once made the world’s largest salt flat a sacred […]",
+    "source": "Mongabay",
+    "published": "2026-12-28T11:37:31+00:00",
+    "text_file": "state/sources/t42145b34.txt"
+  },
+  {
+    "id": "t6051d2ba",
+    "origin": "feed",
+    "title": "Bug splats show large-scale insect decline in the UK",
+    "url": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/",
+    "summary": "For the sixth year in a row, an unusual survey method shows a decline in flying insects across the United Kingdom. Every year, thousands of citizen scientists drive around the U.K. and then stop and count the number of splats on their vehicle plates. Known as Bugs Matter, the survey, headed by NGOs Buglife and […]",
+    "source": "Mongabay",
+    "published": "2026-12-28T11:16:37+00:00",
+    "text_file": "state/sources/t6051d2ba.txt"
+  },
+  {
+    "id": "ta6713120",
+    "origin": "feed",
+    "title": "Weight-loss drugs could slow ageing process, say scientists",
+    "url": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
+    "summary": "Studies in animals show GLP-1s have effect on life expectancy independent of their ability to cut body mass Weight-loss drugs have revolutionised health, from type 2 diabetes to obesity and cardiovascular disease. Now researchers say they could influence a fundamental life process: ageing. Medications that mimic GLP-1 and other gut hormones in the body, including Mounjaro, Wegovy and Ozempic, are ",
+    "source": "The Guardian Science",
+    "published": "2026-12-28T11:00:18+00:00",
+    "text_file": "state/sources/ta6713120.txt"
+  },
+  {
+    "id": "t4f461fce",
+    "origin": "feed",
+    "title": "Nok head: A 2,500-year-old sculpture from Nigeria made by a lost African culture",
+    "url": "https://www.livescience.com/archaeology/nok-head-a-2-500-year-old-sculpture-from-nigeria-made-by-a-lost-african-culture",
+    "summary": "Almost nothing is known about the enigmatic Nok culture that lived in central Nigeria two millennia ago, but they left behind dozens of life-size clay sculptures.",
+    "source": "Live Science",
+    "published": "2026-12-28T11:00:00+00:00",
+    "text_file": "state/sources/t4f461fce.txt"
+  },
+  {
+    "id": "te674f1bd",
+    "origin": "feed",
+    "title": "2026: The year of the James Webb Space Telescope's Little Red Dots",
+    "url": "https://www.space.com/astronomy/james-webb-space-telescope/2026-the-year-of-the-james-webb-space-telescopes-little-red-dots",
+    "summary": "Research and news surrounding the James Webb Space Telescope's Little Red Dots came in thick and fast over the last 12 months.",
+    "source": "Space.com",
+    "published": "2026-12-28T11:00:00+00:00",
+    "text_file": "state/sources/te674f1bd.txt"
+  },
+  {
+    "id": "t09f632ee",
+    "origin": "feed",
+    "title": "NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it live",
+    "url": "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live",
+    "summary": "NASA is rolling out its Artemis III Space Launch System (SLS) rocket to its launch pad on Monday, Dec. 28, 2026, to watch out for hydrogen leaks during a fueling test.",
+    "source": "Space.com",
+    "published": "2026-12-28T11:00:00+00:00",
+    "text_file": "state/sources/t09f632ee.txt"
+  },
+  {
+    "id": "t50943367",
+    "origin": "feed",
+    "title": "The weird and wonderful books Scientific American loved reading in 2026",
+    "url": "https://www.scientificamerican.com/podcast/episode/the-weird-and-wonderful-books-scientific-american-loved-reading-in-2026/",
+    "summary": "From an artificial intelligence “god” to a T. rex named Snaggletooth—here are the books we couldn’t stop talking about in 2026",
+    "source": "Scientific American",
+    "published": "2026-12-28T11:00:00+00:00",
+    "text_file": "state/sources/t50943367.txt"
+  },
+  {
+    "id": "t4839b111",
+    "origin": "feed",
+    "title": "How Ukraine turned a cargo drone into a battlefield rescue aircraft",
+    "url": "https://www.scientificamerican.com/article/how_ukraine_turned_a_cargo_drone_into_a_battlefield_rescue_aircraft/",
+    "summary": "For 491 days a Ukrainian infantryman was stranded on the front lines, where enemy drones made rescue nearly impossible. Then another kind of drone flew him to safety",
+    "source": "Scientific American",
+    "published": "2026-12-28T11:00:00+00:00",
+    "text_file": "state/sources/t4839b111.txt"
+  },
+  {
+    "id": "t840aeb11",
+    "origin": "feed",
+    "title": "This was GLP-1s’ mega year—these five moments defined it",
+    "url": "https://www.scientificamerican.com/article/this-was-glp-1s-mega-year-these-five-moments-defined-it/",
+    "summary": "Major drug approvals, landmark trials and scientific breakthroughs all occurred in 2026—plus a few speed bumps",
+    "source": "Scientific American",
+    "published": "2026-12-28T11:00:00+00:00",
+    "text_file": "state/sources/t840aeb11.txt"
+  },
+  {
+    "id": "t7ad35dab",
+    "origin": "feed",
+    "title": "The great Scientific American long reads of 2026",
+    "url": "https://www.scientificamerican.com/article/the-great-scientific-american-long-reads-of-2026/",
+    "summary": "Read some of our favorite features and deep dives from the past year",
+    "source": "Scientific American",
+    "published": "2026-12-28T11:00:00+00:00",
+    "text_file": "state/sources/t7ad35dab.txt"
+  },
+  {
+    "id": "t215023a9",
+    "origin": "feed",
+    "title": "ISS astronauts partially repair cooling system during second spacewalk",
+    "url": "https://phys.org/news/2026-12-iss-astronauts-partially-cooling-spacewalk.html",
+    "summary": "Two astronauts undertook a second spacewalk Sunday to repair a broken cooling system aboard the International Space Station (ISS), but a further excursion will be required, NASA said.",
+    "source": "Phys.org",
+    "published": "2026-12-28T10:50:10+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t33a665de",
+    "origin": "feed",
+    "title": "Creeping saltwater is killing Gambia's crops",
+    "url": "https://phys.org/news/2026-12-saltwater-gambia-crops.html",
+    "summary": "Mollifa Sanneh pointed to a patch of salt in the dirt while walking between his worn-out peanut field and his neighbors' mostly failed rice paddies, a crusty symbol of hardship in his rural Gambian village.",
+    "source": "Phys.org",
+    "published": "2026-12-28T10:48:45+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tc3c7e522",
+    "origin": "feed",
+    "title": "Warga sipil tersangka penyadapan ilegal Presiden Prabowo ajukan praperadilan – Siapa Nur Eko dan apa sangkaan atas dirinya?",
+    "url": "https://www.bbc.com/indonesia/articles/cmx22p1kr02zo?at_medium=RSS&at_campaign=rss",
+    "summary": "Tersangka warga sipil dalam kasus dugaan penyadapan ilegal terhadap Presiden Prabowo Subianto, Nur Eko Suhardana, dilaporkan telah mengajukan permohonan praperadilan ke Pengadilan Negeri (PN) Jakarta Selatan. Nur Eko mempersoalkan keabsahan proses hukum atas dirinya. Siapa Nur Eko?",
+    "source": "BBC Indonesia",
+    "published": "2026-12-28T10:22:17+00:00",
+    "text_file": "state/sources/tc3c7e522.txt"
+  },
+  {
+    "id": "t1cda7620",
+    "origin": "feed",
+    "title": "Why does time seem to speed up as we age?",
+    "url": "https://www.livescience.com/health/neuroscience/why-does-time-seem-to-speed-up-as-we-age",
+    "summary": "Time races as we get older. The clues for why can be found in the brain.",
+    "source": "Live Science",
+    "published": "2026-12-28T10:00:00+00:00",
+    "text_file": "state/sources/t1cda7620.txt"
   },
   {
     "id": "t43b65cd8",
@@ -316,8 +506,7 @@
     "url": "https://www.livescience.com/planet-earth/geology/were-trying-to-understand-what-we-can-anticipate-in-tubes-on-another-planet-meet-the-volcanologist-studying-lava-tubes-on-earth-for-the-moons-future-base",
     "summary": "Brent Garry, a volcanologist at NASA who creates 3D scans of lava tubes on Earth, tells Live Science how the same process can be done on the moon for future lunar missions.",
     "source": "Live Science",
-    "published": "2026-12-27T12:00:00+00:00",
-    "text_file": "state/sources/t30a7cf27.txt"
+    "published": "2026-12-27T12:00:00+00:00"
   },
   {
     "id": "t51b592e7",
@@ -336,8 +525,7 @@
     "url": "https://www.livescience.com/space/nasas-roman-telescope-captures-10-million-stars-sparkling-in-the-biggest-galaxy-bound-to-the-milky-way-space-photo-of-the-week",
     "summary": "The Roman Space Telescope imaged the Large Magellanic Cloud, a satellite galaxy of the Milky Way.",
     "source": "Live Science",
-    "published": "2026-12-27T11:00:00+00:00",
-    "text_file": "state/sources/tfe37e45b.txt"
+    "published": "2026-12-27T11:00:00+00:00"
   },
   {
     "id": "t61114ea6",
@@ -366,8 +554,7 @@
     "url": "https://www.livescience.com/archaeology/what-sort-of-contacts-did-ancient-rome-and-china-have",
     "summary": "China and the Roman Empire both flourished around 2,000 years ago, but what sort of contacts did they have?",
     "source": "Live Science",
-    "published": "2026-12-27T10:00:00+00:00",
-    "text_file": "state/sources/t12fabc24.txt"
+    "published": "2026-12-27T10:00:00+00:00"
   },
   {
     "id": "ta7055f2c",
@@ -484,8 +671,7 @@
     "url": "https://www.bbc.com/indonesia/articles/c53991kjxn23o?at_medium=RSS&at_campaign=rss",
     "summary": "Serangkaian sanksi ekonomi dan ancaman tindakan militer yang semakin keras dari Trump telah membuat ketegangan antara Amerika Serikat dan Kuba mencapai titik tertinggi baru.",
     "source": "BBC Indonesia",
-    "published": "2026-12-27T04:56:44+00:00",
-    "text_file": "state/sources/t71da6b67.txt"
+    "published": "2026-12-27T04:56:44+00:00"
   },
   {
     "id": "t6f25234d",
@@ -513,8 +699,7 @@
     "url": "https://phys.org/news/2026-12-brazil-swelters-intense-christmas-day.html",
     "summary": "Residents of Brazil's major cities celebrated Christmas on Friday by visiting beaches and seeking to cool off amid a heat wave that has prompted authorities to issue public health warnings.",
     "source": "Phys.org",
-    "published": "2026-12-26T21:10:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-26T21:10:01+00:00"
   },
   {
     "id": "tb566d8a9",
@@ -523,8 +708,7 @@
     "url": "https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html",
     "summary": "Powerful floods and landslides have killed at least 17 people in Ecuador, government officials said Friday, after torrential rains linked to the El Niño weather phenomenon.",
     "source": "Phys.org",
-    "published": "2026-12-26T20:52:43+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-26T20:52:43+00:00"
   },
   {
     "id": "t66f96bdd",
@@ -533,8 +717,7 @@
     "url": "https://phys.org/news/2026-12-astronauts-spacewalk-iss-cooling.html",
     "summary": "Two astronauts aboard the International Space Station will take a second spacewalk on Sunday to continue the replacement of a failed cooling pump on the orbiting laboratory.",
     "source": "Phys.org",
-    "published": "2026-12-26T20:52:03+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-26T20:52:03+00:00"
   },
   {
     "id": "tc8e93c1f",
@@ -543,8 +726,7 @@
     "url": "https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html",
     "summary": "In the summer of 1996, local villager Zhang Yongsheng was digging for sand near his home in Dazhai village in northern China to build his house when he came across a chunk of sand. When he broke it open, he discovered the remains of an extinct antelope known for its straight, corkscrew-like horns: Spirocerus kiakhtensis.",
     "source": "Phys.org",
-    "published": "2026-12-26T19:40:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-26T19:40:01+00:00"
   },
   {
     "id": "taa0000a1",
@@ -604,15 +786,6 @@
     "published": "2026-12-26T15:12:08+00:00"
   },
   {
-    "id": "t75186a84",
-    "origin": "feed",
-    "title": "Computer simulations challenge the idea that the womb is completely dark",
-    "url": "https://phys.org/news/2026-12-simulations-idea-womb-dark.html",
-    "summary": "The human womb may not be the completely dark environment we once assumed it to be. Given the layers of skin, fat and muscle that light must pass through to reach the womb, it was thought that very little, if any, would make it that far.",
-    "source": "Phys.org",
-    "published": "2026-12-26T15:00:01+00:00"
-  },
-  {
     "id": "tefea4f46",
     "origin": "feed",
     "title": "Have you ever seen a funnier set of animal videos than this?",
@@ -620,15 +793,6 @@
     "summary": "Nikon's Comedy Wildlife Awards had us cracking up this year — check out the finalists from the video category.",
     "source": "Live Science",
     "published": "2026-12-26T15:00:00+00:00"
-  },
-  {
-    "id": "t53952ab6",
-    "origin": "feed",
-    "title": "What does 'coelacanth' mean?",
-    "url": "https://www.livescience.com/animals/fish/science-word-of-the-day-coelacanth",
-    "summary": "Pronunciation: SEE'-luh-kanth",
-    "source": "Live Science",
-    "published": "2026-12-26T14:00:00+00:00"
   },
   {
     "id": "tc17a4914",
@@ -641,15 +805,6 @@
     "text_file": "state/sources/tc17a4914.txt"
   },
   {
-    "id": "t1bb639ab",
-    "origin": "feed",
-    "title": "Honeybees maintain cooling behavior even when some workers are impaired",
-    "url": "https://phys.org/news/2026-12-honeybees-cooling-behavior-workers-impaired.html",
-    "summary": "Honeybees are social, highly organized insects that work together to complete shared tasks. Like other social animals, they need to rapidly adapt to unexpected changes to ensure that the collective needs of their colony are met.",
-    "source": "Phys.org",
-    "published": "2026-12-26T13:00:01+00:00"
-  },
-  {
     "id": "t9061e6ea",
     "origin": "feed",
     "title": "Scientists discover a surprising reason why your heart can’t heal itself",
@@ -657,24 +812,6 @@
     "summary": "Scientists have discovered that the machinery responsible for keeping the heart beating also actively prevents its muscle cells from regenerating. Unlocking this suppressed ability could eventually lead to new ways of repairing damaged hearts.",
     "source": "ScienceDaily",
     "published": "2026-12-26T12:50:01+00:00"
-  },
-  {
-    "id": "t6b5f8df0",
-    "origin": "feed",
-    "title": "5 things you need to know before buying a smart telescope",
-    "url": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope",
-    "summary": "Smart telescopes promise best-ever urban observing and effortless astrophotography, but it pays to choose wisely.",
-    "source": "Live Science",
-    "published": "2026-12-26T12:00:00+00:00"
-  },
-  {
-    "id": "t23e96f35",
-    "origin": "feed",
-    "title": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart",
-    "url": "https://www.livescience.com/space/astronomy/the-best-space-photos-of-2026-from-artemis-ii-to-our-galaxys-glowing-heart",
-    "summary": "2026 was one of the best years for space in human history, from Artemis II to the launch of the Nancy Grace Roman telescope. Relive the biggest discoveries with our top 10 space photos of the year.",
-    "source": "Live Science",
-    "published": "2026-12-26T12:00:00+00:00"
   },
   {
     "id": "tfc3a221b",
@@ -693,8 +830,7 @@
     "url": "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27",
     "summary": "The gas giant Jupiter and the waning moon will meet for a gorgeous rendezvous overnight on Dec. 26-27. Here's how to see it.",
     "source": "Space.com",
-    "published": "2026-12-26T11:00:00+00:00",
-    "text_file": "state/sources/t18ad8df6.txt"
+    "published": "2026-12-26T11:00:00+00:00"
   },
   {
     "id": "t68e55aa8",
@@ -703,8 +839,7 @@
     "url": "https://www.scientificamerican.com/article/this-geothermal-power-plant-generated-electricity-a-mile-underwater/",
     "summary": "For nearly nine seconds, a deep-sea geothermal plant yielded more power than it consumed—and a tantalizing glimpse of a new energy source",
     "source": "Scientific American",
-    "published": "2026-12-26T11:00:00+00:00",
-    "text_file": "state/sources/t68e55aa8.txt"
+    "published": "2026-12-26T11:00:00+00:00"
   },
   {
     "id": "t023c9c00",
@@ -760,8 +895,7 @@
     "url": "https://www.scientificamerican.com/article/math-puzzle-new-years/",
     "summary": "What is this mathematician’s finger-counting trick?",
     "source": "Scientific American",
-    "published": "2026-12-26T05:00:00+00:00",
-    "text_file": "state/sources/t0cfa9b29.txt"
+    "published": "2026-12-26T05:00:00+00:00"
   },
   {
     "id": "tf9fdacf6",
@@ -801,32 +935,13 @@
     "published": "2026-12-26T02:03:17+00:00"
   },
   {
-    "id": "t66805771",
-    "origin": "feed",
-    "title": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
-    "url": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html",
-    "summary": "Deer, pigs, cattle and various other hoofed animals belong to a group of mammals called artiodactyls. While most living artiodactyls are medium-sized or large animals, some of their extinct relatives were exceptionally small.",
-    "source": "Phys.org",
-    "published": "2026-12-25T20:20:01+00:00"
-  },
-  {
-    "id": "t244d6c11",
-    "origin": "feed",
-    "title": "Ancient bones suggest Neanderthals may not have been the cannibals we thought they were",
-    "url": "https://phys.org/news/2026-12-ancient-bones-neanderthals-cannibals-thought.html",
-    "summary": "Our Neanderthal cousins have a somewhat grim reputation for eating their own kind. While they may well have done so in some instances, the view of them as occasional cannibals could be due for a rethink following the findings of a new study published in the journal Science Advances.",
-    "source": "Phys.org",
-    "published": "2026-12-25T17:20:01+00:00"
-  },
-  {
     "id": "t1445ad7d",
     "origin": "feed",
     "title": "Scientists make Dune sandworms a reality for underground and undersea exploration",
     "url": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
     "summary": "A self-burrowing probe inspired by the movement of sandworms from “Dune” could offer a new way to investigate what lies beneath Earth's surface.",
     "source": "Space.com",
-    "published": "2026-12-25T17:00:00+00:00",
-    "text_file": "state/sources/t1445ad7d.txt"
+    "published": "2026-12-25T17:00:00+00:00"
   },
   {
     "id": "te05dec10",
@@ -854,15 +969,6 @@
     "summary": "From Orion's festive Christmas package to the Three Kings and the Shepherd's Star, the December sky is brimming with seasonal celestial treasures.",
     "source": "Space.com",
     "published": "2026-12-25T15:56:46+00:00"
-  },
-  {
-    "id": "t4333a93e",
-    "origin": "feed",
-    "title": "Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot before, but never away from the planet' (video)",
-    "url": "https://www.space.com/space-exploration/international-space-station/astronauts-beam-christmas-cheer-to-the-people-of-earth-ive-spent-christmas-away-a-lot-before-but-never-away-from-the-planet-video",
-    "summary": "Astronauts on the International Space Station may not be home for Christmas, but they are spreading the cheer high above Earth.",
-    "source": "Space.com",
-    "published": "2026-12-25T15:53:27+00:00"
   },
   {
     "id": "t8bd18a8d",
@@ -904,23 +1010,13 @@
     "text_file": "state/sources/t091ddbf2.txt"
   },
   {
-    "id": "t58b3cf3a",
-    "origin": "feed",
-    "title": "5 years of the James Webb Space Telescope! See 5 cosmic gifts NASA's flagship space telescope has given astronomers",
-    "url": "https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers",
-    "summary": "The James Webb Space Telescope launched five years ago on Christmas Day 2021; since then, it has given scientists some incredible gifts, some of which were complete surprises.",
-    "source": "Space.com",
-    "published": "2026-12-25T13:00:00+00:00"
-  },
-  {
     "id": "t3481bea6",
     "origin": "feed",
     "title": "Behold! The top 10 space images of 2026",
     "url": "https://www.scientificamerican.com/article/behold-the-top-10-space-images-of-2026/",
     "summary": "From astronauts watching an eclipse behind the moon to a brand-new telescope’s first look at the Milky Way’s heart, here are some of our favorite views of the cosmos",
     "source": "Scientific American",
-    "published": "2026-12-25T13:00:00+00:00",
-    "text_file": "state/sources/t3481bea6.txt"
+    "published": "2026-12-25T13:00:00+00:00"
   },
   {
     "id": "t3d3234ba",
@@ -939,8 +1035,7 @@
     "url": "https://www.scientificamerican.com/article/the-roman-space-telescopes-orion-nebula-image-is-a-gift-that-keeps-on-giving/",
     "summary": "Just in time for the holidays, NASA’s Roman observatory has delivered a new image of this iconic star-formation factory that’s worth exploring—and celebrating",
     "source": "Scientific American",
-    "published": "2026-12-25T11:45:00+00:00",
-    "text_file": "state/sources/t5ed0ccff.txt"
+    "published": "2026-12-25T11:45:00+00:00"
   },
   {
     "id": "t0a3d64bd",
@@ -959,8 +1054,7 @@
     "url": "https://www.scientificamerican.com/article/a-tiny-solar-panel-in-the-eye-can-restore-sight-after-vision-loss/",
     "summary": "The PRIMA implant is approved for use in Europe and could soon be available in the U.S.",
     "source": "Scientific American",
-    "published": "2026-12-25T11:00:00+00:00",
-    "text_file": "state/sources/ta24b6918.txt"
+    "published": "2026-12-25T11:00:00+00:00"
   },
   {
     "id": "t57cbe2cf",
@@ -969,8 +1063,7 @@
     "url": "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope/",
     "summary": "Lulingu was just 18 months old when she was taken from her family and sold into the illegal wildlife trade. After being rescued and rehabilitated, she was finally released into a small population of Grauer’s gorillas in Virunga National Park in Democratic Republic of Congo. Now successfully integrated into the group, Lulingu has given birth […]",
     "source": "Mongabay",
-    "published": "2026-12-25T09:22:07+00:00",
-    "text_file": "state/sources/t57cbe2cf.txt"
+    "published": "2026-12-25T09:22:07+00:00"
   },
   {
     "id": "t341ecc98",
@@ -982,23 +1075,13 @@
     "published": "2026-12-25T09:14:22+00:00"
   },
   {
-    "id": "t17f126cd",
-    "origin": "feed",
-    "title": "Supermoon terakhir dan terbesar pada 2026 menerangi langit malam di Indonesia dan berbagai penjuru dunia",
-    "url": "https://www.bbc.com/indonesia/articles/c6m22zm8rp3yo?at_medium=RSS&at_campaign=rss",
-    "summary": "Cold Moon yang muncul pada Desember menjadi fenomena supermoon terbesar sepanjang 2026, sekaligus yang terbesar sejak 2018.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-25T09:06:12+00:00"
-  },
-  {
     "id": "teef6f19a",
     "origin": "feed",
     "title": "‘Strange laughter’: Zanzibar’s small, furry elephant cousin could fall silent",
     "url": "https://news.mongabay.com/2026/12/strange-laughter-zanzibars-small-furry-elephant-cousin-could-fall-silent/",
     "summary": "Zoologist Hanna Rosti spends a lot of evenings listening to eastern tree hyrax calls. What she’s heard recently on Unguja, the main island in the Zanzibar archipelago, Tanzania, is worrying. Rosti is one of a number of scientists convinced that Zanzibar’s tree hyraxes, furry marmot-sized mammals related to elephants, are a distinct species from similar […]",
     "source": "Mongabay",
-    "published": "2026-12-25T07:04:29+00:00",
-    "text_file": "state/sources/teef6f19a.txt"
+    "published": "2026-12-25T07:04:29+00:00"
   },
   {
     "id": "t17028cbe",
@@ -1068,24 +1151,6 @@
     "text_file": "state/sources/t3188b4f6.txt"
   },
   {
-    "id": "te2e21cfd",
-    "origin": "feed",
-    "title": "What wildlife rangers know about hungry elephants could reshape coexistence in Sri Lanka",
-    "url": "https://news.mongabay.com/2026/12/what-wildlife-rangers-know-about-hungry-elephants-could-reshape-coexistence-in-sri-lanka/",
-    "summary": "COLOMBO — Across Sri Lanka, fences rarely stop a hungry elephant. Yet the people who patrol those boundaries often know what the elephant will eat next. Treating ranger logs as rigorous ecological evidence provides wildlife agencies with a cheaper way to spot flashpoints before a village loses a season’s income. For those tracking human-elephant coexistence […]",
-    "source": "Mongabay",
-    "published": "2026-12-24T22:55:12+00:00"
-  },
-  {
-    "id": "t6fe5f4d8",
-    "origin": "feed",
-    "title": "Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains",
-    "url": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
-    "summary": "Botanists have discovered a new species of orchid in Tanzania, with magenta flowers and a single broad leaf, growing within the spray zone of rushing water in just two valleys in the south of the Udzungwa Mountains. No other populations of the orchids, estimated to total around 1,000 individual plants growing in a few isolated […]",
-    "source": "Mongabay",
-    "published": "2026-12-24T21:12:24+00:00"
-  },
-  {
     "id": "t0ba152fc",
     "origin": "feed",
     "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
@@ -1102,8 +1167,7 @@
     "url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
     "summary": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Britain’s leading mental health charity is calling for a public health campaign to warn people of the dangers of AI chatbots and provide guidance on the safest ways to use them. Dr Sarah Hughes, the chief executive of the mental health charity Mind, said vulnerab",
     "source": "The Guardian Science",
-    "published": "2026-12-24T17:00:28+00:00",
-    "text_file": "state/sources/ta5389621.txt"
+    "published": "2026-12-24T17:00:28+00:00"
   },
   {
     "id": "t7c437509",
@@ -1142,33 +1206,6 @@
     "summary": "A new definition of ultra-processed foods has recently been announced by the US health secretary, Robert F Kennedy Jr, aiming to try and make it clearer what they are, but has it actually helped? The Guardian’s science editor Ian Sample joins Madeleine Finlay to discuss the new definition and what UPFs actually are. Continue reading...",
     "source": "The Guardian Science",
     "published": "2026-12-24T12:06:08+00:00"
-  },
-  {
-    "id": "tf3e44653",
-    "origin": "feed",
-    "title": "Chimps give their friends special treatment",
-    "url": "https://www.scientificamerican.com/article/chimps-give-their-friends-special-treatment/",
-    "summary": "Chimps don’t steal from their friends—and they get mad when friends don’t return the favor",
-    "source": "Scientific American",
-    "published": "2026-12-24T11:45:00+00:00"
-  },
-  {
-    "id": "t97a0e2d9",
-    "origin": "feed",
-    "title": "The 9 wildest animal discoveries of 2026",
-    "url": "https://www.scientificamerican.com/article/the-9-wildest-animal-discoveries-of-2026/",
-    "summary": "Cartwheeling snakes, eavesdropping dogs, a new cat species, and more",
-    "source": "Scientific American",
-    "published": "2026-12-24T11:30:00+00:00"
-  },
-  {
-    "id": "t74a25a17",
-    "origin": "feed",
-    "title": "In 2026 scientists came the closest yet to creating artificial lifes",
-    "url": "https://www.scientificamerican.com/article/in-2026-scientists-came-the-closest-yet-to-creating-artificial-life/",
-    "summary": "A new synthetic cell marked a breakthrough in the quest to build life from scratch",
-    "source": "Scientific American",
-    "published": "2026-12-24T11:00:00+00:00"
   },
   {
     "id": "t678f81bc",
@@ -1226,33 +1263,6 @@
     "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
     "source": "NASA",
     "published": "2026-12-23T22:42:08+00:00"
-  },
-  {
-    "id": "t4b220425",
-    "origin": "feed",
-    "title": "The Guardian view on the star of Bethlehem: modern humanity needs its guiding lights too. | Editorial",
-    "url": "https://www.theguardian.com/commentisfree/2026/dec/23/the-guardian-view-on-the-star-of-bethlehem-modern-humanity-needs-its-guiding-lights-too",
-    "summary": "A study has concluded that the astronomy in the gospel of Matthew does not stand up to scientific scrutiny. There is, though, a bigger picture to consider For followers of astronomy and celestial matters in general, it has been an unusually lively buildup to Christmas. An impressive supermoon is currently lighting up the winter night, at least when skies are clear. Earlier this month, Nicolaus Cop",
-    "source": "The Guardian Science",
-    "published": "2026-12-23T18:30:39+00:00"
-  },
-  {
-    "id": "t9db1b988",
-    "origin": "feed",
-    "title": "Anthropic turns cryptography on its head with more than 200 new results",
-    "url": "https://www.scientificamerican.com/article/anthropic-turns-cryptography-on-its-head-with-more-than-200-new-results/",
-    "summary": "The 222 papers span all areas of theoretical cryptography",
-    "source": "Scientific American",
-    "published": "2026-12-23T17:45:00+00:00"
-  },
-  {
-    "id": "tb72d19df",
-    "origin": "feed",
-    "title": "The year AI came for math",
-    "url": "https://www.scientificamerican.com/article/ai-comes-for-math/",
-    "summary": "Eight mathematicians talk about the potential (and peril) of AI systems that have stormed through some of the field’s most famous open problems in 2026",
-    "source": "Scientific American",
-    "published": "2026-12-23T17:30:00+00:00"
   },
   {
     "id": "t3697408a",
@@ -1339,8 +1349,7 @@
     "url": "https://www.newscientist.com/article/2606011-some-genes-have-memories-and-were-learning-how-to-manipulate-them/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "Certain genes can \"remember\" if they have been needed in the past and respond much more quickly if needed again, such as to protect against extreme heat",
     "source": "New Scientist",
-    "published": "2026-12-23T14:00:00+00:00",
-    "text_file": "state/sources/t57540c5c.txt"
+    "published": "2026-12-23T14:00:00+00:00"
   },
   {
     "id": "t8e56983e",
@@ -1359,15 +1368,6 @@
     "summary": "We wanted to know what the best science-fiction novel is, so we asked the experts: the writers. Here, Tade Thompson reveals his choice – a classic of the genre if there ever was one",
     "source": "New Scientist",
     "published": "2026-12-23T11:00:00+00:00"
-  },
-  {
-    "id": "t2adb4e9e",
-    "origin": "feed",
-    "title": "Batteries will soon be providing much of the power you use at home",
-    "url": "https://www.newscientist.com/article/2601148-2027-will-be-the-year-batteries-start-providing-much-of-your-power/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "Vast amounts of battery storage are helping to balance power grids and store surplus renewable energy for use later, and global capacity is set to grow 10-fold in the next decade",
-    "source": "New Scientist",
-    "published": "2026-12-23T08:00:00+00:00"
   },
   {
     "id": "t229b3a34",
