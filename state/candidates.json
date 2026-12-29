@@ -1,5 +1,105 @@
 [
   {
+    "id": "t1fd9afdc",
+    "origin": "feed",
+    "title": "Layered superconductor withstands extreme magnetic fields",
+    "url": "https://phys.org/news/2026-12-layered-superconductor-extreme-magnetic-fields.html",
+    "summary": "Superconductors are materials that exhibit an electrical resistance of zero under suitable conditions of temperature, magnetic field and current. These materials are highly advantageous for the development of many technologies, ranging from medical devices to quantum computers, particle accelerators, fusion reactors and photonic circuits.",
+    "source": "Phys.org",
+    "published": "2026-12-29T11:40:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t13b21128",
+    "origin": "feed",
+    "title": "Stephen Baxter chooses his favourite science-fiction novel",
+    "url": "https://www.newscientist.com/article/2604759-stephen-baxter-chooses-his-favourite-science-fiction-novel/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "summary": "We wanted to know what the best science-fiction novel is, so we asked the experts: the writers. Here, Stephen Baxter makes a case for a classic tale of alien invasion",
+    "source": "New Scientist",
+    "published": "2026-12-29T11:00:00+00:00",
+    "text_file": "state/sources/t13b21128.txt"
+  },
+  {
+    "id": "te779bcd5",
+    "origin": "feed",
+    "title": "13 standout health stories in 2026, from curing diabetes to recording the brain in the 'twilight' between life and death",
+    "url": "https://www.livescience.com/health/13-standout-health-stories-in-2026-from-curing-diabetes-to-recording-the-brain-in-the-twilight-between-life-and-death",
+    "summary": "Here are 13 of our best health stories from 2026, which highlight scientists chasing a cure for diabetes, combating antibiotic resistance around the world, and mapping the clitoris for the first time.",
+    "source": "Live Science",
+    "published": "2026-12-29T11:00:00+00:00",
+    "text_file": "state/sources/te779bcd5.txt"
+  },
+  {
+    "id": "t6637b1ea",
+    "origin": "feed",
+    "title": "The top 10 astronomical discoveries of 2026",
+    "url": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
+    "summary": "From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.",
+    "source": "Space.com",
+    "published": "2026-12-29T11:00:00+00:00",
+    "text_file": "state/sources/t6637b1ea.txt"
+  },
+  {
+    "id": "ta8c9154a",
+    "origin": "feed",
+    "title": "Watch live as 2 astronauts finish coolant pump fix on ISS spacewalk today",
+    "url": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
+    "summary": "Two astronauts will perform the third in a series of three spacewalks to replace a failed coolant pump module outside of the International Space Station on Tuesday, Dec. 29, 2026.",
+    "source": "Space.com",
+    "published": "2026-12-29T11:00:00+00:00",
+    "text_file": "state/sources/ta8c9154a.txt"
+  },
+  {
+    "id": "tf2e803ed",
+    "origin": "feed",
+    "title": "A telescope that films the sky just kick-started a new era of astronomy",
+    "url": "https://www.scientificamerican.com/article/a-telescope-that-films-the-sky-just-kick-started-a-new-era-of-astronomy/",
+    "summary": "The Vera C. Rubin Observatory began a 10-year science survey this year that will shape our view of the cosmos",
+    "source": "Scientific American",
+    "published": "2026-12-29T11:00:00+00:00",
+    "text_file": "state/sources/tf2e803ed.txt"
+  },
+  {
+    "id": "tfef5e6fe",
+    "origin": "feed",
+    "title": "An AI listening network could reveal how climate change is affecting Pantanal wildlife",
+    "url": "https://news.mongabay.com/2026/12/an-ai-listening-network-could-reveal-how-climate-change-is-affecting-pantanal-wildlife/",
+    "summary": "BARRANCO ALTO, Brazil — During the worst years of flooding here, ranchers rush to load crops into their boats and lead livestock to higher ground. The floodwaters have been known to reach over a meter high, or more than 3 feet, in the worst years, washing into homes, swallowing up roads, and leaving cattle trying […]",
+    "source": "Mongabay",
+    "published": "2026-12-29T10:58:53+00:00",
+    "text_file": "state/sources/tfef5e6fe.txt"
+  },
+  {
+    "id": "t4798cfb7",
+    "origin": "feed",
+    "title": "Intercepting cancer allows us to stop the disease before it even starts",
+    "url": "https://www.newscientist.com/article/2603860-cancer-inception-is-allowing-us-to-stop-the-disease-before-it-even-starts/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "summary": "We are starting to use less aggressive, preventative cancer treatments to target people most at risk of some breast, pancreatic and blood cancers before disease even takes hold",
+    "source": "New Scientist",
+    "published": "2026-12-29T10:30:00+00:00",
+    "text_file": "state/sources/t4798cfb7.txt"
+  },
+  {
+    "id": "t1f627572",
+    "origin": "feed",
+    "title": "New cell-level mapping links mitochondrial shape changes to gene expression",
+    "url": "https://phys.org/news/2026-12-cell-links-mitochondrial-gene.html",
+    "summary": "Mitochondria—the well-known powerhouses of the cell—can show variations in their size and shape under disease-induced stress. Researchers at Nagoya University in Japan have developed a new method that links mitochondrial shape with gene expression in the same individual human neural cells, paving the way for enhanced identification of disease-associated cellular changes.",
+    "source": "Phys.org",
+    "published": "2026-12-29T10:00:03+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t643c74c9",
+    "origin": "feed",
+    "title": "Exposure to climate extremes could soar in fast-growing cities as climate change and urban growth collide",
+    "url": "https://phys.org/news/2026-12-exposure-climate-extremes-soar-fast.html",
+    "summary": "Climate change and fast-growing urban populations could combine to expose city dwellers to far more extreme heat and extreme rainfall by 2100, with cities in Asia and Africa facing the heaviest burdens, according to a new article published in Frontiers in Science.",
+    "source": "Phys.org",
+    "published": "2026-12-29T10:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
     "id": "tfd3ef88d",
     "origin": "feed",
     "title": "Mongabay’s most-read Southeast Asia stories of 2026",
@@ -176,8 +276,7 @@
     "url": "https://news.mongabay.com/2026/12/study-in-rwanda-and-tanzania-develops-a-more-equitable-way-to-count-trees/",
     "summary": "Neighboring countries Rwanda and Tanzania look very different from above: Smaller Rwanda is hilly, densely populated and peppered with small farms; Tanzania is larger and flatter, with thick woodlands and vast savannas. Despite these differences, these two countries share an aim: Both are trying to increase the number of trees within their borders in order […]",
     "source": "Mongabay",
-    "published": "2026-12-29T02:53:44+00:00",
-    "text_file": "state/sources/t69a5c8dd.txt"
+    "published": "2026-12-29T02:53:44+00:00"
   },
   {
     "id": "t8b954607",
@@ -264,8 +363,7 @@
     "url": "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html",
     "summary": "Selective excitation of molecular vibrations offers a promising route toward controlling chemical reactions. The vibrational energy of a molecule is quantized, forming a ladder of discrete energy levels. Through successive absorption of infrared (IR) photons, molecules can be excited stepwise into higher vibrational states. This process, known as vibrational ladder climbing (VLC), concentrates ene",
     "source": "Phys.org",
-    "published": "2026-12-28T21:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-28T21:00:01+00:00"
   },
   {
     "id": "t7a31939b",
@@ -284,8 +382,7 @@
     "url": "https://phys.org/news/2026-12-moon-sun-team-banner-year.html",
     "summary": "The moon and sun team up in 2027 for another banner year of space spectaculars.",
     "source": "Phys.org",
-    "published": "2026-12-28T20:40:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-28T20:40:01+00:00"
   },
   {
     "id": "t6961aaee",
@@ -294,8 +391,7 @@
     "url": "https://phys.org/news/2026-12-surveillance-cameras-focused-diverse-communities.html",
     "summary": "Drive to Home Depot to pick up some paint, drop off your children at school or head across town for a doctor's appointment, and chances are your movements are being recorded in a database accessible to police.",
     "source": "Phys.org",
-    "published": "2026-12-28T20:28:43+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-28T20:28:43+00:00"
   },
   {
     "id": "t30e5b2a2",
@@ -314,33 +410,6 @@
     "summary": "A study by the University of Granada (UGR), published in the journal International Journal of Gastronomy and Food Science, examines how to encourage the acceptance of edible insects as a sustainable food alternative in Spain.",
     "source": "Phys.org",
     "published": "2026-12-28T20:00:04+00:00"
-  },
-  {
-    "id": "t15f1e352",
-    "origin": "feed",
-    "title": "Researchers uncover host–guest structures in the amorphous regions of a polymer",
-    "url": "https://phys.org/news/2026-12-uncover-hostguest-amorphous-regions-polymer.html",
-    "summary": "Understanding how molecules enter and occupy spaces within disordered materials is important for investigating their internal structures. Researchers at Keio University and Kanazawa University have found that when solvent molecules enter the amorphous regions of a polymer, a distinctive X-ray diffraction signal known as the first sharp diffraction peak (FSDP) becomes weaker. The findings support t",
-    "source": "Phys.org",
-    "published": "2026-12-28T20:00:01+00:00"
-  },
-  {
-    "id": "t49b6916c",
-    "origin": "feed",
-    "title": "New study reveals masses of both stars in HD 70510",
-    "url": "https://phys.org/news/2026-12-reveals-masses-stars-hd.html",
-    "summary": "Stellar masses are essential for understanding how stars are structured and how they evolve. Binary systems provide valuable mass constraints, but the unknown orbital inclination often prevents astronomers from determining the individual masses of stars in non-eclipsing systems. Stellar pulsations offer an independent way to constrain stellar properties and help overcome this limitation.",
-    "source": "Phys.org",
-    "published": "2026-12-28T19:40:01+00:00"
-  },
-  {
-    "id": "t4c7b108a",
-    "origin": "feed",
-    "title": "Scientists build a nickel-based Prussian blue analog once thought impossible",
-    "url": "https://phys.org/news/2026-12-scientists-nickel-based-prussian-blue.html",
-    "summary": "A research team led by Kyushu University has synthesized the first Prussian blue analog (PBA) whose three-dimensional framework has nickel ions at every metal site, a structure long thought to be impossible. In lab tests, the sodium-containing sample let protons, or positively charged hydrogen ions, pass through it more easily than through any previously reported PBA. Such materials are promising ",
-    "source": "Phys.org",
-    "published": "2026-12-28T19:30:01+00:00"
   },
   {
     "id": "t33de1776",
@@ -456,7 +525,7 @@
     "origin": "feed",
     "title": "What does 'Sagittarius A*' mean?",
     "url": "https://www.livescience.com/space/science-word-of-the-day-sagittarius-a",
-    "summary": "Pronunciation: saj-uh-TEHR'-ee-uhs AY'-star",
+    "summary": "Pronunciation : saj-uh-TEHR'-ee-uhs AY'-star",
     "source": "Live Science",
     "published": "2026-12-28T14:00:00+00:00",
     "text_file": "state/sources/t11570bf4.txt"
@@ -489,15 +558,6 @@
     "summary": "In the Indian Himalayas, some women farmers are cultivating rare and threatened medicinal herbs to restore high-elevation species that are declining in the wild, reports contributor Swati Thapa for Mongabay. In the northern state of Uttarakhand, herbs like kutki (Picrorhiza kurroa) grow in alpine meadows (bugyals) at elevations of 2,000 meters (about 6,600 feet) or […]",
     "source": "Mongabay",
     "published": "2026-12-28T13:51:10+00:00"
-  },
-  {
-    "id": "t8365dbce",
-    "origin": "feed",
-    "title": "Adidas, Zara and other major fashion brands linked to Indonesian deforestation through popular textile fabric",
-    "url": "https://news.mongabay.com/2026/12/adidas-zara-and-other-major-fashion-brands-linked-to-indonesian-deforestation-through-popular-textile-fabric/",
-    "summary": "Environmental groups have criticized Royal Golden Eagle (RGE) Pte. Ltd., one of the world’s largest manufacturers of the popular plant-based textile viscose rayon, after one of its subsidiaries was found working with suppliers who deforested parts of Indonesia. A Mongabay review of import records, company websites and corporate sustainability documents shows major brands including Old […]",
-    "source": "Mongabay",
-    "published": "2026-12-28T13:30:36+00:00"
   },
   {
     "id": "t10cf783b",
@@ -566,8 +626,7 @@
     "url": "https://www.livescience.com/archaeology/nok-head-a-2-500-year-old-sculpture-from-nigeria-made-by-a-lost-african-culture",
     "summary": "Almost nothing is known about the enigmatic Nok culture that lived in central Nigeria two millennia ago, but they left behind dozens of life-size clay sculptures.",
     "source": "Live Science",
-    "published": "2026-12-28T11:00:00+00:00",
-    "text_file": "state/sources/t4f461fce.txt"
+    "published": "2026-12-28T11:00:00+00:00"
   },
   {
     "id": "te674f1bd",
@@ -811,8 +870,7 @@
     "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
     "summary": "On Dec. 27, 1984, one of the most famous Mars meteorites was found in Antarctica. Here's why it matters to this day.",
     "source": "Space.com",
-    "published": "2026-12-27T16:30:24+00:00",
-    "text_file": "state/sources/t88ef60b6.txt"
+    "published": "2026-12-27T16:30:24+00:00"
   },
   {
     "id": "t96f4dc5d",
@@ -873,15 +931,6 @@
     "published": "2026-12-27T15:00:00+00:00"
   },
   {
-    "id": "t7191e854",
-    "origin": "feed",
-    "title": "What does 'Wallace Line' mean?",
-    "url": "https://www.livescience.com/planet-earth/science-word-of-the-day-wallace-line",
-    "summary": "Pronunciation: WAH'-liss line",
-    "source": "Live Science",
-    "published": "2026-12-27T14:00:00+00:00"
-  },
-  {
     "id": "t592a876d",
     "origin": "feed",
     "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
@@ -897,8 +946,7 @@
     "url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
     "summary": "From northern lights dancing above a Boeing Dreamliner to totality over Greenland, we celebrate some of the most spectacular images shared by our readers and contributors this year.",
     "source": "Space.com",
-    "published": "2026-12-27T13:00:00+00:00",
-    "text_file": "state/sources/tcadc1ac0.txt"
+    "published": "2026-12-27T13:00:00+00:00"
   },
   {
     "id": "tc392012b",
@@ -935,8 +983,7 @@
     "url": "https://www.scientificamerican.com/article/how-anthropic-project-glasswing-used-ai-to-uncover-security-flaws/",
     "summary": "With Project Glasswing, Anthropic turned AI’s newfound prowess at hacking into a powerful tool for cybersecurity",
     "source": "Scientific American",
-    "published": "2026-12-27T11:00:00+00:00",
-    "text_file": "state/sources/td3ac6ba1.txt"
+    "published": "2026-12-27T11:00:00+00:00"
   },
   {
     "id": "t5cabb694",
@@ -1078,15 +1125,6 @@
     "published": "2026-12-26T12:00:00+00:00"
   },
   {
-    "id": "t18ad8df6",
-    "origin": "feed",
-    "title": "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight",
-    "url": "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27",
-    "summary": "The gas giant Jupiter and the waning moon will meet for a gorgeous rendezvous overnight on Dec. 26-27. Here's how to see it.",
-    "source": "Space.com",
-    "published": "2026-12-26T11:00:00+00:00"
-  },
-  {
     "id": "t68e55aa8",
     "origin": "feed",
     "title": "This geothermal power plant generated electricity a mile underwater",
@@ -1143,15 +1181,6 @@
     "text_file": "state/sources/t92ae3cd4.txt"
   },
   {
-    "id": "t1445ad7d",
-    "origin": "feed",
-    "title": "Scientists make Dune sandworms a reality for underground and undersea exploration",
-    "url": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
-    "summary": "A self-burrowing probe inspired by the movement of sandworms from “Dune” could offer a new way to investigate what lies beneath Earth's surface.",
-    "source": "Space.com",
-    "published": "2026-12-25T17:00:00+00:00"
-  },
-  {
     "id": "t091ddbf2",
     "origin": "feed",
     "title": "Problematic capsules to next-gen moon landers: Nasa looks to bigger horizons in 2027",
@@ -1179,15 +1208,6 @@
     "source": "The Guardian Science",
     "published": "2026-12-25T12:00:52+00:00",
     "text_file": "state/sources/t3d3234ba.txt"
-  },
-  {
-    "id": "t5ed0ccff",
-    "origin": "feed",
-    "title": "The Roman Space Telescope’s Orion Nebula image is a gift that keeps on giving",
-    "url": "https://www.scientificamerican.com/article/the-roman-space-telescopes-orion-nebula-image-is-a-gift-that-keeps-on-giving/",
-    "summary": "Just in time for the holidays, NASA’s Roman observatory has delivered a new image of this iconic star-formation factory that’s worth exploring—and celebrating",
-    "source": "Scientific American",
-    "published": "2026-12-25T11:45:00+00:00"
   },
   {
     "id": "t73ca723b",
@@ -1271,8 +1291,7 @@
     "url": "https://www.newscientist.com/article/2606104-we-finally-know-which-neurons-trigger-the-release-of-breast-milk/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "The discovery of nipple neurons that sense suckling and induce lactation could lead to a better understanding of why some people are unable to breastfeed",
     "source": "New Scientist",
-    "published": "2026-12-24T13:00:00+00:00",
-    "text_file": "state/sources/t11e67c3b.txt"
+    "published": "2026-12-24T13:00:00+00:00"
   },
   {
     "id": "ta880f978",
@@ -1290,8 +1309,7 @@
     "url": "https://www.newscientist.com/article/2602885-well-soon-find-out-if-banning-social-media-boosts-childrens-mental-health/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
     "summary": "Social media has been implicated in worsening mental health problems among young people. In 2027, the results of the first randomised trial into the issue will confirm whether these concerns are valid",
     "source": "New Scientist",
-    "published": "2026-12-24T08:00:00+00:00",
-    "text_file": "state/sources/t538a13bb.txt"
+    "published": "2026-12-24T08:00:00+00:00"
   },
   {
     "id": "t62cf9ad6",
@@ -1361,24 +1379,6 @@
     "summary": "Certain genes can \"remember\" if they have been needed in the past and respond much more quickly if needed again, such as to protect against extreme heat",
     "source": "New Scientist",
     "published": "2026-12-23T14:00:00+00:00"
-  },
-  {
-    "id": "t8e56983e",
-    "origin": "feed",
-    "title": "A long-standing myth about giant planets may finally be proved wrong",
-    "url": "https://www.newscientist.com/article/2605657-a-long-standing-myth-about-giant-planets-may-finally-be-proved-wrong/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "It has long been thought that as giant planets form, they may make it difficult or impossible for smaller worlds to grow in the same planetary system – but it seems the opposite is true",
-    "source": "New Scientist",
-    "published": "2026-12-23T12:00:00+00:00"
-  },
-  {
-    "id": "t8115b7e1",
-    "origin": "feed",
-    "title": "Tade Thompson chooses his favourite science-fiction novel",
-    "url": "https://www.newscientist.com/article/2604752-tade-thompson-chooses-his-favourite-science-fiction-novel/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "summary": "We wanted to know what the best science-fiction novel is, so we asked the experts: the writers. Here, Tade Thompson reveals his choice – a classic of the genre if there ever was one",
-    "source": "New Scientist",
-    "published": "2026-12-23T11:00:00+00:00"
   },
   {
     "id": "t229b3a34",
