@@ -1,5 +1,25 @@
 [
   {
+    "id": "t05d49743",
+    "origin": "feed",
+    "title": "Ordered gold nanoparticles spread optical enhancement beyond isolated hot spots",
+    "url": "https://phys.org/news/2026-12-gold-nanoparticles-optical-isolated-hot.html",
+    "summary": "A new study has achieved large-area and spatially uniform surface plasmon field enhancement by assembling ultrasmall gold nanoparticles into ordered monolayer superlattices. Led by Professor Yang Liangbao from the Hefei Institutes of Physical Science of the Chinese Academy of Sciences, the study was published in Nano Letters on Dec. 21.",
+    "source": "Phys.org",
+    "published": "2026-12-28T23:40:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tc21a64bc",
+    "origin": "feed",
+    "title": "The Double Cluster in Perseus isn't a true binary after all",
+    "url": "https://phys.org/news/2026-12-cluster-perseus-isnt-true-binary.html",
+    "summary": "For decades before the Gaia era, the Double Cluster in Perseus—h and χ Persei (NGC 869 and NGC 884)—was the only known example of a binary open cluster. If you look up between Perseus and Cassiopeia on a clear, dark night, you can see them side by side. For a long time, they looked like cosmic twins: similar ages, shared sky positions and comparable motions, making them a magnet for observers and ",
+    "source": "Phys.org",
+    "published": "2026-12-28T22:40:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
     "id": "t459d3760",
     "origin": "feed",
     "title": "Blending storm motion and deep learning to improve short-term rain forecasts for flood-prone basins",
@@ -66,8 +86,7 @@
     "url": "https://phys.org/news/2026-12-survey-results-paths-resistance-edible.html",
     "summary": "A study by the University of Granada (UGR), published in the journal International Journal of Gastronomy and Food Science, examines how to encourage the acceptance of edible insects as a sustainable food alternative in Spain.",
     "source": "Phys.org",
-    "published": "2026-12-28T20:00:04+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-28T20:00:04+00:00"
   },
   {
     "id": "t15f1e352",
@@ -76,8 +95,7 @@
     "url": "https://phys.org/news/2026-12-uncover-hostguest-amorphous-regions-polymer.html",
     "summary": "Understanding how molecules enter and occupy spaces within disordered materials is important for investigating their internal structures. Researchers at Keio University and Kanazawa University have found that when solvent molecules enter the amorphous regions of a polymer, a distinctive X-ray diffraction signal known as the first sharp diffraction peak (FSDP) becomes weaker. The findings support t",
     "source": "Phys.org",
-    "published": "2026-12-28T20:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-28T20:00:01+00:00"
   },
   {
     "id": "t49b6916c",
@@ -105,24 +123,6 @@
     "summary": "Extrusion bioprinting offers a promising approach to constructing tissue-like structures by depositing living cells within hydrogel-based bioinks. However, a major challenge is that bioinks must be mechanically stable enough to maintain printed shapes while remaining dynamic at the molecular level to accommodate cell spreading and proliferation.",
     "source": "Phys.org",
     "published": "2026-12-28T19:20:01+00:00"
-  },
-  {
-    "id": "t0da56662",
-    "origin": "feed",
-    "title": "Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials",
-    "url": "https://phys.org/news/2026-12-physicists-reveal-electron-interactions-reverse.html",
-    "summary": "Applying a weak magnetic field to an atomically thin layer of moiré quantum material can trigger a magnetic response in exactly the opposite direction from what conventional simplified theories predict. A new study led by Professor Li Xiao from the Department of Physics at City University of Hong Kong (CityUHK) and his research team reveals that collective electron rearrangement can reverse the si",
-    "source": "Phys.org",
-    "published": "2026-12-28T19:10:01+00:00"
-  },
-  {
-    "id": "tda56318f",
-    "origin": "feed",
-    "title": "Antarctic air bubbles reveal a 500-year lag between temperature and CO₂ peaks during past warmings",
-    "url": "https://phys.org/news/2026-12-antarctic-air-reveal-year-lag.html",
-    "summary": "During the major deglaciations of the past, roughly 500 years elapsed between the peak temperature in Antarctica and the peak in atmospheric CO₂ concentration. Without calling into question the role of CO₂ in today's human-induced warming, these new results from research led by CNRS scientists suggest that natural carbon reservoirs kept responding to the initial warming for several centuries. The ",
-    "source": "Phys.org",
-    "published": "2026-12-28T19:00:06+00:00"
   },
   {
     "id": "t33de1776",
@@ -397,9 +397,9 @@
   {
     "id": "t09f632ee",
     "origin": "feed",
-    "title": "NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it live",
+    "title": "NASA's Artemis III SLS 'short stack' rocket arrives at launch pad for fueling test",
     "url": "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live",
-    "summary": "NASA is rolling out its Artemis III Space Launch System (SLS) rocket to its launch pad on Monday, Dec. 28, 2026, to watch out for hydrogen leaks during a fueling test.",
+    "summary": "NASA rolled out its Artemis III Space Launch System (SLS) rocket to the launch pad on Monday, Dec. 28, 2026 ahead of a fueling test.",
     "source": "Space.com",
     "published": "2026-12-28T11:00:00+00:00",
     "text_file": "state/sources/t09f632ee.txt"
@@ -463,6 +463,16 @@
     "source": "BBC Indonesia",
     "published": "2026-12-28T10:22:17+00:00",
     "text_file": "state/sources/tc3c7e522.txt"
+  },
+  {
+    "id": "t712b6d53",
+    "origin": "feed",
+    "title": "Conservation storytelling: lessons from the field",
+    "url": "https://news.mongabay.com/short-article/2026/12/conservation-storytelling-lessons-from-the-field/",
+    "summary": "What does it take to tell conservation stories from the field? For the past two years, reporter Izzy Sasada has been reporting for Mongabay, documenting the people, places and challenges shaping conservation across Southeast Asia. Her work has taken her across Malaysia, Singapore and Borneo. Over mangrove swamps, into deep jungle, and across rivers and […]",
+    "source": "Mongabay",
+    "published": "2026-12-28T10:20:19+00:00",
+    "text_file": "state/sources/t712b6d53.txt"
   },
   {
     "id": "t1cda7620",
@@ -551,8 +561,7 @@
     "url": "https://news.mongabay.com/2026/12/fungi-show-low-cost-eco-friendly-potential-to-boost-tigernut-yields/",
     "summary": "There’s a type of soil well-known to smallholder farmers in many humid parts of West Africa, like in Nigeria and Cameroon, that really frustrates them. It’s a deep soil that’s accumulated over geological epochs, and that is vexingly incapable of retaining the nutrients needed for healthy harvests. It’s what soil taxonomists call a “paleudult” soil […]",
     "source": "Mongabay",
-    "published": "2026-12-28T04:37:16+00:00",
-    "text_file": "state/sources/t68cc82a1.txt"
+    "published": "2026-12-28T04:37:16+00:00"
   },
   {
     "id": "t11fa38d0",
@@ -738,7 +747,7 @@
     "summary": "Google kembali merilis laporan tahunan Year in Search 2026 yang merangkum berbagai topik, peristiwa, hingga sosok yang ...",
     "source": "Antara Tekno",
     "published": "2026-12-27T12:29:27+00:00",
-    "text_file": "state/sources/tc392012b.txt"
+    "fetch_error": "TimeoutError: The read operation timed out"
   },
   {
     "id": "t30a7cf27",
@@ -1161,15 +1170,6 @@
     "published": "2026-12-25T09:14:22+00:00"
   },
   {
-    "id": "teef6f19a",
-    "origin": "feed",
-    "title": "‘Strange laughter’: Zanzibar’s small, furry elephant cousin could fall silent",
-    "url": "https://news.mongabay.com/2026/12/strange-laughter-zanzibars-small-furry-elephant-cousin-could-fall-silent/",
-    "summary": "Zoologist Hanna Rosti spends a lot of evenings listening to eastern tree hyrax calls. What she’s heard recently on Unguja, the main island in the Zanzibar archipelago, Tanzania, is worrying. Rosti is one of a number of scientists convinced that Zanzibar’s tree hyraxes, furry marmot-sized mammals related to elephants, are a distinct species from similar […]",
-    "source": "Mongabay",
-    "published": "2026-12-25T07:04:29+00:00"
-  },
-  {
     "id": "t73ca723b",
     "origin": "feed",
     "title": "The best year: In 1986, my lab made a discovery that would change our understanding of life | Paul Nurse",
@@ -1466,6 +1466,16 @@
     "published": "2026-12-22T01:59:52+00:00"
   },
   {
+    "id": "tc60a1eee",
+    "origin": "feed",
+    "title": "Catatan Akhir Tahun: Menanti Kehadiran UU Masyarakat Adat",
+    "url": "https://mongabay.co.id/2026/12/28/catatan-akhir-tahun-menanti-kehadiran-uu-masyarakat-adat/",
+    "summary": "Rombongan Koalisi Kawal Rancangan Undang-undang Masyarakat Adat (RUUMA) tiba di Gedung DPR sebelum pukul 9.00 WIB, 8 Desember lalu. Mereka memasuki Ruang Rapat Paripurna, Gedung Nusantara II Lantai III, tak sabar mendengarkan pendapat fraksi-fraksi DPR terhadap RUUMA, yang proses pengesahannya menjadi UU mandek selama kurang lebih 18 tahun. Rapat paripurna ini menjadi satu lagi momen […] The post ",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/tc60a1eee.txt"
+  },
+  {
     "id": "tc55e8ff1",
     "origin": "feed",
     "title": "Catatan Akhir Tahun: Dua Ancaman Nyata Kucing Kuwuk, Perdagangan Liar dan Perkawinan Silang",
@@ -1532,8 +1542,7 @@
     "url": "https://mongabay.co.id/2026/12/27/waswas-pembangkit-panas-bumi-ganggu-kedaulatan-pangan-lembah-gunung-patah/",
     "summary": "Lahan-lahan (ataran) sawah di Semende di lembah Gunung Patah terlihat sepi. Padi sudah panen sejak dua bulan lalu, tetapi bibit baru tak kunjung petani tanam. Musim tanam mundur karena tak ada pengairan. “Kalau begini, panen tahun depan bisa lebih kacau lagi,”kata Hasan Zen, tokoh adat di Desa Muara Tenang, Kecamatan Semende Darat Tengah, Kabupaten […] The post Waswas Pembangkit Panas Bumi Ganggu ",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/ted7c0c9e.txt"
+    "published": ""
   },
   {
     "id": "t726c8fe3",
@@ -1568,15 +1577,6 @@
     "title": "Kucing “Penghuni Langit”, Bertahan di Puncak Beku Gunung Wutai pada Ketinggian 3.000 Meter",
     "url": "https://mongabay.co.id/2026/12/27/kucing-penghuni-langit-bertahan-di-puncak-beku-gunung-wutai-pada-ketinggian-3-000-meter/",
     "summary": "Kucing domestik (Felis catus) dikenal mampu hidup di lingkungan yang sangat beragam, mulai dari permukiman padat di daerah tropis hingga desa pegunungan yang bersalju pada musim dingin. Kemampuan itu ditopang oleh tubuh yang cukup lentur dalam menghadapi perubahan suhu, ditambah perilaku mencari tempat hangat ketika udara mendingin. Meski begitu, daya tahan seekor kucing tetap ada […] The post Kuc",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t9a7c5cf4",
-    "origin": "feed",
-    "title": "Kejadian Karhutla yang Terus Berulang, Bagaimana Negara Bertanggung Jawab?",
-    "url": "https://mongabay.co.id/2026/12/27/kejadian-karhutla-yang-terus-berulang-bagaimana-negara-bertanggung-jawab/",
-    "summary": "Yuk, ikuti WhatsApp Channel Mongabay Indonesia dan dapatkan artikel terbaru setiap harinya. Kebakaran hutan dan lahan (karhutla) kembali menjadi ancaman serius di tahun 2026. Fenomena El Niño meningkatkan resiko kebakaran serta kekeringan di berbagai wilayah. Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) telah mengingatkan potensi kemarau yang datang lebih awal, berlangsung lebih lama, dan ",
     "source": "Mongabay Indonesia",
     "published": ""
   }
