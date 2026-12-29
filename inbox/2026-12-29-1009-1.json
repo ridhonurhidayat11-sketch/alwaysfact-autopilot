@@ -1,0 +1,169 @@
+{
+ "topic_id": "tafe4ff38",
+ "source_url": "https://theconversation.com/apa-yang-terjadi-jika-seluruh-internet-mati-total-299306",
+ "risk": "low",
+ "post": {
+  "topic": "Bisakah seluruh internet mati sekaligus?",
+  "image_query": "Submarine communications cable",
+  "pillar": "Benda sehari-hari yang rumit",
+  "hook_options": [
+   "Bisakah seluruh internet mati sekaligus?",
+   "Apa jadinya kalau internet mati total?"
+  ],
+  "slides": [
+   {
+    "type": "hook",
+    "title": "Bisakah seluruh internet mati sekaligus?",
+    "body": "Banyak orang takut internet mati total, padahal internet itu jaringan kabel dan sinyal yang dipakai semua aplikasi di HP-mu.",
+    "takeaway": "Internet itu bukan satu mesin.",
+    "icon": "globe"
+   },
+   {
+    "type": "fact",
+    "title": "Tidak ada tombol matinya",
+    "body": "Internet bukan satu alat raksasa seperti HP atau TV. **Tidak ada satu tombol** yang bisa mematikan semuanya.",
+    "takeaway": "Tidak ada satu tombol pemadam internet.",
+    "icon": "bolt",
+    "image_query": "Submarine communications cable"
+   },
+   {
+    "type": "fact",
+    "title": "Seperti jalan raya",
+    "body": "Data berjalan lewat kabel di dasar laut, Wi-Fi, dan satelit. Kalau satu jalan ditutup, biasanya masih ada **rute lain**, walau lebih lambat.",
+    "takeaway": "Jalur alternatif membuat internet tangguh.",
+    "icon": "globe",
+    "viz": {
+     "kind": "steps",
+     "items": [
+      "Kabel laut",
+      "Wi-Fi",
+      "Satelit"
+     ],
+     "caption": "Jalur yang dipakai internet"
+    }
+   },
+   {
+    "type": "fact",
+    "title": "Yang rapuh: satu akun untuk semua",
+    "body": "Bayangkan satu akun Google atau Microsoft dipakai masuk ke sekolah, kampus, atau kantor. Kalau itu error, **semuanya ikut macet**.",
+    "takeaway": "Bukan internetnya yang mati, tapi layanannya.",
+    "icon": "magnifier"
+   },
+   {
+    "type": "fact",
+    "title": "Kaitannya denganmu",
+    "body": "Simpan **kartu fisik dan sedikit uang tunai**. Jangan bergantung penuh pada dompet digital di HP.",
+    "takeaway": "Siapkan cadangan sebelum ada gangguan.",
+    "icon": "bulb"
+   },
+   {
+    "type": "fact",
+    "title": "Kabar baiknya",
+    "body": "Internet mati total **sangat kecil kemungkinannya**. Yang lebih mungkin terganggu adalah layanan tertentu.",
+    "takeaway": "Mati total hampir tidak mungkin.",
+    "icon": "heart"
+   },
+   {
+    "type": "cta",
+    "title": "Ikuti @alwaysfact_",
+    "body": "Kirim ke temanmu yang suka panik soal internet, lalu ikuti @alwaysfact_ untuk fakta sains lainnya.",
+    "icon": "bulb"
+   }
+  ],
+  "caption": "Bisakah seluruh internet mati sekaligus? Ternyata tidak ada satu tombol pun yang bisa melakukannya. Yang lebih mungkin terganggu adalah layanan tertentu, jadi siapkan cadangan seperti uang tunai.\n\nSumber: The Conversation",
+  "hashtags": [
+   "sains",
+   "internet",
+   "faktaunik",
+   "teknologi",
+   "alwaysfact",
+   "edukasi"
+  ],
+  "claims": [
+   {
+    "text": "Tidak ada satu tombol yang bisa mematikan seluruh internet.",
+    "source_name": "The Conversation",
+    "source_url": "https://theconversation.com/apa-yang-terjadi-jika-seluruh-internet-mati-total-299306"
+   },
+   {
+    "text": "Internet bisa pindah lewat rute lain kalau satu jalurnya terputus, seperti jalan raya yang punya jalan alternatif.",
+    "source_name": "The Conversation",
+    "source_url": "https://theconversation.com/apa-yang-terjadi-jika-seluruh-internet-mati-total-299306"
+   },
+   {
+    "text": "Internet berjalan lewat kabel fisik yang membentang antarbenua, plus Wi-Fi dan satelit.",
+    "source_name": "The Conversation",
+    "source_url": "https://theconversation.com/apa-yang-terjadi-jika-seluruh-internet-mati-total-299306"
+   },
+   {
+    "text": "Memakai satu akun Google atau Microsoft untuk masuk ke portal sekolah, kampus, atau kantor adalah salah satu titik lemah.",
+    "source_name": "The Conversation",
+    "source_url": "https://theconversation.com/apa-yang-terjadi-jika-seluruh-internet-mati-total-299306"
+   },
+   {
+    "text": "Para ahli menyarankan menyimpan kartu fisik dan sedikit uang tunai, supaya tidak bergantung penuh pada dompet digital.",
+    "source_name": "The Conversation",
+    "source_url": "https://theconversation.com/apa-yang-terjadi-jika-seluruh-internet-mati-total-299306"
+   },
+   {
+    "text": "Internet mati total sangat kecil kemungkinannya, mengingat cara kerja infrastrukturnya.",
+    "source_name": "The Conversation",
+    "source_url": "https://theconversation.com/apa-yang-terjadi-jika-seluruh-internet-mati-total-299306"
+   }
+  ],
+  "music_suggestions": [
+   "santai ringan tempo sedang",
+   "penasaran misterius tempo pelan",
+   "ceria akustik tempo sedang"
+  ]
+ },
+ "verdicts": [
+  {
+   "claim": 1,
+   "verdict": "supported",
+   "evidence_url": "https://theconversation.com/apa-yang-terjadi-jika-seluruh-internet-mati-total-299306",
+   "quote": "Pertama, perlu dipahami bahwa tidak ada satu tombol yang bisa mematikan seluruh internet.",
+   "note": "kutipan langsung dari artikel"
+  },
+  {
+   "claim": 2,
+   "verdict": "supported",
+   "evidence_url": "https://theconversation.com/apa-yang-terjadi-jika-seluruh-internet-mati-total-299306",
+   "quote": "Jaringan ini ibarat jalan raya yang menghubungkan Melbourne dan Brisbane. Jika satu jalan ditutup, biasanya masih ada rute alternatif meskipun perjalanannya mungkin terganggu atau lebih lambat.",
+   "note": "kutipan langsung dari artikel"
+  },
+  {
+   "claim": 3,
+   "verdict": "supported",
+   "evidence_url": "https://theconversation.com/apa-yang-terjadi-jika-seluruh-internet-mati-total-299306",
+   "quote": "Koneksi ini memanfaatkan kabel fisik yang membentang antarbenua dan sambungan nirkabel",
+   "note": "kutipan langsung dari artikel"
+  },
+  {
+   "claim": 4,
+   "verdict": "supported",
+   "evidence_url": "https://theconversation.com/apa-yang-terjadi-jika-seluruh-internet-mati-total-299306",
+   "quote": "Misalnya, penggunaan satu akun Google atau Microsoft untuk mengakses portal sekolah, universitas, atau tempat kerja.",
+   "note": "kutipan langsung dari artikel"
+  },
+  {
+   "claim": 5,
+   "verdict": "supported",
+   "evidence_url": "https://theconversation.com/apa-yang-terjadi-jika-seluruh-internet-mati-total-299306",
+   "quote": "Untuk pembayaran, simpan kartu fisik dan beberapa lembar uang tunai agar tidak sepenuhnya bergantung pada dompet digital di ponsel.",
+   "note": "kutipan langsung dari artikel"
+  },
+  {
+   "claim": 6,
+   "verdict": "supported",
+   "evidence_url": "https://theconversation.com/apa-yang-terjadi-jika-seluruh-internet-mati-total-299306",
+   "quote": "Kemungkinan terjadinya pemadaman total internet sangat kecil mengingat cara kerja infrastruktur dasarnya.",
+   "note": "kutipan langsung dari artikel"
+  },
+  {
+   "claim": 0,
+   "verdict": "supported",
+   "note": "slides and caption say nothing stronger than the claims"
+  }
+ ]
+}
