@@ -1,0 +1,169 @@
+{
+  "topic": "Makan roti bareng pasangan bikin lonjakan gula darah lebih kecil",
+  "image_query": "white bread slices",
+  "pillar": "Tubuh manusia",
+  "hook_options": [
+    "Makan roti bareng pasangan, gula darahmu naik lebih kecil",
+    "Tubuhmu ternyata bekerja lebih hemat kalau ada teman"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "title": "Makan roti bareng pasangan, gula darahmu naik lebih kecil",
+      "body": "Peneliti di Hebrew University of Jerusalem menguji apakah tubuh bekerja lebih baik saat ditemani orang dekat.",
+      "image_query": "white bread slices",
+      "icon": "bulb"
+    },
+    {
+      "type": "fact",
+      "title": "Penelitinya menguji hal sederhana",
+      "body": "Tim psikolog Shir Atzil meneliti 108 orang. Sebagian sendirian, sebagian ditemani pasangan.",
+      "takeaway": "Ada 108 orang yang ikut percobaan.",
+      "icon": "magnifier",
+      "viz": {
+        "kind": "stat",
+        "value": "108",
+        "label": "orang ikut percobaan",
+        "note": "sendirian atau bersama pasangan"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Semuanya makan roti tawar",
+      "body": "Tiap orang makan **102 gram roti tawar**. Setelah itu gula darah mereka diukur.",
+      "takeaway": "Tugasnya: makan roti, lalu gula darah diukur.",
+      "icon": "flask",
+      "image_query": "white bread slices"
+    },
+    {
+      "type": "fact",
+      "title": "Yang ditemani, gula darahnya lebih kalem",
+      "body": "Gula darah mereka naik **lebih kecil** dan **cepat kembali normal**. Yang sendirian, naiknya lebih tinggi.",
+      "takeaway": "Ditemani pasangan, lonjakan gula darah lebih kecil.",
+      "icon": "droplet",
+      "viz": {
+        "kind": "steps",
+        "items": [
+          "Makan roti",
+          "Gula darah naik",
+          "Ditemani: naik lebih kecil, turun lebih cepat"
+        ],
+        "caption": "Hasil percobaan roti tawar"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Bukan cuma gula darah",
+      "body": "Suhu tubuh dan respons stres juga diatur lebih baik saat ada orang lain. Tubuh bekerja lebih hemat.",
+      "takeaway": "Efek serupa muncul pada suhu dan stres.",
+      "icon": "heart"
+    },
+    {
+      "type": "fact",
+      "title": "Kaitannya denganmu",
+      "body": "Makan bareng orang dekat mungkin bukan cuma seru. Tubuhmu bisa jadi ikut lebih tenang. Penyebab pastinya belum diketahui peneliti.",
+      "takeaway": "Ditemani orang dekat mungkin membantu tubuhmu.",
+      "icon": "bulb"
+    },
+    {
+      "type": "cta",
+      "title": "Ikuti @alwaysfact_ untuk fakta sains tiap hari",
+      "body": "Kirim ke temanmu yang suka makan bareng. Simpan post ini juga!",
+      "icon": "heart"
+    }
+  ],
+  "caption": "Fakta sains: makan bareng pasangan ternyata bisa bikin gula darahmu naik lebih kecil. Dalam percobaan 108 orang, yang ditemani pasangan setelah makan 102 gram roti tawar mengalami lonjakan gula darah lebih kecil dan kembali normal lebih cepat. Penyebab pastinya belum diketahui peneliti. Kirim ke temanmu yang suka makan bareng!\n\nSumber: Scientific American (Simon Makin), studi di Science Advances",
+  "hashtags": [
+    "faktasains",
+    "alwaysfact",
+    "tubuhmanusia",
+    "sains",
+    "faktaunik",
+    "belajarsains"
+  ],
+  "claims": [
+    {
+      "text": "Peneliti Shir Atzil dari Hebrew University of Jerusalem menemukan bahwa tubuh mengatur gula darah, suhu, dan respons stres lebih efisien saat bersama orang lain.",
+      "source_name": "Scientific American",
+      "source_url": "https://www.scientificamerican.com/article/being-around-other-people-makes-your-body-more-efficient/"
+    },
+    {
+      "text": "Studi ini melibatkan 108 peserta, ada yang sendirian dan ada yang berpasangan dengan pasangan romantis.",
+      "source_name": "Scientific American",
+      "source_url": "https://www.scientificamerican.com/article/being-around-other-people-makes-your-body-more-efficient/"
+    },
+    {
+      "text": "Peserta makan 102 gram roti tawar sebagai tantangan karbohidrat.",
+      "source_name": "Scientific American",
+      "source_url": "https://www.scientificamerican.com/article/being-around-other-people-makes-your-body-more-efficient/"
+    },
+    {
+      "text": "Orang yang ditemani pasangan mengalami kenaikan gula darah lebih kecil dan kembali ke normal lebih cepat daripada yang sendirian.",
+      "source_name": "Scientific American",
+      "source_url": "https://www.scientificamerican.com/article/being-around-other-people-makes-your-body-more-efficient/"
+    },
+    {
+      "text": "Peneliti belum tahu persis bagaimana perbaikan itu terjadi; mungkin terkait otak yang memprediksi tuntutan yang akan datang.",
+      "source_name": "Scientific American",
+      "source_url": "https://www.scientificamerican.com/article/being-around-other-people-makes-your-body-more-efficient/"
+    }
+  ],
+  "music_suggestions": [
+    "santai hangat tempo sedang",
+    "ceria akustik tempo ringan",
+    "lembut penasaran tempo pelan"
+  ],
+  "id": "124",
+  "status": "queued",
+  "verification": [
+    {
+      "claim": 1,
+      "verdict": "supported",
+      "evidence_url": "https://www.scientificamerican.com/article/being-around-other-people-makes-your-body-more-efficient/",
+      "quote": "we regulate our blood sugar, temperature and stress response more efficiently when around other people than when alone",
+      "note": "Atzil of Hebrew University named in the text",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 2,
+      "verdict": "supported",
+      "evidence_url": "https://www.scientificamerican.com/article/being-around-other-people-makes-your-body-more-efficient/",
+      "quote": "They subjected 108 participants to two experimental conditions, one in which individuals were kept isolated and one that paired romantic partners.",
+      "note": "108 participants",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 3,
+      "verdict": "supported",
+      "evidence_url": "https://www.scientificamerican.com/article/being-around-other-people-makes-your-body-more-efficient/",
+      "quote": "that consisted of eating 102 grams of white bread",
+      "note": "102 grams",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 4,
+      "verdict": "supported",
+      "evidence_url": "https://www.scientificamerican.com/article/being-around-other-people-makes-your-body-more-efficient/",
+      "quote": "People accompanied by a partner showed smaller increases in blood sugar and faster returns to baseline than people who were alone.",
+      "note": "main result",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 5,
+      "verdict": "supported",
+      "evidence_url": "https://www.scientificamerican.com/article/being-around-other-people-makes-your-body-more-efficient/",
+      "quote": "but it may involve our brains predicting upcoming demands.",
+      "note": "mechanism uncertain",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 0,
+      "verdict": "supported",
+      "note": "slides and caption say nothing stronger than the claims"
+    }
+  ],
+  "origin": "routine",
+  "source_url": "https://www.scientificamerican.com/article/being-around-other-people-makes-your-body-more-efficient/",
+  "topic_id": "t57c242f6",
+  "image_credits": []
+}
