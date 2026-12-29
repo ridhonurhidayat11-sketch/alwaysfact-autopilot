@@ -1,5 +1,55 @@
 [
   {
+    "id": "t69a5c8dd",
+    "origin": "feed",
+    "title": "Study in Rwanda and Tanzania develops a ‘more equitable’ way to count trees",
+    "url": "https://news.mongabay.com/2026/12/study-in-rwanda-and-tanzania-develops-a-more-equitable-way-to-count-trees/",
+    "summary": "Neighboring countries Rwanda and Tanzania look very different from above: Smaller Rwanda is hilly, densely populated and peppered with small farms; Tanzania is larger and flatter, with thick woodlands and vast savannas. Despite these differences, these two countries share an aim: Both are trying to increase the number of trees within their borders in order […]",
+    "source": "Mongabay",
+    "published": "2026-12-29T02:53:44+00:00",
+    "text_file": "state/sources/t69a5c8dd.txt"
+  },
+  {
+    "id": "t8b954607",
+    "origin": "feed",
+    "title": "AI models boost early warning of grasshopper plagues",
+    "url": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html",
+    "summary": "Researchers have developed two new machine-learning frameworks that integrate grasshopper developmental mechanisms to improve outbreak prediction accuracy and practical usability, addressing key limitations of existing early-warning models.",
+    "source": "Phys.org",
+    "published": "2026-12-29T02:20:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t908e78fe",
+    "origin": "feed",
+    "title": "From ex-poachers to fishers, local communities led Southeast Asia’s conservation wins in 2026",
+    "url": "https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026/",
+    "summary": "From dugong-friendly fishing practices in Thailand to former poachers switching to monitoring the birds they once hunted in Indonesia, grassroots conservation efforts across Southeast Asia provided some precious glimmers of hope in 2026. The past year has seen conservation in the region contend with booming demand for natural resources and infrastructure growth to fuel emerging […]",
+    "source": "Mongabay",
+    "published": "2026-12-29T01:41:18+00:00",
+    "text_file": "state/sources/t908e78fe.txt"
+  },
+  {
+    "id": "t6066ec35",
+    "origin": "feed",
+    "title": "Konser BTS di Jakarta jadi 'kemenangan' Army dan peluang bagi pelaku usaha – 'Ini bukan rapor kesehatan ekonomi, warga berusaha keras sendiri'",
+    "url": "https://www.bbc.com/indonesia/articles/cqdjjdkrwlxeo?at_medium=RSS&at_campaign=rss",
+    "summary": "Di balik proyeksi perputaran uang dari konser BTS yang disampaikan pemerintah pusat dan daerah, ada para ARMY yang sejak Juni berebut tiket serta memesan akomodasi, transportasi, dan berbagai kebutuhan lainnya.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-29T00:40:20+00:00",
+    "text_file": "state/sources/t6066ec35.txt"
+  },
+  {
+    "id": "ted9fc03d",
+    "origin": "feed",
+    "title": "Mongabay’s 10 most-read stories of 2026",
+    "url": "https://news.mongabay.com/2026/12/mongabays-10-most-read-stories-of-2026/",
+    "summary": "Mongabay’s 10 most-read English-language stories in 2026 generated a combined 8.27 million sessions. Four were shorts, including an abridged version of another story on the list. Overall, Mongabay’s websites attracted more than 240 million visitors in 2026, more than double last year’s 111 million. We produced nearly 8,500 stories across eight languages. However, readership is […]",
+    "source": "Mongabay",
+    "published": "2026-12-29T00:02:21+00:00",
+    "text_file": "state/sources/ted9fc03d.txt"
+  },
+  {
     "id": "t05d49743",
     "origin": "feed",
     "title": "Ordered gold nanoparticles spread optical enhancement beyond isolated hot spots",
@@ -76,8 +126,7 @@
     "url": "https://phys.org/news/2026-12-framework-responsible-generative-ai-online.html",
     "summary": "Scholars from University of Phoenix have published a peer-reviewed study examining how higher education institutions can responsibly integrate generative artificial intelligence (AI) into online teaching and learning. The article, \"Harnessing ChatGPT in online higher education: Implications and teaching strategies through the lens of the diffusion of innovations theory,\" published in Artificial In",
     "source": "Phys.org",
-    "published": "2026-12-28T20:20:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-28T20:20:01+00:00"
   },
   {
     "id": "te3133c69",
@@ -114,15 +163,6 @@
     "summary": "A research team led by Kyushu University has synthesized the first Prussian blue analog (PBA) whose three-dimensional framework has nickel ions at every metal site, a structure long thought to be impossible. In lab tests, the sodium-containing sample let protons, or positively charged hydrogen ions, pass through it more easily than through any previously reported PBA. Such materials are promising ",
     "source": "Phys.org",
     "published": "2026-12-28T19:30:01+00:00"
-  },
-  {
-    "id": "tec166945",
-    "origin": "feed",
-    "title": "New bioink balances printing stability and cellular dynamics",
-    "url": "https://phys.org/news/2026-12-bioink-stability-cellular-dynamics.html",
-    "summary": "Extrusion bioprinting offers a promising approach to constructing tissue-like structures by depositing living cells within hydrogel-based bioinks. However, a major challenge is that bioinks must be mechanically stable enough to maintain printed shapes while remaining dynamic at the molecular level to accommodate cell spreading and proliferation.",
-    "source": "Phys.org",
-    "published": "2026-12-28T19:20:01+00:00"
   },
   {
     "id": "t33de1776",
@@ -351,8 +391,7 @@
     "url": "https://news.mongabay.com/2026/12/bolivias-lithium-gamble-faces-fresh-questions-over-technology-and-community-consent/",
     "summary": "UYUNI, Bolivia — At daybreak, a blinding sun reflects off Bolivia’s Salar de Uyuni, throwing the sparse life of this vast, empty basin into sharp relief against the salt crust’s pale polygons. At sunset, the blinding white landscape turns pastel pink and orange. Such extraterrestrial beauty once made the world’s largest salt flat a sacred […]",
     "source": "Mongabay",
-    "published": "2026-12-28T11:37:31+00:00",
-    "text_file": "state/sources/t42145b34.txt"
+    "published": "2026-12-28T11:37:31+00:00"
   },
   {
     "id": "t6051d2ba",
@@ -361,8 +400,7 @@
     "url": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/",
     "summary": "For the sixth year in a row, an unusual survey method shows a decline in flying insects across the United Kingdom. Every year, thousands of citizen scientists drive around the U.K. and then stop and count the number of splats on their vehicle plates. Known as Bugs Matter, the survey, headed by NGOs Buglife and […]",
     "source": "Mongabay",
-    "published": "2026-12-28T11:16:37+00:00",
-    "text_file": "state/sources/t6051d2ba.txt"
+    "published": "2026-12-28T11:16:37+00:00"
   },
   {
     "id": "ta6713120",
@@ -471,8 +509,7 @@
     "url": "https://news.mongabay.com/short-article/2026/12/conservation-storytelling-lessons-from-the-field/",
     "summary": "What does it take to tell conservation stories from the field? For the past two years, reporter Izzy Sasada has been reporting for Mongabay, documenting the people, places and challenges shaping conservation across Southeast Asia. Her work has taken her across Malaysia, Singapore and Borneo. Over mangrove swamps, into deep jungle, and across rivers and […]",
     "source": "Mongabay",
-    "published": "2026-12-28T10:20:19+00:00",
-    "text_file": "state/sources/t712b6d53.txt"
+    "published": "2026-12-28T10:20:19+00:00"
   },
   {
     "id": "t1cda7620",
@@ -747,7 +784,7 @@
     "summary": "Google kembali merilis laporan tahunan Year in Search 2026 yang merangkum berbagai topik, peristiwa, hingga sosok yang ...",
     "source": "Antara Tekno",
     "published": "2026-12-27T12:29:27+00:00",
-    "fetch_error": "TimeoutError: The read operation timed out"
+    "text_file": "state/sources/tc392012b.txt"
   },
   {
     "id": "t30a7cf27",
@@ -823,8 +860,7 @@
     "url": "https://www.bbc.com/indonesia/articles/cqgll2p5lxk8o?at_medium=RSS&at_campaign=rss",
     "summary": "Setidaknya tujuh dari sekitar dua lusin kompleks milik Kim Jong Un mengalami renovasi antara Mei dan Juni, menurut analisis BBC.",
     "source": "BBC Indonesia",
-    "published": "2026-12-27T08:20:12+00:00",
-    "text_file": "state/sources/t9594eba4.txt"
+    "published": "2026-12-27T08:20:12+00:00"
   },
   {
     "id": "tf1616767",
@@ -1069,15 +1105,6 @@
     "text_file": "state/sources/t92ae3cd4.txt"
   },
   {
-    "id": "t71a7bb4e",
-    "origin": "feed",
-    "title": "Suasana Natal 2026 di Indonesia dan dunia – 'Budaya kekuasaan makin liar cermin ambisi manusia ingin seperti Tuhan'",
-    "url": "https://www.bbc.com/indonesia/articles/ck1wwq724wxqo?at_medium=RSS&at_campaign=rss",
-    "summary": "Perayaan Natal acap kali menjadi momen perenungan dari gejolak yang ada di dunia dan berbagai negara, termasuk Indonesia.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-26T02:03:17+00:00"
-  },
-  {
     "id": "t1445ad7d",
     "origin": "feed",
     "title": "Scientists make Dune sandworms a reality for underground and undersea exploration",
@@ -1094,15 +1121,6 @@
     "summary": "The state government of New South Wales in Australia has announced it will end logging in its public native hardwood forests by July 2030, and shift its timber production to softwood plantations. This transition is aimed at capping years of financial losses and mounting international scrutiny of Australia’s supply chains. In a statement released Dec. […]",
     "source": "Mongabay",
     "published": "2026-12-25T14:50:45+00:00"
-  },
-  {
-    "id": "t7358792f",
-    "origin": "feed",
-    "title": "Latest mining waste spill in Zambia raises concerns over environmental oversight",
-    "url": "https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight/",
-    "summary": "Zambia’s Copperbelt province has recorded yet another incident of a facility holding mining waste, or tailings, raising fresh concerns about environmental oversight as the country pursues an ambitious expansion of copper production. The latest incident, at least the fourth in two years, which released mining waste into local waterways, comes as Zambia seeks to more […]",
-    "source": "Mongabay",
-    "published": "2026-12-25T14:43:02+00:00"
   },
   {
     "id": "t091ddbf2",
@@ -1141,24 +1159,6 @@
     "summary": "Just in time for the holidays, NASA’s Roman observatory has delivered a new image of this iconic star-formation factory that’s worth exploring—and celebrating",
     "source": "Scientific American",
     "published": "2026-12-25T11:45:00+00:00"
-  },
-  {
-    "id": "t0a3d64bd",
-    "origin": "feed",
-    "title": "In 2026, tigers grab headlines among big cats in Nepal",
-    "url": "https://news.mongabay.com/2026/12/in-2026-tigers-grab-headlines-among-big-cats-in-nepal/",
-    "summary": "KATHMANDU – In 2026, Mongabay continued its coverage related to the three big cats found in Nepal: tigers, leopards and snow leopards. The main story of 2026 was the announcement of fresh estimates for the country’s tiger population. In July, officials announced that Nepal is now home to an estimated 429 wild tigers (Panthera tigris), […]",
-    "source": "Mongabay",
-    "published": "2026-12-25T11:25:47+00:00"
-  },
-  {
-    "id": "t57cbe2cf",
-    "origin": "feed",
-    "title": "Congo’s endangered gorillas get a ray of hope",
-    "url": "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope/",
-    "summary": "Lulingu was just 18 months old when she was taken from her family and sold into the illegal wildlife trade. After being rescued and rehabilitated, she was finally released into a small population of Grauer’s gorillas in Virunga National Park in Democratic Republic of Congo. Now successfully integrated into the group, Lulingu has given birth […]",
-    "source": "Mongabay",
-    "published": "2026-12-25T09:22:07+00:00"
   },
   {
     "id": "t341ecc98",
@@ -1457,13 +1457,14 @@
     "published": "2026-12-22T06:04:12+00:00"
   },
   {
-    "id": "tcf447f36",
+    "id": "t2aaf86bd",
     "origin": "feed",
-    "title": "Dana daerah dipangkas untuk MBG: Puskesmas terancam, pencegahan penyakit terhambat",
-    "url": "https://theconversation.com/dana-daerah-dipangkas-untuk-mbg-puskesmas-terancam-pencegahan-penyakit-terhambat-297859",
-    "summary": "Pemangkasan dana Transfer ke Daerah (TKD) demi MBG berisiko hambat pelayanan puskesmas. Kebijakan ini juga berisiko meningkatkan ‘burnout’ tenaga kesehatan dan hambat layanan pencegahan penyakit.",
-    "source": "The Conversation Indonesia",
-    "published": "2026-12-22T01:59:52+00:00"
+    "title": "Proyek Pembangkit Listrik Sampah di Makassar Minim Partisipasi Warga",
+    "url": "https://mongabay.co.id/2026/12/29/proyek-pembangkit-listrik-sampah-di-makassar-minim-partisipasi-warga/",
+    "summary": "Setahun sudah warga menentang proyek Pengolahan Sampah Menjadi Energi Listrik (PSEL), yang pemerintah bangun dekat pemukiman mereka, di Kelurahan Bira, Kecamatan Tamalanrea, Kota Makassar, Sulawesi Selatan (Sulsel). Protes oleh warga pun tak mendapat jawaban berarti. “Sudah habis kata-kataku,” kata Aziz, warga Mula Baru, satu perkampungan terdekat dari bakal lokasi PSEL, November 2026. Di Mula Bar",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t2aaf86bd.txt"
   },
   {
     "id": "tc60a1eee",
@@ -1532,8 +1533,7 @@
     "url": "https://mongabay.co.id/2026/12/28/cerita-tahun-pertama-the-y-eva-tan-conservation-fellowship-di-indonesia/",
     "summary": "Yuk, segera ikuti WhatsApp Channel Mongabay Indonesia dan dapatkan artikel terbaru setiap harinya. Tahun 2026 adalah kali pertama The Y. Eva Tan Conservation Fellowship hadir di Indonesia untuk para jurnalis muda dari beragam wilayah. Selama enam bulan, mereka belajar bersama dan menghasilkan 36 artikel yang merekam berbagai persoalan lingkungan, mulai dari ancaman keanekaragaman hayati, perubahan",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t043fe0ec.txt"
+    "published": ""
   },
   {
     "id": "ted7c0c9e",
@@ -1568,15 +1568,6 @@
     "title": "Bioakustik Bantu Ilmuwan Pantau Satwa Liar Melalui Suara",
     "url": "https://mongabay.co.id/2026/12/27/bioakustik-bantu-ilmuwan-pantau-satwa-liar-melalui-suara/",
     "summary": "Bagaimana peneliti mengetahui keberadaan satwa yang bersembunyi di hutan lebat atau aktif malam hari? Satu caranya adalah mendengarkan suara mereka melalui bioakustik. Bioakustik mempelajari suara makhluk hidup. Dalam konservasi, teknologi ini digunakan untuk mendeteksi satwa, mempelajari perilakunya, serta mengenali aktivitas yang mengancam habitat, termasuk suara tembakan dan penebangan pohon. S",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "td419d4a5",
-    "origin": "feed",
-    "title": "Kucing “Penghuni Langit”, Bertahan di Puncak Beku Gunung Wutai pada Ketinggian 3.000 Meter",
-    "url": "https://mongabay.co.id/2026/12/27/kucing-penghuni-langit-bertahan-di-puncak-beku-gunung-wutai-pada-ketinggian-3-000-meter/",
-    "summary": "Kucing domestik (Felis catus) dikenal mampu hidup di lingkungan yang sangat beragam, mulai dari permukiman padat di daerah tropis hingga desa pegunungan yang bersalju pada musim dingin. Kemampuan itu ditopang oleh tubuh yang cukup lentur dalam menghadapi perubahan suhu, ditambah perilaku mencari tempat hangat ketika udara mendingin. Meski begitu, daya tahan seekor kucing tetap ada […] The post Kuc",
     "source": "Mongabay Indonesia",
     "published": ""
   }
