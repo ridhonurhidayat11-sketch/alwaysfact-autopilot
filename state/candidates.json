@@ -1,5 +1,195 @@
 [
   {
+    "id": "tb5b4a162",
+    "origin": "feed",
+    "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+    "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
+    "summary": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations.",
+    "source": "BBC Science",
+    "published": "2026-12-30T21:31:57+00:00",
+    "text_file": "state/sources/tb5b4a162.txt"
+  },
+  {
+    "id": "ta7493b88",
+    "origin": "feed",
+    "title": "12 of our most mind-blowing neuroscience stories from 2026",
+    "url": "https://www.livescience.com/health/neuroscience/12-of-our-most-mind-blowing-neuroscience-stories-from-2026",
+    "summary": "Here are 12 intriguing neuroscience stories we covered in 2026, describing artificial neurons, lab-grown minibrains, psychedelics and more.",
+    "source": "Live Science",
+    "published": "2026-12-30T21:00:00+00:00",
+    "text_file": "state/sources/ta7493b88.txt"
+  },
+  {
+    "id": "tb8d27856",
+    "origin": "feed",
+    "title": "What birds teach us about Colombia’s dry forest recovery after fire",
+    "url": "https://news.mongabay.com/2026/12/what-birds-teach-us-about-colombias-dry-forest-recovery-after-fire/",
+    "summary": "In the tropical dry forest of Honda, department of Tolima, central Colombia, bird songs echo along the trail. If they are not around, vegetation remains silent. Thick-trunked trees shelter mammals such as margays and deer in some areas; in others, fires have left behind hollow, charred trunks and few signs of wildlife. Between Aug. 19 […]",
+    "source": "Mongabay",
+    "published": "2026-12-30T20:46:45+00:00",
+    "fetch_error": "HTTPError: HTTP Error 500: Internal Server Error"
+  },
+  {
+    "id": "td136d351",
+    "origin": "feed",
+    "title": "2026 NASA Engineering & Safety Center Honor Awards",
+    "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+    "summary": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. Dr. Jessica",
+    "source": "NASA",
+    "published": "2026-12-30T20:20:27+00:00",
+    "text_file": "state/sources/td136d351.txt"
+  },
+  {
+    "id": "t6b2c6d83",
+    "origin": "feed",
+    "title": "Microscopic tooth marks reveal mixed diet of mysterious extinct South African caprin",
+    "url": "https://phys.org/news/2026-12-microscopic-tooth-reveal-diet-mysterious.html",
+    "summary": "Thousands of years ago, an extinct goat relative called a caprin roamed the rugged mountains of South Africa. Its teeth had long suggested it ate grasses, but a closer look at microscopic pits and scratches reveals it often ate leaves and shrubs instead.",
+    "source": "Phys.org",
+    "published": "2026-12-30T20:00:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t495b3cf3",
+    "origin": "feed",
+    "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+    "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+    "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting […]",
+    "source": "NASA",
+    "published": "2026-12-30T19:21:39+00:00",
+    "text_file": "state/sources/t495b3cf3.txt"
+  },
+  {
+    "id": "t8b187759",
+    "origin": "feed",
+    "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+    "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+    "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® […]",
+    "source": "NASA",
+    "published": "2026-12-30T19:07:59+00:00",
+    "text_file": "state/sources/t8b187759.txt"
+  },
+  {
+    "id": "tfe65e062",
+    "origin": "feed",
+    "title": "Massive New Year’s storm brings highest possible flood risk to Los Angeles",
+    "url": "https://www.scientificamerican.com/article/massive-new-years-storm-brings-highest-possible-flood-risk-to-los-angeles/",
+    "summary": "Only 4 percent of days have a “high” flood risk, but they cause 80 percent of flood-related damage",
+    "source": "Scientific American",
+    "published": "2026-12-30T18:45:00+00:00",
+    "text_file": "state/sources/tfe65e062.txt"
+  },
+  {
+    "id": "tb6a192f5",
+    "origin": "feed",
+    "title": "A simple model could explain why some plant roots grow in waves",
+    "url": "https://phys.org/news/2026-12-simple-roots.html",
+    "summary": "As plants develop, their roots do not always grow straight downward. Instead, some roots follow wavy paths, changing directions often as they grow. The reasons why these wavy roots emerge in some plants but not others are not yet fully clear.",
+    "source": "Phys.org",
+    "published": "2026-12-30T18:20:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t64abe42c",
+    "origin": "feed",
+    "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+    "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+    "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+    "source": "BBC Science",
+    "published": "2026-12-30T18:09:22+00:00",
+    "text_file": "state/sources/t64abe42c.txt"
+  },
+  {
+    "id": "t0030d0c9",
+    "origin": "feed",
+    "title": "Cacti, the plants built for drought, can’t cope with climate extremes",
+    "url": "https://news.mongabay.com/2026/12/cacti-the-plants-built-for-drought-are-running-out-of-ways-to-cope-with-climate-extremes/",
+    "summary": "Across the U.S. Southwest, cacti that have evolved to survive the desert are dying. Drought has already caused large-scale die-offs of chollas, prickly pears, and even the iconic saguaros in the state of Arizona, according to Brian Enquist, a plant ecology professor at the University of Arizona. The deaths rarely come all at once. One […]",
+    "source": "Mongabay",
+    "published": "2026-12-30T17:56:23+00:00",
+    "text_file": "state/sources/t0030d0c9.txt"
+  },
+  {
+    "id": "tf95abfa9",
+    "origin": "feed",
+    "title": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force",
+    "url": "https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html",
+    "summary": "Dark matter has mostly been an explanation for the universe's excess gravity, which cannot be explained by the observed ordinary matter. So far, no experiments have actually found dark matter particles.",
+    "source": "Phys.org",
+    "published": "2026-12-30T17:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t91fbb127",
+    "origin": "feed",
+    "title": "On this day in space! Dec. 30, 1930: US Army balloonist snaps 1st photo of the curvature of the Earth",
+    "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-30-2026",
+    "summary": "On Dec. 30, 1930, the first-ever photo of the Earth's curvature was taken by a US Army Air Corps balloonist. Here's why it mattered.",
+    "source": "Space.com",
+    "published": "2026-12-30T16:44:32+00:00",
+    "text_file": "state/sources/t91fbb127.txt"
+  },
+  {
+    "id": "ta1e43c34",
+    "origin": "feed",
+    "title": "Snowy Chicago",
+    "url": "https://www.nasa.gov/image-article/snowy-chicago/",
+    "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station activity on the International Space Station blog. […]",
+    "source": "NASA",
+    "published": "2026-12-30T16:33:12+00:00",
+    "text_file": "state/sources/ta1e43c34.txt"
+  },
+  {
+    "id": "td0f79a41",
+    "origin": "feed",
+    "title": "How fights over mates may have given walruses their tusks",
+    "url": "https://phys.org/news/2026-12-walruses-tusks.html",
+    "summary": "One clue to how walruses got their tusks comes from a walrus that didn't have any. Neotherium mirum, known from fossils more than 15 million years old at California's Sharktooth Hill Bonebed, already had an unusual way of growing its canine teeth. It could keep adding dental material to the roots long after most other carnivores' teeth stopped growing.",
+    "source": "Phys.org",
+    "published": "2026-12-30T16:20:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t098dd86d",
+    "origin": "feed",
+    "title": "Home of human spaceflight... from space | Space photo of the day for Dec. 30, 2026",
+    "url": "https://www.space.com/space-exploration/international-space-station/home-of-human-spaceflight-from-space-space-photo-of-the-day-for-dec-30-2026",
+    "summary": "Houston, Texas, home of the U.S. human spaceflight program and Mission Control, is seen in a photo taken during a Dec. 27, 2026 spacewalk outside of the International Space Station.",
+    "source": "Space.com",
+    "published": "2026-12-30T16:12:32+00:00",
+    "text_file": "state/sources/t098dd86d.txt"
+  },
+  {
+    "id": "t701f0d2c",
+    "origin": "feed",
+    "title": "This year’s fossil finds make us glad we’re living in 2026",
+    "url": "https://www.sciencenews.org/article/2026-fossil-finds-artifacts-digs",
+    "summary": "A massive series of T. rex ’s footprints is just one of the exciting artifacts researchers dug up this year.",
+    "source": "Science News",
+    "published": "2026-12-30T16:00:00+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tb67dd441",
+    "origin": "feed",
+    "title": "Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyond",
+    "url": "https://www.space.com/space-exploration/launches-spacecraft/best-spaceflight-photos-of-2026-12-unforgettable-moments-from-artemis-ii-to-mars-and-beyond",
+    "summary": "As these 12 photos show, 2026 was a year of historic firsts, ambitious rocket demonstrations and breathtaking views of our planet and the worlds beyond.",
+    "source": "Space.com",
+    "published": "2026-12-30T16:00:00+00:00",
+    "text_file": "state/sources/tb67dd441.txt"
+  },
+  {
+    "id": "tca3ad27f",
+    "origin": "feed",
+    "title": "Life on Mars could be hiding just millimeters beneath the surface",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+    "summary": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.",
+    "source": "ScienceDaily",
+    "published": "2026-12-30T15:49:22+00:00",
+    "text_file": "state/sources/tca3ad27f.txt"
+  },
+  {
     "id": "t3cb0ed9e",
     "origin": "feed",
     "title": "From praise‑singers to hypemen: How Nigeria turned flattery into a business",
@@ -36,8 +226,7 @@
     "url": "https://phys.org/news/2026-12-century-unfinished-manuscript-money-began.html",
     "summary": "This year, we could be celebrating the centenary of economist John Maynard Keynes' book on ancient currencies and the origins of money. But we are not, because he never finished writing it. The draft chapters he did write were not published until 1982.",
     "source": "Phys.org",
-    "published": "2026-12-30T15:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-30T15:00:01+00:00"
   },
   {
     "id": "t26a1a575",
@@ -56,8 +245,7 @@
     "url": "https://phys.org/news/2026-12-climate-complicating-world-poorest.html",
     "summary": "From more severe floods and wildfires to intensifying heat waves and longer droughts, climate change is making it harder for people to protect their homes and earn a living.",
     "source": "Phys.org",
-    "published": "2026-12-30T14:40:04+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-30T14:40:04+00:00"
   },
   {
     "id": "t6ab041ae",
@@ -66,8 +254,7 @@
     "url": "https://phys.org/news/2026-12-giant-radio-clues-odd-circles.html",
     "summary": "Astronomers have discovered two large, overlapping radio shells around the elliptical galaxy LEDA 217397. Each shell has a radius of nearly 114 kiloparsecs, or roughly 372,000 light-years. These structures may hold clues about the origin of mysterious faint radio circles, known as \"odd radio circles.\" This kind of finding could help connect different types of large-scale radio structures and revea",
     "source": "Phys.org",
-    "published": "2026-12-30T14:30:02+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-30T14:30:02+00:00"
   },
   {
     "id": "t7de1d8ff",
@@ -86,8 +273,7 @@
     "url": "https://phys.org/news/2026-12-gravity-seafloor-volcanoes-ocean-worlds.html",
     "summary": "When we think of ocean worlds, we often think of Earth since that's the only planet we know of that has oceans. However, while Earth has surface oceans, there are several planetary bodies within our own solar system that have subsurface oceans that could be teeming with life as we know it, or even as we don't know it. These include worlds like Jupiter's moon Europa and Saturn's moon Enceladus, whi",
     "source": "Phys.org",
-    "published": "2026-12-30T14:20:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-30T14:20:01+00:00"
   },
   {
     "id": "t41282f2e",
@@ -98,6 +284,16 @@
     "source": "BBC Science",
     "published": "2026-12-30T14:14:11+00:00",
     "text_file": "state/sources/t41282f2e.txt"
+  },
+  {
+    "id": "ta43d9ad3",
+    "origin": "feed",
+    "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+    "summary": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference, suggesting that a more flexible, long-term approach may be worth considering.",
+    "source": "ScienceDaily",
+    "published": "2026-12-30T14:13:57+00:00",
+    "text_file": "state/sources/ta43d9ad3.txt"
   },
   {
     "id": "t8650ded0",
@@ -129,40 +325,14 @@
     "text_file": "state/sources/te07ebedf.txt"
   },
   {
-    "id": "tec70370d",
+    "id": "ta82d9704",
     "origin": "feed",
-    "title": "Forming planet WISPIT 2b shows moderately eccentric orbit",
-    "url": "https://phys.org/news/2026-12-planet-wispit-2b-moderately-eccentric.html",
-    "summary": "Studying protoplanets, also called planetary embryos or \"baby\" planets, is essential for understanding how Earth formed and evolved and how we might search for life beyond Earth. To accomplish this, astronomers observe and analyze protoplanets in exoplanetary systems that display characteristics similar to those thought to have existed in the early days of our solar system when our planets were fo",
-    "source": "Phys.org",
-    "published": "2026-12-30T13:40:04+00:00"
-  },
-  {
-    "id": "t8877b6e9",
-    "origin": "feed",
-    "title": "'Hot-dust clock' reveals how quasar feedback shapes host galaxies",
-    "url": "https://phys.org/news/2026-12-hot-clock-reveals-quasar-feedback.html",
-    "summary": "Researchers have proposed a \"hot-dust clock\" to arrange luminous quasars by evolutionary stage. Using this evolutionary sequence, the researchers traced the long-term evolution of star formation rates in host galaxies and the extent to which dust dims light from star-forming regions, a process known as dust attenuation.",
-    "source": "Phys.org",
-    "published": "2026-12-30T13:40:02+00:00"
-  },
-  {
-    "id": "t5f06337f",
-    "origin": "feed",
-    "title": "A nearly century-old museum skin confirms Kenya's legendary spotted marozi was a lion",
-    "url": "https://phys.org/news/2026-12-century-museum-skin-kenya-legendary.html",
-    "summary": "The marozi, a mythical creature from East Africa with a tawny hide and short mane like a lion's and dense spots on its legs and flanks like a leopard's, has been a scientific puzzle ever since it was first spotted in the early 1900s. Even after a specimen was obtained in 1931, this big cat left researchers in a zoological dilemma until a recent study revisited the museum specimen, this time with t",
-    "source": "Phys.org",
-    "published": "2026-12-30T13:20:04+00:00"
-  },
-  {
-    "id": "t2e8fc52d",
-    "origin": "feed",
-    "title": "Exhausted after 2026? Here's how to reset for 2027",
-    "url": "https://phys.org/news/2026-12-exhausted-reset.html",
-    "summary": "If you're reaching the end of 2026 feeling exhausted, you're not alone. Beyond Blue's annual Mental Health and Wellbeing Check of more than 5,000 Australians found that about half of those surveyed reported recent symptoms of anxiety or depression—a steady increase from 2022.",
-    "source": "Phys.org",
-    "published": "2026-12-30T13:20:02+00:00"
+    "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+    "summary": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms.",
+    "source": "ScienceDaily",
+    "published": "2026-12-30T13:40:21+00:00",
+    "text_file": "state/sources/ta82d9704.txt"
   },
   {
     "id": "td61705de",
@@ -427,7 +597,7 @@
   {
     "id": "tb42d877e",
     "origin": "feed",
-    "title": "Millions of skate eggs reveal remarkable deep-sea nurseries off Canada",
+    "title": "Millions of skate eggs reveal remarkable deep-sea nurseries off western Canada",
     "url": "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada/",
     "summary": "This story is one in a three-part series on deep-sea discoveries off Canada’s west coast. Read the other stories about an ancient reef threatened by fishing and climate change and how a collaborative project is uncovering the secrets of the deep. VICTORIA, Canada — Cherisse Du Preez, a marine biologist with Fisheries and Oceans Canada, […]",
     "source": "Mongabay",
@@ -451,8 +621,7 @@
     "url": "https://news.mongabay.com/2026/12/off-canadas-pacific-coast-scientists-and-indigenous-nations-uncover-the-secrets-of-the-deep/",
     "summary": "This story is one in a three-part series on deep-sea discoveries off Canada’s west coast. Read the other stories about an ancient reef threatened by fishing and climate change and deep-sea nurseries holding millions of skate eggs. VICTORIA, Canada — You never know what you’ll find when you drop a remotely operated vehicle a couple […]",
     "source": "Mongabay",
-    "published": "2026-12-30T06:10:31+00:00",
-    "text_file": "state/sources/t637958e9.txt"
+    "published": "2026-12-30T06:10:31+00:00"
   },
   {
     "id": "t19f701c6",
@@ -461,8 +630,7 @@
     "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
     "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
     "source": "BBC Science",
-    "published": "2026-12-30T06:05:25+00:00",
-    "text_file": "state/sources/t19f701c6.txt"
+    "published": "2026-12-30T06:05:25+00:00"
   },
   {
     "id": "tfd884423",
@@ -471,8 +639,7 @@
     "url": "https://news.mongabay.com/2026/12/funai-warned-brazil-authorities-of-risk-over-a-year-before-invasion-of-ituna-itata-indigenous-land/",
     "summary": "Brazil’s Indigenous affairs agency (Funai) repeatedly warned federal authorities of the risk of reinvasion of the Ituna/Itatá Indigenous Territory in the Amazon more than a year before hundreds of people stormed the land in August 2026, according to official documents obtained by Mongabay through a Freedom of Information request. In correspondence dating to April 2025, […]",
     "source": "Mongabay",
-    "published": "2026-12-30T06:00:07+00:00",
-    "text_file": "state/sources/tfd884423.txt"
+    "published": "2026-12-30T06:00:07+00:00"
   },
   {
     "id": "te45d1002",
@@ -492,6 +659,26 @@
     "summary": "Just three years remain to meet the 30 by 30 global commitment to conserve 30% of the planet’s land and oceans by 2030. The world reached a significant milestone in 2026 for ocean conservation, but remains far off track to reach the critical biodiversity target. By the end of 2025, 9.9% of the world’s oceans […]",
     "source": "Mongabay",
     "published": "2026-12-30T05:32:17+00:00"
+  },
+  {
+    "id": "t434efb25",
+    "origin": "feed",
+    "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+    "summary": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Above the […]",
+    "source": "NASA",
+    "published": "2026-12-30T05:05:00+00:00",
+    "text_file": "state/sources/t434efb25.txt"
+  },
+  {
+    "id": "tf50d4f96",
+    "origin": "feed",
+    "title": "Counting Down to 2027: Two",
+    "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+    "summary": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
+    "source": "NASA",
+    "published": "2026-12-30T05:00:00+00:00",
+    "text_file": "state/sources/tf50d4f96.txt"
   },
   {
     "id": "t7034cc4a",
@@ -522,15 +709,6 @@
     "text_file": "state/sources/t849269ed.txt"
   },
   {
-    "id": "tbdb4015a",
-    "origin": "feed",
-    "title": "EU antideforestation law goes into effect — finally",
-    "url": "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally/",
-    "summary": "The European Union’s antideforestation law went into effect for large and medium-sized companies on Dec. 30. The law was delayed for two consecutive years and has been watered down from its original version, including a delay for small companies until June 2027. However, experts say the law’s positive effects can already be seen. The European […]",
-    "source": "Mongabay",
-    "published": "2026-12-30T04:12:21+00:00"
-  },
-  {
     "id": "tf1657e70",
     "origin": "feed",
     "title": "Efek buruk isu sandera pajak: Pesan bernada ancaman tak efektif menambah setoran pajak",
@@ -539,15 +717,6 @@
     "source": "The Conversation Indonesia",
     "published": "2026-12-30T02:03:17+00:00",
     "text_file": "state/sources/tf1657e70.txt"
-  },
-  {
-    "id": "t46b3f6ab",
-    "origin": "feed",
-    "title": "Mine expansion threatens to drown out marine soundscape for whales in Canadian Arctic, WWF warns",
-    "url": "https://news.mongabay.com/2026/12/mine-expansion-threatens-to-drown-out-marine-soundscape-for-whales-in-canadian-arctic-wwf-warns/",
-    "summary": "For now, ice, whale song, and the curious clicks and buzzes of narwhals dominate the underwater soundscape of Foxe Basin and Hudson Strait, south of Baffin Island in the Canadian territory of Nunavut. But that could change if a mine expansion goes ahead, said Sam Davin, senior specialist in marine conservation and shipping at WWF-Canada, […]",
-    "source": "Mongabay",
-    "published": "2026-12-30T01:01:23+00:00"
   },
   {
     "id": "t2f6000ce",
@@ -568,6 +737,16 @@
     "source": "ScienceDaily",
     "published": "2026-12-29T23:18:10+00:00",
     "text_file": "state/sources/t31d10286.txt"
+  },
+  {
+    "id": "t563251f0",
+    "origin": "feed",
+    "title": "NASA Awards Program Analysis, Support Services Contract",
+    "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+    "summary": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, […]",
+    "source": "NASA",
+    "published": "2026-12-29T21:05:59+00:00",
+    "text_file": "state/sources/t563251f0.txt"
   },
   {
     "id": "tcd0dc7be",
@@ -596,8 +775,7 @@
     "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss",
     "summary": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel.",
     "source": "BBC Science",
-    "published": "2026-12-29T18:15:14+00:00",
-    "text_file": "state/sources/t717bc95e.txt"
+    "published": "2026-12-29T18:15:14+00:00"
   },
   {
     "id": "t58a2658c",
@@ -646,8 +824,7 @@
     "url": "https://www.livescience.com/archaeology/americas/10-of-the-biggest-findings-about-the-first-americans-in-2026",
     "summary": "Here are the biggest findings from 2026 about the first Americans who arrived during the last ice age.",
     "source": "Live Science",
-    "published": "2026-12-29T16:00:00+00:00",
-    "text_file": "state/sources/t2a41a846.txt"
+    "published": "2026-12-29T16:00:00+00:00"
   },
   {
     "id": "tcc6381be",
@@ -658,6 +835,15 @@
     "source": "ScienceDaily",
     "published": "2026-12-29T15:52:13+00:00",
     "text_file": "state/sources/tcc6381be.txt"
+  },
+  {
+    "id": "t7f944f5f",
+    "origin": "feed",
+    "title": "Dramatic, Colorful Scene in Orion A",
+    "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+    "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out […]",
+    "source": "NASA",
+    "published": "2026-12-29T15:23:02+00:00"
   },
   {
     "id": "t67f615c6",
@@ -695,8 +881,7 @@
     "url": "https://www.scientificamerican.com/article/book-club-read-the-disordered-cosmos-by-chanda-prescod-weinstein-with-scientific-american/",
     "summary": "In January join our SciAm staff Book Club and participate in the discussion",
     "source": "Scientific American",
-    "published": "2026-12-29T15:00:00+00:00",
-    "text_file": "state/sources/ta1654458.txt"
+    "published": "2026-12-29T15:00:00+00:00"
   },
   {
     "id": "t5565a5b1",
@@ -705,8 +890,7 @@
     "url": "https://www.space.com/space-exploration/artemis/birds-of-a-different-feather-space-photo-of-the-day-for-dec-29-2026",
     "summary": "An osprey rests in the grass as NASA's Artemis III SLS (Space Launch System) \"short stack\" rocket rolls out to Kennedy Space Center's Launch Pad 39B in Florida on Dec. 28, 2026.",
     "source": "Space.com",
-    "published": "2026-12-29T14:47:07+00:00",
-    "text_file": "state/sources/t5565a5b1.txt"
+    "published": "2026-12-29T14:47:07+00:00"
   },
   {
     "id": "tddbd6ccb",
@@ -724,8 +908,7 @@
     "url": "https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-tv-shows-of-2026-star-trek-fallout-for-all-mankind-and-more",
     "summary": "Blast into the new year with our roundup of 2026's science fiction favorites and see who heads the list!",
     "source": "Space.com",
-    "published": "2026-12-29T14:00:00+00:00",
-    "text_file": "state/sources/tecbec666.txt"
+    "published": "2026-12-29T14:00:00+00:00"
   },
   {
     "id": "taea99ac6",
@@ -743,8 +926,7 @@
     "url": "https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026",
     "summary": "In 2026, SpaceX caught both stages of its Starship megarocket, went public and made more money from AI than from rockets and satellites.",
     "source": "Space.com",
-    "published": "2026-12-29T13:00:00+00:00",
-    "text_file": "state/sources/tb6795743.txt"
+    "published": "2026-12-29T13:00:00+00:00"
   },
   {
     "id": "t2f36694f",
@@ -753,8 +935,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
     "summary": "Scientists analyzing astonishing footage of Myanmar’s 2025 earthquake have captured the first visual evidence that earthquake faults can slip along curved paths. The discovery confirms a long-standing geological theory and could improve models of earthquake behavior and future seismic risks.",
     "source": "ScienceDaily",
-    "published": "2026-12-29T12:31:37+00:00",
-    "text_file": "state/sources/t2f36694f.txt"
+    "published": "2026-12-29T12:31:37+00:00"
   },
   {
     "id": "tf720a165",
@@ -805,20 +986,20 @@
     "published": "2026-12-29T11:00:00+00:00"
   },
   {
-    "id": "t6637b1ea",
-    "origin": "feed",
-    "title": "The top 10 astronomical discoveries of 2026",
-    "url": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
-    "summary": "From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.",
-    "source": "Space.com",
-    "published": "2026-12-29T11:00:00+00:00"
-  },
-  {
     "id": "ta8c9154a",
     "origin": "feed",
     "title": "Astronauts successfully finish cooling system fix on 3rd of 3 ISS spacewalks",
     "url": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
     "summary": "Two astronauts performed the third in a series of three spacewalks and replaced a failed coolant pump module outside of the International Space Station on Tuesday, Dec. 29, 2026.",
+    "source": "Space.com",
+    "published": "2026-12-29T11:00:00+00:00"
+  },
+  {
+    "id": "t6637b1ea",
+    "origin": "feed",
+    "title": "The top 10 astronomical discoveries of 2026",
+    "url": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
+    "summary": "From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.",
     "source": "Space.com",
     "published": "2026-12-29T11:00:00+00:00"
   },
@@ -860,15 +1041,6 @@
     "published": "2026-12-29T08:11:52+00:00"
   },
   {
-    "id": "t46833f5b",
-    "origin": "feed",
-    "title": "Giant 'serrated' ice tongue protruding from Antarctica’s largest active volcano could soon be snapped in half",
-    "url": "https://www.livescience.com/planet-earth/antarctica/giant-serrated-ice-tongue-protruding-from-antarcticas-largest-active-volcano-could-soon-be-snapped-in-half-earth-from-space",
-    "summary": "A 2001 satellite photo shows the imposing scale and shape of the Erebus Ice Tongue jutting into the snow-covered sea ice surrounding Antarctica's Ross Island. The jagged \"knife\" holds spectacular hidden ice caves that frequently snap off into the ocean.",
-    "source": "Live Science",
-    "published": "2026-12-29T08:00:00+00:00"
-  },
-  {
     "id": "tafe4ff38",
     "origin": "feed",
     "title": "Apa yang terjadi jika seluruh internet mati total?",
@@ -897,23 +1069,13 @@
     "published": "2026-12-29T07:06:39+00:00"
   },
   {
-    "id": "t6e673dcc",
-    "origin": "feed",
-    "title": "Cushendun teenager joins project to save hometown coastline",
-    "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
-    "summary": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun.",
-    "source": "BBC Science",
-    "published": "2026-12-29T06:58:34+00:00"
-  },
-  {
     "id": "t2058b703",
     "origin": "feed",
     "title": "After decades of unity, the world’s largest chimpanzee community descends into violence",
     "url": "https://www.sciencedaily.com/releases/2026/12/261219225159.htm",
     "summary": "The world’s largest known wild chimpanzee community has split into two rival groups, leading to years of lethal attacks against former companions. The extraordinarily rare event offers new clues about the origins of social polarization, collective violence, and human warfare.",
     "source": "ScienceDaily",
-    "published": "2026-12-29T06:46:46+00:00",
-    "text_file": "state/sources/t2058b703.txt"
+    "published": "2026-12-29T06:46:46+00:00"
   },
   {
     "id": "t3e6f715f",
@@ -925,6 +1087,15 @@
     "published": "2026-12-29T06:39:09+00:00"
   },
   {
+    "id": "t3035d8a7",
+    "origin": "feed",
+    "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+    "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated The […]",
+    "source": "NASA",
+    "published": "2026-12-29T05:05:00+00:00"
+  },
+  {
     "id": "t9d234352",
     "origin": "feed",
     "title": "Best of 2026: Can red light masks really slow ageing? – podcast",
@@ -933,6 +1104,15 @@
     "source": "The Guardian Science",
     "published": "2026-12-29T05:00:39+00:00",
     "text_file": "state/sources/t9d234352.txt"
+  },
+  {
+    "id": "t9dbf9ecb",
+    "origin": "feed",
+    "title": "Counting Down to 2027: Three",
+    "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+    "summary": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
+    "source": "NASA",
+    "published": "2026-12-29T05:00:00+00:00"
   },
   {
     "id": "t45834565",
@@ -950,8 +1130,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
     "summary": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true nature of the universe’s mysterious invisible matter.",
     "source": "ScienceDaily",
-    "published": "2026-12-28T16:53:48+00:00",
-    "text_file": "state/sources/t610a3842.txt"
+    "published": "2026-12-28T16:53:48+00:00"
   },
   {
     "id": "tbf1c2c3d",
@@ -964,24 +1143,6 @@
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "ta5cd2ba4",
-    "origin": "feed",
-    "title": "'Short stack' of giant SLS rocket rolls out | Space photo of the day for Dec. 28, 2026",
-    "url": "https://www.space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026",
-    "summary": "NASA's Artemis III Space Launch System \"short stack\" is rolled out to Kennedy Space Center's Launch Pad 39B for a tanking test on Dec. 28, 2026.",
-    "source": "Space.com",
-    "published": "2026-12-28T14:22:49+00:00"
-  },
-  {
-    "id": "t32a03509",
-    "origin": "feed",
-    "title": "The 10 best sci-fi movies of 2026: From 'Dune' to 'Project Hail Mary'",
-    "url": "https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-movies-of-2026-from-dune-to-project-hail-mary",
-    "summary": "Our favorite sci-fi cinematic offerings of the last 12 months.",
-    "source": "Space.com",
-    "published": "2026-12-28T14:00:00+00:00"
-  },
-  {
     "id": "t5bda16c5",
     "origin": "feed",
     "title": "AS lancarkan serangan ke Kuba – Apa yang diketahui sejauh ini?",
@@ -989,15 +1150,6 @@
     "summary": "Presiden AS, Donald Trump mengklaim \"serangan presisi\" itu telah menghancurkan fasilitas militer dan galangan kapal angkatan laut di Pelabuhan Havana.",
     "source": "BBC Indonesia",
     "published": "2026-12-28T13:56:04+00:00"
-  },
-  {
-    "id": "t10cf783b",
-    "origin": "feed",
-    "title": "AI agents helped researchers beat human competitors in top cosmology contest",
-    "url": "https://www.space.com/technology/ai-agents-helped-researchers-beat-human-competitors-in-top-cosmology-contest",
-    "summary": "With human help, AI agents built a machine learning model that can analyze deep-space images so well that it won in a competition.",
-    "source": "Space.com",
-    "published": "2026-12-28T13:00:00+00:00"
   },
   {
     "id": "t4afc4ee8",
@@ -1036,15 +1188,6 @@
     "source": "The Guardian Science",
     "published": "2026-12-28T11:00:18+00:00",
     "text_file": "state/sources/ta6713120.txt"
-  },
-  {
-    "id": "t4839b111",
-    "origin": "feed",
-    "title": "How Ukraine turned a cargo drone into a battlefield rescue aircraft",
-    "url": "https://www.scientificamerican.com/article/how_ukraine_turned_a_cargo_drone_into_a_battlefield_rescue_aircraft/",
-    "summary": "For 491 days a Ukrainian infantryman was stranded on the front lines, where enemy drones made rescue nearly impossible. Then another kind of drone flew him to safety",
-    "source": "Scientific American",
-    "published": "2026-12-28T11:00:00+00:00"
   },
   {
     "id": "t5a4af250",
@@ -1111,33 +1254,6 @@
     "source": "Antara Tekno",
     "published": "2026-12-27T23:31:36+00:00",
     "text_file": "state/sources/tbdf0a630.txt"
-  },
-  {
-    "id": "td66b264c",
-    "origin": "feed",
-    "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
-    "summary": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits.",
-    "source": "ScienceDaily",
-    "published": "2026-12-27T16:03:59+00:00"
-  },
-  {
-    "id": "tdc78af40",
-    "origin": "feed",
-    "title": "The mummy’s curse may be real, but it’s not supernatural",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm",
-    "summary": "The mummy’s curse may be more than an ancient legend, as scientists warn that mummified remains sold online could harbor dangerous fungal spores and toxic embalming chemicals. Inadequate safety precautions and largely unregulated international shipping practices could expose unsuspecting members of the public to these hidden hazards.",
-    "source": "ScienceDaily",
-    "published": "2026-12-27T15:58:36+00:00"
-  },
-  {
-    "id": "t3f04a29f",
-    "origin": "feed",
-    "title": "Archaeologists uncover a 3,800-year-old burial mystery on Spain’s coast",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
-    "summary": "Ancient tombs discovered in southern Spain reveal that massive communal burial monuments remained in use far longer than previously understood. Researchers suspect these structures may have even been built during the Bronze Age, potentially rewriting part of Iberia’s prehistoric history.",
-    "source": "ScienceDaily",
-    "published": "2026-12-27T15:36:54+00:00"
   },
   {
     "id": "tc392012b",
@@ -1259,16 +1375,6 @@
     "summary": "With the approval of the new drug daraxonrasib and progress in vaccine development, pancreatic cancer research saw major advances in 2026.",
     "source": "Science News",
     "published": "2026-12-24T16:00:00+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t62cf9ad6",
-    "origin": "feed",
-    "title": "We loved meeting these 6 species this year",
-    "url": "https://www.sciencenews.org/article/new-species-discovered-2026-best-2026",
-    "summary": "2026 introduced the world to a brand-new cast of surprising creatures. They demonstrate how much of life’s diversity is still unknown to science.",
-    "source": "Science News",
-    "published": "2026-12-23T16:00:00+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
