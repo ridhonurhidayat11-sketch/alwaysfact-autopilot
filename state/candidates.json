@@ -1,5 +1,85 @@
 [
   {
+    "id": "t7afcab71",
+    "origin": "feed",
+    "title": "Astronomers just doubled the number of known transiting exocomet systems",
+    "url": "https://phys.org/news/2026-12-astronomers-transiting-exocomet.html",
+    "summary": "Comets are relatively small things in the grand scheme of the cosmos. Sometimes we even have a hard time detecting them in our own backyard, so it might come as a surprise that, in some cases, we've been able to detect them around other stars.",
+    "source": "Phys.org",
+    "published": "2026-12-30T03:20:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t4bd7ddb8",
+    "origin": "feed",
+    "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+    "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+    "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+    "source": "BBC Science",
+    "published": "2026-12-30T02:28:36+00:00",
+    "text_file": "state/sources/t4bd7ddb8.txt"
+  },
+  {
+    "id": "tf1657e70",
+    "origin": "feed",
+    "title": "Efek buruk isu sandera pajak: Pesan bernada ancaman tak efektif menambah setoran pajak",
+    "url": "https://theconversation.com/efek-buruk-isu-sandera-pajak-pesan-bernada-ancaman-tak-efektif-menambah-setoran-pajak-299631",
+    "summary": "Publik tentunya menunggu ketegasan otoritas untuk menyandera para pengemplang pajak kakap yang jelas-jelas merugikan negara",
+    "source": "The Conversation Indonesia",
+    "published": "2026-12-30T02:03:17+00:00",
+    "text_file": "state/sources/tf1657e70.txt"
+  },
+  {
+    "id": "t37c1b033",
+    "origin": "feed",
+    "title": "How white dwarf magnetism could power alien habitability",
+    "url": "https://phys.org/news/2026-12-white-dwarf-magnetism-power-alien.html",
+    "summary": "The criteria for planetary habitability have considerably shifted in the last few decades. For the longest time, scientists theorized that a planet's orbit within a star's habitable zone—the region where temperatures are just right for liquid water to exist—was sufficient for life to emerge.",
+    "source": "Phys.org",
+    "published": "2026-12-30T01:20:02+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t46b3f6ab",
+    "origin": "feed",
+    "title": "Mine expansion threatens to drown out marine soundscape for whales in Canadian Arctic, WWF warns",
+    "url": "https://news.mongabay.com/2026/12/mine-expansion-threatens-to-drown-out-marine-soundscape-for-whales-in-canadian-arctic-wwf-warns/",
+    "summary": "For now, ice, whale song, and the curious clicks and buzzes of narwhals dominate the underwater soundscape of Foxe Basin and Hudson Strait, south of Baffin Island in the Canadian territory of Nunavut. But that could change if a mine expansion goes ahead, said Sam Davin, senior specialist in marine conservation and shipping at WWF-Canada, […]",
+    "source": "Mongabay",
+    "published": "2026-12-30T01:01:23+00:00",
+    "text_file": "state/sources/t46b3f6ab.txt"
+  },
+  {
+    "id": "t2f6000ce",
+    "origin": "feed",
+    "title": "Di tengah kobaran api dan amuk massa, warga Papua lindungi dan selamatkan kelompok pendatang saat kerusuhan Wamena – 'Mereka tidak bersalah, jangan bakar'",
+    "url": "https://www.bbc.com/indonesia/articles/cmp33wl0ndx9o?at_medium=RSS&at_campaign=rss",
+    "summary": "Di balik duka tragedi kerusuhan Wamena, liputan kolaborasi BBC News Indonesia bersama Jubi menemukan sejumlah orang yang memenangkan rasa kemanusiaan dengan menyelamatkan banyak nyawa.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-30T01:00:24+00:00",
+    "text_file": "state/sources/t2f6000ce.txt"
+  },
+  {
+    "id": "teb7e259c",
+    "origin": "feed",
+    "title": "New AI method turns rock scans into 3D models with less manual work",
+    "url": "https://phys.org/news/2026-12-ai-method-scans-3d-manual.html",
+    "summary": "Scientists from Skoltech—a VEB.RF Group institution—have taught a neural network to build comprehensive three-dimensional digital models of rock cores for a section of rock comparable in size to a well's diameter. The team used unsupervised learning: Costly expert data labeling, which was previously mandatory, is now needed only at the final step and only for a small amount of data. Compared with ",
+    "source": "Phys.org",
+    "published": "2026-12-29T23:40:04+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t31d10286",
+    "origin": "feed",
+    "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+    "summary": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are.",
+    "source": "ScienceDaily",
+    "published": "2026-12-29T23:18:10+00:00",
+    "text_file": "state/sources/t31d10286.txt"
+  },
+  {
     "id": "tf1f35172",
     "origin": "feed",
     "title": "Climate warming reshapes soil organic carbon composition, global study finds",
@@ -68,16 +148,6 @@
     "source": "Phys.org",
     "published": "2026-12-29T18:40:01+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t4bd7ddb8",
-    "origin": "feed",
-    "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-    "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-    "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-    "source": "BBC Science",
-    "published": "2026-12-29T18:33:55+00:00",
-    "text_file": "state/sources/t4bd7ddb8.txt"
   },
   {
     "id": "t717bc95e",
@@ -166,8 +236,7 @@
     "url": "https://phys.org/news/2026-12-aircraft-emissions-sulfur-aerosol-footprint.html",
     "summary": "Commercial aviation is altering the chemistry of the lower stratosphere in ways that could have implications for climate and the ozone layer. A new study drawing on a decade of airborne measurements has found that sulfur dioxide (SO2) from aircraft emissions—a byproduct of combustion of standard jet fuel—accumulates in the northern lower stratosphere, reaching concentrations more than five times h",
     "source": "Phys.org",
-    "published": "2026-12-29T16:20:04+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-29T16:20:04+00:00"
   },
   {
     "id": "t5d7008f1",
@@ -176,8 +245,7 @@
     "url": "https://phys.org/news/2026-12-people-front.html",
     "summary": "Have you ever picked up your phone, started scrolling and then realized you can't quite remember why you reached for it? With time away from work over the holidays, perhaps you were sitting on the sofa with your partner, having dinner with friends or even attending a social gathering. You weren't expecting an important message. Yet somehow, your phone was in your hand.",
     "source": "Phys.org",
-    "published": "2026-12-29T16:20:02+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-29T16:20:02+00:00"
   },
   {
     "id": "t252588ca",
@@ -186,8 +254,7 @@
     "url": "https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html",
     "summary": "A research team at the University of Regensburg has discovered how light can be used to selectively turn magnetic properties on and off in a material that is otherwise nonmagnetic. The physicists led by Professor Rupert Huber succeeded in controlling the alignment of electron spins within a fraction of a trillionth of a second.",
     "source": "Phys.org",
-    "published": "2026-12-29T16:00:10+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-29T16:00:10+00:00"
   },
   {
     "id": "tdd9d1d5b",
@@ -238,15 +305,6 @@
     "published": "2026-12-29T15:40:04+00:00"
   },
   {
-    "id": "te42682f3",
-    "origin": "feed",
-    "title": "'I'm booorrrred!' How parents can approach this big feeling during school breaks",
-    "url": "https://phys.org/news/2026-12-im-booorrrred-parents-approach-big.html",
-    "summary": "School breaks mean lots of time away from usual routines. As the days stretch on, parents may hear a familiar phrase: \"I'm booorrrred!\" Parents may feel pressure to find something entertaining for their children to do. It can be tempting to suggest an activity, organize an outing or hand over a screen to keep a child or teen occupied.",
-    "source": "Phys.org",
-    "published": "2026-12-29T15:40:01+00:00"
-  },
-  {
     "id": "t7f944f5f",
     "origin": "feed",
     "title": "Dramatic, Colorful Scene in Orion A",
@@ -255,24 +313,6 @@
     "source": "NASA",
     "published": "2026-12-29T15:23:02+00:00",
     "text_file": "state/sources/t7f944f5f.txt"
-  },
-  {
-    "id": "tdf65e03b",
-    "origin": "feed",
-    "title": "Bots are writing 5‑star reviews: How to spot the fakes",
-    "url": "https://phys.org/news/2026-12-bots-5star-fakes.html",
-    "summary": "Can you trust that glowing review? You find a book on Amazon or another online marketplace. Hundreds of readers seem to love it. The reviews sound personal, thoughtful and convincing. Surely, that means it is worth buying! Perhaps. Some of those reviewers may never have opened the book. Some reviews may have come from a chatbot. And spotting the difference is harder than most of us would like to b",
-    "source": "Phys.org",
-    "published": "2026-12-29T15:20:06+00:00"
-  },
-  {
-    "id": "ta0dd9392",
-    "origin": "feed",
-    "title": "Don't give up—New Year's resolutions are more successful than you might think",
-    "url": "https://phys.org/news/2026-12-dont-year-resolutions-successful.html",
-    "summary": "Want to start exercising, save money or spend less time scrolling on your phone? A new research study led by Stockholm University shows that the secret to keeping a New Year's resolution is not to try harder, but to take a long-term approach. The study is published in PLOS One and follows up on the research team's previous study on New Year's resolutions from 2020.",
-    "source": "Phys.org",
-    "published": "2026-12-29T15:20:03+00:00"
   },
   {
     "id": "tf463e53b",
@@ -411,8 +451,7 @@
     "url": "https://news.mongabay.com/2026/12/brazils-offshore-wind-push-raises-concerns-for-traditional-fishing-communities/",
     "summary": "AREIA BRANCA, Brazil — Dozens of wind turbines nearly surround traditional fishing communities on the outskirts of Areia Branca, a coastal town in Brazil’s Rio Grande do Norte state. That encirclement could become complete if offshore wind farms move forward: Three large projects are awaiting environmental licensing to install around 400 turbines out at sea, […]",
     "source": "Mongabay",
-    "published": "2026-12-29T12:06:25+00:00",
-    "text_file": "state/sources/t87446d46.txt"
+    "published": "2026-12-29T12:06:25+00:00"
   },
   {
     "id": "tf720a165",
@@ -629,15 +668,6 @@
     "summary": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. Some of the last patches of native forest in parts of Ethiopia are found around churches. In India’s Western Ghats, some communities have long considered groves of trees the domain of deities and ancestors. A review of 172 […]",
     "source": "Mongabay",
     "published": "2026-12-29T06:17:55+00:00"
-  },
-  {
-    "id": "t2f7d6f88",
-    "origin": "feed",
-    "title": "Climate change amplified most extreme weather events studied in 2026",
-    "url": "https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026/",
-    "summary": "Human-caused climate change significantly intensified at least 19 major extreme weather events in 2026, according to a recent analysis. The report was released today by World Weather Attribution (WWA), a global network of researchers who analyze the influence of climate change in extreme weather events. The report noted that 2026 was defined by unprecedented global […]",
-    "source": "Mongabay",
-    "published": "2026-12-29T05:12:19+00:00"
   },
   {
     "id": "t3035d8a7",
@@ -933,8 +963,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
     "summary": "A natural nutrient commonly taken to protect eyesight may also supercharge the immune system’s ability to fight cancer. Early experiments suggest zeaxanthin could make cancer immunotherapy more effective, though its benefits in patients remain unproven.",
     "source": "ScienceDaily",
-    "published": "2026-12-28T10:42:26+00:00",
-    "text_file": "state/sources/t5a4af250.txt"
+    "published": "2026-12-28T10:42:26+00:00"
   },
   {
     "id": "tc3c7e522",
@@ -943,8 +972,7 @@
     "url": "https://www.bbc.com/indonesia/articles/cmx22p1kr02zo?at_medium=RSS&at_campaign=rss",
     "summary": "Tersangka warga sipil dalam kasus dugaan penyadapan ilegal terhadap Presiden Prabowo Subianto, Nur Eko Suhardana, dilaporkan telah mengajukan permohonan praperadilan ke Pengadilan Negeri (PN) Jakarta Selatan. Nur Eko mempersoalkan keabsahan proses hukum atas dirinya. Siapa Nur Eko?",
     "source": "BBC Indonesia",
-    "published": "2026-12-28T10:22:17+00:00",
-    "text_file": "state/sources/tc3c7e522.txt"
+    "published": "2026-12-28T10:22:17+00:00"
   },
   {
     "id": "tee7c27b3",
@@ -1134,15 +1162,6 @@
     "text_file": "state/sources/tc392012b.txt"
   },
   {
-    "id": "t51b592e7",
-    "origin": "feed",
-    "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
-    "summary": "Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires. The durable spray-on material could transform fire protection for everything from fabrics and cardboard to flexible devices.",
-    "source": "ScienceDaily",
-    "published": "2026-12-27T11:04:16+00:00"
-  },
-  {
     "id": "td3ac6ba1",
     "origin": "feed",
     "title": "How Anthropic’s Project Glasswing used AI to uncover security flaws",
@@ -1197,15 +1216,6 @@
     "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over […]",
     "source": "NASA",
     "published": "2026-12-27T05:05:00+00:00"
-  },
-  {
-    "id": "t71da6b67",
-    "origin": "feed",
-    "title": "Ada apa di balik ketegangan antara Amerika Serikat dan Kuba saat ini?",
-    "url": "https://www.bbc.com/indonesia/articles/c53991kjxn23o?at_medium=RSS&at_campaign=rss",
-    "summary": "Serangkaian sanksi ekonomi dan ancaman tindakan militer yang semakin keras dari Trump telah membuat ketegangan antara Amerika Serikat dan Kuba mencapai titik tertinggi baru.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-27T04:56:44+00:00"
   },
   {
     "id": "t6f25234d",
@@ -1282,8 +1292,7 @@
     "url": "https://theconversation.com/cerita-natal-tidak-selalu-religius-tapi-mengapa-masyarakat-menyukainya-297508",
     "summary": "Di dalam kultur populer Natal, pesan teologis tidak lagi menonjol dan diganti dengan pesan moral seperti kegembiraan, kemurahan hati, dan kebersamaan keluarga.",
     "source": "The Conversation Indonesia",
-    "published": "2026-12-25T00:00:17+00:00",
-    "text_file": "state/sources/t3188b4f6.txt"
+    "published": "2026-12-25T00:00:17+00:00"
   },
   {
     "id": "t0ba152fc",
@@ -1410,128 +1419,24 @@
     "published": "2026-12-23T06:00:16+00:00"
   },
   {
-    "id": "t5376333c",
+    "id": "t4e911d05",
     "origin": "feed",
-    "title": "Para ilmuwan sedang membuat vaksin jerawat: Bagaimana cara kerjanya?",
-    "url": "https://theconversation.com/para-ilmuwan-sedang-membuat-vaksin-jerawat-bagaimana-cara-kerjanya-297171",
-    "summary": "Vaksin jerawat belum selesai diuji klinis pada manusia, tetapi mungkin bisa menjadi alternatif perawatan jerawat yang menjanjikan di masa depan.",
-    "source": "The Conversation Indonesia",
-    "published": "2026-12-23T02:30:45+00:00"
+    "title": "Catatan Akhir Tahun: Harapan Keadilan di Tengah Krisis Lingkungan",
+    "url": "https://mongabay.co.id/2026/12/30/catatan-akhir-tahun-harapan-keadilan-di-tengah-krisis-lingkungan/",
+    "summary": "Kabut asap belum sepenuhnya hilang dari ingatan warga Ogan Komering Ilir ketika kabar itu datang dari Jakarta. Hari itu, Rabu (9/12/26), Mahkamah Agung (MA) mengabulkan kasasi 11 warga Sumatera Selatan (Sumsel) bersama Greenpeace Indonesia terhadap tiga perusahaan hutan tanaman industri. Dalam perkara Nomor 4878 K/PDT/2026 itu, majelis menyatakan PT Bumi Mekar Hijau (BMH), PT Bumi […] The post Cat",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t4e911d05.txt"
   },
   {
-    "id": "t09fbf466",
+    "id": "t42ae3c68",
     "origin": "feed",
-    "title": "Squeaky sneakers and a big Schrödinger’s cat — the Nature Podcast highlights of 2026",
-    "url": "https://www.nature.com/articles/d41586-026-03924-0",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-23T00:00:00+00:00",
-    "text_file": "state/sources/t09fbf466.txt"
-  },
-  {
-    "id": "t2e79da8e",
-    "origin": "feed",
-    "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
-    "url": "https://www.nature.com/articles/s41586-026-11569-2",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-23T00:00:00+00:00",
-    "text_file": "state/sources/t2e79da8e.txt"
-  },
-  {
-    "id": "t5d715c75",
-    "origin": "feed",
-    "title": "Defective human somitogenesis in the absence of HOX genes",
-    "url": "https://www.nature.com/articles/s41586-026-11564-7",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-23T00:00:00+00:00",
-    "text_file": "state/sources/t5d715c75.txt"
-  },
-  {
-    "id": "tf940e1b0",
-    "origin": "feed",
-    "title": "Ancient teeth in southern China are from an unresolved hominin lineage",
-    "url": "https://www.nature.com/articles/d41586-026-03609-8",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-23T00:00:00+00:00",
-    "text_file": "state/sources/tf940e1b0.txt"
-  },
-  {
-    "id": "t4435d5e7",
-    "origin": "feed",
-    "title": "Robotic telesurgery brings surgical expertise across continents",
-    "url": "https://www.nature.com/articles/d41586-026-03946-8",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-23T00:00:00+00:00",
-    "text_file": "state/sources/t4435d5e7.txt"
-  },
-  {
-    "id": "tc57a0795",
-    "origin": "feed",
-    "title": "Improving our historical record",
-    "url": "https://www.nature.com/articles/d41586-026-04093-w",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-23T00:00:00+00:00",
-    "text_file": "state/sources/tc57a0795.txt"
-  },
-  {
-    "id": "te64dc3e3",
-    "origin": "feed",
-    "title": "Climate change is causing more clouds to form at night — amplifying global warming",
-    "url": "https://www.nature.com/articles/d41586-026-04180-y",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-23T00:00:00+00:00",
-    "text_file": "state/sources/te64dc3e3.txt"
-  },
-  {
-    "id": "t10168f7d",
-    "origin": "feed",
-    "title": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
-    "url": "https://www.nature.com/articles/d41586-026-04157-x",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-23T00:00:00+00:00"
-  },
-  {
-    "id": "t9cb8f6bb",
-    "origin": "feed",
-    "title": "AI can use smartwatch signals to detect high blood pressure",
-    "url": "https://www.nature.com/articles/d41586-026-03871-w",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-23T00:00:00+00:00"
-  },
-  {
-    "id": "t72098bee",
-    "origin": "feed",
-    "title": "PubPeer to pay moderators as numbers of comments climb",
-    "url": "https://www.nature.com/articles/d41586-026-04105-9",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-23T00:00:00+00:00"
-  },
-  {
-    "id": "tefc6dd33",
-    "origin": "feed",
-    "title": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
-    "url": "https://www.nature.com/articles/d41586-026-04096-7",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-23T00:00:00+00:00"
-  },
-  {
-    "id": "tde09486a",
-    "origin": "feed",
-    "title": "An increasing number of papers are citing articles that don’t exist — and AI is to blame",
-    "url": "https://www.nature.com/articles/d41586-026-03957-5",
-    "summary": "",
-    "source": "Nature",
-    "published": "2026-12-23T00:00:00+00:00"
+    "title": "Quoll, “Harimau” Papua Bertubuh Mungil yang Sering Dianggap Hama Ayam",
+    "url": "https://mongabay.co.id/2026/12/30/quoll-harimau-papua-bertubuh-mungil-yang-sering-dianggap-hama-ayam/",
+    "summary": "Papua dan Pulau New Guinea dikenal sebagai rumah bagi beragam mamalia berkantung. Sebagian hidup dengan memakan buah dan daun di tajuk pohon. Sebagian lain merupakan pemangsa yang berburu serangga dan hewan kecil, sering kali saat manusia sedang beristirahat. Salah satu pemangsa itu adalah quoll, satwa bertubuh mungil yang mendapat julukan “Harimau” Papua. Bulunya berbintik putih, […] The post Quo",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t42ae3c68.txt"
   },
   {
     "id": "t5fa4c5ce",
@@ -1590,8 +1495,7 @@
     "url": "https://mongabay.co.id/2026/12/28/catatan-akhir-tahun-menanti-kehadiran-uu-masyarakat-adat/",
     "summary": "Rombongan Koalisi Kawal Rancangan Undang-undang Masyarakat Adat (RUUMA) tiba di Gedung DPR sebelum pukul 9.00 WIB, 8 Desember lalu. Mereka memasuki Ruang Rapat Paripurna, Gedung Nusantara II Lantai III, tak sabar mendengarkan pendapat fraksi-fraksi DPR terhadap RUUMA, yang proses pengesahannya menjadi UU mandek selama kurang lebih 18 tahun. Rapat paripurna ini menjadi satu lagi momen […] The post ",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/tc60a1eee.txt"
+    "published": ""
   },
   {
     "id": "tc55e8ff1",
@@ -1600,8 +1504,7 @@
     "url": "https://mongabay.co.id/2026/12/28/catatan-akhir-tahun-dua-ancaman-nyata-kucing-kuwuk-perdagangan-liar-dan-perkawinan-silang/",
     "summary": "Sepanjang 2026, kucing kuwuk atau yang dikenal juga kucing hutan, sering muncul dalam laporan penyelamatan, penyerahan masyarakat, hingga pelepasliaran. Disaat bersamaan, perdagangan melalui media sosial dan tren memelihara Prionailurus javanensis membuka ancaman baru bagi keberlangsungan spesies ini. Persoalan lain yang mulai mendapat perhatian adalah perkawinan silang antara kucing kuwuk dengan ",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/tc55e8ff1.txt"
+    "published": ""
   },
   {
     "id": "t52c43b4a",
@@ -1627,24 +1530,6 @@
     "title": "Petani Bali Makin Rentan, Koalisi Dorong Perda Keadilan Iklim",
     "url": "https://mongabay.co.id/2026/12/28/petani-bali-makin-rentan-koalisi-dorong-perda-keadilan-iklim/",
     "summary": "Para petani di Bali menghadapi krisis iklim lebih cepat akibat alih fungsi lahan yang eksponensial atau meroket secara konsisten. Tak hanya terjepit bangunan beton, petani yang bertahan juga menghadapi krisis air, aliran sampah di saluran irigasi hingga banjir. Wayan Timtim dari Subak, organisasi pertanian tradisional Gede Sukawati, Kabupaten Gianyar, mengatakan, alami perubahan jadwal tanam. Musi",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t97362141",
-    "origin": "feed",
-    "title": "Bagaimana Planet Bumi Mendapatkan Air? Ilmuwan Menelusurinya hingga Awal Tata Surya",
-    "url": "https://mongabay.co.id/2026/12/28/bagaimana-planet-bumi-mendapatkan-air-ilmuwan-menelusurinya-hingga-awal-tata-surya/",
-    "summary": "Air menutupi sekitar 70 persen permukaan Bumi, sehingga planet ini kerap dijuluki Planet Biru. Laut, sungai, danau, es di kutub, dan uap di udara menjadi bagian dari siklus yang menopang kehidupan. keberadaannya terasa begitu biasa dalam keseharian, apalagi bagi masyarakat di negara kepulauan seperti Indonesia. Meski demikian, bagaimana planet Bumi mendapatkan air sebanyak itu masih […] The post B",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t043fe0ec",
-    "origin": "feed",
-    "title": "Cerita Tahun Pertama The Y. Eva Tan Conservation Fellowship di Indonesia",
-    "url": "https://mongabay.co.id/2026/12/28/cerita-tahun-pertama-the-y-eva-tan-conservation-fellowship-di-indonesia/",
-    "summary": "Yuk, segera ikuti WhatsApp Channel Mongabay Indonesia dan dapatkan artikel terbaru setiap harinya. Tahun 2026 adalah kali pertama The Y. Eva Tan Conservation Fellowship hadir di Indonesia untuk para jurnalis muda dari beragam wilayah. Selama enam bulan, mereka belajar bersama dan menghasilkan 36 artikel yang merekam berbagai persoalan lingkungan, mulai dari ancaman keanekaragaman hayati, perubahan",
     "source": "Mongabay Indonesia",
     "published": ""
   }
