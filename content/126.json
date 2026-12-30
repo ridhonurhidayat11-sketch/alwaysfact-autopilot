@@ -1,0 +1,218 @@
+{
+  "topic": "Bunga bangkai raksasa di Bandung tumbuh dua meter dalam sebulan",
+  "image_query": "Amorphophallus titanum",
+  "pillar": "Hewan dan alam",
+  "hook_options": [
+    "Bunga bangkai raksasa di Bandung tumbuh dua meter dalam sebulan",
+    "Bunga bangkai di Bandung baru mekar, dan cuma sebentar"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "title": "Bunga bangkai raksasa di Bandung tumbuh dua meter dalam sebulan",
+      "body": "Bunga bangkai raksasa adalah tanaman langka dari Sumatra yang mekar lagi di Taman Hutan Raya Bandung hari ini.",
+      "image_query": "Amorphophallus titanum",
+      "icon": "leaf"
+    },
+    {
+      "type": "fact",
+      "title": "Bunganya sudah mekar lima kali",
+      "body": "Bunga ini ditanam di Taman Hutan Raya Bandung tahun **2007**. Kini ia mekar untuk **kelima kalinya**.",
+      "takeaway": "Mekarnya tergolong langka dan sulit diprediksi.",
+      "image_query": "Amorphophallus titanum Bandung",
+      "icon": "clock"
+    },
+    {
+      "type": "fact",
+      "title": "Dari tunas mungil jadi raksasa",
+      "body": "Pada 2 Desember, tingginya baru **46 sentimeter**. Kurang dari sebulan kemudian, ia tumbuh lebih dari dua meter.",
+      "takeaway": "Tumbuh dua meter lebih hanya dalam waktu kurang dari sebulan.",
+      "viz": {
+        "kind": "stat",
+        "value": "46 cm",
+        "label": "tinggi pada 2 Desember",
+        "note": "lalu terus naik tiap hari"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Tingginya sudah sekitar 2,5 meter",
+      "body": "Di masa tercepat, ia naik sampai **10 sentimeter per hari**. Sekarang tingginya **2,5 meter**.",
+      "takeaway": "Saat mekar, ia lebih tinggi dari ukuran tahun 2024.",
+      "viz": {
+        "kind": "compare",
+        "items": [
+          {
+            "label": "Tinggi Januari 2024",
+            "value": 2.08
+          },
+          {
+            "label": "Tinggi sekarang",
+            "value": 2.5
+          }
+        ],
+        "unit": "m",
+        "caption": "Lebih tinggi dari mekar sebelumnya"
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Baunya seperti bangkai",
+      "body": "Saat mekar, bunga ini mengeluarkan aroma menyengat seperti **ikan busuk**. Tujuannya menarik serangga yang membantu penyerbukan.",
+      "takeaway": "Bau busuk itu justru cara bunga mencari bantuan.",
+      "icon": "gas"
+    },
+    {
+      "type": "fact",
+      "title": "Mekarnya cuma sebentar",
+      "body": "Setelah mekar sempurna, bunganya bertahan **kurang dari seminggu**. Lalu mahkotanya mengerut dan membusuk.",
+      "takeaway": "Kalau mau lihat langsung, jangan menunda.",
+      "icon": "clock"
+    },
+    {
+      "type": "fact",
+      "title": "Kaitannya denganmu",
+      "body": "Bunga ini hanya tumbuh alami di Sumatra dan statusnya terancam punah. Salah satu penyebabnya, hutan ditebang untuk kebun sawit.",
+      "takeaway": "Hutan yang hilang ikut menghilangkan bunga ini.",
+      "image_query": "Sumatra rainforest",
+      "icon": "globe"
+    },
+    {
+      "type": "cta",
+      "title": "Ikuti @alwaysfact_",
+      "body": "Kirim ke temanmu yang suka tanaman aneh. Ikuti **@alwaysfact_** untuk fakta sains tiap hari.",
+      "icon": "heart"
+    }
+  ],
+  "caption": "Bunga bangkai raksasa di Bandung tumbuh lebih dari dua meter dalam waktu kurang dari sebulan, lalu mekar untuk kelima kalinya. Baunya seperti ikan busuk, dan mekarnya cuma sebentar. Kirim ke temanmu, ikuti @alwaysfact_!\n\nSumber: BBC News Indonesia",
+  "hashtags": [
+    "bungabangkai",
+    "sains",
+    "faktasains",
+    "tumbuhan",
+    "bandung",
+    "alam",
+    "indonesia",
+    "alwaysfact"
+  ],
+  "claims": [
+    {
+      "text": "Bunga bangkai raksasa di Tahura Bandung mekar untuk kelima kalinya sejak ditanam pada 2007.",
+      "source_name": "BBC News Indonesia",
+      "source_url": "https://www.bbc.com/indonesia/articles/crlyy8kkzzx9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "text": "Tinggi tunas baru 46 sentimeter pada 2 Desember 2026, dan dalam waktu kurang dari satu bulan tumbuh lebih dari dua meter.",
+      "source_name": "BBC News Indonesia",
+      "source_url": "https://www.bbc.com/indonesia/articles/crlyy8kkzzx9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "text": "Tingginya mencapai 2,5 meter, melampaui ukuran pada periode Januari 2024, saat mekar pada 2,08 meter.",
+      "source_name": "BBC News Indonesia",
+      "source_url": "https://www.bbc.com/indonesia/articles/crlyy8kkzzx9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "text": "Pertumbuhannya rata-rata sampai 10 sentimeter per hari.",
+      "source_name": "BBC News Indonesia",
+      "source_url": "https://www.bbc.com/indonesia/articles/crlyy8kkzzx9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "text": "Saat mekar, bunga mengeluarkan aroma menyerupai bangkai atau ikan busuk untuk menarik serangga penyerbuk.",
+      "source_name": "BBC News Indonesia",
+      "source_url": "https://www.bbc.com/indonesia/articles/crlyy8kkzzx9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "text": "Setelah mekar sempurna, bunga hanya bertahan kurang dari satu minggu.",
+      "source_name": "BBC News Indonesia",
+      "source_url": "https://www.bbc.com/indonesia/articles/crlyy8kkzzx9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "text": "Bunga ini berstatus terancam punah menurut IUCN, dengan ancaman utama hilangnya habitat akibat deforestasi di Sumatra dan pembukaan lahan untuk kelapa sawit.",
+      "source_name": "BBC News Indonesia",
+      "source_url": "https://www.bbc.com/indonesia/articles/crlyy8kkzzx9o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "music_suggestions": [
+    "rasa ingin tahu, tempo sedang",
+    "ringan dan ceria, tempo cepat",
+    "tenang alam, tempo lambat"
+  ],
+  "id": "126",
+  "status": "queued",
+  "verification": [
+    {
+      "claim": 1,
+      "verdict": "supported",
+      "evidence_url": "https://www.bbc.com/indonesia/articles/crlyy8kkzzx9o?at_medium=RSS&at_campaign=rss",
+      "quote": "Proses merekah tanaman langka asal Bengkulu, Sumatra, ini merupakan kali kelima sejak ditanam di Tahura pada 2007.",
+      "note": "kali kelima sejak 2007",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 2,
+      "verdict": "supported",
+      "evidence_url": "https://www.bbc.com/indonesia/articles/crlyy8kkzzx9o?at_medium=RSS&at_campaign=rss",
+      "quote": "Saat pertama kali diukur pada 2 Desember 2026, tingginya baru mencapai 46 sentimeter.",
+      "second_evidence_url": "https://www.bbc.com/indonesia/articles/crlyy8kkzzx9o?at_medium=RSS&at_campaign=rss",
+      "second_quote": "Dalam waktu kurang dari satu bulan, tanaman itu tumbuh lebih dari dua meter.",
+      "note": "46 cm lalu lebih dari dua meter"
+    },
+    {
+      "claim": 3,
+      "verdict": "supported",
+      "evidence_url": "https://www.bbc.com/indonesia/articles/crlyy8kkzzx9o?at_medium=RSS&at_campaign=rss",
+      "quote": "Hingga Selasa pagi, bunga bangkai itu telah mencapai tinggi 2,5 meter, dengan diameter 30 sentimeter, melampaui ukuran pada periode Januari 2024. Saat itu, bunga bangkai tersebut mekar pada ketinggian 2,08 meter.",
+      "note": "2,5 m vs 2,08 m",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 4,
+      "verdict": "supported",
+      "evidence_url": "https://www.bbc.com/indonesia/articles/crlyy8kkzzx9o?at_medium=RSS&at_campaign=rss",
+      "quote": "Ini sudah mengalami penurunan dari sebelumnya yang rata-rata sampai 10 sentimeter per hari,",
+      "note": "10 cm per hari",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 5,
+      "verdict": "supported",
+      "evidence_url": "https://www.bbc.com/indonesia/articles/crlyy8kkzzx9o?at_medium=RSS&at_campaign=rss",
+      "quote": "Saat mekar, bunga akan mengeluarkan aroma menyengat menyerupai bangkai atau ikan busuk untuk menarik serangga penyerbuk.",
+      "note": "aroma",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 6,
+      "verdict": "supported",
+      "evidence_url": "https://www.bbc.com/indonesia/articles/crlyy8kkzzx9o?at_medium=RSS&at_campaign=rss",
+      "quote": "Setelah mekar sempurna, bunga tersebut hanya bertahan kurang dari satu minggu.",
+      "note": "singkat",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 7,
+      "verdict": "supported",
+      "evidence_url": "https://www.bbc.com/indonesia/articles/crlyy8kkzzx9o?at_medium=RSS&at_campaign=rss",
+      "quote": "Menurut daftar merah International Union for Conservation of Nature (IUCN), Amorphophallus titanum berstatus terancam punah.",
+      "second_evidence_url": "https://www.bbc.com/indonesia/articles/crlyy8kkzzx9o?at_medium=RSS&at_campaign=rss",
+      "second_quote": "Salah satu ancaman utamanya adalah hilangnya habitat akibat deforestasi di Sumatra, termasuk pembalakan hutan dan pembukaan lahan untuk perkebunan kelapa sawit.",
+      "note": "IUCN dan ancaman"
+    },
+    {
+      "claim": 0,
+      "verdict": "supported",
+      "note": "slides and caption say nothing stronger than the claims"
+    }
+  ],
+  "origin": "routine",
+  "source_url": "https://www.bbc.com/indonesia/articles/crlyy8kkzzx9o?at_medium=RSS&at_campaign=rss",
+  "topic_id": "t4f824266",
+  "image_credits": [
+    "Olaf / CC0 (Wikimedia Commons)",
+    "Olaf / CC0 (Wikimedia Commons)",
+    "NasserHalaweh / CC BY-SA 4.0 (Wikimedia Commons)",
+    "Olaf / CC0 (Wikimedia Commons)",
+    "Olaf / CC0 (Wikimedia Commons)",
+    "Andaru firmansyah / CC BY-SA 4.0 (Wikimedia Commons)"
+  ]
+}
