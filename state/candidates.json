@@ -1,5 +1,85 @@
 [
   {
+    "id": "t938cc721",
+    "origin": "feed",
+    "title": "Kilas balik perang Ukraina tahun 2026 – Mengapa situasi berubah di luar dugaan dan apa yang akan terjadi tahun depan?",
+    "url": "https://www.bbc.com/indonesia/articles/c8wyy774g060o?at_medium=RSS&at_campaign=rss",
+    "summary": "Menjelang lima tahun perang, pergerakan maju pasukan Rusia di Ukraina semakin melambat. Namun, serangan terhadap infrastruktur ekonomi dan transportasi justru semakin meningkat, dengan dampak yang sangat parah bagi warga sipil.",
+    "source": "BBC Indonesia",
+    "published": "2026-12-31T01:43:18+00:00",
+    "text_file": "state/sources/t938cc721.txt"
+  },
+  {
+    "id": "t64abe42c",
+    "origin": "feed",
+    "title": "California's Rose Parade postponed for first time ever over relentless storm",
+    "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+    "summary": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
+    "source": "BBC Science",
+    "published": "2026-12-31T01:34:18+00:00",
+    "text_file": "state/sources/t64abe42c.txt"
+  },
+  {
+    "id": "t30202831",
+    "origin": "feed",
+    "title": "Indonesia court rules strategic projects cannot override environmental, community protections",
+    "url": "https://news.mongabay.com/2026/12/indonesia-court-rules-strategic-projects-cannot-override-environmental-community-protections/",
+    "summary": "JAKARTA — Indonesia’s Constitutional Court has restricted the use of a fast-track legal mechanism for development projects that the government claims are of strategic national importance, saying this designation cannot be used to override environmental protections, public participation, and the rights of affected communities. Civil society groups have welcomed the ruling, and say the decision […]",
+    "source": "Mongabay",
+    "published": "2026-12-31T01:30:52+00:00",
+    "text_file": "state/sources/t30202831.txt"
+  },
+  {
+    "id": "t214b8ef8",
+    "origin": "feed",
+    "title": "Study identifies invasive plants that can intensify wildfires in Chile",
+    "url": "https://phys.org/news/2026-12-invasive-wildfires-chile.html",
+    "summary": "Climate change, prolonged droughts and increasingly hot summers are among the factors raising the risk of wildfires in Chile and contributing to their spread. Other, less widely recognized factors may also play a role, including the presence of invasive nonnative plants, which can alter fire behavior and increase the flammability of ecosystems.",
+    "source": "Phys.org",
+    "published": "2026-12-31T01:20:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tebf12dab",
+    "origin": "feed",
+    "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+    "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
+    "summary": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
+    "source": "BBC Science",
+    "published": "2026-12-31T00:10:50+00:00",
+    "text_file": "state/sources/tebf12dab.txt"
+  },
+  {
+    "id": "t8b31d36d",
+    "origin": "feed",
+    "title": "UK study finds Black and Asian women much less likely to have successful IVF",
+    "url": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
+    "summary": "Exclusive: Disparities in live birth rates persist even after accounting for age, BMI and socioeconomic status Black and Asian women are significantly less likely to have successful IVF treatment resulting in a baby, according to the most comprehensive study of its kind. In the UK, births via IVF have increased in recent years, with about one in 32 births now the result of the treatment. Yet women",
+    "source": "The Guardian Science",
+    "published": "2026-12-30T23:44:12+00:00",
+    "text_file": "state/sources/t8b31d36d.txt"
+  },
+  {
+    "id": "tab390aa9",
+    "origin": "feed",
+    "title": "Environmental crises gripped Southeast Asia’s air, water and wildlife in 2026",
+    "url": "https://news.mongabay.com/2026/12/environmental-crises-gripped-southeast-asias-air-water-and-wildlife-in-2026/",
+    "summary": "CHIANG MAI, Thailand — For Southeast Asia, 2026 was often a year of grappling with external uncertainties. Against a backdrop of wars, disruptive artificial intelligence (AI) advances and a deepening climate crisis, the U.N.’s 31st annual round of climate negotiations, known as COP 31, failed to reach an agreement. These continued conflicts and technological developments both […]",
+    "source": "Mongabay",
+    "published": "2026-12-30T22:00:18+00:00",
+    "text_file": "state/sources/tab390aa9.txt"
+  },
+  {
+    "id": "tc4e10faf",
+    "origin": "feed",
+    "title": "Top 10 Editor’s picks of the Mongabay Newscast for 2026",
+    "url": "https://news.mongabay.com/2026/12/top-10-editors-picks-of-the-mongabay-newscast-for-2026/",
+    "summary": "The Mongabay Newscast hit a milestone this year by producing 50 interviews. Many episodes resonated with listeners, but downloads alone don’t tell the whole story of how an episode lands. Listener retention was particularly high on many episodes, some of which weren’t the most popular by download numbers. So, with that in mind, this year […]",
+    "source": "Mongabay",
+    "published": "2026-12-30T21:56:33+00:00",
+    "text_file": "state/sources/tc4e10faf.txt"
+  },
+  {
     "id": "tb5b4a162",
     "origin": "feed",
     "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
@@ -88,16 +168,6 @@
     "source": "Phys.org",
     "published": "2026-12-30T18:20:01+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t64abe42c",
-    "origin": "feed",
-    "title": "California reels from another winter storm as New Year's parade faces uncertainty",
-    "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-    "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
-    "source": "BBC Science",
-    "published": "2026-12-30T18:09:22+00:00",
-    "text_file": "state/sources/t64abe42c.txt"
   },
   {
     "id": "t0030d0c9",
@@ -216,8 +286,7 @@
     "url": "https://phys.org/news/2026-12-family-exotic-particles-charm-quarks.html",
     "summary": "The CMS Collaboration has found compelling evidence for a family of exotic particles containing two charm quarks and two charm antiquarks. The results provide a clearer picture of these states and offer new insights into how the strong interaction binds quarks into composite particles.",
     "source": "Phys.org",
-    "published": "2026-12-30T15:10:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-30T15:10:01+00:00"
   },
   {
     "id": "td4288323",
@@ -294,15 +363,6 @@
     "source": "ScienceDaily",
     "published": "2026-12-30T14:13:57+00:00",
     "text_file": "state/sources/ta43d9ad3.txt"
-  },
-  {
-    "id": "t8650ded0",
-    "origin": "feed",
-    "title": "Researchers find smaller soil aggregates hold more microbial biomass but less necromass carbon",
-    "url": "https://phys.org/news/2026-12-smaller-soil-aggregates-microbial-biomass.html",
-    "summary": "Soil microbes decompose organic matter and acquire nutrients using extracellular enzymes, and their necromass—the dead cells and residues they leave behind—contributes to soil organic carbon (SOC).",
-    "source": "Phys.org",
-    "published": "2026-12-30T14:00:01+00:00"
   },
   {
     "id": "tab3a4ea0",
@@ -581,8 +641,7 @@
     "url": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o?at_medium=RSS&at_campaign=rss",
     "summary": "The West has enjoyed a number of success stories this year, including the reintroduction of beavers.",
     "source": "BBC Science",
-    "published": "2026-12-30T06:20:43+00:00",
-    "text_file": "state/sources/t3b439946.txt"
+    "published": "2026-12-30T06:20:43+00:00"
   },
   {
     "id": "t1bd96ae2",
@@ -591,8 +650,7 @@
     "url": "https://news.mongabay.com/short-article/2026/12/why-storm-is-japans-kanji-of-the-year/",
     "summary": "A combination of warmer ocean temperatures and a super El Niño made for a typhoon season characterized by some monster storms. Thirty-two typhoons wreaked havoc across Asia, causing more than $10 billion in damage and leaving more than 340 dead.",
     "source": "Mongabay",
-    "published": "2026-12-30T06:10:55+00:00",
-    "text_file": "state/sources/t1bd96ae2.txt"
+    "published": "2026-12-30T06:10:55+00:00"
   },
   {
     "id": "tb42d877e",
@@ -601,8 +659,7 @@
     "url": "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada/",
     "summary": "This story is one in a three-part series on deep-sea discoveries off Canada’s west coast. Read the other stories about an ancient reef threatened by fishing and climate change and how a collaborative project is uncovering the secrets of the deep. VICTORIA, Canada — Cherisse Du Preez, a marine biologist with Fisheries and Oceans Canada, […]",
     "source": "Mongabay",
-    "published": "2026-12-30T06:10:50+00:00",
-    "text_file": "state/sources/tb42d877e.txt"
+    "published": "2026-12-30T06:10:50+00:00"
   },
   {
     "id": "tdec64bda",
@@ -611,8 +668,7 @@
     "url": "https://news.mongabay.com/2026/12/ancient-reef-off-canadas-coast-threatened-by-fishing-climate-change/",
     "summary": "This story is one in a three-part series on deep-sea discoveries off Canada’s west coast. Read the other stories about deep-sea nurseries holding millions of skate eggs and how a collaborative project is uncovering the secrets of the deep. When glass sponge reefs were discovered off the coast of British Columbia in 1986 it was […]",
     "source": "Mongabay",
-    "published": "2026-12-30T06:10:41+00:00",
-    "text_file": "state/sources/tdec64bda.txt"
+    "published": "2026-12-30T06:10:41+00:00"
   },
   {
     "id": "t637958e9",
@@ -652,15 +708,6 @@
     "text_file": "state/sources/te45d1002.txt"
   },
   {
-    "id": "t6a56aff7",
-    "origin": "feed",
-    "title": "Ocean conservation made progress in 2026 but 30 by 30 target remains off track, experts say",
-    "url": "https://news.mongabay.com/short-article/2026/12/ocean-conservation-made-progress-in-2026-but-30-by-30-target-remains-off-track-experts-say/",
-    "summary": "Just three years remain to meet the 30 by 30 global commitment to conserve 30% of the planet’s land and oceans by 2030. The world reached a significant milestone in 2026 for ocean conservation, but remains far off track to reach the critical biodiversity target. By the end of 2025, 9.9% of the world’s oceans […]",
-    "source": "Mongabay",
-    "published": "2026-12-30T05:32:17+00:00"
-  },
-  {
     "id": "t434efb25",
     "origin": "feed",
     "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
@@ -679,24 +726,6 @@
     "source": "NASA",
     "published": "2026-12-30T05:00:00+00:00",
     "text_file": "state/sources/tf50d4f96.txt"
-  },
-  {
-    "id": "t7034cc4a",
-    "origin": "feed",
-    "title": "An Australian lizard finds allies in Indigenous rangers",
-    "url": "https://news.mongabay.com/short-article/2026/12/an-australian-lizard-finds-allies-in-indigenous-rangers/",
-    "summary": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. The great desert skink, or tjakura, is a stout orange lizard that, rather unusually for a reptile, lives in family groups. Parents and offspring from successive years share a burrow. When predators approach, the father ventures out to […]",
-    "source": "Mongabay",
-    "published": "2026-12-30T04:59:45+00:00"
-  },
-  {
-    "id": "t054dd4fe",
-    "origin": "feed",
-    "title": "Giving our journalism a life beyond publication",
-    "url": "https://news.mongabay.com/short-article/2026/12/giving-our-journalism-a-life-beyond-publication/",
-    "summary": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. At Mongabay, we tend to talk about growth in terms of our team, the breadth of our coverage, our impact, and our output. 2026 set records on all four fronts. Our staff grew from 136 to 150, we […]",
-    "source": "Mongabay",
-    "published": "2026-12-30T04:28:04+00:00"
   },
   {
     "id": "t849269ed",
@@ -725,8 +754,7 @@
     "url": "https://www.bbc.com/indonesia/articles/cmp33wl0ndx9o?at_medium=RSS&at_campaign=rss",
     "summary": "Di balik duka tragedi kerusuhan Wamena, liputan kolaborasi BBC News Indonesia bersama Jubi menemukan sejumlah orang yang memenangkan rasa kemanusiaan dengan menyelamatkan banyak nyawa.",
     "source": "BBC Indonesia",
-    "published": "2026-12-30T01:00:24+00:00",
-    "text_file": "state/sources/t2f6000ce.txt"
+    "published": "2026-12-30T01:00:24+00:00"
   },
   {
     "id": "t31d10286",
@@ -986,20 +1014,20 @@
     "published": "2026-12-29T11:00:00+00:00"
   },
   {
-    "id": "ta8c9154a",
-    "origin": "feed",
-    "title": "Astronauts successfully finish cooling system fix on 3rd of 3 ISS spacewalks",
-    "url": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
-    "summary": "Two astronauts performed the third in a series of three spacewalks and replaced a failed coolant pump module outside of the International Space Station on Tuesday, Dec. 29, 2026.",
-    "source": "Space.com",
-    "published": "2026-12-29T11:00:00+00:00"
-  },
-  {
     "id": "t6637b1ea",
     "origin": "feed",
     "title": "The top 10 astronomical discoveries of 2026",
     "url": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
     "summary": "From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.",
+    "source": "Space.com",
+    "published": "2026-12-29T11:00:00+00:00"
+  },
+  {
+    "id": "ta8c9154a",
+    "origin": "feed",
+    "title": "Astronauts successfully finish cooling system fix on 3rd of 3 ISS spacewalks",
+    "url": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
+    "summary": "Two astronauts performed the third in a series of three spacewalks and replaced a failed coolant pump module outside of the International Space Station on Tuesday, Dec. 29, 2026.",
     "source": "Space.com",
     "published": "2026-12-29T11:00:00+00:00"
   },
@@ -1032,15 +1060,6 @@
     "published": "2026-12-29T08:57:05+00:00"
   },
   {
-    "id": "t6580847e",
-    "origin": "feed",
-    "title": "Wildlife shelter to honour farmer",
-    "url": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
-    "summary": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin.",
-    "source": "BBC Science",
-    "published": "2026-12-29T08:11:52+00:00"
-  },
-  {
     "id": "tafe4ff38",
     "origin": "feed",
     "title": "Apa yang terjadi jika seluruh internet mati total?",
@@ -1058,15 +1077,6 @@
     "summary": "Beberapa ahli mempertanyakan apakah militer Kuba memiliki kemampuan teknis untuk mengancam daratan utama AS.",
     "source": "BBC Indonesia",
     "published": "2026-12-29T07:26:27+00:00"
-  },
-  {
-    "id": "t3afd557c",
-    "origin": "feed",
-    "title": "'Fireball' meteor shower to end the year and start 2027",
-    "url": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo?at_medium=RSS&at_campaign=rss",
-    "summary": "Sky watchers can expect a dazzling start to the new year as the Quadrantid meteor shower peaks between 3 and 4 January.",
-    "source": "BBC Science",
-    "published": "2026-12-29T07:06:39+00:00"
   },
   {
     "id": "t2058b703",
@@ -1113,15 +1123,6 @@
     "summary": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
     "source": "NASA",
     "published": "2026-12-29T05:00:00+00:00"
-  },
-  {
-    "id": "t45834565",
-    "origin": "feed",
-    "title": "'Sangat mengerikan, saya merasa seperti berada dalam film' – Kisah warga Kuba yang menyaksikan serangan AS di Havana",
-    "url": "https://www.bbc.com/indonesia/articles/cq7889dg49x3o?at_medium=RSS&at_campaign=rss",
-    "summary": "Banyak warga Kuba terkejut dan sulit memercayai apa yang terjadi, menurut José Carlos Cueto, koresponden BBC News Mundo di Kuba.",
-    "source": "BBC Indonesia",
-    "published": "2026-12-29T01:57:07+00:00"
   },
   {
     "id": "t610a3842",
@@ -1232,8 +1233,7 @@
     "url": "https://www.theguardian.com/science/2026/dec/28/starwatch-jupiter-mars-star-regulus",
     "summary": "star in Leo constellation offers useful reference point for tracking movements of the two planets Track down two bright planets with a brilliant star in between this week. The planets are Jupiter and Mars, and the star is Regulus in Leo, the lion. The chart shows the view looking south from London at 4am local time on 29 December, but the view will be largely unchanged all week. Start with Jupiter",
     "source": "The Guardian Science",
-    "published": "2026-12-28T06:00:14+00:00",
-    "text_file": "state/sources/te936db2c.txt"
+    "published": "2026-12-28T06:00:14+00:00"
   },
   {
     "id": "t951a6dcb",
@@ -1359,15 +1359,6 @@
     "published": "2026-12-25T00:00:17+00:00"
   },
   {
-    "id": "t0ba152fc",
-    "origin": "feed",
-    "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
-    "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
-    "summary": "Tests using several AI models found most provided safe advice when first prompted, but reverted to unsafe positions if users resisted Doctors have raised concerns over AI chatbots after research showed the models underpinning them can abandon sound medical advice, even in life-threatening situations, when patients push back on the responses. Tests on more than a dozen AI models from OpenAI, Anthro",
-    "source": "The Guardian Science",
-    "published": "2026-12-24T19:00:31+00:00"
-  },
-  {
     "id": "t7c437509",
     "origin": "feed",
     "title": "Pancreatic cancer research leapt forward in 2026",
@@ -1376,6 +1367,36 @@
     "source": "Science News",
     "published": "2026-12-24T16:00:00+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "te45a2cab",
+    "origin": "feed",
+    "title": "Misteri Seabad Terjawab: Marozi, Kucing Besar Bertotol yang Mirip Macan Tutul Ternyata Seekor Singa",
+    "url": "https://mongabay.co.id/2026/12/31/misteri-seabad-terjawab-marozi-kucing-besar-bertotol-yang-mirip-macan-tutul-ternyata-seekor-singa/",
+    "summary": "Singa termasuk satwa liar yang paling mudah dikenali. Tubuhnya besar, warna rambutnya cokelat kekuningan polos, dan jantan dewasanya memiliki surai di sekeliling kepala serta leher. Anak singa memang lahir dengan totol, tetapi pola tersebut umumnya memudar seiring bertambahnya usia. Karena itu, cerita tentang singa yang tetap bertotol setelah besar mudah memancing rasa ingin tahu, termasuk […] The",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/te45a2cab.txt"
+  },
+  {
+    "id": "t928ba571",
+    "origin": "feed",
+    "title": "Menyelisik Remedi APRIL Group",
+    "url": "https://mongabay.co.id/2026/12/30/menyelisik-remedi-april-group/",
+    "summary": "Raksasa industri kehutanan di Indonesia, APRIL Group, mengajukan diri mengikuti mekanisme kerangka kerja remediasi/perbaikan (remedy framework) dari Forest Stewardship Council. Remedy framework FSC berlaku secara efektif 1 Juli 2023. Asia Pulp And Paper (APP) Group juga ikut remedi selain APRIL. APRIL menandatangani nota kesepahaman (memorandum of understanding remedi dengan FSC November 2023 dan ",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t928ba571.txt"
+  },
+  {
+    "id": "t1db876a9",
+    "origin": "feed",
+    "title": "Krisis Air Bersih Bebani Anak Perempuan di Sumba Tengah",
+    "url": "https://mongabay.co.id/2026/12/30/krisis-air-bersih-bebani-anak-perempuan-di-sumba-tengah/",
+    "summary": "Savani duduk bersama teman-temannya di dalam Kelas VIII SMP Negeri Kambera Laja, Sumba Tengah, Nusa Tenggara Timur, pagi itu. Siswi berusia 14 tahun itu baru saja menyelesaikan masa menstruasinya. Vani masih waswas. Dia khawatir menstruasi belum selesai. “Rasanya nggak nyaman,” kata Vani, sapaan akrabnya, akhir November lalu. Vani haid sejak Kelas I SMP. Vani […] The post Krisis Air Bersih Bebani ",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/t1db876a9.txt"
   },
   {
     "id": "ta4a33e56",
@@ -1424,8 +1445,7 @@
     "url": "https://mongabay.co.id/2026/12/30/catatan-akhir-tahun-harapan-keadilan-di-tengah-krisis-lingkungan/",
     "summary": "Kabut asap belum sepenuhnya hilang dari ingatan warga Ogan Komering Ilir ketika kabar itu datang dari Jakarta. Hari itu, Rabu (9/12/26), Mahkamah Agung (MA) mengabulkan kasasi 11 warga Sumatera Selatan (Sumsel) bersama Greenpeace Indonesia terhadap tiga perusahaan hutan tanaman industri. Dalam perkara Nomor 4878 K/PDT/2026 itu, majelis menyatakan PT Bumi Mekar Hijau (BMH), PT Bumi […] The post Cat",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t4e911d05.txt"
+    "published": ""
   },
   {
     "id": "t42ae3c68",
@@ -1434,8 +1454,7 @@
     "url": "https://mongabay.co.id/2026/12/30/quoll-harimau-papua-bertubuh-mungil-yang-sering-dianggap-hama-ayam/",
     "summary": "Papua dan Pulau New Guinea dikenal sebagai rumah bagi beragam mamalia berkantung. Sebagian hidup dengan memakan buah dan daun di tajuk pohon. Sebagian lain merupakan pemangsa yang berburu serangga dan hewan kecil, sering kali saat manusia sedang beristirahat. Salah satu pemangsa itu adalah quoll, satwa bertubuh mungil yang mendapat julukan “Harimau” Papua. Bulunya berbintik putih, […] The post Quo",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t42ae3c68.txt"
+    "published": ""
   },
   {
     "id": "t5fa4c5ce",
@@ -1444,8 +1463,7 @@
     "url": "https://mongabay.co.id/2026/12/29/cerita-komunitas-dayak-desa-berdaulat-hidup-dari-jaga-hutan/",
     "summary": "Cahaya matahari menembus sela-sela dinding Rumah Betang Ensaid Panjang di Kecamatan Kelam Permai, Kabupaten Sintang, Kalimantan Barat. Ibu-ibu menenun di sepanjang selasar (ruai) rumah panjang itu. Rumah Betang Ensaid memiliki 27 bilik yang dihuni 33 keluarga dari Komunitas Dayak Desa ini, dengan 106 jiwa. Berdiri sejak 1981, rumah betang ini sudah sembilan kali renovasi, dengan […] The post Cerit",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t5fa4c5ce.txt"
+    "published": ""
   },
   {
     "id": "td60f2f36",
@@ -1462,33 +1480,6 @@
     "title": "Misteri Hiu Hantu yang Jarang Terlihat Manusia",
     "url": "https://mongabay.co.id/2026/12/29/misteri-hiu-hantu-yang-jarang-terlihat-manusia/",
     "summary": "Jauh di bawah permukaan laut, terdapat sekelompok ikan dengan penampilan yang tidak biasa. Matanya seolah bercahaya di tengah kegelapan, tubuhnya tersusun dari tulang rawan, dan bentuk kepalanya berbeda dari kebanyakan ikan. Satwa ini dikenal sebagai hiu hantu (Ghost Shark) atau chimaera. Meski disebut hiu, chimaera memiliki karakteristik yang membedakannya dari hiu pada umumnya. Satwa ini […] The",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t351fde50",
-    "origin": "feed",
-    "title": "Jonathan, Kura-kura Berusia 194 Tahun yang Masih Hidup hingga Sekarang",
-    "url": "https://mongabay.co.id/2026/12/29/jonathan-kura-kura-berusia-194-tahun-yang-masih-hidup-hingga-sekarang/",
-    "summary": "Bayangkan seekor kura-kura yang telah hidup sejak sebelum lampu listrik digunakan secara luas hingga era kecerdasan buatan. Itulah Jonathan, kura-kura raksasa Seychelles yang diperkirakan berusia 194 tahun pada 2026 ini dan memegang rekor sebagai hewan darat tertua yang diketahui masih hidup. Menurut Guinness World Records, Jonathan diperkirakan lahir sekitar 1832. Ia dibawa dari Seychelles ke […]",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t2aaf86bd",
-    "origin": "feed",
-    "title": "Proyek Pembangkit Listrik Sampah di Makassar Minim Partisipasi Warga",
-    "url": "https://mongabay.co.id/2026/12/29/proyek-pembangkit-listrik-sampah-di-makassar-minim-partisipasi-warga/",
-    "summary": "Setahun sudah warga menentang proyek Pengolahan Sampah Menjadi Energi Listrik (PSEL), yang pemerintah bangun dekat pemukiman mereka, di Kelurahan Bira, Kecamatan Tamalanrea, Kota Makassar, Sulawesi Selatan (Sulsel). Protes oleh warga pun tak mendapat jawaban berarti. “Sudah habis kata-kataku,” kata Aziz, warga Mula Baru, satu perkampungan terdekat dari bakal lokasi PSEL, November 2026. Di Mula Bar",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "tc60a1eee",
-    "origin": "feed",
-    "title": "Catatan Akhir Tahun: Menanti Kehadiran UU Masyarakat Adat",
-    "url": "https://mongabay.co.id/2026/12/28/catatan-akhir-tahun-menanti-kehadiran-uu-masyarakat-adat/",
-    "summary": "Rombongan Koalisi Kawal Rancangan Undang-undang Masyarakat Adat (RUUMA) tiba di Gedung DPR sebelum pukul 9.00 WIB, 8 Desember lalu. Mereka memasuki Ruang Rapat Paripurna, Gedung Nusantara II Lantai III, tak sabar mendengarkan pendapat fraksi-fraksi DPR terhadap RUUMA, yang proses pengesahannya menjadi UU mandek selama kurang lebih 18 tahun. Rapat paripurna ini menjadi satu lagi momen […] The post ",
     "source": "Mongabay Indonesia",
     "published": ""
   }
