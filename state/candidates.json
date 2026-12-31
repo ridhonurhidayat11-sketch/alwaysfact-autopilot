@@ -1,5 +1,195 @@
 [
   {
+    "id": "t9f48ad60",
+    "origin": "feed",
+    "title": "BBC Inside Science",
+    "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa?at_medium=RSS&at_campaign=rss",
+    "summary": "What does 2027 have in store for science?",
+    "source": "BBC Science",
+    "published": "2026-12-31T21:00:00+00:00",
+    "text_file": "state/sources/t9f48ad60.txt"
+  },
+  {
+    "id": "tce515313",
+    "origin": "feed",
+    "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+    "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
+    "summary": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
+    "source": "BBC Science",
+    "published": "2026-12-31T19:11:20+00:00",
+    "text_file": "state/sources/tce515313.txt"
+  },
+  {
+    "id": "tc5ae75c1",
+    "origin": "feed",
+    "title": "Can 'slow earthquakes' help scientists predict where the next mega-quake will hit?",
+    "url": "https://www.livescience.com/planet-earth/earthquakes/can-slow-earthquakes-help-scientists-predict-where-the-next-mega-quake-will-hit",
+    "summary": "Monitoring these silent movements of tectonic plates is enabling seismologists to determine the precise location — and the approximate magnitude — of future major earthquakes",
+    "source": "Live Science",
+    "published": "2026-12-31T19:00:00+00:00",
+    "text_file": "state/sources/tc5ae75c1.txt"
+  },
+  {
+    "id": "t64abe42c",
+    "origin": "feed",
+    "title": "California's Rose Parade postponed for first time ever over relentless storm",
+    "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+    "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+    "source": "BBC Science",
+    "published": "2026-12-31T18:59:27+00:00",
+    "text_file": "state/sources/t64abe42c.txt"
+  },
+  {
+    "id": "te0507df4",
+    "origin": "feed",
+    "title": "Turning plants into efficient biofactories",
+    "url": "https://phys.org/news/2026-12-efficient-biofactories.html",
+    "summary": "One major advantage of chloroplast genetic engineering is the ability to introduce several synthetic genes into chloroplasts at once as a single piece of DNA. This offers considerable potential for using plants as production platforms for biomaterials, high-value proteins and pharmaceuticals.",
+    "source": "Phys.org",
+    "published": "2026-12-31T18:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t3107503c",
+    "origin": "feed",
+    "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+    "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+    "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+    "source": "BBC Science",
+    "published": "2026-12-31T17:53:40+00:00",
+    "text_file": "state/sources/t3107503c.txt"
+  },
+  {
+    "id": "t5c690874",
+    "origin": "feed",
+    "title": "California storms force Rose Parade delay as worst yet to come",
+    "url": "https://phys.org/news/2026-12-california-storms-rose-parade-delay.html",
+    "summary": "Heavy rains and blinding mountain blizzards were slamming wide swaths of California on Wednesday, storms that threatened to dampen the New Year's holiday as organizers postponed the state's iconic Rose Parade.",
+    "source": "Phys.org",
+    "published": "2026-12-31T17:40:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tf7024f5c",
+    "origin": "feed",
+    "title": "Eggs survive a 4-story drop with less than half an inch of gel-soaked sponge",
+    "url": "https://phys.org/news/2026-12-eggs-survive-story-inch-gel.html",
+    "summary": "Impact protection is important for things like packaging for fragile goods, sports equipment, workwear and many industrial applications. And although these materials have improved over the years, hard-enough impacts still cause damage.",
+    "source": "Phys.org",
+    "published": "2026-12-31T17:20:03+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t4811db8a",
+    "origin": "feed",
+    "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+    "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+    "summary": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and […]",
+    "source": "NASA",
+    "published": "2026-12-31T17:00:05+00:00",
+    "text_file": "state/sources/t4811db8a.txt"
+  },
+  {
+    "id": "tcf859278",
+    "origin": "feed",
+    "title": "BBC Inside Science",
+    "url": "https://www.bbc.co.uk/sounds/play/m0035v13?at_medium=RSS&at_campaign=rss",
+    "summary": "What does 2027 have in store for science?",
+    "source": "BBC Science",
+    "published": "2026-12-31T17:00:00+00:00",
+    "text_file": "state/sources/tcf859278.txt"
+  },
+  {
+    "id": "tcd7d7e59",
+    "origin": "feed",
+    "title": "A cry of anger can sound like fear from one culture to another",
+    "url": "https://phys.org/news/2026-12-cry-anger-culture.html",
+    "summary": "In a study of fear and anger vocalizations, when Hadza volunteers in Tanzania imagined charging into battle and gave an angry cry, French listeners often got the scene backward. They had to decide whether the cry came from the attacker or the person afraid of being attacked. They chose fear 62% of the time. When French volunteers played the attacker, the same listeners made that mistake just 25% o",
+    "source": "Phys.org",
+    "published": "2026-12-31T16:40:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t118bb118",
+    "origin": "feed",
+    "title": "Wildcats breed in England for first time in a century",
+    "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
+    "summary": "The critically endangered species has been spotted after being released in Somerset in 2025.",
+    "source": "BBC Science",
+    "published": "2026-12-31T16:30:59+00:00",
+    "text_file": "state/sources/t118bb118.txt"
+  },
+  {
+    "id": "te9c70012",
+    "origin": "feed",
+    "title": "Molecular map reveals how a West African plant hijacks the biology of sweet taste",
+    "url": "https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html",
+    "summary": "Sweetness isn't just for sugars. Proteins can have a sugary taste as well, including thaumatin, a sweet protein made by a West African fruit. Molecule for molecule, it's more than 100,000 times sweeter than common table sugar.",
+    "source": "Phys.org",
+    "published": "2026-12-31T16:00:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tec788be7",
+    "origin": "feed",
+    "title": "The 'mono' virus — a key trigger for MS — may push immune cells into overdrive",
+    "url": "https://www.livescience.com/health/immune-system/the-mono-virus-a-key-trigger-for-ms-may-push-immune-cells-into-overdrive",
+    "summary": "The mono virus hides inside immune cells for life and, in some cases, triggers multiple sclerosis. Now, scientists are exploring whether the infection switches immune cells into overdrive.",
+    "source": "Live Science",
+    "published": "2026-12-31T16:00:00+00:00",
+    "text_file": "state/sources/tec788be7.txt"
+  },
+  {
+    "id": "t309d22cf",
+    "origin": "feed",
+    "title": "NASA's OSIRIS-APEX probe used Earth as a stand-in to practice hunting for habitable planets",
+    "url": "https://www.space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets",
+    "summary": "NASA's OSIRIS-APEX studied Earth as if it were a distant exoplanet, using sunlight glinting off the oceans to help scientists search for habitable worlds.",
+    "source": "Space.com",
+    "published": "2026-12-31T16:00:00+00:00",
+    "text_file": "state/sources/t309d22cf.txt"
+  },
+  {
+    "id": "t9075c9ec",
+    "origin": "feed",
+    "title": "Nepal’s high-tech solutions to human-wildlife conflict struggled to scale up in 2026",
+    "url": "https://news.mongabay.com/2026/12/nepals-high-tech-solutions-to-human-wildlife-conflict-struggled-to-scale-up-in-2026/",
+    "summary": "KATHMANDU — Human-wildlife conflict has become a day-to-day reality for many in Nepal as the country confronts challenges posed by mass migration, natural disasters, and a changing climate. Throughout 2026, reports rolled in of conflicts involving a wide range of wildlife: from monkeys and antelopes and boars, to leopards, tigers, and even snow leopards. The […]",
+    "source": "Mongabay",
+    "published": "2026-12-31T15:54:23+00:00",
+    "text_file": "state/sources/t9075c9ec.txt"
+  },
+  {
+    "id": "t278b2613",
+    "origin": "feed",
+    "title": "Party at the Artemis launch pad | Space photo of the day for Dec. 31, 2026",
+    "url": "https://www.space.com/space-exploration/artemis/party-at-the-artemis-launch-pad-space-photo-of-the-day-for-dec-31-2026",
+    "summary": "NASA's employees and their families came out to celebrate the Artemis team’s accomplishments in 2026 on Tuesday, Dec. 29 at the Kennedy Space Center Launch Complex 39B in Florida.",
+    "source": "Space.com",
+    "published": "2026-12-31T15:52:16+00:00",
+    "text_file": "state/sources/t278b2613.txt"
+  },
+  {
+    "id": "ta3c4d579",
+    "origin": "feed",
+    "title": "NASA’s Webb reveals what happened inside a star just hours before it exploded",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm",
+    "summary": "NASA’s James Webb Space Telescope has uncovered evidence that a massive star underwent a dramatic internal transformation possibly just hours before exploding. Chemical fingerprints hidden in its scattered remains are allowing astronomers to reconstruct the star’s final moments centuries after its destruction.",
+    "source": "ScienceDaily",
+    "published": "2026-12-31T15:38:52+00:00",
+    "text_file": "state/sources/ta3c4d579.txt"
+  },
+  {
+    "id": "t5b424e86",
+    "origin": "feed",
+    "title": "Artemis III SLS Short Stack Rolls Out",
+    "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+    "summary": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, […]",
+    "source": "NASA",
+    "published": "2026-12-31T15:38:20+00:00",
+    "text_file": "state/sources/t5b424e86.txt"
+  },
+  {
     "id": "t25bbc7d8",
     "origin": "feed",
     "title": "On this day in space! Dec. 31, 2004: NASA's Cassini spacecraft flies by Saturn's walnut moon Iapetus",
@@ -30,14 +220,14 @@
     "text_file": "state/sources/tcb7b9da9.txt"
   },
   {
-    "id": "t64abe42c",
+    "id": "t425227da",
     "origin": "feed",
-    "title": "California's Rose Parade postponed for first time ever over relentless storm",
-    "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-    "summary": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
-    "source": "BBC Science",
-    "published": "2026-12-31T14:48:18+00:00",
-    "text_file": "state/sources/t64abe42c.txt"
+    "title": "This mysterious “blind snake” has been hiding in plain sight for over 120 years",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261216074032.htm",
+    "summary": "A mysterious snake-like amphibian that spends most of its life underground has been identified as a new species in Brazil. Scientists discovered that the creature had been hiding in plain sight for more than a century, with specimens mistakenly classified as another species as early as 1902.",
+    "source": "ScienceDaily",
+    "published": "2026-12-31T14:48:01+00:00",
+    "text_file": "state/sources/t425227da.txt"
   },
   {
     "id": "t156fb179",
@@ -68,16 +258,6 @@
     "source": "Live Science",
     "published": "2026-12-31T14:00:00+00:00",
     "text_file": "state/sources/t68b1171e.txt"
-  },
-  {
-    "id": "t3107503c",
-    "origin": "feed",
-    "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-    "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-    "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-    "source": "BBC Science",
-    "published": "2026-12-31T13:29:33+00:00",
-    "text_file": "state/sources/t3107503c.txt"
   },
   {
     "id": "t1f055eaa",
@@ -146,8 +326,7 @@
     "url": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
     "summary": "Astronomers have found an unusual ring-like structure in RUBIES-166691, a massive, dust-obscured galaxy seen when the universe was about 1.5 billion years old. James Webb Space Telescope observations reveal that although most of the galaxy's mass is concentrated toward its center, nearly half of its ongoing star formation occurs in an extended outer ring. The paper was posted to the arXiv preprint",
     "source": "Phys.org",
-    "published": "2026-12-31T12:20:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-31T12:20:01+00:00"
   },
   {
     "id": "tcde32324",
@@ -186,8 +365,7 @@
     "url": "https://www.bbc.co.uk/news/articles/cw622g3z2mggo?at_medium=RSS&at_campaign=rss",
     "summary": "The warning comes into force at 18:00 GMT on Thursday and is valid until 11:00 on Friday.",
     "source": "BBC Science",
-    "published": "2026-12-31T11:20:21+00:00",
-    "text_file": "state/sources/t310ce83a.txt"
+    "published": "2026-12-31T11:20:21+00:00"
   },
   {
     "id": "t76bc34ef",
@@ -218,6 +396,16 @@
     "source": "Space.com",
     "published": "2026-12-31T11:00:00+00:00",
     "text_file": "state/sources/t8d75ae70.txt"
+  },
+  {
+    "id": "t17b1e1f1",
+    "origin": "feed",
+    "title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
+    "summary": "Researchers have decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties. The discovery could unlock sustainable production of valuable natural compounds that have long been difficult to obtain.",
+    "source": "ScienceDaily",
+    "published": "2026-12-31T10:27:35+00:00",
+    "text_file": "state/sources/t17b1e1f1.txt"
   },
   {
     "id": "tde34f4a6",
@@ -270,6 +458,16 @@
     "text_file": "state/sources/t859d826e.txt"
   },
   {
+    "id": "t695000c0",
+    "origin": "feed",
+    "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+    "summary": "Australasia was once dominated by a bizarre family of crocodilians that included giant aquatic predators, dwarf island species, and formidable hunters that stalked prey on land. Fossil and archaeological evidence suggests humans may have played a role in wiping out some of the last survivors of this ancient lineage.",
+    "source": "ScienceDaily",
+    "published": "2026-12-31T09:07:41+00:00",
+    "text_file": "state/sources/t695000c0.txt"
+  },
+  {
     "id": "t07f9b132",
     "origin": "feed",
     "title": "The best new science-fiction books of January 2027",
@@ -308,6 +506,16 @@
     "source": "Mongabay",
     "published": "2026-12-31T07:46:24+00:00",
     "text_file": "state/sources/t8fca5c95.txt"
+  },
+  {
+    "id": "t5560c6d9",
+    "origin": "feed",
+    "title": "Explosive cosmic winds could solve one of James Webb’s biggest mysteries",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261214215238.htm",
+    "summary": "Powerful ultraviolet radiation from young stars may explain why the James Webb Space Telescope has discovered so many unexpectedly bright galaxies in the early universe. The radiation generates explosive winds that sweep away obscuring gas and dust, revealing stars that would otherwise be hidden from view.",
+    "source": "ScienceDaily",
+    "published": "2026-12-31T07:19:32+00:00",
+    "text_file": "state/sources/t5560c6d9.txt"
   },
   {
     "id": "t9d6fcc5f",
@@ -356,8 +564,7 @@
     "url": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss",
     "summary": "From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland.",
     "source": "BBC Science",
-    "published": "2026-12-31T06:52:41+00:00",
-    "text_file": "state/sources/t849b1383.txt"
+    "published": "2026-12-31T06:52:41+00:00"
   },
   {
     "id": "t19a4425e",
@@ -366,8 +573,7 @@
     "url": "https://www.bbc.co.uk/news/articles/cmgllx2g7x9lo?at_medium=RSS&at_campaign=rss",
     "summary": "Dr Rosemary Coogan, who was raised in Brighton, is set for a space mission by 2030.",
     "source": "BBC Science",
-    "published": "2026-12-31T06:14:43+00:00",
-    "text_file": "state/sources/t19a4425e.txt"
+    "published": "2026-12-31T06:14:43+00:00"
   },
   {
     "id": "ta5c7c8ad",
@@ -376,8 +582,7 @@
     "url": "https://www.bbc.co.uk/news/articles/cm5y1np9qpqwo?at_medium=RSS&at_campaign=rss",
     "summary": "Forgotten what happened this year? Here are some of Sussex's biggest stories of 2026.",
     "source": "BBC Science",
-    "published": "2026-12-31T06:13:34+00:00",
-    "text_file": "state/sources/ta5c7c8ad.txt"
+    "published": "2026-12-31T06:13:34+00:00"
   },
   {
     "id": "t365c1c6a",
@@ -415,8 +620,7 @@
     "url": "https://news.mongabay.com/short-article/2026/12/satellites-are-getting-better-at-telling-forests-from-plantations/",
     "summary": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. Clear a hectare of rainforest and plant it with oil palms and, within a few years, some satellite-based monitoring systems will register the land as having regained its tree cover. The statistics generated from systems with these limitations […]",
     "source": "Mongabay",
-    "published": "2026-12-31T05:54:35+00:00",
-    "text_file": "state/sources/t83d9ce8e.txt"
+    "published": "2026-12-31T05:54:35+00:00"
   },
   {
     "id": "t69697bbb",
@@ -487,6 +691,16 @@
     "text_file": "state/sources/t570636ef.txt"
   },
   {
+    "id": "t96b73c25",
+    "origin": "feed",
+    "title": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
+    "summary": "Scientists have discovered rare DNA molecules capable of identifying elusive “zombie cells” linked to aging and numerous diseases. The breakthrough in mouse cells could pave the way for therapies that selectively target these problematic cells in humans.",
+    "source": "ScienceDaily",
+    "published": "2026-12-31T04:05:50+00:00",
+    "text_file": "state/sources/t96b73c25.txt"
+  },
+  {
     "id": "t74183ce8",
     "origin": "feed",
     "title": "Taiwan’s wind energy ambition collides with island’s endangered white dolphins",
@@ -521,17 +735,7 @@
     "url": "https://phys.org/news/2026-12-invasive-wildfires-chile.html",
     "summary": "Climate change, prolonged droughts and increasingly hot summers are among the factors raising the risk of wildfires in Chile and contributing to their spread. Other, less widely recognized factors may also play a role, including the presence of invasive nonnative plants, which can alter fire behavior and increase the flammability of ecosystems.",
     "source": "Phys.org",
-    "published": "2026-12-31T01:20:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "tebf12dab",
-    "origin": "feed",
-    "title": "England's record-breaking coastal path facing rerouting in battle with sea",
-    "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
-    "summary": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
-    "source": "BBC Science",
-    "published": "2026-12-31T00:10:50+00:00"
+    "published": "2026-12-31T01:20:01+00:00"
   },
   {
     "id": "t8b31d36d",
@@ -542,24 +746,6 @@
     "source": "The Guardian Science",
     "published": "2026-12-30T23:44:12+00:00",
     "text_file": "state/sources/t8b31d36d.txt"
-  },
-  {
-    "id": "tab390aa9",
-    "origin": "feed",
-    "title": "Environmental crises gripped Southeast Asia’s air, water and wildlife in 2026",
-    "url": "https://news.mongabay.com/2026/12/environmental-crises-gripped-southeast-asias-air-water-and-wildlife-in-2026/",
-    "summary": "CHIANG MAI, Thailand — For Southeast Asia, 2026 was often a year of grappling with external uncertainties. Against a backdrop of wars, disruptive artificial intelligence (AI) advances and a deepening climate crisis, the U.N.’s 31st annual round of climate negotiations, known as COP 31, failed to reach an agreement. These continued conflicts and technological developments both […]",
-    "source": "Mongabay",
-    "published": "2026-12-30T22:00:18+00:00"
-  },
-  {
-    "id": "tb5b4a162",
-    "origin": "feed",
-    "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
-    "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
-    "summary": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations.",
-    "source": "BBC Science",
-    "published": "2026-12-30T21:31:57+00:00"
   },
   {
     "id": "ta7493b88",
@@ -588,8 +774,7 @@
     "url": "https://phys.org/news/2026-12-microscopic-tooth-reveal-diet-mysterious.html",
     "summary": "Thousands of years ago, an extinct goat relative called a caprin roamed the rugged mountains of South Africa. Its teeth had long suggested it ate grasses, but a closer look at microscopic pits and scratches reveals it often ate leaves and shrubs instead.",
     "source": "Phys.org",
-    "published": "2026-12-30T20:00:02+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-30T20:00:02+00:00"
   },
   {
     "id": "t495b3cf3",
@@ -628,8 +813,7 @@
     "url": "https://phys.org/news/2026-12-simple-roots.html",
     "summary": "As plants develop, their roots do not always grow straight downward. Instead, some roots follow wavy paths, changing directions often as they grow. The reasons why these wavy roots emerge in some plants but not others are not yet fully clear.",
     "source": "Phys.org",
-    "published": "2026-12-30T18:20:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-30T18:20:01+00:00"
   },
   {
     "id": "tf95abfa9",
@@ -638,8 +822,7 @@
     "url": "https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html",
     "summary": "Dark matter has mostly been an explanation for the universe's excess gravity, which cannot be explained by the observed ordinary matter. So far, no experiments have actually found dark matter particles.",
     "source": "Phys.org",
-    "published": "2026-12-30T17:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-30T17:00:01+00:00"
   },
   {
     "id": "t91fbb127",
@@ -658,17 +841,7 @@
     "url": "https://www.nasa.gov/image-article/snowy-chicago/",
     "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station activity on the International Space Station blog. […]",
     "source": "NASA",
-    "published": "2026-12-30T16:33:12+00:00",
-    "text_file": "state/sources/ta1e43c34.txt"
-  },
-  {
-    "id": "td0f79a41",
-    "origin": "feed",
-    "title": "How fights over mates may have given walruses their tusks",
-    "url": "https://phys.org/news/2026-12-walruses-tusks.html",
-    "summary": "One clue to how walruses got their tusks comes from a walrus that didn't have any. Neotherium mirum, known from fossils more than 15 million years old at California's Sharktooth Hill Bonebed, already had an unusual way of growing its canine teeth. It could keep adding dental material to the roots long after most other carnivores' teeth stopped growing.",
-    "source": "Phys.org",
-    "published": "2026-12-30T16:20:01+00:00"
+    "published": "2026-12-30T16:33:12+00:00"
   },
   {
     "id": "t098dd86d",
@@ -697,8 +870,7 @@
     "url": "https://www.space.com/space-exploration/launches-spacecraft/best-spaceflight-photos-of-2026-12-unforgettable-moments-from-artemis-ii-to-mars-and-beyond",
     "summary": "As these 12 photos show, 2026 was a year of historic firsts, ambitious rocket demonstrations and breathtaking views of our planet and the worlds beyond.",
     "source": "Space.com",
-    "published": "2026-12-30T16:00:00+00:00",
-    "text_file": "state/sources/tb67dd441.txt"
+    "published": "2026-12-30T16:00:00+00:00"
   },
   {
     "id": "tca3ad27f",
@@ -711,59 +883,13 @@
     "text_file": "state/sources/tca3ad27f.txt"
   },
   {
-    "id": "t3cb0ed9e",
-    "origin": "feed",
-    "title": "From praise‑singers to hypemen: How Nigeria turned flattery into a business",
-    "url": "https://phys.org/news/2026-12-praisesingers-hypemen-nigeria-flattery-business.html",
-    "summary": "In a Lagos club, someone orders an expensive bottle of champagne. The music changes to a choir, the lights dim, and a man with a microphone and a booming voice starts to praise the buyer. At Nigerian nightclubs, parties and weddings, there is almost always a hypeman: a performer whose job is to make one person feel like the most important person in the room.",
-    "source": "Phys.org",
-    "published": "2026-12-30T15:40:02+00:00"
-  },
-  {
-    "id": "t0f78cfd6",
-    "origin": "feed",
-    "title": "Can a bellbird really kill a gum tree? Amazingly, the answer is 'yes' (with some help)",
-    "url": "https://phys.org/news/2026-12-bellbird-gum-tree-amazingly.html",
-    "summary": "The punctuated chiming of a bellbird colony is surely one of the defining experiences of eucalypt woodland in southeastern Australia. If you've walked close to a bellbird colony, you suddenly become aware of the constant pinging calls reverberating back and forth across the canopy.",
-    "source": "Phys.org",
-    "published": "2026-12-30T15:20:02+00:00"
-  },
-  {
-    "id": "t3aca5420",
-    "origin": "feed",
-    "title": "A new family of exotic particles made entirely of charm quarks",
-    "url": "https://phys.org/news/2026-12-family-exotic-particles-charm-quarks.html",
-    "summary": "The CMS Collaboration has found compelling evidence for a family of exotic particles containing two charm quarks and two charm antiquarks. The results provide a clearer picture of these states and offer new insights into how the strong interaction binds quarks into composite particles.",
-    "source": "Phys.org",
-    "published": "2026-12-30T15:10:01+00:00"
-  },
-  {
-    "id": "td4288323",
-    "origin": "feed",
-    "title": "Century-old unfinished manuscript asks how money began",
-    "url": "https://phys.org/news/2026-12-century-unfinished-manuscript-money-began.html",
-    "summary": "This year, we could be celebrating the centenary of economist John Maynard Keynes' book on ancient currencies and the origins of money. But we are not, because he never finished writing it. The draft chapters he did write were not published until 1982.",
-    "source": "Phys.org",
-    "published": "2026-12-30T15:00:01+00:00"
-  },
-  {
     "id": "t26a1a575",
     "origin": "feed",
     "title": "Do cats meow more at men than at women?",
     "url": "https://www.livescience.com/animals/cats/do-cats-meow-more-at-men-than-women",
     "summary": "A small study reveals that cats greet male owners more vocally than female ones. But the findings could be a result of cultural norms among the participants, rather than a universal cat behavior, scientists say.",
     "source": "Live Science",
-    "published": "2026-12-30T15:00:00+00:00",
-    "text_file": "state/sources/t26a1a575.txt"
-  },
-  {
-    "id": "t41282f2e",
-    "origin": "feed",
-    "title": "Butterfly numbers booming in an 'unlikely spot'",
-    "url": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o?at_medium=RSS&at_campaign=rss",
-    "summary": "Butterfly numbers are up 60% in an area monitored by volunteers since 1976.",
-    "source": "BBC Science",
-    "published": "2026-12-30T14:14:11+00:00"
+    "published": "2026-12-30T15:00:00+00:00"
   },
   {
     "id": "ta43d9ad3",
@@ -772,8 +898,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
     "summary": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference, suggesting that a more flexible, long-term approach may be worth considering.",
     "source": "ScienceDaily",
-    "published": "2026-12-30T14:13:57+00:00",
-    "text_file": "state/sources/ta43d9ad3.txt"
+    "published": "2026-12-30T14:13:57+00:00"
   },
   {
     "id": "tab3a4ea0",
@@ -782,8 +907,7 @@
     "url": "https://www.livescience.com/physics-mathematics/particle-physics/science-word-of-the-day-radioactivity",
     "summary": "Pronunciation: ray-dee-oh-ak-TIV'-uh-tee",
     "source": "Live Science",
-    "published": "2026-12-30T14:00:00+00:00",
-    "text_file": "state/sources/tab3a4ea0.txt"
+    "published": "2026-12-30T14:00:00+00:00"
   },
   {
     "id": "te07ebedf",
@@ -792,8 +916,7 @@
     "url": "https://www.space.com/entertainment/space-movies-shows/netflix-unwraps-a-brutal-battle-for-earth-in-3-body-problem-season-2-trailer-video",
     "summary": "“They’re afraid of what we’re doing, which means we’re doing something right.”",
     "source": "Space.com",
-    "published": "2026-12-30T14:00:00+00:00",
-    "text_file": "state/sources/te07ebedf.txt"
+    "published": "2026-12-30T14:00:00+00:00"
   },
   {
     "id": "ta82d9704",
@@ -802,8 +925,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
     "summary": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms.",
     "source": "ScienceDaily",
-    "published": "2026-12-30T13:40:21+00:00",
-    "text_file": "state/sources/ta82d9704.txt"
+    "published": "2026-12-30T13:40:21+00:00"
   },
   {
     "id": "td61705de",
@@ -1004,8 +1126,7 @@
     "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
     "summary": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Above the […]",
     "source": "NASA",
-    "published": "2026-12-30T05:05:00+00:00",
-    "text_file": "state/sources/t434efb25.txt"
+    "published": "2026-12-30T05:05:00+00:00"
   },
   {
     "id": "tf50d4f96",
@@ -1051,17 +1172,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
     "summary": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are.",
     "source": "ScienceDaily",
-    "published": "2026-12-29T23:18:10+00:00",
-    "text_file": "state/sources/t31d10286.txt"
-  },
-  {
-    "id": "t563251f0",
-    "origin": "feed",
-    "title": "NASA Awards Program Analysis, Support Services Contract",
-    "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
-    "summary": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, […]",
-    "source": "NASA",
-    "published": "2026-12-29T21:05:59+00:00"
+    "published": "2026-12-29T23:18:10+00:00"
   },
   {
     "id": "tcd0dc7be",
@@ -1082,23 +1193,13 @@
     "published": "2026-12-29T19:00:00+00:00"
   },
   {
-    "id": "t58a2658c",
-    "origin": "feed",
-    "title": "Orcas blowing up sunfish and chimp 'civil war': The wildest animal videos of 2026",
-    "url": "https://www.livescience.com/animals/orcas-blowing-up-sunfish-and-chimp-civil-war-the-wildest-animal-videos-of-2026",
-    "summary": "Researchers and the public shared a stream of astonishing animal videos in 2026, capturing plenty of never-before-seen behaviors and scientific firsts. Here are 10 of the best examples we covered at Live Science.",
-    "source": "Live Science",
-    "published": "2026-12-29T18:00:00+00:00"
-  },
-  {
     "id": "tfdc7896a",
     "origin": "feed",
     "title": "Popular sugar substitute linked to brain cell damage and increased stroke risk",
     "url": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm",
     "summary": "New laboratory research suggests that erythritol, a widely used sugar substitute, may increase stroke risk by disrupting blood vessel function and weakening the body’s natural ability to break down blood clots. Surprisingly, researchers observed these potentially harmful changes in human cells after exposure to an amount equivalent to just one sugar-free beverage.",
     "source": "ScienceDaily",
-    "published": "2026-12-29T16:28:00+00:00",
-    "text_file": "state/sources/tfdc7896a.txt"
+    "published": "2026-12-29T16:28:00+00:00"
   },
   {
     "id": "t8d07cec6",
@@ -1121,32 +1222,13 @@
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "t2a41a846",
-    "origin": "feed",
-    "title": "10 of the biggest findings about the first Americans in 2026",
-    "url": "https://www.livescience.com/archaeology/americas/10-of-the-biggest-findings-about-the-first-americans-in-2026",
-    "summary": "Here are the biggest findings from 2026 about the first Americans who arrived during the last ice age.",
-    "source": "Live Science",
-    "published": "2026-12-29T16:00:00+00:00"
-  },
-  {
     "id": "tcc6381be",
     "origin": "feed",
     "title": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans",
     "url": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
     "summary": "Apollo Moon rocks have revealed that water-rich meteorites arriving over the past 4 billion years could not have supplied most of Earth’s water. The discovery challenges a long-standing theory about the origin of our oceans and offers fresh clues to how Earth became habitable.",
     "source": "ScienceDaily",
-    "published": "2026-12-29T15:52:13+00:00",
-    "text_file": "state/sources/tcc6381be.txt"
-  },
-  {
-    "id": "t7f944f5f",
-    "origin": "feed",
-    "title": "Dramatic, Colorful Scene in Orion A",
-    "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
-    "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out […]",
-    "source": "NASA",
-    "published": "2026-12-29T15:23:02+00:00"
+    "published": "2026-12-29T15:52:13+00:00"
   },
   {
     "id": "t67f615c6",
@@ -1158,16 +1240,6 @@
     "published": "2026-12-29T15:15:00+00:00"
   },
   {
-    "id": "tc4bed470",
-    "origin": "feed",
-    "title": "Velociraptor was hiding three new dinosaur species in plain sight",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
-    "summary": "A groundbreaking new method for identifying fossil species has revealed that fossils previously classified as a single species of Velociraptor actually represent four distinct species. The discovery suggests that dinosaur diversity may have been seriously underestimated, with other species potentially hiding in plain sight.",
-    "source": "ScienceDaily",
-    "published": "2026-12-29T15:02:37+00:00",
-    "text_file": "state/sources/tc4bed470.txt"
-  },
-  {
     "id": "ta1654458",
     "origin": "feed",
     "title": "Book Club: Read The Disordered Cosmos, by Chanda Prescod-Weinstein, with Scientific American",
@@ -1175,33 +1247,6 @@
     "summary": "In January join our SciAm staff Book Club and participate in the discussion",
     "source": "Scientific American",
     "published": "2026-12-29T15:00:00+00:00"
-  },
-  {
-    "id": "t5565a5b1",
-    "origin": "feed",
-    "title": "Birds of a different feather | Space photo of the day for Dec. 29, 2026",
-    "url": "https://www.space.com/space-exploration/artemis/birds-of-a-different-feather-space-photo-of-the-day-for-dec-29-2026",
-    "summary": "An osprey rests in the grass as NASA's Artemis III SLS (Space Launch System) \"short stack\" rocket rolls out to Kennedy Space Center's Launch Pad 39B in Florida on Dec. 28, 2026.",
-    "source": "Space.com",
-    "published": "2026-12-29T14:47:07+00:00"
-  },
-  {
-    "id": "tecbec666",
-    "origin": "feed",
-    "title": "The 10 best sci-fi TV shows of 2026: Star Trek, Fallout, For All Mankind & more",
-    "url": "https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-tv-shows-of-2026-star-trek-fallout-for-all-mankind-and-more",
-    "summary": "Blast into the new year with our roundup of 2026's science fiction favorites and see who heads the list!",
-    "source": "Space.com",
-    "published": "2026-12-29T14:00:00+00:00"
-  },
-  {
-    "id": "t2f36694f",
-    "origin": "feed",
-    "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
-    "summary": "Scientists analyzing astonishing footage of Myanmar’s 2025 earthquake have captured the first visual evidence that earthquake faults can slip along curved paths. The discovery confirms a long-standing geological theory and could improve models of earthquake behavior and future seismic risks.",
-    "source": "ScienceDaily",
-    "published": "2026-12-29T12:31:37+00:00"
   },
   {
     "id": "tf720a165",
@@ -1278,15 +1323,6 @@
     "text_file": "state/sources/tafe4ff38.txt"
   },
   {
-    "id": "t2058b703",
-    "origin": "feed",
-    "title": "After decades of unity, the world’s largest chimpanzee community descends into violence",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261219225159.htm",
-    "summary": "The world’s largest known wild chimpanzee community has split into two rival groups, leading to years of lethal attacks against former companions. The extraordinarily rare event offers new clues about the origins of social polarization, collective violence, and human warfare.",
-    "source": "ScienceDaily",
-    "published": "2026-12-29T06:46:46+00:00"
-  },
-  {
     "id": "t9d234352",
     "origin": "feed",
     "title": "Best of 2026: Can red light masks really slow ageing? – podcast",
@@ -1294,15 +1330,6 @@
     "summary": "Home red-light therapy devices have exploded in popularity as masks, body wraps and mittens promise to reduce wrinkles, redness and acne. But do the claims stack up, and what other benefits are scientists investigating? Ian Sample hears from his co-host, Madeleine Finlay, and the consultant dermatologist Dr Jonathan Kentley, who explains how the potential benefits of red light were discovered, how",
     "source": "The Guardian Science",
     "published": "2026-12-29T05:00:39+00:00"
-  },
-  {
-    "id": "t610a3842",
-    "origin": "feed",
-    "title": "Strange distortions in cosmic light could unmask dark matter",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
-    "summary": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true nature of the universe’s mysterious invisible matter.",
-    "source": "ScienceDaily",
-    "published": "2026-12-28T16:53:48+00:00"
   },
   {
     "id": "tbf1c2c3d",
@@ -1331,24 +1358,6 @@
     "summary": "Studies in animals show GLP-1s have effect on life expectancy independent of their ability to cut body mass Weight-loss drugs have revolutionised health, from type 2 diabetes to obesity and cardiovascular disease. Now researchers say they could influence a fundamental life process: ageing. Medications that mimic GLP-1 and other gut hormones in the body, including Mounjaro, Wegovy and Ozempic, are ",
     "source": "The Guardian Science",
     "published": "2026-12-28T11:00:18+00:00"
-  },
-  {
-    "id": "t5a4af250",
-    "origin": "feed",
-    "title": "A common eye health supplement could supercharge cancer treatments",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
-    "summary": "A natural nutrient commonly taken to protect eyesight may also supercharge the immune system’s ability to fight cancer. Early experiments suggest zeaxanthin could make cancer immunotherapy more effective, though its benefits in patients remain unproven.",
-    "source": "ScienceDaily",
-    "published": "2026-12-28T10:42:26+00:00"
-  },
-  {
-    "id": "tee7c27b3",
-    "origin": "feed",
-    "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
-    "summary": "Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features offers fresh clues to how these mysterious ancient humans lived and adapted.",
-    "source": "ScienceDaily",
-    "published": "2026-12-28T09:53:23+00:00"
   },
   {
     "id": "te936db2c",
@@ -1436,14 +1445,14 @@
     "published": "2026-12-25T00:00:17+00:00"
   },
   {
-    "id": "t7c437509",
+    "id": "tafa3f59e",
     "origin": "feed",
-    "title": "Pancreatic cancer research leapt forward in 2026",
-    "url": "https://www.sciencenews.org/article/pancreatic-cancer-research-vaccine-daraxonrasib",
-    "summary": "With the approval of the new drug daraxonrasib and progress in vaccine development, pancreatic cancer research saw major advances in 2026.",
-    "source": "Science News",
-    "published": "2026-12-24T16:00:00+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "title": "Waswas Nasib Owa Jawa di Tengah Proyek Panas Bumi Gede Pangrango",
+    "url": "https://mongabay.co.id/2026/12/31/waswas-nasib-owa-jawa-di-tengah-proyek-panas-bumi-gede-pangrango/",
+    "summary": "Ridwan, warga Kampung Tumaritis, Cianjur, Jawa Barat (Jabar), mengangkat tangan, meminta orang-orang diam dan mendengarkan suara alam pagi itu. Dari dalam hutan, suara samar owa jawa terdengar, berbaur dengan kicau burung. Suara ini jadi nyanyian rutin dia dengar. Rumahnya hanya berjarak sekitar 300 meter dari hutan Bobojong, di kaki Gunung Gede. “Ya, kalau ke hutan, […] The post Waswas Nasib Owa ",
+    "source": "Mongabay Indonesia",
+    "published": "",
+    "text_file": "state/sources/tafa3f59e.txt"
   },
   {
     "id": "tf451d4a8",
@@ -1512,8 +1521,7 @@
     "url": "https://mongabay.co.id/2026/12/30/hutan-kelekak-suaka-keanekaragaman-hayati-pulau-timah/",
     "summary": "Langit mulai gelap. Dengan berbekal lampu kepala, Andre Zed (32), bersama dua rekannya mulai menjelajahi sebuah kelekak di Desa Zed, Kecamatan Mendo Barat, Kabupaten Bangka, Provinsi Kepulauan Bangka Belitung. Andre memimpin Kelekak Bangka, sebuah komunitas lokal yang bergerak dalam pendidikan lingkungan dan kegiatan konservasi. Hampir satu dekade, dia dan rekan-rekannya menjelajahi hutan Pulau Ba",
     "source": "Mongabay Indonesia",
-    "published": "",
-    "text_file": "state/sources/t201f217f.txt"
+    "published": ""
   },
   {
     "id": "t92d06b1d",
@@ -1548,15 +1556,6 @@
     "title": "Quoll, “Harimau” Papua Bertubuh Mungil yang Sering Dianggap Hama Ayam",
     "url": "https://mongabay.co.id/2026/12/30/quoll-harimau-papua-bertubuh-mungil-yang-sering-dianggap-hama-ayam/",
     "summary": "Papua dan Pulau New Guinea dikenal sebagai rumah bagi beragam mamalia berkantung. Sebagian hidup dengan memakan buah dan daun di tajuk pohon. Sebagian lain merupakan pemangsa yang berburu serangga dan hewan kecil, sering kali saat manusia sedang beristirahat. Salah satu pemangsa itu adalah quoll, satwa bertubuh mungil yang mendapat julukan “Harimau” Papua. Bulunya berbintik putih, […] The post Quo",
-    "source": "Mongabay Indonesia",
-    "published": ""
-  },
-  {
-    "id": "t5fa4c5ce",
-    "origin": "feed",
-    "title": "Cerita Komunitas Dayak Desa Berdaulat Hidup dari Jaga Hutan",
-    "url": "https://mongabay.co.id/2026/12/29/cerita-komunitas-dayak-desa-berdaulat-hidup-dari-jaga-hutan/",
-    "summary": "Cahaya matahari menembus sela-sela dinding Rumah Betang Ensaid Panjang di Kecamatan Kelam Permai, Kabupaten Sintang, Kalimantan Barat. Ibu-ibu menenun di sepanjang selasar (ruai) rumah panjang itu. Rumah Betang Ensaid memiliki 27 bilik yang dihuni 33 keluarga dari Komunitas Dayak Desa ini, dengan 106 jiwa. Berdiri sejak 1981, rumah betang ini sudah sembilan kali renovasi, dengan […] The post Cerit",
     "source": "Mongabay Indonesia",
     "published": ""
   }
