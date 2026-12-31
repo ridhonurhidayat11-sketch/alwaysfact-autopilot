@@ -1,0 +1,162 @@
+{
+ "topic_id": "t25bbc7d8",
+ "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-31-2026",
+ "risk": "low",
+ "post": {
+  "topic": "Iapetus, bulan Saturnus yang separuhnya hitam dan separuhnya putih",
+  "image_query": "Iapetus moon Saturn",
+  "pillar": "Alam semesta dan fisika",
+  "hook_options": [
+   "Ada bulan yang separuhnya hitam, separuhnya putih",
+   "Bulan Saturnus ini mirip simbol yin-yang"
+  ],
+  "slides": [
+   {
+    "type": "hook",
+    "title": "Ada bulan yang separuhnya hitam, separuhnya putih",
+    "body": "Iapetus adalah bulan milik planet Saturnus yang difoto dari dekat oleh pesawat NASA bernama Cassini.",
+    "image_query": "Iapetus moon Saturn",
+    "icon": "planet",
+    "takeaway": "Satu bulan, dua warna yang sangat berbeda."
+   },
+   {
+    "type": "fact",
+    "title": "Sudah ditemukan sejak tahun 1671",
+    "body": "Astronom Italia bernama Giovanni Cassini menemukan **Iapetus** pada tahun **1671**. Itu lebih dari 350 tahun lalu.",
+    "icon": "clock",
+    "takeaway": "Bulan ini sudah lama dikenal, tapi baru dilihat dari dekat tahun 2004.",
+    "viz": {
+     "kind": "stat",
+     "value": "1671",
+     "label": "tahun ditemukan",
+     "note": "oleh Giovanni Cassini"
+    }
+   },
+   {
+    "type": "fact",
+    "title": "Pesawat Cassini mendekat tahun 2004",
+    "body": "Pada 31 Desember 2004, pesawat NASA Cassini terbang melewati Iapetus. Jaraknya sekitar **77.000 mil** dari permukaan bulan.",
+    "icon": "rocket",
+    "takeaway": "Ini pertama kalinya Iapetus difoto sedekat itu.",
+    "viz": {
+     "kind": "stat",
+     "value": "77.000",
+     "label": "mil dari permukaan",
+     "note": "jarak terdekat Cassini"
+    }
+   },
+   {
+    "type": "fact",
+    "title": "Separuh gelap, separuh terang",
+    "body": "Foto Cassini menunjukkan satu sisi Iapetus **segelap batu bara**. Sisi satunya jauh lebih terang. Makanya dijuluki bulan yin-yang.",
+    "image_query": "Iapetus moon Saturn",
+    "icon": "planet",
+    "takeaway": "Dua sisi bulan yang sama punya warna sangat berbeda."
+   },
+   {
+    "type": "fact",
+    "title": "Punya punggungan seperti kulit kenari",
+    "body": "Cassini juga menemukan **punggungan raksasa** yang melingkari bagian tengah bulan. Karena itu Iapetus dijuluki bulan kenari.",
+    "image_query": "Iapetus moon ridge equator",
+    "icon": "magnifier",
+    "takeaway": "Bentuknya jadi mirip kenari, bukan bola mulus."
+   },
+   {
+    "type": "fact",
+    "title": "Kaitannya denganmu",
+    "body": "Dari Bumi, Iapetus cuma titik kecil. Tapi pesawat yang dikirim ke sana bisa melihat detail yang tak terbayangkan sebelumnya.",
+    "icon": "bulb",
+    "takeaway": "Bulan yang tampak biasa bisa menyimpan kejutan."
+   },
+   {
+    "type": "cta",
+    "title": "Kirim ke temanmu, lalu ikuti kami",
+    "body": "Kirim post ini ke temanmu yang suka heran soal luar angkasa. Ikuti @alwaysfact_ untuk fakta sains tiap hari!",
+    "icon": "heart"
+   }
+  ],
+  "caption": "Ada bulan yang separuhnya segelap batu bara dan separuhnya terang. Namanya Iapetus, bulan Saturnus yang bentuknya juga mirip kenari. Pesawat NASA Cassini mendekatinya pada 31 Desember 2004.\n\nKirim ke temanmu dan ikuti @alwaysfact_ untuk fakta sains tiap hari.\n\nSumber: Space.com",
+  "hashtags": [
+   "sains",
+   "luarangkasa",
+   "saturnus",
+   "nasa",
+   "faktaunik",
+   "alwaysfact"
+  ],
+  "claims": [
+   {
+    "text": "Pesawat Cassini mengungkap bahwa bulan Iapetus mirip simbol yin-yang.",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-31-2026"
+   },
+   {
+    "text": "Satu belahan Iapetus segelap batu bara, belahan lainnya jauh lebih terang.",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-31-2026"
+   },
+   {
+    "text": "Cassini menemukan punggungan raksasa di khatulistiwa Iapetus yang membuatnya dijuluki bulan kenari.",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-31-2026"
+   },
+   {
+    "text": "Iapetus ditemukan astronom Italia Giovanni Cassini pada tahun 1671.",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-31-2026"
+   },
+   {
+    "text": "Pada lintasan dekat pertama, Cassini berada dalam jarak 77.000 mil dari permukaan Iapetus.",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-31-2026"
+   }
+  ],
+  "music_suggestions": [
+   "tenang misterius tempo lambat",
+   "ambient luar angkasa lembut",
+   "piano ringan penasaran"
+  ]
+ },
+ "verdicts": [
+  {
+   "claim": 1,
+   "verdict": "supported",
+   "evidence_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-31-2026",
+   "quote": "Cassini's images revealed that Iapetus kind of looks like a yin-yang symbol.",
+   "note": "kutipan langsung dari teks tersimpan"
+  },
+  {
+   "claim": 2,
+   "verdict": "supported",
+   "evidence_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-31-2026",
+   "quote": "One hemisphere is as dark as coal, but the other is much brighter.",
+   "note": "kutipan langsung dari teks tersimpan"
+  },
+  {
+   "claim": 3,
+   "verdict": "supported",
+   "evidence_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-31-2026",
+   "quote": "Cassini also discovered a huge ridge that runs along the equator, which earned it a second nickname: the \"walnut moon.\"",
+   "note": "kutipan langsung dari teks tersimpan"
+  },
+  {
+   "claim": 4,
+   "verdict": "supported",
+   "evidence_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-31-2026",
+   "quote": "Iapetus was discovered by the Italian astronomer Giovanni Cassini in 1671.",
+   "note": "kutipan langsung dari teks tersimpan"
+  },
+  {
+   "claim": 5,
+   "verdict": "supported",
+   "evidence_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-31-2026",
+   "quote": "This was the first close flyby of Iapetus, and the Cassini spacecraft came within 77,000 miles of its surface.",
+   "note": "kutipan langsung dari teks tersimpan"
+  },
+  {
+   "claim": 0,
+   "verdict": "supported",
+   "note": "slides and caption say nothing stronger than the claims"
+  }
+ ]
+}
