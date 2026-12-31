@@ -1,0 +1,198 @@
+{
+ "topic_id": "t365c1c6a",
+ "source_url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss",
+ "risk": "low",
+ "post": {
+  "topic": "Kenapa ikan bisa mati lemas di dalam air saat cuaca panas?",
+  "image_query": "fish in river",
+  "pillar": "Hewan dan alam",
+  "hook_options": [
+   "Kenapa ikan bisa mati lemas di dalam air?",
+   "Ikan bisa kehabisan napas, padahal ia di dalam air"
+  ],
+  "slides": [
+   {
+    "type": "hook",
+    "title": "Kenapa ikan bisa mati lemas di dalam air?",
+    "body": "Musim panas 2026 di Inggris sangat terik, dan sungai serta kolam di sana ikut kepanasan.",
+    "image_query": "fish in river",
+    "icon": "fish",
+    "takeaway": "Air yang panas bisa membuat ikan kehabisan napas."
+   },
+   {
+    "type": "fact",
+    "title": "Ikan juga butuh oksigen",
+    "body": "Ikan tidak bernapas pakai paru-paru. Ia mengambil oksigen yang larut di dalam air lewat insangnya.",
+    "image_query": "fish gills",
+    "icon": "droplet",
+    "takeaway": "Oksigen di air itu jumlahnya terbatas."
+   },
+   {
+    "type": "fact",
+    "title": "Air panas, oksigen menipis",
+    "body": "Air yang lebih hangat menyimpan **lebih sedikit oksigen**. Anehnya, ikan justru butuh lebih banyak saat cuaca panas.",
+    "icon": "gas",
+    "takeaway": "Persediaan turun, kebutuhan naik. Itu masalahnya."
+   },
+   {
+    "type": "fact",
+    "title": "Megap-megap di permukaan",
+    "body": "Kalau oksigen tinggal sedikit, ikan naik dan megap-megap di permukaan air. Itu tanda ikan sedang kesulitan.",
+    "image_query": "fish gasping at surface",
+    "icon": "fish",
+    "takeaway": "Ikan megap-megap berarti oksigen hampir habis."
+   },
+   {
+    "type": "fact",
+    "title": "Alga bikin makin parah",
+    "body": "Alga, yaitu tumbuhan renik hijau di air, membuat oksigen di siang hari tapi memakainya di malam hari.",
+    "icon": "leaf",
+    "takeaway": "Menjelang pagi, oksigen di air paling tipis."
+   },
+   {
+    "type": "compare",
+    "title": "Batas aman salmon: 18 derajat",
+    "body": "Sungai Hampshire Avon hampir mencapai 26 derajat Celsius. Salmon Atlantik sudah terganggu di atas 18 derajat.",
+    "viz": {
+     "kind": "compare",
+     "items": [
+      {
+       "label": "Batas salmon",
+       "value": 18
+      },
+      {
+       "label": "Sungai Avon",
+       "value": 26
+      }
+     ],
+     "unit": "°C",
+     "caption": "Suhu air sungai Hampshire Avon (hampir 26°C)"
+    },
+    "icon": "bolt",
+    "takeaway": "Sungai itu jauh melewati batas nyaman salmon."
+   },
+   {
+    "type": "fact",
+    "title": "Bukan cuma soal satu musim",
+    "body": "Lebih dari separuh laporan ikan mati di Inggris sejak 2016 terjadi di bulan Juni, Juli, dan Agustus. Pola ini nyata.",
+    "icon": "clock",
+    "takeaway": "Ikan mati paling sering terjadi saat musim panas."
+   },
+   {
+    "type": "cta",
+    "title": "Ikuti @alwaysfact_",
+    "body": "Ikuti @alwaysfact_ untuk fakta sains tiap hari. Kirim ke temanmu yang punya akuarium atau suka mancing!",
+    "icon": "heart"
+   }
+  ],
+  "caption": "Fakta sains: ikan bisa mati lemas di dalam air saat cuaca panas.\n\nAir yang hangat menyimpan lebih sedikit oksigen, padahal ikan butuh lebih banyak. Di Inggris, lebih dari separuh laporan ikan mati sejak 2016 terjadi di Juni sampai Agustus.\n\nKirim ke temanmu yang punya akuarium atau suka mancing!\n\nSumber: BBC News (How heatwaves are causing mass fish deaths)",
+  "hashtags": [
+   "faktasains",
+   "sains",
+   "ikan",
+   "alam",
+   "cuaca",
+   "faktaunik",
+   "tahukahkamu",
+   "alwaysfact"
+  ],
+  "claims": [
+   {
+    "text": "Air yang lebih hangat menyimpan lebih sedikit oksigen, padahal ikan justru butuh lebih banyak oksigen saat cuaca panas.",
+    "source_name": "BBC News",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "text": "Ikan yang kekurangan oksigen megap-megap di permukaan air.",
+    "source_name": "BBC News",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "text": "Alga menghasilkan oksigen di siang hari tetapi memakai oksigen di malam hari.",
+    "source_name": "BBC News",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "text": "Lebih dari separuh laporan ikan mati di Inggris sejak 2016 terjadi pada bulan Juni, Juli, dan Agustus.",
+    "source_name": "BBC News",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "text": "Sungai Hampshire Avon di Inggris mencapai hampir 26 derajat Celsius.",
+    "source_name": "BBC News",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "text": "Ikan salmon Atlantik mulai terganggu tubuh dan perilakunya bila air di atas 18 derajat Celsius.",
+    "source_name": "BBC News",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "text": "Tahun ini adalah tahun cuaca yang luar biasa di Inggris.",
+    "source_name": "BBC News",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "music_suggestions": [
+   "tenang, rasa penasaran, tempo sedang",
+   "lembut, air mengalir, tempo lambat",
+   "ringan, ingin tahu, tempo sedang"
+  ]
+ },
+ "verdicts": [
+  {
+   "claim": 1,
+   "verdict": "supported",
+   "evidence_url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss",
+   "quote": "higher water temperatures meant less oxygen, yet fish need more of it in warmer weather",
+   "note": "kutipan persis dari teks tersimpan"
+  },
+  {
+   "claim": 2,
+   "verdict": "supported",
+   "evidence_url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss",
+   "quote": "they gasp at the surface and you see fish in distress",
+   "note": "kutipan persis dari teks tersimpan"
+  },
+  {
+   "claim": 3,
+   "verdict": "supported",
+   "evidence_url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss",
+   "quote": "What algae do is produce oxygen in the day but they consume oxygen in the hours of darkness",
+   "note": "kutipan persis dari teks tersimpan"
+  },
+  {
+   "claim": 4,
+   "verdict": "supported",
+   "evidence_url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss",
+   "quote": "more than half of fish death reports in England since 2016 were in June, July and August",
+   "note": "kutipan persis dari teks tersimpan"
+  },
+  {
+   "claim": 5,
+   "verdict": "supported",
+   "evidence_url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss",
+   "quote": "The Hampshire Avon, which runs through south Wiltshire, reached almost 26C",
+   "note": "kutipan persis dari teks tersimpan"
+  },
+  {
+   "claim": 6,
+   "verdict": "supported",
+   "evidence_url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss",
+   "quote": "Anything above 18C water temperature, starts to have negative physiological and behavioural impacts on that species",
+   "note": "kutipan persis dari teks tersimpan"
+  },
+  {
+   "claim": 7,
+   "verdict": "supported",
+   "evidence_url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss",
+   "quote": "It has been an extraordinary year for British weather",
+   "note": "kutipan persis dari teks tersimpan"
+  },
+  {
+   "claim": 0,
+   "verdict": "supported",
+   "note": "slides and caption say nothing stronger than the claims"
+  }
+ ]
+}
