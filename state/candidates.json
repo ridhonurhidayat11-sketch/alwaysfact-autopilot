@@ -1,13 +1,183 @@
 [
   {
+    "id": "tf33bc302",
+    "origin": "feed",
+    "title": "Rose Bowl halted as tornado and heavy rain targets Los Angeles area",
+    "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+    "summary": "Flooding, evacuations and a tornado threat forced the postponement of the American football game, one of the most-watched college matches in the US.",
+    "source": "BBC Science",
+    "published": "2027-01-01T21:40:07+00:00",
+    "text_file": "state/sources/tf33bc302.txt"
+  },
+  {
+    "id": "t7f441396",
+    "origin": "feed",
+    "title": "Storm Eric brings snow and ice for parts of the UK",
+    "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+    "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
+    "source": "BBC Science",
+    "published": "2027-01-01T19:31:21+00:00",
+    "text_file": "state/sources/t7f441396.txt"
+  },
+  {
+    "id": "tbea238d3",
+    "origin": "feed",
+    "title": "Common bacteria can mess with the timing of biological clocks, new study finds",
+    "url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html",
+    "summary": "New research at the University of California, Santa Cruz, reveals that—along with light, darkness and time of day—common bacteria can control our biological clocks. The study, to be published on Jan. 1 in Science Advances, reports that soluble bacterial components directly alter circadian rhythms, shifting the internal timing of mammalian cells by hours.",
+    "source": "Phys.org",
+    "published": "2027-01-01T19:00:06+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tc4c59c1a",
+    "origin": "feed",
+    "title": "New imaging technology spots genes that shape soybean roots",
+    "url": "https://phys.org/news/2026-12-imaging-technology-genes-soybean-roots.html",
+    "summary": "The global population is growing, and we need the food to support it. At the same time, extreme weather is becoming more frequent, increasing the likelihood of floods and droughts even in the world's agricultural regions. What if the solution to these problems has been growing beneath our feet all along?",
+    "source": "Phys.org",
+    "published": "2027-01-01T19:00:04+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "tddda3063",
+    "origin": "feed",
+    "title": "Trees sway differently when they're thirsty — and footage from ski slopes and roads could finally tell us why",
+    "url": "https://www.livescience.com/planet-earth/plants/trees-sway-differently-when-theyre-thirsty-and-footage-from-ski-slopes-and-roads-could-finally-tell-us-why",
+    "summary": "Research presented at #AGU26 uses existing networks of cameras along highways and at ski resorts to monitor tree movements that can provide clues about water stress.",
+    "source": "Live Science",
+    "published": "2027-01-01T19:00:00+00:00",
+    "text_file": "state/sources/tddda3063.txt"
+  },
+  {
+    "id": "taf22c41a",
+    "origin": "feed",
+    "title": "The 5 biggest mistakes people make when buying their first telescope",
+    "url": "https://www.livescience.com/products/optics/the-5-biggest-mistakes-people-make-when-buying-their-first-telescope",
+    "summary": "Here’s how to choose a telescope that will help reveal the night sky, not simply gather dust in a closet.",
+    "source": "Live Science",
+    "published": "2027-01-01T19:00:00+00:00",
+    "text_file": "state/sources/taf22c41a.txt"
+  },
+  {
+    "id": "te044c176",
+    "origin": "feed",
+    "title": "Kashmir avalanches kill at least 72 people",
+    "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+    "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+    "source": "BBC Science",
+    "published": "2027-01-01T18:29:39+00:00",
+    "text_file": "state/sources/te044c176.txt"
+  },
+  {
     "id": "t3107503c",
     "origin": "feed",
     "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-    "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+    "summary": "Search and rescue operations are taking place after avalanches struck a valley.",
     "source": "BBC Science",
-    "published": "2027-01-01T15:17:33+00:00",
+    "published": "2027-01-01T17:44:05+00:00",
     "text_file": "state/sources/t3107503c.txt"
+  },
+  {
+    "id": "t02eb53c2",
+    "origin": "feed",
+    "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+    "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+    "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+    "source": "BBC Science",
+    "published": "2027-01-01T17:37:50+00:00",
+    "text_file": "state/sources/t02eb53c2.txt"
+  },
+  {
+    "id": "tbea80968",
+    "origin": "feed",
+    "title": "The Guardian view on early-onset cancer: a medical mystery and a societal wake-up call",
+    "url": "https://www.theguardian.com/commentisfree/2027/jan/01/the-guardian-view-on-early-onset-cancer-a-medical-mystery-and-a-societal-wake-up-call",
+    "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at why some cancers are rising faster in younger adults and what governments can do to reverse this worrying trend It is one of the most baffling mysteries in modern medicine. Across the developed world there has been a worrying rise in so-called early-onset cancers – that is, cases affecting ",
+    "source": "The Guardian Science",
+    "published": "2027-01-01T17:30:25+00:00",
+    "text_file": "state/sources/tbea80968.txt"
+  },
+  {
+    "id": "tc96f4bf1",
+    "origin": "feed",
+    "title": "Emperor penguin bone found in Antwerp dock may trace back to 1890s Belgian Antarctic expedition",
+    "url": "https://phys.org/news/2026-12-emperor-penguin-bone-antwerp-dock.html",
+    "summary": "In 2008, fossil collector Klaus Weiß was surveying the dredged sediments of the Churchill Dock in Antwerp, Belgium, when he came across an unusual bone: the large neck vertebra of an emperor penguin (Aptenodytes forsteri).",
+    "source": "Phys.org",
+    "published": "2027-01-01T17:20:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "t4fafa882",
+    "origin": "feed",
+    "title": "On this day in space! Jan. 1, 1801: Sicilian astronomer Giuseppe Piazzi discovers dwarf planet Ceres, the largest asteroid in the asteroid belt",
+    "url": "https://www.space.com/space-exploration/on-this-day-in-space-january-1-2027",
+    "summary": "On January 1, 1801, a Sicilian astronomer named Giuseppe Piazzi discovered the dwarf planet Ceres orbiting the sun between Mars and Jupiter. Here's why it mattered.",
+    "source": "Space.com",
+    "published": "2027-01-01T16:33:36+00:00",
+    "text_file": "state/sources/t4fafa882.txt"
+  },
+  {
+    "id": "tb4b814ed",
+    "origin": "feed",
+    "title": "New Year's fireworks from space | Space photo of the day for Jan. 1, 2027",
+    "url": "https://www.space.com/space-exploration/international-space-station/new-years-fireworks-from-space-space-photo-of-the-day-for-jan-1-2027",
+    "summary": "Amid the shining night lights from cities across Europe, astronauts on the International Space Station could see the sparkle of fireworks in celebration of the New Year.",
+    "source": "Space.com",
+    "published": "2027-01-01T16:07:40+00:00",
+    "text_file": "state/sources/tb4b814ed.txt"
+  },
+  {
+    "id": "teb7bb0a5",
+    "origin": "feed",
+    "title": "‘A hidden gem’: Quadrantid meteor shower set to peak on Sunday night",
+    "url": "https://www.theguardian.com/science/2027/jan/01/a-hidden-gem-quadrantid-meteor-shower-set-to-peak-on-sunday-night",
+    "summary": "UK stargazers could be treated to spectacular display in the early hours, with little interference from moonlight While many people will have welcomed in 2027 with rockets, sparklers and Roman candles, nature’s fireworks promise their own display with the Quadrantid meteor shower peaking on Sunday night into early Monday morning. Best seen in the northern hemisphere, the show may reach 120 meteors",
+    "source": "The Guardian Science",
+    "published": "2027-01-01T16:03:57+00:00",
+    "text_file": "state/sources/teb7bb0a5.txt"
+  },
+  {
+    "id": "tb3e68ee1",
+    "origin": "feed",
+    "title": "Artemis III to Chang'e-7: The biggest space missions coming in 2027",
+    "url": "https://www.livescience.com/space/space-exploration/artemis-iii-to-change-7-the-biggest-space-missions-coming-in-2027",
+    "summary": "Next year is shaping up to be an important time for space exploration, so let's look ahead to the biggest space missions coming in 2027.",
+    "source": "Live Science",
+    "published": "2027-01-01T16:00:00+00:00",
+    "text_file": "state/sources/tb3e68ee1.txt"
+  },
+  {
+    "id": "td77f120b",
+    "origin": "feed",
+    "title": "Venus, Mars and Jupiter put on a show this January — here's when to see them",
+    "url": "https://www.space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them",
+    "summary": "From a dazzling Venus in the morning sky to Mars and Jupiter brightening ahead of opposition, January is a rewarding month for planet watchers.",
+    "source": "Space.com",
+    "published": "2027-01-01T16:00:00+00:00",
+    "text_file": "state/sources/td77f120b.txt"
+  },
+  {
+    "id": "t69a3bfd8",
+    "origin": "feed",
+    "title": "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
+    "url": "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027",
+    "summary": "From NASA's next Artemis mission and a new generation of lunar landers to Mars exploration and asteroid hunting, 2027 is shaping up to be another big year for spaceflight.",
+    "source": "Space.com",
+    "published": "2027-01-01T16:00:00+00:00",
+    "text_file": "state/sources/t69a3bfd8.txt"
+  },
+  {
+    "id": "tc998674d",
+    "origin": "feed",
+    "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
+    "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+    "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+    "source": "BBC Science",
+    "published": "2027-01-01T15:42:07+00:00",
+    "text_file": "state/sources/tc998674d.txt"
   },
   {
     "id": "t9d199fd6",
@@ -70,16 +240,6 @@
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "t02eb53c2",
-    "origin": "feed",
-    "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-    "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
-    "source": "BBC Science",
-    "published": "2027-01-01T13:10:09+00:00",
-    "text_file": "state/sources/t02eb53c2.txt"
-  },
-  {
     "id": "t4ced7ff9",
     "origin": "feed",
     "title": "Cats always land on their feet — here's the physics behind why",
@@ -110,26 +270,6 @@
     "text_file": "state/sources/tee544ee9.txt"
   },
   {
-    "id": "t7869ad9d",
-    "origin": "feed",
-    "title": "Why saving South Asia’s pangolins requires cross-border action: Interview with Priyan Perera",
-    "url": "https://news.mongabay.com/2027/01/why-saving-south-asias-pangolins-requires-cross-border-action-interview-with-priyan-perera-2/",
-    "summary": "COLOMBO/KATHMANDU — Dubbed the “world’s most trafficked wild mammal,” the pangolin faces a quiet crisis across South Asia. While global attention frequently zeroes in on mass seizures, native populations of the Indian pangolin (Manis crassicaudata) and Chinese pangolin (Manis pentadactyla) are experiencing relentless poaching pressures driven by international trafficking networks. At a June gather",
-    "source": "Mongabay",
-    "published": "2027-01-01T12:52:51+00:00",
-    "text_file": "state/sources/t7869ad9d.txt"
-  },
-  {
-    "id": "t7f441396",
-    "origin": "feed",
-    "title": "Storm Eric brings snow and ice warnings for parts of UK",
-    "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-    "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
-    "source": "BBC Science",
-    "published": "2027-01-01T12:47:33+00:00",
-    "text_file": "state/sources/t7f441396.txt"
-  },
-  {
     "id": "t762a8c69",
     "origin": "feed",
     "title": "Rangkaian foto perayaan Tahun Baru 2027 di seluruh dunia – Dari Jakarta, Banda Aceh, Irak, London, Ukraina hingga Senegal",
@@ -158,16 +298,6 @@
     "source": "Live Science",
     "published": "2027-01-01T11:54:26+00:00",
     "text_file": "state/sources/tf3be576c.txt"
-  },
-  {
-    "id": "te044c176",
-    "origin": "feed",
-    "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-    "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-    "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
-    "source": "BBC Science",
-    "published": "2027-01-01T11:53:42+00:00",
-    "text_file": "state/sources/te044c176.txt"
   },
   {
     "id": "tc4447fa4",
@@ -218,16 +348,6 @@
     "source": "BBC Indonesia",
     "published": "2027-01-01T09:28:50+00:00",
     "text_file": "state/sources/t5cd6ca48.txt"
-  },
-  {
-    "id": "tc998674d",
-    "origin": "feed",
-    "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
-    "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-    "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
-    "source": "BBC Science",
-    "published": "2027-01-01T09:03:55+00:00",
-    "text_file": "state/sources/tc998674d.txt"
   },
   {
     "id": "t894e51eb",
@@ -326,8 +446,7 @@
     "url": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o?at_medium=RSS&at_campaign=rss",
     "summary": "Meteor shower lights up sky",
     "source": "BBC Science",
-    "published": "2027-01-01T06:39:03+00:00",
-    "text_file": "state/sources/tb315aeb9.txt"
+    "published": "2027-01-01T06:39:03+00:00"
   },
   {
     "id": "tb0308481",
@@ -406,7 +525,8 @@
     "url": "https://news.mongabay.com/2027/01/study-cites-deeply-concerning-shift-from-subsistence-to-commercial-wildlife-hunting-in-laos/",
     "summary": "Little is known about hunting in Laos, even as data suggest many species are in decline across the country. In an effort to fill this gap, a recent survey of wildlife hunting in three rural provinces has shed light on levels of poaching — and drawn concern from experts. In addition to finding that more […]",
     "source": "Mongabay",
-    "published": "2027-01-01T03:03:51+00:00"
+    "published": "2027-01-01T03:03:51+00:00",
+    "text_file": "state/sources/tf5b28c9c.txt"
   },
   {
     "id": "t10e678da",
@@ -417,15 +537,6 @@
     "source": "NASA",
     "published": "2027-01-01T03:02:03+00:00",
     "text_file": "state/sources/t10e678da.txt"
-  },
-  {
-    "id": "tf33bc302",
-    "origin": "feed",
-    "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-    "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-    "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-    "source": "BBC Science",
-    "published": "2027-01-01T02:52:11+00:00"
   },
   {
     "id": "t64abe42c",
@@ -518,8 +629,7 @@
     "url": "https://www.livescience.com/planet-earth/earthquakes/can-slow-earthquakes-help-scientists-predict-where-the-next-mega-quake-will-hit",
     "summary": "Monitoring these silent movements of tectonic plates is enabling seismologists to determine the precise location — and the approximate magnitude — of future major earthquakes.",
     "source": "Live Science",
-    "published": "2026-12-31T19:00:00+00:00",
-    "text_file": "state/sources/tc5ae75c1.txt"
+    "published": "2026-12-31T19:00:00+00:00"
   },
   {
     "id": "te0507df4",
@@ -548,8 +658,7 @@
     "url": "https://phys.org/news/2026-12-eggs-survive-story-inch-gel.html",
     "summary": "Impact protection is important for things like packaging for fragile goods, sports equipment, workwear and many industrial applications. And although these materials have improved over the years, hard-enough impacts still cause damage.",
     "source": "Phys.org",
-    "published": "2026-12-31T17:20:03+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-31T17:20:03+00:00"
   },
   {
     "id": "t4811db8a",
@@ -568,8 +677,7 @@
     "url": "https://phys.org/news/2026-12-cry-anger-culture.html",
     "summary": "In a study of fear and anger vocalizations, when Hadza volunteers in Tanzania imagined charging into battle and gave an angry cry, French listeners often got the scene backward. They had to decide whether the cry came from the attacker or the person afraid of being attacked. They chose fear 62% of the time. When French volunteers played the attacker, the same listeners made that mistake just 25% o",
     "source": "Phys.org",
-    "published": "2026-12-31T16:40:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-31T16:40:01+00:00"
   },
   {
     "id": "te9c70012",
@@ -578,8 +686,7 @@
     "url": "https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html",
     "summary": "Sweetness isn't just for sugars. Proteins can have a sugary taste as well, including thaumatin, a sweet protein made by a West African fruit. Molecule for molecule, it's more than 100,000 times sweeter than common table sugar.",
     "source": "Phys.org",
-    "published": "2026-12-31T16:00:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-31T16:00:01+00:00"
   },
   {
     "id": "tec788be7",
@@ -588,8 +695,7 @@
     "url": "https://www.livescience.com/health/immune-system/the-mono-virus-a-key-trigger-for-ms-may-push-immune-cells-into-overdrive",
     "summary": "The mono virus hides inside immune cells for life and, in some cases, triggers multiple sclerosis. Now, scientists are exploring whether the infection switches immune cells into overdrive.",
     "source": "Live Science",
-    "published": "2026-12-31T16:00:00+00:00",
-    "text_file": "state/sources/tec788be7.txt"
+    "published": "2026-12-31T16:00:00+00:00"
   },
   {
     "id": "t309d22cf",
@@ -647,8 +753,7 @@
     "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-31-2026",
     "summary": "On Dec. 31, 2004, NASA's Cassini spacecraft flew by Iapetus, Saturn's third largest moon. Here's why the flyby mattered.",
     "source": "Space.com",
-    "published": "2026-12-31T15:07:30+00:00",
-    "text_file": "state/sources/t25bbc7d8.txt"
+    "published": "2026-12-31T15:07:30+00:00"
   },
   {
     "id": "tcb7b9da9",
@@ -657,8 +762,7 @@
     "url": "https://www.livescience.com/space/is-this-how-the-milky-way-was-born",
     "summary": "New simulations suggest our galaxy's history is far more complex than it looks today.",
     "source": "Live Science",
-    "published": "2026-12-31T15:00:00+00:00",
-    "text_file": "state/sources/tcb7b9da9.txt"
+    "published": "2026-12-31T15:00:00+00:00"
   },
   {
     "id": "t425227da",
@@ -733,8 +837,7 @@
     "url": "https://www.space.com/stargazing/15-must-see-skywatching-events-in-2027-from-supermoons-to-the-eclipse-of-the-century",
     "summary": "Two solar eclipses, a brilliant Mars and Jupiter, two supermoons and meteor showers under dark skies will make 2027 an exceptional year for skywatchers. Here are the dates you need to know.",
     "source": "Space.com",
-    "published": "2026-12-31T13:00:00+00:00",
-    "text_file": "state/sources/t80074921.txt"
+    "published": "2026-12-31T13:00:00+00:00"
   },
   {
     "id": "t334cf448",
@@ -747,22 +850,13 @@
     "text_file": "state/sources/t334cf448.txt"
   },
   {
-    "id": "te0d335fc",
+    "id": "taae03bab",
     "origin": "feed",
-    "title": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
-    "url": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
-    "summary": "Astronomers have found an unusual ring-like structure in RUBIES-166691, a massive, dust-obscured galaxy seen when the universe was about 1.5 billion years old. James Webb Space Telescope observations reveal that although most of the galaxy's mass is concentrated toward its center, nearly half of its ongoing star formation occurs in an extended outer ring. The paper was posted to the arXiv preprint",
-    "source": "Phys.org",
-    "published": "2026-12-31T12:20:01+00:00"
-  },
-  {
-    "id": "tcde32324",
-    "origin": "feed",
-    "title": "10 wild things we learned about our human ancestors in 2026, from a new face for Denisovans to the fact we're part 'ghost'",
-    "url": "https://www.livescience.com/archaeology/human-evolution/10-wild-things-we-learned-about-our-human-ancestors-in-2026-from-a-new-face-for-denisovans-to-the-fact-were-part-ghost",
-    "summary": "Findings about our human ancestors continue to surprise us, especially those from 2026.",
-    "source": "Live Science",
-    "published": "2026-12-31T12:00:00+00:00"
+    "title": "‘This is Indigenous sovereignty at work’: A new model for conservation in Canada’s North",
+    "url": "https://news.mongabay.com/2026/12/this-is-indigenous-sovereignty-at-work-a-new-model-for-conservation-in-canadas-north/",
+    "summary": "Around the world, the “project finance for permanence” model has begun to catch on in support of conservation projects. The PFP model, as it’s known, aims to pull together long-term public and private funding to support community- and Indigenous-led conservation, instead of relying on a collection of small grants that expire every few years. But […]",
+    "source": "Mongabay",
+    "published": "2026-12-31T12:28:31+00:00"
   },
   {
     "id": "t73ce5cca",
@@ -801,8 +895,7 @@
     "url": "https://www.space.com/astronomy/travel-through-cosmic-time-with-the-best-astronomy-images-of-2026",
     "summary": "Let's take a cosmic walk down memory lane.",
     "source": "Space.com",
-    "published": "2026-12-31T11:00:00+00:00",
-    "text_file": "state/sources/t8d75ae70.txt"
+    "published": "2026-12-31T11:00:00+00:00"
   },
   {
     "id": "t17b1e1f1",
@@ -992,32 +1085,13 @@
     "published": "2026-12-31T04:05:50+00:00"
   },
   {
-    "id": "t214b8ef8",
-    "origin": "feed",
-    "title": "Study identifies invasive plants that can intensify wildfires in Chile",
-    "url": "https://phys.org/news/2026-12-invasive-wildfires-chile.html",
-    "summary": "Climate change, prolonged droughts and increasingly hot summers are among the factors raising the risk of wildfires in Chile and contributing to their spread. Other, less widely recognized factors may also play a role, including the presence of invasive nonnative plants, which can alter fire behavior and increase the flammability of ecosystems.",
-    "source": "Phys.org",
-    "published": "2026-12-31T01:20:01+00:00"
-  },
-  {
     "id": "t8b31d36d",
     "origin": "feed",
     "title": "UK study finds Black and Asian women much less likely to have successful IVF",
     "url": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
     "summary": "Exclusive: Disparities in live birth rates persist even after accounting for age, BMI and socioeconomic status Black and Asian women are significantly less likely to have successful IVF treatment resulting in a baby, according to the most comprehensive study of its kind. In the UK, births via IVF have increased in recent years, with about one in 32 births now the result of the treatment. Yet women",
     "source": "The Guardian Science",
-    "published": "2026-12-30T23:44:12+00:00",
-    "text_file": "state/sources/t8b31d36d.txt"
-  },
-  {
-    "id": "ta7493b88",
-    "origin": "feed",
-    "title": "12 of our most mind-blowing neuroscience stories from 2026",
-    "url": "https://www.livescience.com/health/neuroscience/12-of-our-most-mind-blowing-neuroscience-stories-from-2026",
-    "summary": "Here are 12 intriguing neuroscience stories we covered in 2026, describing artificial neurons, lab-grown minibrains, psychedelics and more.",
-    "source": "Live Science",
-    "published": "2026-12-30T21:00:00+00:00"
+    "published": "2026-12-30T23:44:12+00:00"
   },
   {
     "id": "td136d351",
@@ -1027,15 +1101,6 @@
     "summary": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. Dr. Jessica",
     "source": "NASA",
     "published": "2026-12-30T20:20:27+00:00"
-  },
-  {
-    "id": "t6b2c6d83",
-    "origin": "feed",
-    "title": "Microscopic tooth marks reveal mixed diet of mysterious extinct South African caprin",
-    "url": "https://phys.org/news/2026-12-microscopic-tooth-reveal-diet-mysterious.html",
-    "summary": "Thousands of years ago, an extinct goat relative called a caprin roamed the rugged mountains of South Africa. Its teeth had long suggested it ate grasses, but a closer look at microscopic pits and scratches reveals it often ate leaves and shrubs instead.",
-    "source": "Phys.org",
-    "published": "2026-12-30T20:00:02+00:00"
   },
   {
     "id": "t495b3cf3",
@@ -1072,8 +1137,7 @@
     "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-30-2026",
     "summary": "On Dec. 30, 1930, the first-ever photo of the Earth's curvature was taken by a US Army Air Corps balloonist. Here's why it mattered.",
     "source": "Space.com",
-    "published": "2026-12-30T16:44:32+00:00",
-    "text_file": "state/sources/t91fbb127.txt"
+    "published": "2026-12-30T16:44:32+00:00"
   },
   {
     "id": "t098dd86d",
@@ -1095,15 +1159,6 @@
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-    "id": "tb67dd441",
-    "origin": "feed",
-    "title": "Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyond",
-    "url": "https://www.space.com/space-exploration/launches-spacecraft/best-spaceflight-photos-of-2026-12-unforgettable-moments-from-artemis-ii-to-mars-and-beyond",
-    "summary": "As these 12 photos show, 2026 was a year of historic firsts, ambitious rocket demonstrations and breathtaking views of our planet and the worlds beyond.",
-    "source": "Space.com",
-    "published": "2026-12-30T16:00:00+00:00"
-  },
-  {
     "id": "tca3ad27f",
     "origin": "feed",
     "title": "Life on Mars could be hiding just millimeters beneath the surface",
@@ -1111,15 +1166,6 @@
     "summary": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.",
     "source": "ScienceDaily",
     "published": "2026-12-30T15:49:22+00:00"
-  },
-  {
-    "id": "t26a1a575",
-    "origin": "feed",
-    "title": "Do cats meow more at men than at women?",
-    "url": "https://www.livescience.com/animals/cats/do-cats-meow-more-at-men-than-women",
-    "summary": "A small study reveals that cats greet male owners more vocally than female ones. But the findings could be a result of cultural norms among the participants, rather than a universal cat behavior, scientists say.",
-    "source": "Live Science",
-    "published": "2026-12-30T15:00:00+00:00"
   },
   {
     "id": "ta43d9ad3",
@@ -1131,15 +1177,6 @@
     "published": "2026-12-30T14:13:57+00:00"
   },
   {
-    "id": "te07ebedf",
-    "origin": "feed",
-    "title": "Netflix unwraps a brutal battle for Earth in ‘3 Body Problem’ season 2 trailer (video)",
-    "url": "https://www.space.com/entertainment/space-movies-shows/netflix-unwraps-a-brutal-battle-for-earth-in-3-body-problem-season-2-trailer-video",
-    "summary": "“They’re afraid of what we’re doing, which means we’re doing something right.”",
-    "source": "Space.com",
-    "published": "2026-12-30T14:00:00+00:00"
-  },
-  {
     "id": "ta82d9704",
     "origin": "feed",
     "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
@@ -1147,15 +1184,6 @@
     "summary": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms.",
     "source": "ScienceDaily",
     "published": "2026-12-30T13:40:21+00:00"
-  },
-  {
-    "id": "t9ac1a871",
-    "origin": "feed",
-    "title": "Best space and sci-fi games of 2026: Halo, Star Trek, Star Wars and more",
-    "url": "https://www.space.com/entertainment/space-games/best-space-and-sci-fi-games-of-2026-halo-star-trek-star-wars-and-more",
-    "summary": "Check ignition and prepare for blast-off as we launch into our ranking of the best sci-fi and space video games of 2026.",
-    "source": "Space.com",
-    "published": "2026-12-30T13:00:00+00:00"
   },
   {
     "id": "t2010a605",
@@ -1174,8 +1202,7 @@
     "url": "https://www.theguardian.com/commentisfree/2026/dec/30/space-arms-race-stopped-tension-judgment-reaction",
     "summary": "At times of high tension, catastrophic errors of judgment become more likely. Act now, and we might avert a devastating chain reaction ‘Was that the starting gun of the space arms race?” I’ve heard this sobering question many times since the US secretary of the air force, Troy Meink, acknowledged for the first time in September that it has deployed weapons in orbit. It was later revealed that the ",
     "source": "The Guardian Science",
-    "published": "2026-12-30T12:00:19+00:00",
-    "text_file": "state/sources/t297080c4.txt"
+    "published": "2026-12-30T12:00:19+00:00"
   },
   {
     "id": "t37408345",
@@ -1214,15 +1241,6 @@
     "summary": "Bunga yang mengeluarkan aroma khas ini mulai mekar pada Selasa (29/12) pukul 18.00 WIB dan mekar sempurna pada Rabu (30/12) sekitar pukul 04.00 WIB.",
     "source": "BBC Indonesia",
     "published": "2026-12-30T11:26:58+00:00"
-  },
-  {
-    "id": "t5ed42e2b",
-    "origin": "feed",
-    "title": "From Hubble to Roman to Webb, 2026 was the year of the space telescope",
-    "url": "https://www.space.com/astronomy/from-hubble-to-roman-to-webb-2026-was-the-year-of-the-space-telescope",
-    "summary": "The failed Swift reboost mission, Hubble's 200,000th orbit, and Roman's spectacular first photos are some of the telescope highlights in 2026",
-    "source": "Space.com",
-    "published": "2026-12-30T11:00:00+00:00"
   },
   {
     "id": "t6ec630a5",
@@ -1364,6 +1382,15 @@
     "published": "2026-12-29T15:00:00+00:00"
   },
   {
+    "id": "tf720a165",
+    "origin": "feed",
+    "title": "What sets human consciousness apart from AI? - video",
+    "url": "https://www.theguardian.com/science/video/2026/dec/29/what-sets-human-consciousness-apart-from-ai-video",
+    "summary": "Why is it like something to be ourselves and how do physical processes create our subjective experience? These questions get to the heart of the knotty problem of consciousness, and they provided the spark for the latest book from award-winning author and journalist Michael Pollan. In A World Appears, Pollan goes in search of answers about what we do and don’t know about consciousness, and why it ",
+    "source": "The Guardian Science",
+    "published": "2026-12-29T12:03:12+00:00"
+  },
+  {
     "id": "t6188d52a",
     "origin": "feed",
     "title": "The first in-body CRISPR treatment is expected to be approved soon",
@@ -1383,15 +1410,6 @@
     "text_file": "state/sources/tafe4ff38.txt"
   },
   {
-    "id": "t9d234352",
-    "origin": "feed",
-    "title": "Best of 2026: Can red light masks really slow ageing? – podcast",
-    "url": "https://www.theguardian.com/science/audio/2026/dec/29/best-of-2026-can-red-light-masks-really-slow-ageing-podcast",
-    "summary": "Home red-light therapy devices have exploded in popularity as masks, body wraps and mittens promise to reduce wrinkles, redness and acne. But do the claims stack up, and what other benefits are scientists investigating? Ian Sample hears from his co-host, Madeleine Finlay, and the consultant dermatologist Dr Jonathan Kentley, who explains how the potential benefits of red light were discovered, how",
-    "source": "The Guardian Science",
-    "published": "2026-12-29T05:00:39+00:00"
-  },
-  {
     "id": "tbf1c2c3d",
     "origin": "feed",
     "title": "In 2026, AI agents got better at doing tasks. What comes next?",
@@ -1400,15 +1418,6 @@
     "source": "Science News",
     "published": "2026-12-28T16:00:00+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "ta6713120",
-    "origin": "feed",
-    "title": "Weight-loss drugs could slow ageing process, say scientists",
-    "url": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
-    "summary": "Studies in animals show GLP-1s have effect on life expectancy independent of their ability to cut body mass Weight-loss drugs have revolutionised health, from type 2 diabetes to obesity and cardiovascular disease. Now researchers say they could influence a fundamental life process: ageing. Medications that mimic GLP-1 and other gut hormones in the body, including Mounjaro, Wegovy and Ozempic, are ",
-    "source": "The Guardian Science",
-    "published": "2026-12-28T11:00:18+00:00"
   },
   {
     "id": "t951a6dcb",
@@ -1457,15 +1466,6 @@
     "summary": "Saat liburan sekalipun, kesendirian tak harus berujung kesepian. Ada 5 cara mengisi waktumu yang berharga tanpa bersama orang lain.",
     "source": "The Conversation Indonesia",
     "published": "2026-12-27T02:09:46+00:00"
-  },
-  {
-    "id": "t6f9bd6c8",
-    "origin": "feed",
-    "title": "‘Darkest accessible skies in Europe’: astronomers back reserve in Scottish Highlands",
-    "url": "https://www.theguardian.com/uk-news/2026/dec/26/astronomers-stargazers-dark-sky-reserve-scottish-highlands",
-    "summary": "Designated area over glens and munros would protect ‘darkest skies in Europe that are accessible’ from light pollution It is so dark at Whiteadder reservoir on the edge of Edinburgh that is hard to see your own hands. But look into the freezing night sky, and billions of galaxies beckon. The lip of the reservoir blocks out most of the nearby city lights, revealing the Milky Way and scores of twink",
-    "source": "The Guardian Science",
-    "published": "2026-12-26T10:00:19+00:00"
   },
   {
     "id": "t92ae3cd4",
