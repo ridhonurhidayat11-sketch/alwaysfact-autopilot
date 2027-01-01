@@ -1,0 +1,164 @@
+{
+  "topic": "Kenapa resolusi Tahun Baru sering gagal, kata penelitian 20.000 orang",
+  "image_query": "",
+  "pillar": "Sains yang disepelekan",
+  "hook_options": [
+    "Kenapa resolusi Tahun Baru sering gagal?",
+    "Resolusi Tahun Baru: ini yang bikin berhasil"
+  ],
+  "slides": [
+    {
+      "type": "hook",
+      "title": "Kenapa resolusi Tahun Baru sering gagal?",
+      "body": "Resolusi adalah janji pada diri sendiri di awal tahun, dan peneliti BBC menguji apa yang membuatnya berhasil.",
+      "image_query": "",
+      "takeaway": "Ada cara yang terbukti lebih masuk akal.",
+      "icon": "bulb"
+    },
+    {
+      "type": "fact",
+      "title": "Otakmu memang suka awal yang baru",
+      "body": "Tidak ada alasan logis harus berubah tiap 1 Januari. Tapi **otak manusia tampaknya menyukai awal yang baru**.",
+      "takeaway": "Semangat di Januari itu wajar.",
+      "icon": "clock"
+    },
+    {
+      "type": "fact",
+      "title": "20.000 orang ikut diteliti",
+      "body": "Jumlahnya **sekitar 20.000 orang**. Mereka ditanya tujuan hidup dan apa yang memotivasi mereka.",
+      "takeaway": "Hasilnya berasal dari sampel yang besar.",
+      "icon": "globe"
+    },
+    {
+      "type": "fact",
+      "title": "Tujuan paling populer",
+      "body": "Di urutan teratas: **memperoleh keterampilan atau pengetahuan baru**. Lalu lebih rajin berolahraga.",
+      "takeaway": "Belajar hal baru jadi tujuan nomor satu.",
+      "icon": "magnifier"
+    },
+    {
+      "type": "fact",
+      "title": "Kunci utamanya: tujuan yang bermakna",
+      "body": "Faktor paling menentukan adalah **seberapa relevan dan bermakna tujuan itu bagi hidupmu**.",
+      "takeaway": "Tujuan yang terasa penting lebih mudah dicapai.",
+      "icon": "heart"
+    },
+    {
+      "type": "fact",
+      "title": "Kaitannya denganmu",
+      "body": "Tulis alasanmu, pasang **target jelas beserta tenggat waktu**, lalu catat kemajuan sekecil apa pun.",
+      "takeaway": "Alasan jelas, target jelas, catat kemajuan.",
+      "icon": "bulb",
+      "viz": {
+        "kind": "steps",
+        "items": [
+          "Tulis alasanmu",
+          "Pasang target dan tenggat",
+          "Catat tiap kemajuan"
+        ],
+        "caption": "Langkah sederhana untuk resolusimu."
+      }
+    },
+    {
+      "type": "cta",
+      "title": "Mau resolusi yang bertahan?",
+      "body": "Follow @alwaysfact_ untuk fakta sains tiap hari, dan kirim ke temanmu yang lagi bikin resolusi.",
+      "icon": "rocket"
+    }
+  ],
+  "caption": "Kenapa resolusi Tahun Baru sering gagal?\n\nOtak kita memang suka awal yang baru. Tapi penelitian terhadap sekitar 20.000 orang menunjukkan kuncinya adalah tujuan yang bermakna bagimu, dengan target jelas dan tenggat waktu.\n\nKirim ke temanmu yang lagi bikin resolusi, dan follow @alwaysfact_.\n\nSumber: BBC News Indonesia (David Robson)",
+  "hashtags": [
+    "resolusi",
+    "tahunbaru2027",
+    "psikologi",
+    "motivasi",
+    "faktasains",
+    "alwaysfact",
+    "sainsharian"
+  ],
+  "claims": [
+    {
+      "text": "Otak manusia tampaknya menyukai awal yang baru, sehingga banyak orang ingin berubah di awal tahun.",
+      "source_name": "BBC News Indonesia",
+      "source_url": "https://www.bbc.com/indonesia/articles/cmrlld271yylo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "text": "Sekitar 20.000 orang mengikuti penelitian BBC tentang motivasi dan tujuan pribadi.",
+      "source_name": "BBC News Indonesia",
+      "source_url": "https://www.bbc.com/indonesia/articles/cmrlld271yylo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "text": "Tujuan teratas para partisipan adalah memperoleh keterampilan atau pengetahuan baru, lalu lebih rajin berolahraga.",
+      "source_name": "BBC News Indonesia",
+      "source_url": "https://www.bbc.com/indonesia/articles/cmrlld271yylo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "text": "Faktor yang paling menentukan keberhasilan adalah seberapa relevan dan bermakna tujuan itu bagi kehidupan seseorang.",
+      "source_name": "BBC News Indonesia",
+      "source_url": "https://www.bbc.com/indonesia/articles/cmrlld271yylo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "text": "Menetapkan target yang jelas beserta tenggat waktu membantu mengukur kemajuan menuju tujuan.",
+      "source_name": "BBC News Indonesia",
+      "source_url": "https://www.bbc.com/indonesia/articles/cmrlld271yylo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "music_suggestions": [
+    "hangat dan optimis, tempo sedang",
+    "ringan dan akustik, tempo santai",
+    "semangat awal tahun, tempo cepat"
+  ],
+  "id": "129",
+  "status": "queued",
+  "verification": [
+    {
+      "claim": 1,
+      "verdict": "supported",
+      "evidence_url": "https://www.bbc.com/indonesia/articles/cmrlld271yylo?at_medium=RSS&at_campaign=rss",
+      "quote": "Namun, otak manusia tampaknya menyukai awal yang baru.",
+      "note": "kutipan persis dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 2,
+      "verdict": "supported",
+      "evidence_url": "https://www.bbc.com/indonesia/articles/cmrlld271yylo?at_medium=RSS&at_campaign=rss",
+      "quote": "Sekitar 20.000 orang mengikuti penelitian tersebut dan kini hasilnya telah tersedia.",
+      "note": "kutipan persis dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 3,
+      "verdict": "supported",
+      "evidence_url": "https://www.bbc.com/indonesia/articles/cmrlld271yylo?at_medium=RSS&at_campaign=rss",
+      "quote": "mulai dari yang paling penting hingga yang paling rendah: Memperoleh keterampilan atau pengetahuan baru. Lebih rajin berolahraga.",
+      "note": "kutipan persis dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 4,
+      "verdict": "supported",
+      "evidence_url": "https://www.bbc.com/indonesia/articles/cmrlld271yylo?at_medium=RSS&at_campaign=rss",
+      "quote": "Namun, ada satu faktor yang paling menentukan keberhasilan seseorang dalam mencapai tujuan, yakni seberapa relevan dan bermakna tujuan tersebut bagi kehidupannya.",
+      "note": "kutipan persis dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 5,
+      "verdict": "supported",
+      "evidence_url": "https://www.bbc.com/indonesia/articles/cmrlld271yylo?at_medium=RSS&at_campaign=rss",
+      "quote": "Salah satu caranya adalah dengan menetapkan target yang jelas beserta tenggat waktu untuk mencapainya.",
+      "note": "kutipan persis dari teks tersimpan",
+      "second_evidence_url": ""
+    },
+    {
+      "claim": 0,
+      "verdict": "supported",
+      "note": "slides and caption say nothing stronger than the claims"
+    }
+  ],
+  "origin": "routine",
+  "source_url": "https://www.bbc.com/indonesia/articles/cmrlld271yylo?at_medium=RSS&at_campaign=rss",
+  "topic_id": "t37a18413",
+  "image_credits": []
+}
