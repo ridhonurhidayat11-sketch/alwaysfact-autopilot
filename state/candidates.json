@@ -1,5 +1,125 @@
 [
   {
+    "id": "t37c104ae",
+    "origin": "feed",
+    "title": "Atom-scale maps reveal how electrons pair up in a superconductor",
+    "url": "https://phys.org/news/2026-12-atom-scale-reveal-electrons-pair.html",
+    "summary": "An ordinary power cable loses some of the electricity it carries as heat. Superconductors carry current without that loss because their electrons move in pairs, but they work only when kept very cold. Some can work at higher temperatures, and physicists still debate how the electrons in them pair up.",
+    "source": "Phys.org",
+    "published": "2027-01-02T15:40:01+00:00",
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "ta0fe682f",
+    "origin": "feed",
+    "title": "Scientists finally found the ocean’s missing plastic, and it’s worse than we thought",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261221234548.htm",
+    "summary": "Scientists have discovered an estimated 27 million tons of nanoplastics in the North Atlantic Ocean, potentially solving one of the biggest mysteries surrounding global plastic pollution. These nearly invisible particles could permeate entire marine food chains, with consequences that remain largely unknown.",
+    "source": "ScienceDaily",
+    "published": "2027-01-02T15:37:19+00:00",
+    "text_file": "state/sources/ta0fe682f.txt"
+  },
+  {
+    "id": "t97edb416",
+    "origin": "feed",
+    "title": "Watch these tattoos disappear and reappear with light",
+    "url": "https://www.livescience.com/technology/watch-these-tattoos-disappear-and-reappear-with-light",
+    "summary": "Scientists are developing tattoo inks designed to be visible under different wavelengths of light but then gradually disappear from view.",
+    "source": "Live Science",
+    "published": "2027-01-02T15:00:00+00:00",
+    "text_file": "state/sources/t97edb416.txt"
+  },
+  {
+    "id": "tb9ac859d",
+    "origin": "feed",
+    "title": "A 4.1-billion-year-old meteorite reveals a time when Mars was more like Earth",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215225726.htm",
+    "summary": "A rare 4.1-billion-year-old meteorite offers an unprecedented window into a warmer, wetter, and potentially habitable Mars. Its unusual chemical signatures reveal evidence of ancient water activity, providing valuable clues about when and where life might once have emerged on the Red Planet.",
+    "source": "ScienceDaily",
+    "published": "2027-01-02T14:41:40+00:00",
+    "text_file": "state/sources/tb9ac859d.txt"
+  },
+  {
+    "id": "te23d198b",
+    "origin": "feed",
+    "title": "What does 'Hawking radiation' mean?",
+    "url": "https://www.livescience.com/physics-mathematics/science-word-of-the-day-hawking-radiation",
+    "summary": "Pronunciation: HAW'-king ray-dee-AY'-shun",
+    "source": "Live Science",
+    "published": "2027-01-02T14:00:00+00:00",
+    "text_file": "state/sources/te23d198b.txt"
+  },
+  {
+    "id": "t5bfe3c2e",
+    "origin": "feed",
+    "title": "Full moons of 2027: When to see 3 lunar eclipses and 2 bright 'supermoons' this year",
+    "url": "https://www.livescience.com/space/the-moon/full-moons-of-2027-when-to-see-3-lunar-eclipses-and-2-bright-supermoons-this-year",
+    "summary": "When does the next full moon rise? Find out exactly when to see the full moons of 2027.",
+    "source": "Live Science",
+    "published": "2027-01-02T13:00:00+00:00",
+    "text_file": "state/sources/t5bfe3c2e.txt"
+  },
+  {
+    "id": "td64217df",
+    "origin": "feed",
+    "title": "The first major meteor shower of 2027 could produce 120 meteors per hour — but there's a catch",
+    "url": "https://www.space.com/stargazing/meteor-showers/the-first-major-meteor-shower-of-2027-could-produce-120-meteors-per-hour-but-theres-a-catch",
+    "summary": "Despite favorable moonlight conditions, the timing of this year's Quadrantid meteor shower peak could leave US skywatchers at a disadvantage. But don't give up hope just yet.",
+    "source": "Space.com",
+    "published": "2027-01-02T13:00:00+00:00",
+    "text_file": "state/sources/td64217df.txt"
+  },
+  {
+    "id": "tdaf3cff0",
+    "origin": "feed",
+    "title": "The biggest space events to watch in 2027",
+    "url": "https://www.scientificamerican.com/article/the-biggest-space-events-to-watch-in-2027/",
+    "summary": "The year 2027 will see astronauts rehearsing a moon mission, rival robots racing to the lunar south pole, a lengthy total solar eclipse arriving, and more",
+    "source": "Scientific American",
+    "published": "2027-01-02T13:00:00+00:00",
+    "text_file": "state/sources/tdaf3cff0.txt"
+  },
+  {
+    "id": "t4f3ae22b",
+    "origin": "feed",
+    "title": "Scientists may have cracked the mystery of a volcanic giant beneath the Pacific",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215225741.htm",
+    "summary": "Scientists may have cracked the mystery of how Earth's largest oceanic plateau formed beneath the Pacific Ocean. Their findings suggest that an unusual combination of intense heat and dense, easily melted rock deep within Earth could explain the origins of this enormous volcanic structure.",
+    "source": "ScienceDaily",
+    "published": "2027-01-02T11:52:34+00:00",
+    "text_file": "state/sources/t4f3ae22b.txt"
+  },
+  {
+    "id": "t7f441396",
+    "origin": "feed",
+    "title": "Storm Eric brings snow and ice for parts of the UK",
+    "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+    "summary": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
+    "source": "BBC Science",
+    "published": "2027-01-02T11:21:44+00:00",
+    "text_file": "state/sources/t7f441396.txt"
+  },
+  {
+    "id": "tb2ba2577",
+    "origin": "feed",
+    "title": "How to build habits that actually last",
+    "url": "https://www.scientificamerican.com/article/how-to-build-habits-that-actually-last/",
+    "summary": "Psychologists weigh in on how to build good habits and eliminate bad ones in 2027",
+    "source": "Scientific American",
+    "published": "2027-01-02T11:00:00+00:00",
+    "text_file": "state/sources/tb2ba2577.txt"
+  },
+  {
+    "id": "t81049ba7",
+    "origin": "feed",
+    "title": "A radical new Alzheimer’s drug could restore memory by reprogramming brain cells",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215225747.htm",
+    "summary": "Scientists have developed an experimental Alzheimer’s drug that reprograms gene activity in brain cells, reducing harmful protein buildup while restoring memory and cognitive function in animal models. The breakthrough could usher in a new generation of treatments that target the underlying mechanisms of Alzheimer’s rather than individual symptoms or pathological markers.",
+    "source": "ScienceDaily",
+    "published": "2027-01-02T10:13:10+00:00",
+    "text_file": "state/sources/t81049ba7.txt"
+  },
+  {
     "id": "t05bfddee",
     "origin": "feed",
     "title": "Laptop terendam banjir? Ini 7 langkah pertolongan pertama",
@@ -78,16 +198,6 @@
     "source": "BBC Science",
     "published": "2027-01-02T07:25:34+00:00",
     "text_file": "state/sources/tdc24c915.txt"
-  },
-  {
-    "id": "t7f441396",
-    "origin": "feed",
-    "title": "Storm Eric brings snow and ice for parts of the UK",
-    "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-    "summary": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
-    "source": "BBC Science",
-    "published": "2027-01-02T07:05:48+00:00",
-    "text_file": "state/sources/t7f441396.txt"
   },
   {
     "id": "tef68ecbd",
@@ -222,7 +332,7 @@
   {
     "id": "tf33bc302",
     "origin": "feed",
-    "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+    "title": "Rose Bowl halted for first time as tornado and heavy rain slam LA",
     "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
     "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
     "source": "BBC Science",
@@ -403,8 +513,7 @@
     "url": "https://www.livescience.com/animals/cats/fluffy-elusive-and-one-of-the-worlds-oldest-felines",
     "summary": "Researchers think Pallas' cat is one of the oldest living cat species in the world, having diverged 5.2 million years ago from a leopard ancestor.",
     "source": "Live Science",
-    "published": "2027-01-01T15:00:00+00:00",
-    "text_file": "state/sources/t6220013a.txt"
+    "published": "2027-01-01T15:00:00+00:00"
   },
   {
     "id": "t4f8a60e6",
@@ -423,18 +532,7 @@
     "url": "https://www.livescience.com/space/science-word-of-the-day-perihelion",
     "summary": "Pronunciation: per-uh-HEE'-lee-uhn",
     "source": "Live Science",
-    "published": "2027-01-01T14:00:00+00:00",
-    "text_file": "state/sources/t503925e7.txt"
-  },
-  {
-    "id": "t67a1fd49",
-    "origin": "feed",
-    "title": "CERN may have just uncovered the hidden structure of empty space",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm",
-    "summary": "Scientists at CERN’s Large Hadron Collider may have uncovered the first evidence of a mysterious phenomenon predicted by physicists nearly 50 years ago. Researchers analyzing proton collisions discovered an unexpected surplus of events in which particles scattered remarkably evenly in all directions, a potential signature of elusive processes known as QCD instantons. If confirmed, the discovery wo",
-    "source": "ScienceDaily",
-    "published": "2027-01-01T13:46:05+00:00",
-    "text_file": "state/sources/t67a1fd49.txt"
+    "published": "2027-01-01T14:00:00+00:00"
   },
   {
     "id": "t3e872d99",
@@ -453,8 +551,7 @@
     "url": "https://www.livescience.com/physics-mathematics/cats-always-land-on-their-feet-heres-the-physics-behind-why",
     "summary": "In this excerpt from \"Wonders in Motion,\" mathematician David Acheson uses the science of dynamics to help us understand one of life's most burning questions — why do cats always land on their feet?",
     "source": "Live Science",
-    "published": "2027-01-01T13:00:00+00:00",
-    "text_file": "state/sources/t4ced7ff9.txt"
+    "published": "2027-01-01T13:00:00+00:00"
   },
   {
     "id": "t6db93637",
@@ -811,8 +908,7 @@
     "url": "https://phys.org/news/2026-12-california-storms-rose-parade-delay.html",
     "summary": "Heavy rains and blinding mountain blizzards were slamming wide swaths of California on Wednesday, storms that threatened to dampen the New Year's holiday as organizers postponed the state's iconic Rose Parade.",
     "source": "Phys.org",
-    "published": "2026-12-31T17:40:01+00:00",
-    "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
+    "published": "2026-12-31T17:40:01+00:00"
   },
   {
     "id": "tf7024f5c",
@@ -852,15 +948,6 @@
     "published": "2026-12-31T16:00:01+00:00"
   },
   {
-    "id": "tec788be7",
-    "origin": "feed",
-    "title": "The 'mono' virus — a key trigger for MS — may push immune cells into overdrive",
-    "url": "https://www.livescience.com/health/immune-system/the-mono-virus-a-key-trigger-for-ms-may-push-immune-cells-into-overdrive",
-    "summary": "The mono virus hides inside immune cells for life and, in some cases, triggers multiple sclerosis. Now, scientists are exploring whether the infection switches immune cells into overdrive.",
-    "source": "Live Science",
-    "published": "2026-12-31T16:00:00+00:00"
-  },
-  {
     "id": "t309d22cf",
     "origin": "feed",
     "title": "NASA's OSIRIS-APEX probe used Earth as a stand-in to practice hunting for habitable planets",
@@ -886,18 +973,7 @@
     "url": "https://www.space.com/space-exploration/artemis/party-at-the-artemis-launch-pad-space-photo-of-the-day-for-dec-31-2026",
     "summary": "NASA's employees and their families came out to celebrate the Artemis team’s accomplishments in 2026 on Tuesday, Dec. 29 at the Kennedy Space Center Launch Complex 39B in Florida.",
     "source": "Space.com",
-    "published": "2026-12-31T15:52:16+00:00",
-    "text_file": "state/sources/t278b2613.txt"
-  },
-  {
-    "id": "ta3c4d579",
-    "origin": "feed",
-    "title": "NASA’s Webb reveals what happened inside a star just hours before it exploded",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm",
-    "summary": "NASA’s James Webb Space Telescope has uncovered evidence that a massive star underwent a dramatic internal transformation possibly just hours before exploding. Chemical fingerprints hidden in its scattered remains are allowing astronomers to reconstruct the star’s final moments centuries after its destruction.",
-    "source": "ScienceDaily",
-    "published": "2026-12-31T15:38:52+00:00",
-    "text_file": "state/sources/ta3c4d579.txt"
+    "published": "2026-12-31T15:52:16+00:00"
   },
   {
     "id": "t5b424e86",
@@ -917,15 +993,6 @@
     "summary": "On Dec. 31, 2004, NASA's Cassini spacecraft flew by Iapetus, Saturn's third largest moon. Here's why the flyby mattered.",
     "source": "Space.com",
     "published": "2026-12-31T15:07:30+00:00"
-  },
-  {
-    "id": "tcb7b9da9",
-    "origin": "feed",
-    "title": "Is this how the Milky Way was born?",
-    "url": "https://www.livescience.com/space/is-this-how-the-milky-way-was-born",
-    "summary": "New simulations suggest our galaxy's history is far more complex than it looks today.",
-    "source": "Live Science",
-    "published": "2026-12-31T15:00:00+00:00"
   },
   {
     "id": "t425227da",
@@ -957,15 +1024,6 @@
     "text_file": "state/sources/t7d23d7b4.txt"
   },
   {
-    "id": "t68b1171e",
-    "origin": "feed",
-    "title": "What does 'exothermic' mean?",
-    "url": "https://www.livescience.com/chemistry/science-word-of-the-day-exothermic",
-    "summary": "Pronunciation: ek-soh-THUR'-mik",
-    "source": "Live Science",
-    "published": "2026-12-31T14:00:00+00:00"
-  },
-  {
     "id": "t24234514",
     "origin": "feed",
     "title": "Our Favorite Science Stories of 2026",
@@ -974,15 +1032,6 @@
     "source": "Eos (AGU)",
     "published": "2026-12-31T14:00:00+00:00",
     "text_file": "state/sources/t24234514.txt"
-  },
-  {
-    "id": "t1f055eaa",
-    "origin": "feed",
-    "title": "How deep can it go? New model follows 'bottomless' grooves in freezing materials",
-    "url": "https://phys.org/news/2026-12-deep-bottomless-grooves-materials.html",
-    "summary": "When a molten alloy freezes, the boundary between solid and liquid does not always stay flat. It can break up into rows of tiny \"fingers\" with narrow, liquid-filled grooves between them. In experiments on transparent alloys, these grooves become so deep that even a microscope cannot show where they end. How such \"bottomless\" grooves form is an old puzzle.",
-    "source": "Phys.org",
-    "published": "2026-12-31T13:20:02+00:00"
   },
   {
     "id": "t80074921",
@@ -1057,8 +1106,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
     "summary": "Researchers have decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties. The discovery could unlock sustainable production of valuable natural compounds that have long been difficult to obtain.",
     "source": "ScienceDaily",
-    "published": "2026-12-31T10:27:35+00:00",
-    "text_file": "state/sources/t17b1e1f1.txt"
+    "published": "2026-12-31T10:27:35+00:00"
   },
   {
     "id": "tde34f4a6",
@@ -1107,8 +1155,7 @@
     "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
     "summary": "Australasia was once dominated by a bizarre family of crocodilians that included giant aquatic predators, dwarf island species, and formidable hunters that stalked prey on land. Fossil and archaeological evidence suggests humans may have played a role in wiping out some of the last survivors of this ancient lineage.",
     "source": "ScienceDaily",
-    "published": "2026-12-31T09:07:41+00:00",
-    "text_file": "state/sources/t695000c0.txt"
+    "published": "2026-12-31T09:07:41+00:00"
   },
   {
     "id": "t07f9b132",
@@ -1260,8 +1307,7 @@
     "url": "https://www.scientificamerican.com/article/massive-new-years-storm-brings-highest-possible-flood-risk-to-los-angeles/",
     "summary": "Only 4 percent of days have a “high” flood risk, but they cause 80 percent of flood-related damage",
     "source": "Scientific American",
-    "published": "2026-12-30T18:45:00+00:00",
-    "text_file": "state/sources/tfe65e062.txt"
+    "published": "2026-12-30T18:45:00+00:00"
   },
   {
     "id": "t91fbb127",
@@ -1271,15 +1317,6 @@
     "summary": "On Dec. 30, 1930, the first-ever photo of the Earth's curvature was taken by a US Army Air Corps balloonist. Here's why it mattered.",
     "source": "Space.com",
     "published": "2026-12-30T16:44:32+00:00"
-  },
-  {
-    "id": "t098dd86d",
-    "origin": "feed",
-    "title": "Home of human spaceflight... from space | Space photo of the day for Dec. 30, 2026",
-    "url": "https://www.space.com/space-exploration/international-space-station/home-of-human-spaceflight-from-space-space-photo-of-the-day-for-dec-30-2026",
-    "summary": "Houston, Texas, home of the U.S. human spaceflight program and Mission Control, is seen in a photo taken during a Dec. 27, 2026 spacewalk outside of the International Space Station.",
-    "source": "Space.com",
-    "published": "2026-12-30T16:12:32+00:00"
   },
   {
     "id": "t701f0d2c",
@@ -1310,15 +1347,6 @@
     "published": "2026-12-30T14:13:57+00:00"
   },
   {
-    "id": "ta82d9704",
-    "origin": "feed",
-    "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
-    "summary": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms.",
-    "source": "ScienceDaily",
-    "published": "2026-12-30T13:40:21+00:00"
-  },
-  {
     "id": "t2010a605",
     "origin": "feed",
     "title": "The surprising truth about how much protein you really need",
@@ -1343,8 +1371,7 @@
     "url": "https://www.scientificamerican.com/article/what-happened-to-ai-that-made-it-so-good-at-math-this-year/",
     "summary": "As AI has dazzled and terrified mathematicians around the world this year, a machine-learning technique called reinforcement learning has emerged as the most likely culprit for the technology’s astonishing improvement",
     "source": "Scientific American",
-    "published": "2026-12-30T12:00:00+00:00",
-    "text_file": "state/sources/t37408345.txt"
+    "published": "2026-12-30T12:00:00+00:00"
   },
   {
     "id": "t86875fa1",
@@ -1430,24 +1457,6 @@
     "text_file": "state/sources/tf1657e70.txt"
   },
   {
-    "id": "t31d10286",
-    "origin": "feed",
-    "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
-    "summary": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are.",
-    "source": "ScienceDaily",
-    "published": "2026-12-29T23:18:10+00:00"
-  },
-  {
-    "id": "t5192f925",
-    "origin": "feed",
-    "title": "This algorithm can detect underground nuclear testing",
-    "url": "https://www.scientificamerican.com/article/this-algorithm-can-detect-underground-nuclear-testing/",
-    "summary": "The fast Fourier transform, developed to detect nuclear testing in the 1960s, is used today for image and sound compression. You’re using it right now",
-    "source": "Scientific American",
-    "published": "2026-12-29T19:00:00+00:00"
-  },
-  {
     "id": "t8d07cec6",
     "origin": "feed",
     "title": "OUT OF THIS WORLD: NOAA's most stunning satellite images of 2026",
@@ -1466,15 +1475,6 @@
     "source": "Science News",
     "published": "2026-12-29T16:00:00+00:00",
     "fetch_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-    "id": "t67f615c6",
-    "origin": "feed",
-    "title": "Was math’s ‘grand unified theory’ just solved by AI?",
-    "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
-    "summary": "An anonymous AI-using researcher just gave mathematicians a late Christmas gift: 18 million lines of code purportedly making a major step toward solving the Langlands program",
-    "source": "Scientific American",
-    "published": "2026-12-29T15:15:00+00:00"
   },
   {
     "id": "tafe4ff38",
